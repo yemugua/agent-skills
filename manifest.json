@@ -265124,5 +265124,59 @@
   "source_batch": "biz-P12s",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "zhineng-kaiguan-dengju-tianbao",
+  "category": "smart-home",
+  "name": "智能开关与智能灯改造账",
+  "description": "单火零火取电差异、免布线改造、语音联动、远程控制、价位与安全账。",
+  "source_batch": "biz-P12t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhineng-chuanglian-tianbao",
+  "category": "smart-home",
+  "name": "电动窗帘与智能晾衣机账",
+  "description": "窗帘轨道选型、电机噪音、晾衣机升降配置、遥控与联动、安装费用账。",
+  "source_batch": "biz-P12t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xiaodu-daojia-tianbao",
+  "category": "kitchen-hygiene",
+  "name": "消毒刀架砧板卫生账",
+  "description": "UV消毒刀架原理、砧板分色管理、黄曲霉素红线、筷子消毒、价位账。",
+  "source_batch": "biz-P12t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "menling-yinsi-bianjie-tianbao",
+  "category": "smart-home",
+  "name": "智能门铃安装与邻里隐私边界",
+  "description": "门口摄像的合规角度、邻居异议处理、存储与公开红线、设置建议。",
+  "source_batch": "biz-P12t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jiazuqun-xiangchu-tianbao",
+  "category": "family-chat",
+  "name": "家族群相处与红包礼仪账",
+  "description": "发言分寸、红包金额与时机、辟谣责任、屏蔽长辈的体面方式、家族事务参与度。",
+  "source_batch": "biz-P12t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "baowenbei-xuangou-tianbao",
+  "category": "drinkware",
+  "name": "保温杯材质鉴别与选购账",
+  "description": "304/316L钢材标号鉴别、假不锈钢识别、容量与保冷保热测试、儿童杯标准、价位账。",
+  "source_batch": "biz-P12t",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
