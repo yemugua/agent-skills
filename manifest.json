@@ -265070,5 +265070,59 @@
   "source_batch": "biz-P12r",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chengren-wudao-ban-tianbao",
+  "category": "dance-adult",
+  "name": "成人零基础舞蹈班选择与费用账",
+  "description": "舞种对比、课时费区间账、成人学舞曲线、选班避坑、练功损伤预防。",
+  "source_batch": "biz-P12s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "huabing-bingchang-tianbao",
+  "category": "ice-skating",
+  "name": "滑冰初体验冰场选择与费用账",
+  "description": "真冰与仿真冰差异、门票租鞋账、教练课价格、护具与摔倒安全、冰场礼仪。",
+  "source_batch": "biz-P12s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hongbei-ke-xuanze-tianbao",
+  "category": "baking",
+  "name": "烘焙课选择与学费避坑账",
+  "description": "体验课引流套路拆解、班型与学费区间、就业转化真相、家用器具预算账。",
+  "source_batch": "biz-P12s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "diandongche-baoxian-tianbao",
+  "category": "e-bike",
+  "name": "电动自行车保险配置账",
+  "description": "第三者责任险与意外险区别、年缴费用账、理赔场景与材料、与上牌合规的衔接。",
+  "source_batch": "biz-P12s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "laorenji-xuangou-tianbao",
+  "category": "elder-tech",
+  "name": "老人机选购与远程守护设置",
+  "description": "大字大音量参数、一键SOS与定位版、子女远程管理、防诈拦截、价位账。",
+  "source_batch": "biz-P12s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "baoxiangui-xuangou-tianbao",
+  "category": "home-security",
+  "name": "家用保险箱选购与安装账",
+  "description": "3C认证与锁具类型、体积安装方式、护证件还是护贵重、价位账、应急钥匙管理。",
+  "source_batch": "biz-P12s",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
