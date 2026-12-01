@@ -271838,5 +271838,65 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P17p"
+ },
+ {
+  "slug": "anlesi-shiji-pinggu",
+  "category": "home",
+  "name": "宠物安乐死时机与生活质量评估",
+  "description": "生活质量量表算例、痛苦评估、安乐死费用参考、决策与后悔红线",
+  "path": "home/anlesi-shiji-pinggu/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17q"
+ },
+ {
+  "slug": "chongwu-binzang-xuanze",
+  "category": "home",
+  "name": "宠物殡葬方式选择与火化流程",
+  "description": "单独vs集体火化算例、火化证明用途、上门接体流程、黑殡葬避坑红线",
+  "path": "home/chongwu-binzang-xuanze/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17q"
+ },
+ {
+  "slug": "xiaomai-chongwu-weifa",
+  "category": "legal",
+  "name": "私自埋葬宠物违法风险与合规处理",
+  "description": "小区埋葬违法算例、合规处理途径、宠物树葬、处罚后果与合规红线",
+  "path": "legal/xiaomai-chongwu-weifa/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17q"
+ },
+ {
+  "slug": "chongwu-guhui-anzhi",
+  "category": "home",
+  "name": "宠物骨灰安置与纪念方式",
+  "description": "骨灰盒保存算例、纪念品定制价格、爪印纪念、云纪念与冲动消费红线",
+  "path": "home/chongwu-guhui-anzhi/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17q"
+ },
+ {
+  "slug": "sangchong-yiyu-shuhuan",
+  "category": "home",
+  "name": "丧宠情绪调节与再养决策",
+  "description": "丧宠抑郁自评算例、儿童死亡教育、再养时机评估、冲动再养红线",
+  "path": "home/sangchong-yiyu-shuhuan/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17q"
+ },
+ {
+  "slug": "ai-fuhuo-chongwu-zhengyi",
+  "category": "home",
+  "name": "AI复活宠物与克隆争议",
+  "description": "AI复活照片/声音算例、声音克隆操作、克隆犬价格、情感依赖与消费红线",
+  "path": "home/ai-fuhuo-chongwu-zhengyi/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17q"
  }
 ]
