@@ -269895,5 +269895,59 @@
   "version": "2.0.0",
   "source_batch": "biz-P16f",
   "path": "finance/yanxi-yanqi-tuiding/SKILL.md"
+ },
+ {
+  "slug": "chongwu-yanyuan-liangling",
+  "category": "finance",
+  "name": "chongwu-yanyuan-liangling",
+  "description": "宠物走失寻回与芯片：含黄金72小时寻回步骤表、悬赏算例、芯片登记费与防走失装备，附假归还勒索防骗红线。",
+  "path": "finance/chongwu-yanyuan-liangling/SKILL.md",
+  "source_batch": "biz-P16g",
+  "tier": "quality"
+ },
+ {
+  "slug": "chongwu-zhuangren-zeren",
+  "category": "legal",
+  "name": "chongwu-zhuangren-zeren",
+  "description": "宠物咬人/被撞责任划分：动物致害条款表、被咬与被撞赔偿算例、证据保全清单与协商话术，附红线。",
+  "path": "legal/chongwu-zhuangren-zeren/SKILL.md",
+  "source_batch": "biz-P16g",
+  "tier": "quality"
+ },
+ {
+  "slug": "lingyang-xieyi-fanzha",
+  "category": "legal",
+  "name": "lingyang-xieyi-fanzha",
+  "description": "领养协议与假领养骗局：协议必看5条、免费→强制消费算例、正规渠道核查与解约红线。",
+  "path": "legal/lingyang-xieyi-fanzha/SKILL.md",
+  "source_batch": "biz-P16g",
+  "tier": "quality"
+ },
+ {
+  "slug": "chongwu-yiyuan-24h",
+  "category": "finance",
+  "name": "chongwu-yiyuan-24h",
+  "description": "宠物医院选择与夜间急诊：资质核查3步、夜诊费用算例、过度医疗信号与误诊维权红线。",
+  "path": "finance/chongwu-yiyuan-24h/SKILL.md",
+  "source_batch": "biz-P16g",
+  "tier": "quality"
+ },
+ {
+  "slug": "jiyang-hetong-tiaokuan",
+  "category": "finance",
+  "name": "jiyang-hetong-tiaokuan",
+  "description": "寄养合同条款与事故责任：必备条款7条、事故赔偿算例、死亡责任界定与押金红线。",
+  "path": "finance/jiyang-hetong-tiaokuan/SKILL.md",
+  "source_batch": "biz-P16g",
+  "tier": "quality"
+ },
+ {
+  "slug": "chongwu-bake-daiyan",
+  "category": "finance",
+  "name": "chongwu-bake-daiyan",
+  "description": "宠物账号变现与接广告：起号路径、商单报价算例、广告合规红线与账号安全规则。",
+  "path": "finance/chongwu-bake-daiyan/SKILL.md",
+  "source_batch": "biz-P16g",
+  "tier": "quality"
  }
 ]
