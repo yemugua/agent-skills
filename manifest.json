@@ -270854,5 +270854,59 @@
   "description": "以房养老与投资型养老骗局：倒按揭算例、会员制养老识别、保健品与旅游团套路拆解、报警红线。",
   "path": "legal/yifang-yanglao-juyi/SKILL.md",
   "source_batch": "biz-P16x"
+ },
+ {
+  "slug": "sidi-jingang-baojia",
+  "tier": "quality",
+  "category": "wedding",
+  "name": "婚礼四大金刚与报价",
+  "description": "婚礼四大金刚与报价：司仪/摄影/摄像/化妆报价区间与砍价算例、档期预定节奏、合同要点与单方违约红线。",
+  "path": "wedding/sidi-jingang-baojia/SKILL.md",
+  "source_batch": "biz-P16y"
+ },
+ {
+  "slug": "hunyan-zuowei-anpai",
+  "tier": "quality",
+  "category": "wedding",
+  "name": "婚宴座位安排与礼金登记",
+  "description": "婚宴座位安排与礼金登记：主桌长辈座次算例、礼金双人登记规范、漏记补记处理与礼金纠纷红线。",
+  "path": "wedding/hunyan-zuowei-anpai/SKILL.md",
+  "source_batch": "biz-P16y"
+ },
+ {
+  "slug": "jieqin-liucheng-hongbao",
+  "tier": "quality",
+  "category": "wedding",
+  "name": "接亲流程与堵门红包",
+  "description": "接亲流程与堵门红包：改口费算例、车队时间轴、堵门红包分装与分寸控制、堵出事故红线。",
+  "path": "wedding/jieqin-liucheng-hongbao/SKILL.md",
+  "source_batch": "biz-P16y"
+ },
+ {
+  "slug": "hunli-tufa-yuan",
+  "tier": "quality",
+  "category": "wedding",
+  "name": "婚礼突发预案与备用金",
+  "description": "婚礼突发预案与备用金：下雨/设备故障预案算例、备用金5-8%比例、换场地谈判话术与临时加价红线。",
+  "path": "wedding/hunli-tufa-yuan/SKILL.md",
+  "source_batch": "biz-P16y"
+ },
+ {
+  "slug": "xuanpian-jiapian-taolu",
+  "tier": "quality",
+  "category": "wedding",
+  "name": "婚照选片与加片套路",
+  "description": "婚照选片与加片套路：精修张数算例、底片全送条款、选片室五大套路拆解与销毁底片红线。",
+  "path": "wedding/xuanpian-jiapian-taolu/SKILL.md",
+  "source_batch": "biz-P16y"
+ },
+ {
+  "slug": "hunli-zhaiwu-bimian",
+  "tier": "quality",
+  "category": "wedding",
+  "name": "婚礼负债与量入为出",
+  "description": "婚礼负债与量入为出：总预算算例、四大金刚占比、彩礼贷款利率风险与面子消费红线。",
+  "path": "wedding/hunli-zhaiwu-bimian/SKILL.md",
+  "source_batch": "biz-P16y"
  }
 ]
