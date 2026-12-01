@@ -272983,5 +272983,59 @@
   "description": "电动车防盗：GPS定位器安装/锁具组合/被偷报警与保险报案流程",
   "path": "twowheel/dianche-fangdao-gps/SKILL.md",
   "source_batch": "biz-P18j"
+ },
+ {
+  "slug": "kuandai-bijia-zhuangji",
+  "tier": "quality",
+  "category": "tech",
+  "name": "宽带新装比价：融合套餐vs单宽带算例，安装费/光猫押金/违约金条款",
+  "description": "宽带新装比价：融合套餐vs单宽带算例，安装费/光猫押金/违约金条款",
+  "path": "tech/kuandai-bijia-zhuangji/SKILL.md",
+  "source_batch": "biz-P18k"
+ },
+ {
+  "slug": "kuandai-tisu-huajia",
+  "tier": "quality",
+  "category": "tech",
+  "name": "宽带提速值得吗：百兆升级千兆价差/覆盖瓶颈，先测速再掏钱",
+  "description": "宽带提速值得吗：百兆升级千兆价差/覆盖瓶颈，先测速再掏钱",
+  "path": "tech/kuandai-tisu-huajia/SKILL.md",
+  "source_batch": "biz-P18k"
+ },
+ {
+  "slug": "mesh-zuwang-buju",
+  "tier": "quality",
+  "category": "tech",
+  "name": "全屋WiFi mesh组网：路由器选型/节点摆放/组网模式，穿墙实测方法",
+  "description": "全屋WiFi mesh组网：路由器选型/节点摆放/组网模式，穿墙实测方法",
+  "path": "tech/mesh-zuwang-buju/SKILL.md",
+  "source_batch": "biz-P18k"
+ },
+ {
+  "slug": "guangmao-qiaojie-shezhi",
+  "tier": "quality",
+  "category": "tech",
+  "name": "光猫桥接与路由器拨号：网络性能提升/售后红线，桥接失败回退方法",
+  "description": "光猫桥接与路由器拨号：网络性能提升/售后红线，桥接失败回退方法",
+  "path": "tech/guangmao-qiaojie-shezhi/SKILL.md",
+  "source_batch": "biz-P18k"
+ },
+ {
+  "slug": "kuandai-xiaohu-weiyuejin",
+  "tier": "quality",
+  "category": "tech",
+  "name": "宽带销户违约金：合约期拆解/提前解约算例/投诉路径，光猫退还押金",
+  "description": "宽带销户违约金：合约期拆解/提前解约算例/投诉路径，光猫退还押金",
+  "path": "tech/kuandai-xiaohu-weiyuejin/SKILL.md",
+  "source_batch": "biz-P18k"
+ },
+ {
+  "slug": "kuandai-guzhang-paicha",
+  "tier": "quality",
+  "category": "tech",
+  "name": "宽带断网排障五步：光猫红灯/LOID丢失/WiFi满格没网，报修话术与上门验收",
+  "description": "宽带断网排障五步：光猫红灯/LOID丢失/WiFi满格没网，报修话术与上门验收",
+  "path": "tech/kuandai-guzhang-paicha/SKILL.md",
+  "source_batch": "biz-P18k"
  }
 ]
