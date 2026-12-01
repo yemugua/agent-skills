@@ -271394,5 +271394,59 @@
   "path": "legal/houyuan-fanzhi-shibie/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P17h"
+ },
+ {
+  "slug": "jianshenfang-paolu-yufang",
+  "tier": "quality",
+  "category": "fitness",
+  "name": "健身房跑路预防与卡转让",
+  "description": "健身房跑路预防与卡转让：预付费风险算例、月付优先策略、合同关键条款、转让退卡红线，办卡前后全流程可执行。",
+  "path": "fitness/jianshenfang-paolu-yufang/SKILL.md",
+  "source_batch": "biz-P17i"
+ },
+ {
+  "slug": "sijiao-ke-tuixiao",
+  "tier": "quality",
+  "category": "finance",
+  "name": "私教课推销与退课",
+  "description": "私教课推销与退课：试课套路算例、体测吓人话术拆解、退课条件清单、分期买课红线，从被推销到全身而退全流程。",
+  "path": "finance/sijiao-ke-tuixiao/SKILL.md",
+  "source_batch": "biz-P17i"
+ },
+ {
+  "slug": "xinshou-xunlian-jihua",
+  "tier": "quality",
+  "category": "fitness",
+  "name": "新手训练计划与重量选择",
+  "description": "新手训练计划与重量选择：三分化算例、渐进超负荷操作、力竭判断、重量冒进红线，给零基础者可直接照练的 12 周方案。",
+  "path": "fitness/xinshou-xunlian-jihua/SKILL.md",
+  "source_batch": "biz-P17i"
+ },
+ {
+  "slug": "shensun-chuli-rice",
+  "tier": "quality",
+  "category": "fitness",
+  "name": "运动损伤处理与RICE",
+  "description": "运动损伤处理与RICE：崴脚分级算例、膝腰疼痛信号、就医时机表、硬拉姿势红线，受伤后 72 小时正确处理全流程。",
+  "path": "fitness/shensun-chuli-rice/SKILL.md",
+  "source_batch": "biz-P17i"
+ },
+ {
+  "slug": "titai-pinggu-yuanjian",
+  "tier": "quality",
+  "category": "fitness",
+  "name": "体态评估与矫正训练",
+  "description": "体态评估与矫正训练：圆肩驼背自测算例、骨盆前倾判断、矫正动作清单、矫正神器智商税红线，靠墙拍照自评+8 周矫正方案。",
+  "path": "fitness/titai-pinggu-yuanjian/SKILL.md",
+  "source_batch": "biz-P17i"
+ },
+ {
+  "slug": "buji-zhishangshui-shibie",
+  "tier": "quality",
+  "category": "fitness",
+  "name": "健身补剂与智商税",
+  "description": "健身补剂与智商税：蛋白粉需求算例、肌酸使用方案、氮泵与其他补剂分级、左旋等智商税红线，只买对的不买贵的。",
+  "path": "fitness/buji-zhishangshui-shibie/SKILL.md",
+  "source_batch": "biz-P17i"
  }
 ]
