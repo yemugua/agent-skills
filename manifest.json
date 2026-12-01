@@ -271286,5 +271286,59 @@
   "path": "safety/jiuchang-jujue-jiqiao/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P17f"
+ },
+ {
+  "slug": "guahao-yue-fanghao-shijian",
+  "category": "health",
+  "name": "预约挂号与抢号时间",
+  "description": "三甲医院放号时间测算、退号捡漏、爽约黑名单规避与代挂号风险红线。",
+  "path": "health/guahao-yue-fanghao-shijian/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17g"
+ },
+ {
+  "slug": "yituo-shibie-jubao",
+  "category": "health",
+  "name": "医托套路识别与举报",
+  "description": "医托话术拆解、假专家四查、正规科室核实与被拉客应对红线。",
+  "path": "health/yituo-shibie-jubao/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17g"
+ },
+ {
+  "slug": "jiancha-yuye-cesuan",
+  "category": "health",
+  "name": "检查预约与加号技巧",
+  "description": "B超核磁排队测算、加号话术、过号处理与插队红线。",
+  "path": "health/jiancha-yuye-cesuan/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17g"
+ },
+ {
+  "slug": "yibao-dingdian-gousYao",
+  "category": "finance",
+  "name": "医保定点与院外购药",
+  "description": "定点选择算例、处方外流双通道、药品比价与套刷红线。",
+  "path": "finance/yibao-dingdian-gousYao/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17g"
+ },
+ {
+  "slug": "jiuzhen-cuofeng-shiduan",
+  "category": "health",
+  "name": "错峰就医与人少时段",
+  "description": "周一拥堵算例、下午黄金时段、急诊分级与候诊秩序红线。",
+  "path": "health/jiuzhen-cuofeng-shiduan/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17g"
+ },
+ {
+  "slug": "zhuyuan-chuangwei-paidui",
+  "category": "health",
+  "name": "住院床位排队与手术排期",
+  "description": "等床位算例、择期手术时段、正规加急通道与塞红包红线。",
+  "path": "health/zhuyuan-chuangwei-paidui/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17g"
  }
 ]
