@@ -267081,5 +267081,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P14e"
+ },
+ {
+  "slug": "manhe-taolu-xuan",
+  "category": "finance",
+  "name": "盲盒潮玩隐藏款理性消费与倒卖账",
+  "description": "盲盒/潮玩理性消费：隐藏款概率表、端盒vs单抽算例、二手行情波动与退坑出法。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14f"
+ },
+ {
+  "slug": "shouqiuka-pingji-liucheng",
+  "category": "finance",
+  "name": "球星卡宝可梦卡牌评级流程与出卡账",
+  "description": "球星卡/宝可梦卡牌评级：费用算例、PSA/BGS/CGC对比、拆卡直播坑与出卡平台抽成。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14f"
+ },
+ {
+  "slug": "gaoda-pinzhuang-rumen",
+  "category": "finance",
+  "name": "高达模型入门预算与工具清单算例",
+  "description": "高达模型入门：机体推荐价段、工具清单算例、代工价格与零件丢失补件渠道。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14f"
+ },
+ {
+  "slug": "jinianbi-yuyue-erdao",
+  "category": "legal",
+  "name": "纪念币预约与二级市场行情账",
+  "description": "纪念币预约：渠道流程、面值vs市价算例、纪念钞风险与卷币盒币溢价拆解。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14f"
+ },
+ {
+  "slug": "hetianyu-zhengshu-bianwei",
+  "category": "finance",
+  "name": "和田玉翡翠证书核验与真假辨别",
+  "description": "和田玉/翡翠证书真伪核验步骤、A/B/C货价差算例、直播间赌石红线与退换维权。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14f"
+ },
+ {
+  "slug": "panchuan-shihua-buji",
+  "category": "finance",
+  "name": "文玩手串盘玩与避坑账",
+  "description": "文玩手串：材质价段表、假货高发品类、盘玩方法与收藏贬值陷阱算例。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14f"
  }
 ]
