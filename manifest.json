@@ -270908,5 +270908,59 @@
   "description": "婚礼负债与量入为出：总预算算例、四大金刚占比、彩礼贷款利率风险与面子消费红线。",
   "path": "wedding/hunli-zhaiwu-bimian/SKILL.md",
   "source_batch": "biz-P16y"
+ },
+ {
+  "slug": "shimian-ruzhen-cbt",
+  "tier": "quality",
+  "category": "health",
+  "name": "失眠认知行为疗法与就医",
+  "description": "失眠认知行为疗法与就医：CBT-I四周算例、睡眠限制实操、安眠药依赖判断与自行加量红线。",
+  "path": "health/shimian-ruzhen-cbt/SKILL.md",
+  "source_batch": "biz-P16z"
+ },
+ {
+  "slug": "dayao-shimian-zhumian",
+  "tier": "quality",
+  "category": "health",
+  "name": "助眠药物与褪黑素",
+  "description": "助眠药物与褪黑素：褪黑素剂量算例、安眠药半衰期对照、依赖性分级与长期服用红线。",
+  "path": "health/dayao-shimian-zhumian/SKILL.md",
+  "source_batch": "biz-P16z"
+ },
+ {
+  "slug": "daye-shuimian-xiufu",
+  "tier": "quality",
+  "category": "health",
+  "name": "夜班倒班与睡眠修复",
+  "description": "夜班倒班与睡眠修复：倒班周期算例、补觉策略、光照管理与疲劳驾驶红线。",
+  "path": "health/daye-shuimian-xiufu/SKILL.md",
+  "source_batch": "biz-P16z"
+ },
+ {
+  "slug": "xiaoyan-paojiao-shuimian",
+  "tier": "quality",
+  "category": "health",
+  "name": "睡前泡脚与助眠习惯",
+  "description": "睡前泡脚与助眠习惯：水温时长算例、泡脚禁忌、助眠茶饮与酒精破坏睡眠红线。",
+  "path": "health/xiaoyan-paojiao-shuimian/SKILL.md",
+  "source_batch": "biz-P16z"
+ },
+ {
+  "slug": "daxue-erbei-mian",
+  "tier": "quality",
+  "category": "health",
+  "name": "打鼾呼吸暂停与睡眠监测",
+  "description": "打鼾呼吸暂停与睡眠监测：STOP-BANG征兆算例、多导睡眠监测、呼吸机与猝死风险红线。",
+  "path": "health/daxue-erbei-mian/SKILL.md",
+  "source_batch": "biz-P16z"
+ },
+ {
+  "slug": "wushui-shichang-kexue",
+  "tier": "quality",
+  "category": "health",
+  "name": "午睡与午休文化",
+  "description": "午睡与午休文化：时长算例、趴睡危害、咖啡因小睡时机与办公室午睡红线。",
+  "path": "health/wushui-shichang-kexue/SKILL.md",
+  "source_batch": "biz-P16z"
  }
 ]
