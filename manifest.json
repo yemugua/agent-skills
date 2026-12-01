@@ -272821,5 +272821,59 @@
   "path": "career/jianzhi-tuiguang-fanyong/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P18g"
+ },
+ {
+  "slug": "nianhuo-songyang-qingdan",
+  "tier": "quality",
+  "category": "finance",
+  "name": "年货送礼清单：长辈/领导/亲友三档预算表，忌送清单",
+  "description": "年货送礼清单：长辈/领导/亲友三档预算表，忌送清单",
+  "path": "finance/nianhuo-songyang-qingdan/SKILL.md",
+  "source_batch": "biz-P18h"
+ },
+ {
+  "slug": "zhangbei-songli-jinji",
+  "tier": "quality",
+  "category": "finance",
+  "name": "给长辈送礼禁忌与替代方案：钟表/鞋/梨谐音忌讳，探病红包时机",
+  "description": "给长辈送礼禁忌与替代方案：钟表/鞋/梨谐音忌讳，探病红包时机",
+  "path": "finance/zhangbei-songli-jinji/SKILL.md",
+  "source_batch": "biz-P18h"
+ },
+ {
+  "slug": "lingdao-songli-fencun",
+  "tier": "quality",
+  "category": "finance",
+  "name": "给领导送礼分寸：价格红线/何时送/怎么拒收，违规红线",
+  "description": "给领导送礼分寸：价格红线/何时送/怎么拒收，违规红线",
+  "path": "finance/lingdao-songli-fencun/SKILL.md",
+  "source_batch": "biz-P18h"
+ },
+ {
+  "slug": "liren-yuwei-yusuan",
+  "tier": "quality",
+  "category": "finance",
+  "name": "伴手礼预算表：走亲访友/同事/客户三档价位，土特产避坑",
+  "description": "伴手礼预算表：走亲访友/同事/客户三档价位，土特产避坑",
+  "path": "finance/liren-yuwei-yusuan/SKILL.md",
+  "source_batch": "biz-P18h"
+ },
+ {
+  "slug": "renqing-liji-biaozhun",
+  "tier": "quality",
+  "category": "finance",
+  "name": "人情往来礼金随礼标准：婚丧嫁娶/满月升学各档，回礼与记账方法",
+  "description": "人情往来礼金随礼标准：婚丧嫁娶/满月升学各档，回礼与记账方法",
+  "path": "finance/renqing-liji-biaozhun/SKILL.md",
+  "source_batch": "biz-P18h"
+ },
+ {
+  "slug": "yashuiqian-jiaoyu",
+  "tier": "quality",
+  "category": "finance",
+  "name": "压岁钱怎么给怎么管：给多少/谁给/代管红线，孩子压岁钱财商启蒙",
+  "description": "压岁钱怎么给怎么管：给多少/谁给/代管红线，孩子压岁钱财商启蒙",
+  "path": "finance/yashuiqian-jiaoyu/SKILL.md",
+  "source_batch": "biz-P18h"
  }
 ]
