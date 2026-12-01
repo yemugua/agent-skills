@@ -269499,5 +269499,59 @@
   "path": "finance/guowu-guoliu-biaozhun/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P15y"
+ },
+ {
+  "slug": "binyi-liucheng-feiYong",
+  "category": "finance",
+  "name": "殡仪流程与费用清单",
+  "description": "殡仪全流程步骤、各环节价目算例、一条龙vs自办比价与强制消费红线。",
+  "path": "finance/binyi-liucheng-feiYong/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P15z"
+ },
+ {
+  "slug": "mudi-xuangou-leixing",
+  "category": "finance",
+  "name": "墓地类型与选墓预算",
+  "description": "墓地/塔葬/壁葬/生态葬价格算例、管理费续期、迁坟成本与炒墓红线。",
+  "path": "finance/mudi-xuangou-leixing/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P15z"
+ },
+ {
+  "slug": "yizhu-liqu-yuoshu",
+  "category": "legal",
+  "name": "遗嘱类型与效力",
+  "description": "自书/代书/公证遗嘱要件对照表、预立遗嘱流程算例与形式瑕疵失效红线。",
+  "path": "legal/yizhu-liqu-yuoshu/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P15z"
+ },
+ {
+  "slug": "jicheng-gongzheng-liucheng",
+  "category": "legal",
+  "name": "继承公证与银行存款查询",
+  "description": "继承权公证费用算例、存款查询流程、房产继承过户与多继承人纠纷红线。",
+  "path": "legal/jicheng-gongzheng-liucheng/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P15z"
+ },
+ {
+  "slug": "shenshou-shebao-jicheng",
+  "category": "finance",
+  "name": "身故后保险社保公积金申领",
+  "description": "丧葬费抚恤金算例、保险身故理赔材料、公积金提取时限与拖延红线。",
+  "path": "finance/shenshou-shebao-jicheng/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P15z"
+ },
+ {
+  "slug": "zangli-yusuan-kongZhi",
+  "category": "finance",
+  "name": "葬礼预算与殡葬消费陷阱",
+  "description": "分档预算算例、殡葬暴利环节拆解、迷信用品溢价与理性消费红线。",
+  "path": "finance/zangli-yusuan-kongZhi/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P15z"
  }
 ]
