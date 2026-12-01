@@ -268659,5 +268659,47 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P15i"
+ },
+ {
+  "slug": "ershou-diannao-yanji",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15j"
+ },
+ {
+  "slug": "zhuangii-peizhi-dan",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15j"
+ },
+ {
+  "slug": "bijibdn-dianchi-weixiu",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15j"
+ },
+ {
+  "slug": "luyouqi-mesh-zwang",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15j"
+ },
+ {
+  "slug": "dayinji-aihe-chengben",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15j"
+ },
+ {
+  "slug": "nas-siyouyun-chengben",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15j"
  }
 ]
