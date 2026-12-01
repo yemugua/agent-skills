@@ -266872,5 +266872,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P14a"
+ },
+ {
+  "slug": "antonxu-yiaojing-xuan",
+  "category": "finance",
+  "name": "安全座椅选购与法规",
+  "description": "安全座椅选购与法规：isofix接口判断、年龄段价段算例、租车打车座椅方案、不合格座椅风险与召回查询。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14b"
+ },
+ {
+  "slug": "tongxie-manxie-bijia",
+  "category": "finance",
+  "name": "童鞋码数与学步鞋选购",
+  "description": "童鞋码数测量法、机能鞋vs普通鞋价差、换鞋周期成本算例、二手鞋红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14b"
+ },
+ {
+  "slug": "ertong-shoubiao-dingwei",
+  "category": "finance",
+  "name": "儿童电话手表选购与套餐",
+  "description": "儿童电话手表选购：定位精度对比、套餐月费算例、社交功能利弊、隐私泄露红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14b"
+ },
+ {
+  "slug": "shengxiang-jiangxin-gou",
+  "category": "finance",
+  "name": "儿童重疾意外医疗学平险配置",
+  "description": "儿童重疾/意外医疗/学平险三种险种区别表、保费算例、理赔流程、免赔额坑。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14b"
+ },
+ {
+  "slug": "huiben-zu-zushu-bijia",
+  "category": "finance",
+  "name": "绘本购买与租借比价",
+  "description": "绘本购买与租借比价：绘本馆月租/自购/二手价差算例、分龄书单策略、成套收藏坑。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14b"
+ },
+ {
+  "slug": "anfunaizui-shiyong-hongxian",
+  "category": "finance",
+  "name": "安抚奶嘴牙胶使用与安全红线",
+  "description": "安抚奶嘴/牙胶使用月龄表、消毒方式、老化更换信号、召回查询步骤。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14b"
  }
 ]
