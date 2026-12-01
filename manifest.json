@@ -273631,5 +273631,59 @@
   "path": "travel/kuaidi-sunhuai-lipei/SKILL.md",
   "source_batch": "biz-P18v",
   "slug": "kuaidi-sunhuai-lipei"
+ },
+ {
+  "slug": "chongwu-linzhong-zaohu",
+  "category": "pet",
+  "name": "宠物老年护理",
+  "description": "宠物老年护理：关节/牙齿/肾功能变化观察，老年体检项目清单",
+  "path": "pet/chongwu-linzhong-zaohu/SKILL.md",
+  "source_batch": "biz-P18w",
+  "tier": "quality"
+ },
+ {
+  "slug": "chongwu-jiubing-guanli",
+  "category": "pet",
+  "name": "宠物慢性病管理",
+  "description": "宠物慢性病管理：糖尿病/心脏病用药定时，激素药红线",
+  "path": "pet/chongwu-jiubing-guanli/SKILL.md",
+  "source_batch": "biz-P18w",
+  "tier": "quality"
+ },
+ {
+  "slug": "chongwu-jishengchong-wujia",
+  "category": "pet",
+  "name": "驱虫药怎么选",
+  "description": "体内外驱虫药怎么选：品牌价差/体重对剂量，犬用驱虫药给猫红线",
+  "path": "pet/chongwu-jishengchong-wujia/SKILL.md",
+  "source_batch": "biz-P18w",
+  "tier": "quality"
+ },
+ {
+  "slug": "chongwu-tijian-taochan",
+  "category": "pet",
+  "name": "宠物体检套餐拆解",
+  "description": "宠物体检套餐拆解：必做项/可不做项，套餐溢价与加项套路",
+  "path": "pet/chongwu-tijian-taochan/SKILL.md",
+  "source_batch": "biz-P18w",
+  "tier": "quality"
+ },
+ {
+  "slug": "chongwu-yiyuan-xuanze-bijiao",
+  "category": "pet",
+  "name": "宠物医院比价",
+  "description": "宠物医院比价：24h急诊溢价/常见病参考价，转诊判断",
+  "path": "pet/chongwu-yiyuan-xuanze-bijiao/SKILL.md",
+  "source_batch": "biz-P18w",
+  "tier": "quality"
+ },
+ {
+  "slug": "chongwu-shiyi-diaozheng",
+  "category": "pet",
+  "name": "宠物饮食调整",
+  "description": "宠物饮食调整：老年粮/处方粮过渡七日法，人食喂食红线",
+  "path": "pet/chongwu-shiyi-diaozheng/SKILL.md",
+  "source_batch": "biz-P18w",
+  "tier": "quality"
  }
 ]
