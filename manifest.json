@@ -271124,5 +271124,59 @@
   "description": "壁厚1.8mm国标算例、系统窗与普通断桥铝对比、Low-E与夹胶玻璃配置及临街隔音实测红线。",
   "path": "home/duanqiao-lv-geyin/SKILL.md",
   "source_batch": "biz-P17c"
+ },
+ {
+  "slug": "shouji-paishe-goutu",
+  "tier": "quality",
+  "category": "video",
+  "name": "手机摄影构图与光线",
+  "description": "三分法构图算例、黄金时刻时段表、逆光剪影拍法与夜景人像红线。",
+  "path": "video/shouji-paishe-goutu/SKILL.md",
+  "source_batch": "biz-P17d"
+ },
+ {
+  "slug": "jianying-jiji-shiyong",
+  "tier": "quality",
+  "category": "video",
+  "name": "剪映剪辑与字幕实操",
+  "description": "时间线分割变速算例、卡点节奏公式、字幕样式批量套用与素材版权红线。",
+  "path": "video/jianying-jiji-shiyong/SKILL.md",
+  "source_batch": "biz-P17d"
+ },
+ {
+  "slug": "shouyin-liejiami",
+  "tier": "quality",
+  "category": "video",
+  "name": "口播收音与领夹麦",
+  "description": "麦克风选型增益算例、户外防风方案、室内吸音处理与回声串音红线。",
+  "path": "video/shouyin-liejiami/SKILL.md",
+  "source_batch": "biz-P17d"
+ },
+ {
+  "slug": "wuquan-tesucai-sucai",
+  "tier": "quality",
+  "category": "video",
+  "name": "免版权素材与商用音乐",
+  "description": "素材站检索算例、CC0与授权类型对比、商用范围判定与误用侵权红线。",
+  "path": "video/wuquan-tesucai-sucai/SKILL.md",
+  "source_batch": "biz-P17d"
+ },
+ {
+  "slug": "qihao-lengqtdong-cesuo",
+  "tier": "quality",
+  "category": "finance",
+  "name": "起号冷启动与限流申诉",
+  "description": "冷启动7天发帖算例、养号误区清单、敏感词自检与违规申诉话术红线。",
+  "path": "finance/qihao-lengqtdong-cesuo/SKILL.md",
+  "source_batch": "biz-P17d"
+ },
+ {
+  "slug": "touliu-roi-cesuan",
+  "tier": "quality",
+  "category": "finance",
+  "name": "投流ROI计算与止损",
+  "description": "千川/DOU+投产比算例、止损线设定、自然流量撬动与烧钱换量红线。",
+  "path": "finance/touliu-roi-cesuan/SKILL.md",
+  "source_batch": "biz-P17d"
  }
 ]
