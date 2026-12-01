@@ -271243,11 +271243,11 @@
   "source_batch": "biz-P17f"
  },
  {
-  "slug": "toubaou-jiujia-biaozhun",
+  "slug": "jiujia-panjue-biaozhun",
   "category": "safety",
   "name": "toubaou jiujia biaozhun",
   "description": "酒驾醉驾标准与处罚速查：吹气/血液酒精标准算例、吊销驾照与醉驾入刑边界",
-  "path": "safety/toubaou-jiujia-biaozhun/SKILL.md",
+  "path": "safety/jiujia-panjue-biaozhun/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P17f"
  },
@@ -271270,11 +271270,11 @@
   "source_batch": "biz-P17f"
  },
  {
-  "slug": "toubaou-chiyao-jinji",
+  "slug": "yongyao-yinjiu-jinji",
   "category": "safety",
   "name": "toubaou chiyao jinji",
   "description": "头孢配酒与用药禁忌：双硫仑反应算例、禁忌药物清单、停药间隔时间、抢救红线",
-  "path": "safety/toubaou-chiyao-jinji/SKILL.md",
+  "path": "safety/yongyao-yinjiu-jinji/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P17f"
  },
