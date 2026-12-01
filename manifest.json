@@ -272659,5 +272659,59 @@
   "path": "travel/daijia-quxiao-gaiqi/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P18d"
+ },
+ {
+  "slug": "hunlipaishe-shuangjiwei-qufen",
+  "category": "wedding",
+  "name": "婚礼摄影单机位与双机位怎么选",
+  "description": "单双机位差价与实拍覆盖差算例+加机位性价比区间+不同婚礼规模选择话术。",
+  "path": "wedding/hunlipaishe-shuangjiwei-qufen/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18e"
+ },
+ {
+  "slug": "hunlipaishe-baojia-mingxi",
+  "category": "wedding",
+  "name": "婚礼摄影报价单逐项拆解",
+  "description": "婚礼摄影报价单逐项拆解+哪些是可砍增项+砍价话术与合同写法。",
+  "path": "wedding/hunlipaishe-baojia-mingxi/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18e"
+ },
+ {
+  "slug": "hunli-xiupian-jingxiu",
+  "category": "wedding",
+  "name": "婚礼照片精修张数套路与加片价格",
+  "description": "精修张数套路拆解+加片价格谈判区间+底片全送怎么写进合同。",
+  "path": "wedding/hunli-xiupian-jingxiu/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18e"
+ },
+ {
+  "slug": "hunli-paishe-shijianbiao",
+  "category": "wedding",
+  "name": "婚礼当天摄影时间表与机位动线",
+  "description": "婚礼当天摄影时间表模板+机位动线安排+防漏拍关键环节清单。",
+  "path": "wedding/hunli-paishe-shijianbiao/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18e"
+ },
+ {
+  "slug": "hunli-luxiang-jiufen",
+  "category": "wedding",
+  "name": "婚礼录像丢失拍坏怎么维权与赔偿标准",
+  "description": "婚礼录像丢失损坏维权路径+赔偿标准区间+证据固定与起诉要点。",
+  "path": "wedding/hunli-luxiang-jiufen/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18e"
+ },
+ {
+  "slug": "hunli-kuaijian-crijiaofu",
+  "category": "wedding",
+  "name": "婚礼快剪次日交付合同条款与超时索赔",
+  "description": "婚礼快剪次日交付合同条款要点+超时索赔计算+验收标准写法。",
+  "path": "wedding/hunli-kuaijian-crijiaofu/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18e"
  }
 ]
