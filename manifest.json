@@ -268515,5 +268515,59 @@
   "version": "2.0.0",
   "source_batch": "biz-P15f",
   "path": "finance/jiating-dangan-beifen/SKILL.md"
+ },
+ {
+  "slug": "wuguo-tang-tianweiji",
+  "name": "无糖饮料与代糖真相",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15g",
+  "path": "health/wuguo-tang-tianweiji/SKILL.md"
+ },
+ {
+  "slug": "geshui-qiangun-shui-chuanyan",
+  "name": "隔夜水/千滚水/阴阳水谣言与真相",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15g",
+  "path": "health/geshui-qiangun-shui-chuanyan/SKILL.md"
+ },
+ {
+  "slug": "nailao-yinliao-yayin",
+  "name": "碳酸饮料与牙齿脱矿",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15g",
+  "path": "health/nailao-yinliao-yayin/SKILL.md"
+ },
+ {
+  "slug": "rusuanjun-yishengjun-xuan",
+  "name": "乳酸菌/益生菌饮料选择",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15g",
+  "path": "health/rusuanjun-yishengjun-xuan/SKILL.md"
+ },
+ {
+  "slug": "jiejiu-kuangwu-shang",
+  "name": "解酒产品与护肝片真相",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15g",
+  "path": "health/jiejiu-kuangwu-shang/SKILL.md"
+ },
+ {
+  "slug": "jiujing-yilai-jielv",
+  "name": "酒精依赖分级与减量路径",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15g",
+  "path": "health/jiujing-yilai-jielv/SKILL.md"
  }
 ]
