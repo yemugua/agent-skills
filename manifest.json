@@ -266123,5 +266123,65 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P13m"
+ },
+ {
+  "slug": "jiadian-weixiu-shangmenfei",
+  "category": "finance",
+  "name": "家电维修上门费与开机费套路",
+  "description": "家电维修上门费与开机费套路：费用构成表、报修比价算例、小病大修识别与比价话术。",
+  "title": "家电维修上门费与开机费套路",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13n"
+ },
+ {
+  "slug": "xiyiji-butoshui-zijian",
+  "category": "tool",
+  "name": "洗衣机不脱水/漏水自查",
+  "description": "洗衣机不脱水/漏水自查：常见故障表、滤网清理步骤、配件价格算例与报修时机。",
+  "title": "洗衣机不脱水/漏水自查",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13n"
+ },
+ {
+  "slug": "bingxiang-buzhili-eng-zijian",
+  "category": "tool",
+  "name": "冰箱不制冷自查与加氟骗局",
+  "description": "冰箱不制冷自查与加氟骗局：温控/密封条/散热自查、加氟收费红线与维修报价拆解。",
+  "title": "冰箱不制冷自查与加氟骗局",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13n"
+ },
+ {
+  "slug": "weixiu-baoxiu-tiaokuan",
+  "category": "finance",
+  "name": "维修后保修条款与凭证",
+  "description": "维修后保修条款与凭证：90天保修期、维修单据保存、二次故障维权话术与延保算例。",
+  "title": "维修后保修条款与凭证",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13n"
+ },
+ {
+  "slug": "yijiuhuanxin-huishou-bijia",
+  "category": "finance",
+  "name": "家电以旧换新与回收比价",
+  "description": "家电以旧换新与回收比价：国补/以旧换新叠加算例、回收价表与旧机残值谈判。",
+  "title": "家电以旧换新与回收比价",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13n"
+ },
+ {
+  "slug": "kuandai-baoxiu-wangsu",
+  "category": "tool",
+  "name": "宽带报修与网速慢排查",
+  "description": "宽带报修与网速慢排查：光猫/路由器重启顺序、测速标准、报修话术与违约赔付条款。",
+  "title": "宽带报修与网速慢排查",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13n"
  }
 ]
