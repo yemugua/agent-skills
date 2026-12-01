@@ -270220,5 +270220,59 @@
   "description": "遛狗时间与牵引安全：夏季烫脚温度算例、胸背带选择、伸缩绳风险与牵引纠纷红线",
   "path": "home/liugou-shijian-anquan/SKILL.md",
   "source_batch": "biz-P16l"
+ },
+ {
+  "slug": "huayandan-jiantou-jiedu",
+  "category": "health",
+  "name": "化验单箭头指标解读",
+  "description": "化验单箭头指标解读：常见指标算例+临界值处理+指标波动+非诊断红线",
+  "tier": "quality",
+  "path": "health/huayandan-jiantou-jiedu/SKILL.md",
+  "source_batch": "biz-P16m"
+ },
+ {
+  "slug": "zhongliu-biaozhiwu-wuqu",
+  "category": "health",
+  "name": "肿瘤标志物轻度升高误区",
+  "description": "肿瘤标志物轻度升高误区：CEA/AFP/CA125算例+假阳性率+过度恐慌+误诊红线",
+  "tier": "quality",
+  "path": "health/zhongliu-biaozhiwu-wuqu/SKILL.md",
+  "source_batch": "biz-P16m"
+ },
+ {
+  "slug": "taokan-cike-jiuxiang",
+  "category": "health",
+  "name": "体检套餐刺客与加项推销",
+  "description": "体检套餐刺客与加项推销：不必要检查清单+PET-CT适症算例+体检中心vs医院+加项红线",
+  "tier": "quality",
+  "path": "health/taokan-cike-jiuxiang/SKILL.md",
+  "source_batch": "biz-P16m"
+ },
+ {
+  "slug": "kongfu-chouqin-zhunbei",
+  "category": "health",
+  "name": "体检前准备与停药",
+  "description": "体检前准备与停药：空腹算例+熬夜/月经期影响+停药咨询+隐瞒病史红线",
+  "tier": "quality",
+  "path": "health/kongfu-chouqin-zhunbei/SKILL.md",
+  "source_batch": "biz-P16m"
+ },
+ {
+  "slug": "ruzhi-tijian-houguo",
+  "category": "health",
+  "name": "入职体检与乙肝携带权益",
+  "description": "入职体检与乙肝携带权益：入职体检项目+乙肝五项法规算例+代检违法+不合格复检红线",
+  "tier": "quality",
+  "path": "health/ruzhi-tijian-houguo/SKILL.md",
+  "source_batch": "biz-P16m"
+ },
+ {
+  "slug": "ai-zhishaicha-shiyi",
+  "category": "health",
+  "name": "各年龄段癌症早筛清单",
+  "description": "各年龄段癌症早筛清单：胃肠镜/低剂量CT/钼靶适症算例+筛查频率+基因检测营销+过度筛查红线",
+  "tier": "quality",
+  "path": "health/ai-zhishaicha-shiyi/SKILL.md",
+  "source_batch": "biz-P16m"
  }
 ]
