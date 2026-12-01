@@ -268353,5 +268353,59 @@
   "version": "2.0.0",
   "source_batch": "biz-P15c",
   "path": "health/feiyan-miao-jiadao/SKILL.md"
+ },
+ {
+  "slug": "shouji-shenye-goutu",
+  "name": "手机摄影构图与夜景实操",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15d",
+  "path": "finance/shouji-shenye-goutu/SKILL.md"
+ },
+ {
+  "slug": "meishi-shying-buguang",
+  "name": "美食摄影布光与拍品",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15d",
+  "path": "finance/meishi-shying-buguang/SKILL.md"
+ },
+ {
+  "slug": "jianying-jieji-yunyong",
+  "name": "剪映进阶功能实操",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15d",
+  "path": "finance/jianying-jieji-yunyong/SKILL.md"
+ },
+ {
+  "slug": "duanshipin-jiaoben-fenjing",
+  "name": "短视频脚本与分镜模板",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15d",
+  "path": "finance/duanshipin-jiaoben-fenjing/SKILL.md"
+ },
+ {
+  "slug": "cover-tu-liuliangchi",
+  "name": "封面图与流量池机制",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15d",
+  "path": "finance/cover-tu-liuliangchi/SKILL.md"
+ },
+ {
+  "slug": "xiaoxiangquuan-paizhao",
+  "name": "街拍拍娃拍宠的肖像权边界",
+  "category": "legal",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15d",
+  "path": "legal/xiaoxiangquuan-paizhao/SKILL.md"
  }
 ]
