@@ -265781,5 +265781,59 @@
   "source_batch": "biz-P13f",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "zhaijidi-shenqing-yihuyizhai",
+  "category": "legal",
+  "name": "宅基地申请与一户一宅认定",
+  "description": "宅基地申请与一户一宅认定：申请条件对照表、各地面积标准、审批全流程与继承/确权边界。",
+  "source_batch": "biz-P13g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zijianfang-zaojia-qingdan",
+  "category": "finance",
+  "name": "自建房造价清单与包工头合同",
+  "description": "自建房造价清单与包工头合同：每平米造价算例、包工包料vs清工对比、合同必备条款与付款节点。",
+  "source_batch": "biz-P13g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dadiji-quanliang-yanshou",
+  "category": "tool",
+  "name": "自建房打地基与圈梁验收",
+  "description": "自建房打地基与圈梁验收：地质勘查要点、基础选型对照、钢筋验收清单与裂缝鉴定方法。",
+  "source_batch": "biz-P13g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "nongjijji-butie-shenqing",
+  "category": "finance",
+  "name": "农机购置补贴申请与机型比价",
+  "description": "农机购置补贴申请与机型比价：补贴目录查询、自付金额算例、报废更新与二手农机过户。",
+  "source_batch": "biz-P13g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "kuaidi-jincun-dian",
+  "category": "finance",
+  "name": "快递进村代收点与寄大件比价",
+  "description": "快递进村代收点与寄大件比价：代收点加盟成本算例、二次收费维权、大件物流渠道比价。",
+  "source_batch": "biz-P13g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "maiji-liangjia-qudao",
+  "category": "finance",
+  "name": "卖粮渠道与粮价行情",
+  "description": "卖粮渠道与粮价行情：收购价与市场价差、水分扣重规则、储粮损失测算与卖粮时点。",
+  "source_batch": "biz-P13g",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
