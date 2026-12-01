@@ -236313,8 +236313,10 @@
   "slug": "shipin-jingying-xukezheng",
   "category": "business/license",
   "name": "食品证办理",
-  "description": "食品证办理：流程与避坑。实操指南。",
-  "source_batch": "batch491"
+  "description": "食品经营许可证与健康证办理：办理流程+费用+外卖平台入驻要求，含材料清单与算例",
+  "source_batch": "biz-P13d",
+  "tier": "quality",
+  "version": "2.0.0"
  },
  {
   "slug": "yingye-zhizhao-zhuxiao",
@@ -265626,5 +265628,50 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P13c"
+ },
+ {
+  "slug": "baitan-qipan-chengben",
+  "name": "baitan-qipan-chengben",
+  "category": "finance",
+  "description": "摆摊起步成本与回本账：选品毛利表+摊位费/设备投入算例+城市地摊政策，算清多久回本",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13d"
+ },
+ {
+  "slug": "jiameng-pianju-shibie",
+  "name": "jiameng-pianju-shibie",
+  "category": "finance",
+  "description": "加盟骗局识别与止损：加盟费明细表+快招公司特征+签约前尽调清单+解约算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13d"
+ },
+ {
+  "slug": "waimai-daiyunyun-tao",
+  "name": "waimai-daiyunyun-tao",
+  "category": "finance",
+  "description": "外卖代运营合同坑与自运营对比：抽成算例+合同条款红线+差评应对模板",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13d"
+ },
+ {
+  "slug": "yijiandaifa-wuhuoyuan",
+  "name": "yijiandaifa-wuhuoyuan",
+  "category": "finance",
+  "description": "一件代发与无货源模式真实利润：客单价/退货率算例+1688选品+平台规则红线",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13d"
+ },
+ {
+  "slug": "eyi-chaping-yingdui",
+  "name": "eyi-chaping-yingdui",
+  "category": "legal",
+  "description": "恶意差评与职业打假应对：差评举证流程+平台申诉话术+反诉路径+和解金额算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13d"
  }
 ]
