@@ -273415,5 +273415,59 @@
   "path": "travel/lvyou-he-tong-shencha/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P18r"
+ },
+ {
+  "name": "生鲜渠道比价",
+  "slug": "shengxian-shigou-bijia",
+  "category": "finance",
+  "description": "生鲜渠道比价：菜市场vs超市vs社区团购vs会员店，单位价换算表",
+  "path": "finance/shengxian-shigou-bijia/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18s"
+ },
+ {
+  "name": "猪肉挑选与检疫识别",
+  "slug": "zhurou-pinzhi-shibie",
+  "category": "finance",
+  "description": "猪肉挑选：部位肉用途/注水肉识别/检疫章，冷鲜肉vs冷冻肉",
+  "path": "finance/zhurou-pinzhi-shibie/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18s"
+ },
+ {
+  "name": "海鲜挑选与存放",
+  "slug": "haihxian-xuanze-chucun",
+  "category": "finance",
+  "description": "海鲜挑选与存放：鲜度三看/冰鲜保存时限，养殖vs野生价差",
+  "path": "finance/haihxian-xuanze-chucun/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18s"
+ },
+ {
+  "name": "时令蔬果月历",
+  "slug": "shuguo-dunian-shijij",
+  "category": "finance",
+  "description": "时令蔬果月历：当季更便宜更新鲜，大棚反季价差",
+  "path": "finance/shuguo-dunian-shijij/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18s"
+ },
+ {
+  "name": "会员店与囤货算账",
+  "slug": "tuanzhang-huodong-suanzhang",
+  "category": "finance",
+  "description": "会员店与囤货算账：大包装单价陷阱/保质期红线，退卡规则",
+  "path": "finance/tuanzhang-huodong-suanzhang/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18s"
+ },
+ {
+  "name": "外卖点餐比价",
+  "slug": "waishi-diancan-pingjia",
+  "category": "finance",
+  "description": "外卖点餐比价：满减凑单vs会员红包，起送价与配送费算例",
+  "path": "finance/waishi-diancan-pingjia/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18s"
  }
 ]
