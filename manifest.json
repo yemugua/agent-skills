@@ -267459,5 +267459,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P14l"
+ },
+ {
+  "slug": "excel-hanshu-baobiao",
+  "category": "tool",
+  "name": "Excel函数与报表提速",
+  "description": "常用函数对照表、数据透视表五步法、培训投入回本算例与模板化申请话术。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14m"
+ },
+ {
+  "slug": "huibao-ehua-moban",
+  "category": "tool",
+  "name": "周报月报与述职模板",
+  "description": "汇报结构公式、图表选择对照表、汇报工时成本算例、可复制模板与避雷清单。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14m"
+ },
+ {
+  "slug": "huiyi-jiyao-xiaolv",
+  "category": "tool",
+  "name": "会议纪要与开会提效",
+  "description": "会前/会中/会后流程、纪要模板、无效会议成本算例与拒会话术边界。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14m"
+ },
+ {
+  "slug": "yinxing-jiaban-gongshifei",
+  "category": "legal",
+  "name": "隐形加班与下班失联权",
+  "description": "隐形加班认定案例与要件、在线值班加班费算例、工时取证清单与维权路径。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14m"
+ },
+ {
+  "slug": "xiaolv-gongju-zuhe",
+  "category": "tool",
+  "name": "个人效率工具组合与成本",
+  "description": "待办/笔记/日历工具对比表、订阅费与时间成本算例、数据迁移风险清单。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14m"
+ },
+ {
+  "slug": "zaizhi-xuexi-touzi",
+  "category": "finance",
+  "name": "在职学习投资与考证账",
+  "description": "常见考证费用收益算例表、学习预算法、证书变现边界与割韭菜课程识别。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14m"
  }
 ]
