@@ -268197,5 +268197,53 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P14z"
+ },
+ {
+  "category": "finance",
+  "slug": "chongwudian-xizao-bi",
+  "title": "宠物店洗澡美容比价与自洗",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15a"
+ },
+ {
+  "category": "health",
+  "slug": "quchong-yimiao-rijing",
+  "title": "体内外驱虫与疫苗年费账",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15a"
+ },
+ {
+  "category": "health",
+  "slug": "kouqiang-shuichi-goumao",
+  "title": "狗猫刷牙与口腔护理",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15a"
+ },
+ {
+  "category": "finance",
+  "slug": "longyang-sanyang-quheng",
+  "title": "笼养/散养/围栏选择",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15a"
+ },
+ {
+  "category": "health",
+  "slug": "xiuwen-loushiqiu-fengfu",
+  "title": "嗅闻游戏与漏食球丰富化",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15a"
+ },
+ {
+  "category": "legal",
+  "slug": "liugou-jiufen-zeren",
+  "title": "遛狗不拴绳纠纷与责任",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15a"
  }
 ]
