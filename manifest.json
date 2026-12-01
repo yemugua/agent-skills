@@ -269445,5 +269445,59 @@
   "path": "finance/liufu-renzheng-xuewei/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P15x"
+ },
+ {
+  "slug": "ershouche-yanche-mingdan",
+  "category": "finance",
+  "name": "二手车验车清单与事故车识别",
+  "description": "二手车验车与事故车识别：漆膜仪读数算例、泡水痕迹检查表、调表识别与第三方检测费用，附不买红线。",
+  "path": "finance/ershouche-yanche-mingdan/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P15y"
+ },
+ {
+  "slug": "ershouche-guohu-liucheng",
+  "category": "finance",
+  "name": "二手车过户流程与费用",
+  "description": "二手车过户全流程：过户费目算例、异地过户、保险过户与退保、指标红线与临牌办理。",
+  "path": "finance/ershouche-guohu-liucheng/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P15y"
+ },
+ {
+  "slug": "chehang-geren-bijia",
+  "category": "finance",
+  "name": "车商 vs 个人车 vs 平台比价",
+  "description": "车商、个人、平台三种渠道买二手车比价：价差算例、平台费拆解、车商话术拆解与定金红线。",
+  "path": "finance/chehang-geren-bijia/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P15y"
+ },
+ {
+  "slug": "diaobiao-paoshui-jianbie",
+  "category": "finance",
+  "name": "调表/召回/营转非退役车识别",
+  "description": "调表、召回车、营转非退役网约车识别：查询路径清单、召回车折价算例、退役网约车风险与重大事故标准。",
+  "path": "finance/diaobiao-paoshui-jianbie/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P15y"
+ },
+ {
+  "slug": "ershouche-kamja-pnpan",
+  "category": "finance",
+  "name": "二手车砍价与同款比价",
+  "description": "二手车砍价与同款比价：同款比价方法、瑕疵议价话术、成交价区间表与冲动下单红线。",
+  "path": "finance/ershouche-kamja-pnpan/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P15y"
+ },
+ {
+  "slug": "guowu-guoliu-biaozhun",
+  "category": "finance",
+  "name": "排放标准与迁入限迁",
+  "description": "汽车排放标准与迁入限迁查询：国五/国六对照表、限迁城市查询、迁入验车算例与买错标准红线。",
+  "path": "finance/guowu-guoliu-biaozhun/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P15y"
  }
 ]
