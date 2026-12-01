@@ -267243,5 +267243,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P14h"
+ },
+ {
+  "slug": "gonglu-che-rummen-yusuan",
+  "category": "finance",
+  "name": "公路车入门预算与升级路线",
+  "description": "公路车入门：整车价段表、升级件优先级算例、二手公路车验车与fitting费用，算得出钱、写得出预算单。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14i"
+ },
+ {
+  "slug": "shandanche-gaizhuang-bijia",
+  "category": "finance",
+  "name": "山地车改装与升级比价",
+  "description": "山地车升级：变速/刹车/轮组升级价差算例、多少预算值得升级、二手件风险，改装前先算账。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14i"
+ },
+ {
+  "slug": "qixing-zhuangbei-qingdan",
+  "category": "tool",
+  "name": "骑行装备清单与首套预算",
+  "description": "骑行装备：头盔/手套/尾灯必备清单、入门vs进阶算例、夜骑安全红线，首套不花冤枉钱。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14i"
+ },
+ {
+  "slug": "toukui-anquan-biaozhun",
+  "category": "tool",
+  "name": "头盔安全标准与更换周期",
+  "description": "骑行头盔：3C/CPSC认证识别、摔过后必换原则、价差拆解与佩戴松紧校准。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14i"
+ },
+ {
+  "slug": "qixing-fuwu-baoyang",
+  "category": "finance",
+  "name": "自行车保养与维修服务比价",
+  "description": "自行车保养：套餐价目、换线/换胎工费算例、自购工具回本测算与常见坑。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14i"
+ },
+ {
+  "slug": "qixing-shigu-zeren",
+  "category": "legal",
+  "name": "骑行事故责任与保险",
+  "description": "骑行事故：机动车/非机动车责任划分、骑行险种对比、保费算例与事故取证步骤。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14i"
  }
 ]
