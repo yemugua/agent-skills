@@ -268143,5 +268143,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P14y"
+ },
+ {
+  "slug": "majiangguan-baojian-zhang",
+  "category": "finance",
+  "name": "麻将馆包间/茶楼消费账",
+  "description": "麻将馆包间/茶楼消费账：包间费算例+茶水套路+自助机收费陷阱+会员卡红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14z"
+ },
+ {
+  "slug": "duboyu-xiaoyi-bianjie",
+  "category": "legal",
+  "name": "娱乐小怡与赌博的法律边界",
+  "description": "娱乐小怡与赌博的法律边界：各地赌资认定标准表+治安处罚算例+亲戚打牌被抓案例+取证红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14z"
+ },
+ {
+  "slug": "jubensha-xuanben-yusuan",
+  "category": "finance",
+  "name": "剧本杀选本与预算",
+  "description": "剧本杀选本与预算：盒装/实景/换装价差算例+恐怖本/情感本/机制本避雷+拼场社交风险+退款话术。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14z"
+ },
+ {
+  "slug": "qipaiji-goumai-weixiu",
+  "category": "finance",
+  "name": "自动麻将机选购与维修",
+  "description": "自动麻将机选购与维修：机型价差算例+四口机故障自查+上门维修套路红线+二手翻新识别。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14z"
+ },
+ {
+  "slug": "duzhai-zhuihui-falv",
+  "category": "legal",
+  "name": "赌债不受保护与追回路径",
+  "description": "赌债不受保护与追回路径：赌债不受法律保护条款+被设局/出千追回算例+报案流程+反催收红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14z"
+ },
+ {
+  "slug": "yuyinfang-chongzhi-taolu",
+  "category": "finance",
+  "name": "语音房/陪玩充值与打赏陷阱",
+  "description": "语音房/陪玩充值与打赏陷阱：充值折扣套路算例+诱导打赏识别+未成年人退款路径+平台投诉话术。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14z"
  }
 ]
