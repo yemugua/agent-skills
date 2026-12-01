@@ -265280,5 +265280,53 @@
   "description": "门诊统筹与医保个账报销账：起付线、报销比例算例、家庭共济绑定步骤。",
   "source_batch": "biz-P12v",
   "tier": "quality"
+ },
+ {
+  "slug": "dangan-chaoyun-tiaodang",
+  "category": "tool",
+  "name": "工作调动与档案转递流程",
+  "description": "工作调动与档案转递流程：工具表：机要/EMS通道对比、调档函模板、档案托管费用算例。",
+  "source_batch": "biz-P12w",
+  "tier": "quality"
+ },
+ {
+  "slug": "xuexin-wangluo-yanzheng",
+  "category": "tool",
+  "name": "学信网学历认证与在线验证报告",
+  "description": "学信网学历认证与在线验证报告：备案表/认证报告对比、费用算例、留学用途英文话术。",
+  "source_batch": "biz-P12w",
+  "tier": "quality"
+ },
+ {
+  "slug": "wufanzui-zhengming-shenqing",
+  "category": "legal",
+  "name": "无犯罪记录证明申请",
+  "description": "无犯罪记录证明申请：线上/线下路径、有效期限、涉外公证费用算例。",
+  "source_batch": "biz-P12w",
+  "tier": "quality"
+ },
+ {
+  "slug": "juzhu-zheng-jifen-luohu",
+  "category": "finance",
+  "name": "居住证积分与积分落户账",
+  "description": "居住证积分与积分落户账：积分表、自测公式、办理时限与算例。",
+  "source_batch": "biz-P12w",
+  "tier": "quality"
+ },
+ {
+  "slug": "huzhao-banli-yidi",
+  "category": "tool",
+  "name": "护照异地办理与换发补发",
+  "description": "护照异地办理与换发补发：材料清单、时限、加急费算例与旧照剪角规则。",
+  "source_batch": "biz-P12w",
+  "tier": "quality"
+ },
+ {
+  "slug": "gang-ao-tongxing-qianzhu",
+  "category": "legal",
+  "name": "港澳通行证签注种类与次数选择",
+  "description": "港澳通行证签注种类与次数选择：签注种类费用对比、自助签注机流程、费用算例。",
+  "source_batch": "biz-P12w",
+  "tier": "quality"
  }
 ]
