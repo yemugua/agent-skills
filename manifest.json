@@ -273793,5 +273793,65 @@
   "path": "video/zihua-vlog-shijia/SKILL.md",
   "source_batch": "biz-P18y",
   "tier": "quality"
+ },
+ {
+  "slug": "kaoyan-daoshi-lianxi",
+  "category": "education",
+  "name": "联系导师邮件怎么写",
+  "description": "考研联系导师邮件模板与套磁技巧，含论文引用式自我介绍与红线清单。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P18z",
+  "path": "education/kaoyan-daoshi-lianxi/SKILL.md"
+ },
+ {
+  "slug": "kaoyan-fushi-daoban",
+  "category": "education",
+  "name": "考研复试逆袭准备",
+  "description": "考研复试英语口语/专业题/模拟面试全流程准备，附联系师兄师姐渠道。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P18z",
+  "path": "education/kaoyan-fushi-daoban/SKILL.md"
+ },
+ {
+  "slug": "yasi-tuofu-baofen",
+  "category": "education",
+  "name": "雅思托福报班vs自学决策",
+  "description": "雅思托福报班与自学对比决策：分数目标测算、模考差价与保分班红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P18z",
+  "path": "education/yasi-tuofu-baofen/SKILL.md"
+ },
+ {
+  "slug": "liuxue-diy-shenqing",
+  "category": "education",
+  "name": "DIY留学申请实操",
+  "description": "DIY留学申请时间线与网申系统操作指南，规避中介保offer陷阱。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P18z",
+  "path": "education/liuxue-diy-shenqing/SKILL.md"
+ },
+ {
+  "slug": "liuxue-jijin-dailiban",
+  "category": "education",
+  "name": "留学存款证明与保证金",
+  "description": "留学存款证明与保证金办理：存期/币种/冻结期计算与代办风险。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P18z",
+  "path": "education/liuxue-jijin-dailiban/SKILL.md"
+ },
+ {
+  "slug": "kaoyan-ercizhan-beikao",
+  "category": "education",
+  "name": "二战考研权衡决策",
+  "description": "二战考研权衡：脱产成本算例、心态管理与租房自习、档案留存实操。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P18z",
+  "path": "education/kaoyan-ercizhan-beikao/SKILL.md"
  }
 ]
