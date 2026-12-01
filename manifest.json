@@ -272228,5 +272228,65 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P17w"
+ },
+ {
+  "slug": "banjia-baojia-zuojiaqi",
+  "name": "banjia-baojia-zuojiaqi",
+  "description": "搬家公司报价与坐地起价：楼层费/拆装费算例、货拉拉议价、合同保价条款、中途加价红线",
+  "category": "home",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17x",
+  "path": "home/banjia-baojia-zuojiaqi/SKILL.md"
+ },
+ {
+  "slug": "banjia-dabao-yisui",
+  "name": "banjia-dabao-yisui",
+  "description": "搬家打包与易碎品：纸箱用量算例、易碎品打包材料、家具拆装顺序、丢失损坏理赔红线",
+  "category": "home",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17x",
+  "path": "home/banjia-dabao-yisui/SKILL.md"
+ },
+ {
+  "slug": "tuizu-yanshou-yajin",
+  "name": "tuizu-yanshou-yajin",
+  "description": "退租验收与押金：水电表读数算例、清洁扣款标准、物业结清流程、随意扣押金红线",
+  "category": "home",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17x",
+  "path": "home/tuizu-yanshou-yajin/SKILL.md"
+ },
+ {
+  "slug": "kuanDai-yiji-xiaohu",
+  "name": "kuanDai-yiji-xiaohu",
+  "description": "宽带迁移与销户：移机费算例、合同到期与续约、运营商迁移流程、地址变更清单、销户违约金红线",
+  "category": "home",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17x",
+  "path": "home/kuanDai-yiji-xiaohu/SKILL.md"
+ },
+ {
+  "slug": "jiaquan-jiance-rizhu",
+  "name": "jiaquan-jiance-rizhu",
+  "description": "甲醛检测与入住：CMA检测算例、自测盒局限、治理合同、儿童孕妇入住标准、治理骗局红线",
+  "category": "home",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17x",
+  "path": "home/jiaquan-jiance-rizhu/SKILL.md"
+ },
+ {
+  "slug": "shuayou-baojia-yongliang",
+  "name": "shuayou-baojia-yongliang",
+  "description": "墙面刷新报价与漆用量：面积/用量算例、一底两面、增项陷阱、保修年限、儿童漆智商税红线",
+  "category": "home",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17x",
+  "path": "home/shuayou-baojia-yongliang/SKILL.md"
  }
 ]
