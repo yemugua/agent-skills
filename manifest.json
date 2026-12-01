@@ -267789,5 +267789,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P14r"
+ },
+ {
+  "slug": "shouji-chenmi-jie",
+  "category": "health",
+  "name": "孩子手机沉迷分级干预",
+  "description": "分级自查表判断沉迷程度，用契约话术和替代活动替代极端没收，守住情绪与财产红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14s"
+ },
+ {
+  "slug": "shujia-ban-bijia",
+  "category": "finance",
+  "name": "暑假班/兴趣班比价防坑",
+  "description": "课时单价公式比价+试听课防套路+退费条款核查，识破包过承诺与个人收款码陷阱。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14s"
+ },
+ {
+  "slug": "zhongkao-fenliu-juece",
+  "category": "finance",
+  "name": "中考分流与职校选择决策",
+  "description": "普高/3+2/五年一贯/职教高考路径成本出口对比算例+择校核查清单，避开保送骗局。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14s"
+ },
+ {
+  "slug": "techangsheng-luqu-zhang",
+  "category": "finance",
+  "name": "特长生升学路径与投入账",
+  "description": "特长年费算例+证书含金量分级+政策风险，设定止损线避免无效投入。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14s"
+ },
+ {
+  "slug": "neixiang-haizi-shejiao",
+  "category": "health",
+  "name": "内向孩子社交与校园关系",
+  "description": "区分内向气质与社交困难，社交练习话术+被孤立信号清单+霸凌介入程序红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14s"
+ },
+ {
+  "slug": "zhengmian-guanjiao-fa",
+  "category": "health",
+  "name": "正面管教与奖惩实操",
+  "description": "奖励/惩罚设计表+零花钱制度模板+打骂隐性成本+祖辈分歧调解话术。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14s"
  }
 ]
