@@ -271664,5 +271664,59 @@
   "path": "startup/rongzi-tiaokuan-fengxian/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P17m"
+ },
+ {
+  "slug": "fushi-taoci-youjian",
+  "category": "exam",
+  "name": "考研复试与套磁邮件",
+  "description": "复试导师邮件算例、复试准备清单、英语口语模板、付费保过经验红线",
+  "path": "exam/fushi-taoci-youjian/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17n"
+ },
+ {
+  "slug": "kaoyan-jigou-baoguo",
+  "category": "exam",
+  "name": "考研机构保过班与退费",
+  "description": "协议班退费算例、退费条款拆解、集训营避坑、保过骗局红线",
+  "path": "exam/kaoyan-jigou-baoguo/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17n"
+ },
+ {
+  "slug": "fakao-kemu-guihua",
+  "category": "exam",
+  "name": "法考科目规划与备考",
+  "description": "科目权重算例、主客观题策略、非法本报考资格、弃考成本红线",
+  "path": "exam/fakao-kemu-guihua/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17n"
+ },
+ {
+  "slug": "cpa-kemu-anpai",
+  "category": "exam",
+  "name": "CPA科目搭配与备考",
+  "description": "科目搭配小时算例、成绩五年有效期、报名流程、弃考成本红线",
+  "path": "exam/cpa-kemu-anpai/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17n"
+ },
+ {
+  "slug": "jiaoshi-zige-shimian",
+  "category": "exam",
+  "name": "教资笔试面试与认定",
+  "description": "学段学科选择算例、结构化面试、试讲模板、代报名红线",
+  "path": "exam/jiaoshi-zige-shimian/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17n"
+ },
+ {
+  "slug": "gongkao-gangwei-xuanze",
+  "category": "exam",
+  "name": "公考岗位选择与报班避坑",
+  "description": "竞争比选岗算例、协议班退费拆解、在职备考时间表、押题骗局红线",
+  "path": "exam/gongkao-gangwei-xuanze/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17n"
  }
 ]
