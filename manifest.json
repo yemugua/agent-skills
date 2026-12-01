@@ -235615,10 +235615,12 @@
  },
  {
   "slug": "zhicheng-pingshen-liucheng",
-  "category": "edu/cert",
-  "name": "职称评定与软考",
-  "description": "职称评定与软考：条件与流程。实操指南。",
-  "source_batch": "batch483"
+  "category": "finance",
+  "name": "中级职称评审全流程账",
+  "description": "中级职称评审全流程账：条件表、代评费用坑、补贴算例与红线。",
+  "source_batch": "biz-P12y",
+  "tier": "quality",
+  "version": "2.0.0"
  },
  {
   "slug": "weixin-zhuxiao-zhanghao",
@@ -265369,5 +265371,50 @@
   "description": "微信封号与解封申诉流程：封号类型分级、申诉材料清单与好友辅助验证话术。",
   "source_batch": "biz-P12x",
   "tier": "quality"
+ },
+ {
+  "slug": "yijian-erjian-baokao",
+  "category": "finance",
+  "name": "一建二建报考条件与挂靠风险账",
+  "description": "一建二建报考条件与挂靠风险账：年限表、培训费算例、挂靠法律红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P12y"
+ },
+ {
+  "slug": "anquanyuan-zheng-shenbao",
+  "category": "tool",
+  "name": "注册安全工程师报考与继续教育",
+  "description": "注安报名流程、培训费算例、兼职行情与挂靠红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P12y"
+ },
+ {
+  "slug": "yao-pin-su-yuan-zhuizong",
+  "category": "legal",
+  "name": "网售药追溯码与网售处方药红线",
+  "description": "追溯码查验步骤、网售处方药红线、维权索赔算例。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P12y"
+ },
+ {
+  "slug": "shegong-zheng-kaoshi",
+  "category": "tool",
+  "name": "社工证报考与社区岗位行情",
+  "description": "社工证报考条件、考试科目、工资补贴算例与挂靠红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P12y"
+ },
+ {
+  "slug": "yimiao-yuyue-buzhong",
+  "category": "health",
+  "name": "成人疫苗预约与补种计划",
+  "description": "HPV/流感/乙肝价表、社区vs私立价差算例、接种记录查档。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P12y"
  }
 ]
