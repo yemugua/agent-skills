@@ -270329,5 +270329,59 @@
   "tier": "quality",
   "path": "finance/yanfang-konggu-loushui/SKILL.md",
   "source_batch": "biz-P16n"
+ },
+ {
+  "slug": "waimai-youhui-pindan",
+  "category": "finance",
+  "name": "外卖红包与拼好饭省钱",
+  "description": "外卖红包与拼好饭省钱：满减凑单算例+包月会员回本+配送费免减+线上线下差价红线",
+  "tier": "quality",
+  "path": "finance/waimai-youhui-pindan/SKILL.md",
+  "source_batch": "biz-P16o"
+ },
+ {
+  "slug": "waimai-shaolou-peichang",
+  "category": "finance",
+  "name": "外卖洒漏缺餐与超时赔付",
+  "description": "外卖洒漏缺餐与超时赔付：准时宝规则算例+缺餐理赔话术+平台介入流程+虚假索赔红线",
+  "tier": "quality",
+  "path": "finance/waimai-shaolou-peichang/SKILL.md",
+  "source_batch": "biz-P16o"
+ },
+ {
+  "slug": "canyin-yiwu-tousu",
+  "category": "finance",
+  "name": "食品异物理赔与12315",
+  "description": "食品异物理赔与12315：异物的证据保全算例+商家协商话术+12315投诉流程+敲诈红线",
+  "tier": "quality",
+  "path": "finance/canyin-yiwu-tousu/SKILL.md",
+  "source_batch": "biz-P16o"
+ },
+ {
+  "slug": "tuangou-quan-shiyong",
+  "category": "finance",
+  "name": "团购券与代金券使用",
+  "description": "团购券与代金券使用：抖音/大众点评券算例+有效期规则+退款限制+到店涨价红线",
+  "tier": "quality",
+  "path": "finance/tuangou-quan-shiyong/SKILL.md",
+  "source_batch": "biz-P16o"
+ },
+ {
+  "slug": "canzhuo-saoyao-yinsi",
+  "category": "finance",
+  "name": "扫码点餐隐私陷阱",
+  "description": "扫码点餐隐私陷阱：强制关注算例+个人信息授权+拒绝点餐权+信息泄露维权红线",
+  "tier": "quality",
+  "path": "finance/canzhuo-saoyao-yinsi/SKILL.md",
+  "source_batch": "biz-P16o"
+ },
+ {
+  "slug": "waimai-yinsi-dizhi",
+  "category": "finance",
+  "name": "外卖地址隐私与取餐安全",
+  "description": "外卖地址隐私与取餐安全：隐私号算例+楼号备注技巧+取餐柜+被偷外卖处理+差评报复红线",
+  "tier": "quality",
+  "path": "finance/waimai-yinsi-dizhi/SKILL.md",
+  "source_batch": "biz-P16o"
  }
 ]
