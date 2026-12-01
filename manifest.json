@@ -265178,5 +265178,59 @@
   "source_batch": "biz-P12t",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "shuzi-yichan-jicheng",
+  "category": "legal",
+  "name": "数字遗产与账号继承安排",
+  "description": "云端遗物清单编制、平台客服继承话术、法定继承与费用账，逝者账号处置一站式指引。",
+  "source_batch": "biz-P12u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "weichengnian-tuikuan-liucheng",
+  "category": "legal",
+  "name": "未成年人游戏充值退款全流程",
+  "description": "未成年游戏充值退款法定金额线、举证清单、苹果/安卓渠道差异算例，客服话术一步到位。",
+  "source_batch": "biz-P12u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "renlian-shibie-guanbi",
+  "category": "tool",
+  "name": "人脸识别授权关闭与身份证人脸滥用防护",
+  "description": "App 人脸识别授权关闭路径表、身份证人脸滥用防护、支付/门禁/招聘场景合规边界。",
+  "source_batch": "biz-P12u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ai-huanlian-fangzha",
+  "category": "legal",
+  "name": "AI 换脸与 AI 语音诈骗识别取证",
+  "description": "AI 换脸/AI 语音诈骗识别要点、视频通话验证暗号、取证存证步骤与报案话术模板。",
+  "source_batch": "biz-P12u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhangdan-fenqi-tiee",
+  "category": "finance",
+  "name": "信用卡临时额度与提额陷阱账",
+  "description": "临时额度全额计息算例、提额电话话术识别、账单分期的真实成本与征信影响账。",
+  "source_batch": "biz-P12u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-zhengjian-dangan",
+  "category": "tool",
+  "name": "养宠家庭保险箱与宠物证件档案管理",
+  "description": "宠物疫苗本/芯片证/购宠合同电子化清单、家庭保险柜选型算例，宠物证件丢失补办路径。",
+  "source_batch": "biz-P12u",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
