@@ -269715,5 +269715,65 @@
   "path": "finance/lianqijiaohuan-xianchong/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P16c"
+ },
+ {
+  "slug": "nengxiao-biaoshi-bijia",
+  "category": "finance",
+  "name": "能效标识与一级三级电费差",
+  "description": "能效标识与一级三级电费差：看贴算年电费、溢价回本周期、变频定频选择与能效虚标核验红线",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P16d",
+  "path": "finance/nengxiao-biaoshi-bijia/SKILL.md"
+ },
+ {
+  "slug": "chaxianban-guozai-shigu",
+  "category": "finance",
+  "name": "插线板/地线/漏保安全",
+  "description": "插线板/地线/漏保安全：过载功率算例、公牛vs杂牌价差账、漏保每月复位自查与无地线风险红线",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P16d",
+  "path": "finance/chaxianban-guozai-shigu/SKILL.md"
+ },
+ {
+  "slug": "dianreshuiqi-meibang-chugou",
+  "category": "finance",
+  "name": "电热水器保养与即热储水选型",
+  "description": "电热水器保养与即热储水选型：镁棒更换算例、柠檬酸除垢、内胆质保对比与干烧/带电操作红线",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P16d",
+  "path": "finance/dianreshuiqi-meibang-chugou/SKILL.md"
+ },
+ {
+  "slug": "tidai-fadian-huiben",
+  "category": "finance",
+  "name": "屋顶光伏/空气能回本细算",
+  "description": "屋顶光伏/空气能回本细算：发电量估算公式、余电上网算例、组件衰减折价与光伏贷骗局安装商红线",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P16d",
+  "path": "finance/tidai-fadian-huiben/SKILL.md"
+ },
+ {
+  "slug": "kuaidi-baojia-peichang",
+  "category": "finance",
+  "name": "快递保价与丢失损坏理赔",
+  "description": "快递保价与丢失损坏理赔：保价费算例、理赔话术模板、12305申诉流程与生鲜冷链签收红线",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P16d",
+  "path": "finance/kuaidi-baojia-peichang/SKILL.md"
+ },
+ {
+  "slug": "daiji-xiaohao-shengdian",
+  "category": "finance",
+  "name": "电器待机功耗与省电清单",
+  "description": "电器待机功耗与省电清单：待机年费算例、分插开关改造、峰谷错峰方案与电表异常排查红线",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P16d",
+  "path": "finance/daiji-xiaohao-shengdian/SKILL.md"
  }
 ]
