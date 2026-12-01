@@ -273091,5 +273091,59 @@
   "description": "二手数码验货宝与质保：平台验机报告怎么读/7天无理由/卖家跑路维权",
   "path": "tech/ershou-shuma-baoyang/SKILL.md",
   "source_batch": "biz-P18l"
+ },
+ {
+  "slug": "youjia-tiaozhng-shijian",
+  "tier": "quality",
+  "category": "car",
+  "name": "油价调价窗口怎么看",
+  "description": "油价调价窗口怎么看",
+  "path": "car/youjia-tiaozhng-shijian/SKILL.md",
+  "source_batch": "biz-P18m"
+ },
+ {
+  "slug": "jiaoyozhan-biantao-fangbi",
+  "tier": "quality",
+  "category": "car",
+  "name": "加油站套路防避",
+  "description": "加油站套路防避",
+  "path": "car/jiaoyozhan-biantao-fangbi/SKILL.md",
+  "source_batch": "biz-P18m"
+ },
+ {
+  "slug": "jiayou-biaohao-xuanze",
+  "tier": "quality",
+  "category": "car",
+  "name": "汽油标号怎么选",
+  "description": "汽油标号怎么选",
+  "path": "car/jiayou-biaohao-xuanze/SKILL.md",
+  "source_batch": "biz-P18m"
+ },
+ {
+  "slug": "baoyang-licheng-xiaoxi",
+  "tier": "quality",
+  "category": "car",
+  "name": "保养里程陷阱",
+  "description": "保养里程陷阱",
+  "path": "car/baoyang-licheng-xiaoxi/SKILL.md",
+  "source_batch": "biz-P18m"
+ },
+ {
+  "slug": "shachepian-mosun-panding",
+  "tier": "quality",
+  "category": "car",
+  "name": "刹车片磨损自检",
+  "description": "刹车片磨损自检",
+  "path": "car/shachepian-mosun-panding/SKILL.md",
+  "source_batch": "biz-P18m"
+ },
+ {
+  "slug": "yugua-genghuan-shiyong",
+  "tier": "quality",
+  "category": "car",
+  "name": "雨刮更换与使用",
+  "description": "雨刮更换与使用",
+  "path": "car/yugua-genghuan-shiyong/SKILL.md",
+  "source_batch": "biz-P18m"
  }
 ]
