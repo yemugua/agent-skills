@@ -236119,10 +236119,11 @@
  },
  {
   "slug": "zhibo-dashang-tuikuan",
-  "category": "law/consumer",
-  "name": "打赏退款维权",
-  "description": "打赏退款维权：流程与避坑。实操指南。",
-  "source_batch": "batch489"
+  "category": "finance",
+  "name": "直播打赏与未成年打赏退款",
+  "description": "直播打赏与未成年打赏退款：打赏金额上限法规、退款申请流程与平台申诉话术。",
+  "source_batch": "biz-P12x",
+  "tier": "quality"
  },
  {
   "slug": "xianyu-xiaofating",
@@ -265327,6 +265328,46 @@
   "name": "港澳通行证签注种类与次数选择",
   "description": "港澳通行证签注种类与次数选择：签注种类费用对比、自助签注机流程、费用算例。",
   "source_batch": "biz-P12w",
+  "tier": "quality"
+ },
+ {
+  "slug": "xiaohongshu-qihao-biji",
+  "category": "tool",
+  "name": "小红书起号与笔记流量账",
+  "description": "小红书起号与笔记流量账：冷启周期表、限流红线清单、爆款选题公式与设备投入算例。",
+  "source_batch": "biz-P12x",
+  "tier": "quality"
+ },
+ {
+  "slug": "douyin-qihao-duanju",
+  "category": "tool",
+  "name": "抖音起号与短视频剪辑入门",
+  "description": "抖音起号与短视频剪辑入门：免费工具表、流量分成算例与违规词清单。",
+  "source_batch": "biz-P12x",
+  "tier": "quality"
+ },
+ {
+  "slug": "zimei-guanggao-baojia",
+  "category": "finance",
+  "name": "自媒体商单报价与合同条款",
+  "description": "自媒体商单报价与合同条款：粉丝数定价表、定金比例与坑位费vs佣金算例。",
+  "source_batch": "biz-P12x",
+  "tier": "quality"
+ },
+ {
+  "slug": "banquan-tupian-yinli",
+  "category": "legal",
+  "name": "自媒体图片音乐字体版权避坑",
+  "description": "自媒体图片音乐字体版权避坑：免费可商用渠道表、侵权赔偿算例与收到律师函应对。",
+  "source_batch": "biz-P12x",
+  "tier": "quality"
+ },
+ {
+  "slug": "weixin-fenghao-jiefeng",
+  "category": "tool",
+  "name": "微信封号与解封申诉流程",
+  "description": "微信封号与解封申诉流程：封号类型分级、申诉材料清单与好友辅助验证话术。",
+  "source_batch": "biz-P12x",
   "tier": "quality"
  }
 ]
