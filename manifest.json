@@ -269555,11 +269555,11 @@
   "source_batch": "biz-P15z"
  },
  {
-  "slug": "tubuxie-dengshangBao-zei",
+  "slug": "tubuxie-dengshangbao-zei",
   "category": "finance",
   "name": "tubuxie-dengshangBao-zei",
   "description": "徒步鞋/登山包/登山杖选购：价档算例、容量对照、试穿试背要点与智商税识别",
-  "path": "finance/tubuxie-dengshangBao-zei/SKILL.md",
+  "path": "finance/tubuxie-dengshangbao-zei/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P16a"
  },
@@ -269582,29 +269582,29 @@
   "source_batch": "biz-P16a"
  },
  {
-  "slug": "zhuanpeng-shuIDai-shuINEI",
+  "slug": "zhuanpeng-shuidai-shunei",
   "category": "finance",
   "name": "zhuanpeng-shuIDai-shuINEI",
   "description": "帐篷/睡袋/防潮垫三件套：温标选择表、预算算例、租赁vs购买与极端天气红线",
-  "path": "finance/zhuanpeng-shuIDai-shuINEI/SKILL.md",
+  "path": "finance/zhuanpeng-shuidai-shunei/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P16a"
  },
  {
-  "slug": "paYan-gaofan-yufang",
+  "slug": "payan-gaofan-yufang",
   "category": "finance",
   "name": "paYan-gaofan-yufang",
   "description": "高原反应预防与应对：海拔适应节奏表、药物准备算例、血氧监测与硬上红线",
-  "path": "finance/paYan-gaofan-yufang/SKILL.md",
+  "path": "finance/payan-gaofan-yufang/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P16a"
  },
  {
-  "slug": "huaXue-zhuangBei-shouzu",
+  "slug": "huaxue-zhuangbei-shouzu",
   "category": "finance",
   "name": "huaXue-zhuangBei-shouzu",
   "description": "滑雪装备租买决策：租金算例、购买回本周期、二手装备风险与护具红线",
-  "path": "finance/huaXue-zhuangBei-shouzu/SKILL.md",
+  "path": "finance/huaxue-zhuangbei-shouzu/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P16a"
  }
