@@ -273199,5 +273199,59 @@
   "description": "换季衣物收纳",
   "path": "home/yiwu-shoujia-fangchong/SKILL.md",
   "source_batch": "biz-P18n"
+ },
+ {
+  "slug": "dianreshuiqi-meibang-huan",
+  "tier": "quality",
+  "category": "home",
+  "name": "电热水器镁棒更换",
+  "description": "电热水器镁棒更换周期与拆装：断电放水红线/拆装顺序，镁棒价位防虚报",
+  "path": "home/dianreshuiqi-meibang-huan/SKILL.md",
+  "source_batch": "biz-P18o"
+ },
+ {
+  "slug": "reshuiqi-shuixiya-fanggan",
+  "tier": "quality",
+  "category": "home",
+  "name": "电热水器水垢清理",
+  "description": "电热水器水垢清理：排空冲洗周期/加热变慢判断，干烧红线",
+  "path": "home/reshuiqi-shuixiya-fanggan/SKILL.md",
+  "source_batch": "biz-P18o"
+ },
+ {
+  "slug": "ranqire-shuiqi-dongjie",
+  "tier": "quality",
+  "category": "home",
+  "name": "燃气热水器防冻排空",
+  "description": "燃气热水器防冻与排空：冬季外出排空操作/防冻装置，冻裂理赔",
+  "path": "home/ranqire-shuiqi-dongjie/SKILL.md",
+  "source_batch": "biz-P18o"
+ },
+ {
+  "slug": "jiare-yigang-qingxi",
+  "tier": "quality",
+  "category": "home",
+  "name": "即热饮水机水垢清理",
+  "description": "即热饮水机水垢：柠檬酸浓度/冲洗遍数，劣质滤芯红线",
+  "path": "home/jiare-yigang-qingxi/SKILL.md",
+  "source_batch": "biz-P18o"
+ },
+ {
+  "slug": "chouxiang-yinyingji-huicheng",
+  "tier": "quality",
+  "category": "home",
+  "name": "抽湿机与除湿模式",
+  "description": "抽湿机与除湿模式使用：湿度设定/水箱清理，回南天连续除湿红线",
+  "path": "home/chouxiang-yinyingji-huicheng/SKILL.md",
+  "source_batch": "biz-P18o"
+ },
+ {
+  "slug": "kongtiaoshou-ji-tongfeng",
+  "tier": "quality",
+  "category": "home",
+  "name": "换季空调停用保养",
+  "description": "换季空调停用保养：内机滤网清洗/外机罩，制热测试方法",
+  "path": "home/kongtiaoshou-ji-tongfeng/SKILL.md",
+  "source_batch": "biz-P18o"
  }
 ]
