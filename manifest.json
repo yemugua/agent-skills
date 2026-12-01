@@ -273253,5 +273253,59 @@
   "description": "换季空调停用保养：内机滤网清洗/外机罩，制热测试方法",
   "path": "home/kongtiaoshou-ji-tongfeng/SKILL.md",
   "source_batch": "biz-P18o"
+ },
+ {
+  "slug": "yurongfu-xuangou-hanrong",
+  "tier": "quality",
+  "category": "home",
+  "name": "羽绒服选购看充绒量与含绒量",
+  "description": "羽绒服选购：充绒量/含绒量/胆布防钻绒，价差算例与清仓旧货红线",
+  "path": "home/yurongfu-xuangou-hanrong/SKILL.md",
+  "source_batch": "biz-P18p"
+ },
+ {
+  "slug": "yingying-qinzi-baonuan",
+  "tier": "quality",
+  "category": "home",
+  "name": "暖宝宝与暖手宝安全挑选",
+  "description": "暖宝宝与暖手宝安全：充电款认证/过期暖贴，低温烫伤红线",
+  "path": "home/yingying-qinzi-baonuan/SKILL.md",
+  "source_batch": "biz-P18p"
+ },
+ {
+  "slug": "dianreqi-dianre-yidengji",
+  "tier": "quality",
+  "category": "home",
+  "name": "电热毯档位与安全使用",
+  "description": "电热毯档位与安全：预热关电/老人儿童使用，整夜通电红线",
+  "path": "home/dianreqi-dianre-yidengji/SKILL.md",
+  "source_batch": "biz-P18p"
+ },
+ {
+  "slug": "qunuanqi-dianfei-duibi",
+  "tier": "quality",
+  "category": "home",
+  "name": "取暖器电费对比",
+  "description": "取暖器电费对比：油汀vs暖风机vs小太阳，耗电算例与省电方法",
+  "path": "home/qunuanqi-dianfei-duibi/SKILL.md",
+  "source_batch": "biz-P18p"
+ },
+ {
+  "slug": "baowenbei-baojian-xuanze",
+  "tier": "quality",
+  "category": "home",
+  "name": "保温杯性能挑选",
+  "description": "保温杯性能挑选：316vs304内胆/真空保温时长，装茶饮红线",
+  "path": "home/baowenbei-baojian-xuanze/SKILL.md",
+  "source_batch": "biz-P18p"
+ },
+ {
+  "slug": "yusan-guge-baijiu",
+  "tier": "quality",
+  "category": "home",
+  "name": "雨伞骨架挑选",
+  "description": "雨伞骨架挑选：玻纤vs铝合金/自动开合故障率，抗风等级",
+  "path": "home/yusan-guge-baijiu/SKILL.md",
+  "source_batch": "biz-P18p"
  }
 ]
