@@ -272288,5 +272288,59 @@
   "version": "2.0.0",
   "source_batch": "biz-P17x",
   "path": "home/shuayou-baojia-yongliang/SKILL.md"
+ },
+ {
+  "slug": "saoshen-jiajing-duanque",
+  "category": "finance",
+  "name": "稍审计价与砍价",
+  "description": "稍审计价与砍价：预审算例、优惠探底、出库费红线",
+  "path": "finance/saoshen-jiajing-duanque/SKILL.md",
+  "source_batch": "biz-P17y",
+  "tier": "quality"
+ },
+ {
+  "slug": "xinche-tiche-yanche",
+  "category": "finance",
+  "name": "新车提车验车",
+  "description": "新车提车验车：生产日期算例、漆面检查、随车资料与PDI红线",
+  "path": "finance/xinche-tiche-yanche/SKILL.md",
+  "source_batch": "biz-P17y",
+  "tier": "quality"
+ },
+ {
+  "slug": "chexian-zhonglei-eodu",
+  "category": "finance",
+  "name": "车险种类与额度",
+  "description": "车险种类与额度：交强险算例、三者额度、车损险、医保外责任险与出险涨保费红线",
+  "path": "finance/chexian-zhonglei-eodu/SKILL.md",
+  "source_batch": "biz-P17y",
+  "tier": "quality"
+ },
+ {
+  "slug": "xiaoguaceng-siliao",
+  "category": "finance",
+  "name": "小刮蹭与私了",
+  "description": "小刮蹭与私了：责任划分算例、私了协议模板、报案时机与逃逸红线",
+  "path": "finance/xiaoguaceng-siliao/SKILL.md",
+  "source_batch": "biz-P17y",
+  "tier": "quality"
+ },
+ {
+  "slug": "niannjian-liucheng-xingui",
+  "category": "finance",
+  "name": "年检流程与新规",
+  "description": "年检流程与新规：免检算例、上线检测、异地年检、脱审处罚与黄牛代办红线",
+  "path": "finance/niannjian-liucheng-xingui/SKILL.md",
+  "source_batch": "biz-P17y",
+  "tier": "quality"
+ },
+ {
+  "slug": "weizhang-shenli",
+  "category": "finance",
+  "name": "违章处理与申诉",
+  "description": "违章处理与申诉：扣分周期算例、电子眼申诉、违停贴条与买卖分数红线",
+  "path": "finance/weizhang-shenli/SKILL.md",
+  "source_batch": "biz-P17y",
+  "tier": "quality"
  }
 ]
