@@ -268809,5 +268809,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P15l"
+ },
+ {
+  "slug": "lianglun-xuangou-tiche",
+  "category": "finance",
+  "name": "两轮电动车选购与提车清单",
+  "description": "两轮电动车选购与提车清单：精品技能，覆盖关键算例、可复制话术/模板与红线提醒。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15m"
+ },
+ {
+  "slug": "dianchi-zhilei-bijiao",
+  "category": "finance",
+  "name": "铅酸三元锂磷酸铁锂电池对比",
+  "description": "铅酸三元锂磷酸铁锂电池对比：精品技能，覆盖关键算例、可复制话术/模板与红线提醒。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15m"
+ },
+ {
+  "slug": "jiexiansu-gaizhuang-falv",
+  "category": "legal",
+  "name": "解限速改装法律后果",
+  "description": "解限速改装法律后果：精品技能，覆盖关键算例、可复制话术/模板与红线提醒。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15m"
+ },
+ {
+  "slug": "lianglun-shangpai-lianpai",
+  "category": "legal",
+  "name": "两轮上牌与牌照颜色",
+  "description": "两轮上牌与牌照颜色：精品技能，覆盖关键算例、可复制话术/模板与红线提醒。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15m"
+ },
+ {
+  "slug": "diuche-zhaohui-fangdao",
+  "category": "finance",
+  "name": "丢车防盗与GPS找回",
+  "description": "丢车防盗与GPS找回：精品技能，覆盖关键算例、可复制话术/模板与红线提醒。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15m"
+ },
+ {
+  "slug": "erchou-lianglun-yanji",
+  "category": "finance",
+  "name": "二手两轮电动车验车",
+  "description": "二手两轮电动车验车：精品技能，覆盖关键算例、可复制话术/模板与红线提醒。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15m"
  }
 ]
