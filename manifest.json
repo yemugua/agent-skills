@@ -269553,5 +269553,59 @@
   "path": "finance/zangli-yusuan-kongzhi/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P15z"
+ },
+ {
+  "slug": "tubuxie-dengshangBao-zei",
+  "category": "finance",
+  "name": "tubuxie-dengshangBao-zei",
+  "description": "徒步鞋/登山包/登山杖选购：价档算例、容量对照、试穿试背要点与智商税识别",
+  "path": "finance/tubuxie-dengshangBao-zei/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P16a"
+ },
+ {
+  "slug": "chongfengyi-yingruan-zhua",
+  "category": "finance",
+  "name": "chongfengyi-yingruan-zhua",
+  "description": "冲锋衣/软壳/硬壳/抓绒三层穿衣法：各层价位算例、假冲锋衣识别与洗护涂层红线",
+  "path": "finance/chongfengyi-yingruan-zhua/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P16a"
+ },
+ {
+  "slug": "yurongfu-hanrong-peilong",
+  "category": "finance",
+  "name": "yurongfu-hanrong-peilong",
+  "description": "羽绒服含绒量/充绒量/蓬松度对照表、价位算例、假羽绒鉴别与洗后结块红线",
+  "path": "finance/yurongfu-hanrong-peilong/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P16a"
+ },
+ {
+  "slug": "zhuanpeng-shuIDai-shuINEI",
+  "category": "finance",
+  "name": "zhuanpeng-shuIDai-shuINEI",
+  "description": "帐篷/睡袋/防潮垫三件套：温标选择表、预算算例、租赁vs购买与极端天气红线",
+  "path": "finance/zhuanpeng-shuIDai-shuINEI/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P16a"
+ },
+ {
+  "slug": "paYan-gaofan-yufang",
+  "category": "finance",
+  "name": "paYan-gaofan-yufang",
+  "description": "高原反应预防与应对：海拔适应节奏表、药物准备算例、血氧监测与硬上红线",
+  "path": "finance/paYan-gaofan-yufang/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P16a"
+ },
+ {
+  "slug": "huaXue-zhuangBei-shouzu",
+  "category": "finance",
+  "name": "huaXue-zhuangBei-shouzu",
+  "description": "滑雪装备租买决策：租金算例、购买回本周期、二手装备风险与护具红线",
+  "path": "finance/huaXue-zhuangBei-shouzu/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P16a"
  }
 ]
