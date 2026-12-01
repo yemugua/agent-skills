@@ -271232,5 +271232,59 @@
   "path": "finance/kaiye-huiben-yusuan/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P17e"
+ },
+ {
+  "slug": "daijia-pingbi-xuanze",
+  "category": "finance",
+  "name": "daijia pingbi xuanze",
+  "description": "代驾平台选择与费用对比：计费规则拆解、平台vs私人代驾算例、黑代驾识别红线",
+  "path": "finance/daijia-pingbi-xuanze/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17f"
+ },
+ {
+  "slug": "toubaou-jiujia-biaozhun",
+  "category": "safety",
+  "name": "toubaou jiujia biaozhun",
+  "description": "酒驾醉驾标准与处罚速查：吹气/血液酒精标准算例、吊销驾照与醉驾入刑边界",
+  "path": "safety/toubaou-jiujia-biaozhun/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17f"
+ },
+ {
+  "slug": "gongyinzhe-zeren",
+  "category": "safety",
+  "name": "gongyinzhe zeren",
+  "description": "同饮者责任与酒局安全义务：共饮赔偿算例、劝阻与护送义务、免责承诺无效红线",
+  "path": "safety/gongyinzhe-zeren/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17f"
+ },
+ {
+  "slug": "zuijiu-zhaogu-fangzhi",
+  "category": "safety",
+  "name": "zuijiu zhaogu fangzhi",
+  "description": "醉酒照看与呕吐窒息防范：侧卧位摆放算例、摔伤处理、送医判断标准、独留醉酒红线",
+  "path": "safety/zuijiu-zhaogu-fangzhi/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17f"
+ },
+ {
+  "slug": "toubaou-chiyao-jinji",
+  "category": "safety",
+  "name": "toubaou chiyao jinji",
+  "description": "头孢配酒与用药禁忌：双硫仑反应算例、禁忌药物清单、停药间隔时间、抢救红线",
+  "path": "safety/toubaou-chiyao-jinji/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17f"
+ },
+ {
+  "slug": "jiuchang-jujue-jiqiao",
+  "category": "safety",
+  "name": "jiuchang jujue jiqiao",
+  "description": "酒局拒酒与不喝酒社交：以茶代酒算例、挡酒话术模板、被灌酒应对、恶意灌酒红线",
+  "path": "safety/jiuchang-jujue-jiqiao/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17f"
  }
 ]
