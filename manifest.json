@@ -270057,5 +270057,59 @@
   "path": "finance/xiaoliang-gongju-bijia/SKILL.md",
   "source_batch": "biz-P16i",
   "tier": "quality"
+ },
+ {
+  "slug": "fangshai-xuanze-butu",
+  "category": "beauty",
+  "name": "防晒霜选择与补涂",
+  "description": "SPF/PA算例、物理vs化学防晒、补涂频率与硬防晒红线。",
+  "path": "beauty/fangshai-xuanze-butu/SKILL.md",
+  "source_batch": "biz-P16j",
+  "tier": "quality"
+ },
+ {
+  "slug": "zaoc-wana-jinji",
+  "category": "beauty",
+  "name": "早C晚A搭配与禁忌",
+  "description": "VC/A醇浓度算例、建立耐受流程、踩雷成分组合与孕期红线。",
+  "path": "beauty/zaoc-wana-jinji/SKILL.md",
+  "source_batch": "biz-P16j",
+  "tier": "quality"
+ },
+ {
+  "slug": "pingzhang-shousun-xiufu",
+  "category": "beauty",
+  "name": "屏障受损修复与烂脸急救",
+  "description": "过度清洁识别、修复霜成分算例、刷酸烂脸处理与医美推销红线。",
+  "path": "beauty/pingzhang-shousun-xiufu/SKILL.md",
+  "source_batch": "biz-P16j",
+  "tier": "quality"
+ },
+ {
+  "slug": "shaishang-chuli-xiufu",
+  "category": "beauty",
+  "name": "晒伤处理与晒黑修复",
+  "description": "晒伤分级、晒后修复时间线算例、脱皮处理与色素沉着红线。",
+  "path": "beauty/shaishang-chuli-xiufu/SKILL.md",
+  "source_batch": "biz-P16j",
+  "tier": "quality"
+ },
+ {
+  "slug": "douyin-douyin-bikeng",
+  "category": "beauty",
+  "name": "痘痘闭口护理与刷酸避坑",
+  "description": "刷酸浓度算例、针清风险、美容院祛痘套路与烂脸维权红线。",
+  "path": "beauty/douyin-douyin-bikeng/SKILL.md",
+  "source_batch": "biz-P16j",
+  "tier": "quality"
+ },
+ {
+  "slug": "hufu-pinjia-xuesheng",
+  "category": "beauty",
+  "name": "学生党平价护肤与假货识别",
+  "description": "百元套装算例、平替逻辑、假货渠道识别与小样套利红线。",
+  "path": "beauty/hufu-pinjia-xuesheng/SKILL.md",
+  "source_batch": "biz-P16j",
+  "tier": "quality"
  }
 ]
