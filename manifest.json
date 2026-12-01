@@ -272713,5 +272713,59 @@
   "path": "wedding/hunli-kuaijian-crijiaofu/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P18e"
+ },
+ {
+  "slug": "xinchong-daojia-qishe",
+  "category": "pet",
+  "name": "新宠到家7天适应期怎么布置",
+  "description": "到家前布置清单（安全区/笼位/食盆位）+7天脱敏时间表+应激跑丢预防与找回动作。",
+  "path": "pet/xinchong-daojia-qishe/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18f"
+ },
+ {
+  "slug": "yousiquan-miaoshewei",
+  "category": "pet",
+  "name": "幼犬幼猫喂养时间表怎么排",
+  "description": "0-12月龄喂养时间表（泡软粮/少食多餐）+低血糖识别急救+禁食清单。",
+  "path": "pet/yousiquan-miaoshewei/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18f"
+ },
+ {
+  "slug": "chongwu-yimiao-rili",
+  "category": "pet",
+  "name": "宠物疫苗驱虫日历怎么排",
+  "description": "犬猫首免加强时间表+驱虫月龄对照+逾期补种规则与费用区间。",
+  "path": "pet/chongwu-yimiao-rili/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18f"
+ },
+ {
+  "slug": "chongwu-tuoyun-shenshi",
+  "category": "pet",
+  "name": "宠物托运资质怎么审查",
+  "description": "活体运输许可核查清单+航空箱规格标准+意外免责条款拒绝话术。",
+  "path": "pet/chongwu-tuoyun-shenshi/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18f"
+ },
+ {
+  "slug": "chongwu-yiyuan-kangjia",
+  "category": "pet",
+  "name": "宠物医院防过度医疗怎么谈",
+  "description": "常见过度医疗检查项拒绝话术+报价横向对比方法+病历索取要点。",
+  "path": "pet/chongwu-yiyuan-kangjia/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18f"
+ },
+ {
+  "slug": "chongwu-jifen-haoyong",
+  "category": "pet",
+  "name": "宠物店会员积分与预付卡套路",
+  "description": "会员积分规则陷阱拆解+预付卡风险等级+储值退款红线与维权话术。",
+  "path": "pet/chongwu-jifen-haoyong/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18f"
  }
 ]
