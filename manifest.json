@@ -236193,9 +236193,12 @@
  {
   "slug": "kaoyan-tiaoji-guize",
   "category": "edu/exam",
-  "name": "考研调剂攻略",
-  "description": "考研调剂攻略：流程与避坑。实操指南。",
-  "source_batch": "batch490"
+  "name": "考研调剂与复试规则",
+  "description": "调剂系统填报算例、复试逆袭策略、导师提前联系礼仪、承诺录取骗局识别与志愿锁定红线",
+  "source_batch": "biz-P16t",
+  "tier": "quality",
+  "version": "2.0.0",
+  "path": "education/kaoyan-tiaoji-guize/SKILL.md"
  },
  {
   "slug": "baoyan-xialingying",
@@ -270599,5 +270602,41 @@
   "description": "仲裁时效算例、微信/录音证据合法性、欠薪利息与越级信访红线",
   "path": "career/laodong-zhongcai-zhengju-liucheng/SKILL.md",
   "source_batch": "biz-P16s"
+ },
+ {
+  "slug": "zhijiao-gaokao-duikou",
+  "tier": "quality",
+  "category": "education",
+  "name": "职教高考与中职升学路径",
+  "description": "对口升学本科录取算例、高职单招与统招对比、普职分流被劝退应对与包过骗局红线",
+  "path": "education/zhijiao-gaokao-duikou/SKILL.md",
+  "source_batch": "biz-P16t"
+ },
+ {
+  "slug": "zhuanshengben-hanjinliang",
+  "tier": "quality",
+  "category": "education",
+  "name": "专升本路径与含金量",
+  "description": "统招vs自考成本算例、第一学历争议口径、机构包过骗局识别与退费维权红线",
+  "path": "education/zhuanshengben-hanjinliang/SKILL.md",
+  "source_batch": "biz-P16t"
+ },
+ {
+  "slug": "liuxue-renzheng-shishuo",
+  "tier": "quality",
+  "category": "education",
+  "name": "留学认证与水硕风险",
+  "description": "留服认证流程算例、网课学位新规、水硕项目识别清单与认证失败红线",
+  "path": "education/liuxue-renzheng-shishuo/SKILL.md",
+  "source_batch": "biz-P16t"
+ },
+ {
+  "slug": "lunwen-chazhong-jiangzhong",
+  "tier": "quality",
+  "category": "education",
+  "name": "论文查重降重与学术不端",
+  "description": "查重率算例、安全降重技巧排序、代写买卖论文风险链与撤稿撤学位红线",
+  "path": "education/lunwen-chazhong-jiangzhong/SKILL.md",
+  "source_batch": "biz-P16t"
  }
 ]
