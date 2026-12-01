@@ -269391,5 +269391,59 @@
   "path": "finance/gaunggao-zifu-xixi/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P15w"
+ },
+ {
+  "slug": "getihu-nianbao-zhuxiao",
+  "category": "finance",
+  "name": "个体户年报与注销流程",
+  "description": "年报时间表+逾期罚则算例+简易注销条件+代办价差+异常名录红线",
+  "path": "finance/getihu-nianbao-zhuxiao/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P15x"
+ },
+ {
+  "slug": "kepzhang-duigong-kaihu",
+  "category": "finance",
+  "name": "刻章/对公账户/税务报到流程",
+  "description": "费用清单算例+银行年费对比+开户排队避坑+虚假开户红线",
+  "path": "finance/kepzhang-duigong-kaihu/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P15x"
+ },
+ {
+  "slug": "daizhang-jizhang-baoshui",
+  "category": "finance",
+  "name": "代账公司选择与记账报税",
+  "description": "代账月费算例+自记账软件成本+零申报误区+漏报罚则红线",
+  "path": "finance/daizhang-jizhang-baoshui/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P15x"
+ },
+ {
+  "slug": "zhuanyong-fapiao-kaipu",
+  "category": "finance",
+  "name": "开票与专票普票选择",
+  "description": "税率表+开票流程+虚开红线+丢失处理+个体户免税额度算例",
+  "path": "finance/zhuanyong-fapiao-kaipu/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P15x"
+ },
+ {
+  "slug": "huzhao-gengxin-gongzheng",
+  "category": "finance",
+  "name": "护照更新与公证双认证",
+  "description": "更新流程算例+公证事项价目+海牙认证适用表+中介加价红线",
+  "path": "finance/huzhao-gengxin-gongzheng/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P15x"
+ },
+ {
+  "slug": "liufu-renzheng-xuewei",
+  "category": "finance",
+  "name": "留服学历认证与档案存放",
+  "description": "认证流程算例+材料清单+人才市场存档费用+过期未认证风险",
+  "path": "finance/liufu-renzheng-xuewei/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P15x"
  }
 ]
