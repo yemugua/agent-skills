@@ -266788,5 +266788,47 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P13y"
+ },
+ {
+  "slug": "kahfei-zizhi-yuesuan",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13z"
+ },
+ {
+  "slug": "cha-qinkouliang-xuan",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13z"
+ },
+ {
+  "slug": "naicha-pinpai-bijia",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13z"
+ },
+ {
+  "slug": "haishao-lingshi-jy",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13z"
+ },
+ {
+  "slug": "liangfan-lingshi-zhekoudian",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13z"
+ },
+ {
+  "slug": "dashuijing-yuanshijia",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13z"
  }
 ]
