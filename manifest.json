@@ -268299,5 +268299,59 @@
   "version": "2.0.0",
   "source_batch": "biz-P15b",
   "path": "finance/zawu-chouti-dingshiqing/SKILL.md"
+ },
+ {
+  "slug": "xueyazhi-sixiang-jiedu",
+  "name": "血脂四项与同型半胱氨酸解读",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15c",
+  "path": "health/xueyazhi-sixiang-jiedu/SKILL.md"
+ },
+ {
+  "slug": "niaodanyin-xueyin-chaxun",
+  "name": "尿蛋白/尿隐血异常追踪",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15c",
+  "path": "health/niaodanyin-xueyin-chaxun/SKILL.md"
+ },
+ {
+  "slug": "xindiantu-dongtai-bijiao",
+  "name": "普通心电图 vs 动态心电图 vs 心脏彩超",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15c",
+  "path": "health/xindiantu-dongtai-bijiao/SKILL.md"
+ },
+ {
+  "slug": "gongli-vs-shangye-tijian",
+  "name": "公立医院 vs 美年爱康体检机构比价",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15c",
+  "path": "finance/gongli-vs-shangye-tijian/SKILL.md"
+ },
+ {
+  "slug": "yigan-daiiaozhe-richange",
+  "name": "乙肝携带者日常管理与入职",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15c",
+  "path": "health/yigan-daiiaozhe-richange/SKILL.md"
+ },
+ {
+  "slug": "feiyan-miao-jiadao",
+  "name": "中老年疫苗接种账",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15c",
+  "path": "health/feiyan-miao-jiadao/SKILL.md"
  }
 ]
