@@ -269661,5 +269661,59 @@
   "path": "finance/tingshui-huifu-fangzhi/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P16b"
+ },
+ {
+  "slug": "ranqi-anjian-baiguan",
+  "category": "finance",
+  "name": "燃气公司上门安检与收费项",
+  "description": "燃气公司上门安检与收费项：精品实操指南，含算例、话术与红线。",
+  "path": "finance/ranqi-anjian-baiguan/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P16c"
+ },
+ {
+  "slug": "youguo-qihuo-puJiu",
+  "category": "finance",
+  "name": "油锅起火与烟机火灾扑救",
+  "description": "油锅起火与烟机火灾扑救：精品实操指南，含算例、话术与红线。",
+  "path": "finance/youguo-qihuo-puJiu/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P16c"
+ },
+ {
+  "slug": "weiluzhucha-yiyangHuaTan",
+  "category": "finance",
+  "name": "围炉煮茶与烧炭一氧化碳中毒",
+  "description": "围炉煮茶与烧炭一氧化碳中毒：精品实操指南，含算例、话术与红线。",
+  "path": "finance/weiluzhucha-yiyangHuaTan/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P16c"
+ },
+ {
+  "slug": "dianreTan-nuanshouBao-shian",
+  "category": "finance",
+  "name": "电热毯暖手宝安全与选购",
+  "description": "电热毯暖手宝安全与选购：精品实操指南，含算例、话术与红线。",
+  "path": "finance/dianreTan-nuanshouBao-shian/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P16c"
+ },
+ {
+  "slug": "xiaofangqi-jiancha-baofei",
+  "category": "finance",
+  "name": "灭火器检查与配置",
+  "description": "灭火器检查与配置：精品实操指南，含算例、话术与红线。",
+  "path": "finance/xiaofangqi-jiancha-baofei/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P16c"
+ },
+ {
+  "slug": "lianqijiaohuan-xianchong",
+  "category": "finance",
+  "name": "电动车入户充电与小区火灾逃生",
+  "description": "电动车入户充电与小区火灾逃生：精品实操指南，含算例、话术与红线。",
+  "path": "finance/lianqijiaohuan-xianchong/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P16c"
  }
 ]
