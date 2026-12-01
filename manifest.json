@@ -270692,5 +270692,59 @@
   "description": "临期食品购买与保质期：临期折扣算例、保质期计算、储存条件与假折扣红线。",
   "path": "finance/linqishipin-goumai/SKILL.md",
   "source_batch": "biz-P16u"
+ },
+ {
+  "slug": "haitao-zhuanyun-shui",
+  "tier": "quality",
+  "category": "cross-border",
+  "name": "海淘转运与关税",
+  "description": "海淘转运与关税：行邮税算例、转运公司选择、被税处理流程与申报价值红线。",
+  "path": "cross-border/haitao-zhuanyun-shui/SKILL.md",
+  "source_batch": "biz-P16v"
+ },
+ {
+  "slug": "daigou-shipin-fangkong",
+  "tier": "quality",
+  "category": "cross-border",
+  "name": "代购食品与假代购",
+  "description": "代购食品与假代购识别：代购成本算例、小票造假识别、保税仓与直邮区别与追责红线。",
+  "path": "cross-border/daigou-shipin-fangkong/SKILL.md",
+  "source_batch": "biz-P16v"
+ },
+ {
+  "slug": "luxingpin-jianding-qudao",
+  "tier": "quality",
+  "category": "cross-border",
+  "name": "奢侈品鉴定与中古购买",
+  "description": "奢侈品鉴定与中古购买：中检鉴定算例、中古店渠道选择、高仿识别要点与个人交易红线。",
+  "path": "cross-border/luxingpin-jianding-qudao/SKILL.md",
+  "source_batch": "biz-P16v"
+ },
+ {
+  "slug": "qianzheng-cailiao-baiwen",
+  "tier": "quality",
+  "category": "cross-border",
+  "name": "签证材料与拒签应对",
+  "description": "签证材料与拒签应对：材料清单算例、白本护照策略、拒签申诉流程与中介承诺红线。",
+  "path": "cross-border/qianzheng-cailiao-baiwen/SKILL.md",
+  "source_batch": "biz-P16v"
+ },
+ {
+  "slug": "jingwai-liuliang-esim",
+  "tier": "quality",
+  "category": "cross-border",
+  "name": "境外流量与国际漫游",
+  "description": "境外流量与国际漫游：eSIM 算例、当地卡与漫游对比、双卡方案与失联风险红线。",
+  "path": "cross-border/jingwai-liuliang-esim/SKILL.md",
+  "source_batch": "biz-P16v"
+ },
+ {
+  "slug": "jingwai-yiliao-jiuyuan",
+  "tier": "quality",
+  "category": "cross-border",
+  "name": "境外医疗与领事保护",
+  "description": "境外医疗与领事保护：旅行保险算例、12308 求助流程、就医步骤与垫付红线。",
+  "path": "cross-border/jingwai-yiliao-jiuyuan/SKILL.md",
+  "source_batch": "biz-P16v"
  }
 ]
