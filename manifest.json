@@ -266291,5 +266291,65 @@
   "version": "2.0.0",
   "source_batch": "biz-P13p",
   "path": "legal/pingfen-shuadan-haopfanxian/SKILL.md"
+ },
+ {
+  "name": "减肥药与司美格鲁肽适应症",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13q",
+  "description": "减肥药与司美格鲁肽适应症科普：处方药红线、适合人群、价格算例与副作用清单",
+  "slug": "jianfeiyao-xmllibieti",
+  "path": "health/jianfeiyao-xmllibieti/SKILL.md"
+ },
+ {
+  "name": "减肥营与私教减脂课比价",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13q",
+  "description": "减肥营与私教减脂课比价：价差算例、退费条款审查与效果承诺红线",
+  "slug": "jianfeiying-baojiaoshou",
+  "path": "health/jianfeiying-baojiaoshou/SKILL.md"
+ },
+ {
+  "name": "膝盖疼还运动吗：半月板与保护",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13q",
+  "description": "膝盖疼与半月板保护：损伤分级、运动选择、护具算例与就医信号",
+  "slug": "knxigai-banyueban-yundong",
+  "path": "health/knxigai-banyueban-yundong/SKILL.md"
+ },
+ {
+  "name": "奥利司他与网购减肥药合规",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13q",
+  "description": "奥利司他与网购减肥药合规：处方药网售红线、正品渠道与假药识别",
+  "slug": "aolisita-wanggou-jieshu",
+  "path": "finance/aolisita-wanggou-jieshu/SKILL.md"
+ },
+ {
+  "name": "针灸埋线减肥风险与选择",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13q",
+  "description": "针灸埋线减肥风险与选择：机构资质核查、价格算例与感染红线",
+  "slug": "qizhen-jianfei-maixian",
+  "path": "health/qizhen-jianfei-maixian/SKILL.md"
+ },
+ {
+  "name": "体脂秤与运动手环比价",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13q",
+  "description": "体脂秤与运动手环比价：测量误差表、价位段算例与APP会员套路",
+  "slug": "tizhixheng-xuangou-bijia",
+  "path": "finance/tizhixheng-xuangou-bijia/SKILL.md"
  }
 ]
