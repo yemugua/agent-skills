@@ -271718,5 +271718,65 @@
   "path": "exam/gongkao-gangwei-xuanze/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P17n"
+ },
+ {
+  "slug": "zhuliang-chengfen-kanbiao",
+  "category": "pet",
+  "name": "猫粮狗粮成分表与主粮选择",
+  "description": "肉粉占比算例、无谷营销话术拆解、工艺粮型选择、毒粮翻车事件红线",
+  "path": "home/zhuliang-chengfen-kanbiao/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17o"
+ },
+ {
+  "slug": "maosha-pen-weizhi",
+  "category": "pet",
+  "name": "猫砂盆数量位置与猫砂选择",
+  "description": "N+1数量公式算例、豆腐砂与膨润土对比、粉尘与带出控制、封闭盆与位置错误红线",
+  "path": "home/maosha-pen-weizhi/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17o"
+ },
+ {
+  "slug": "maoniaobi-gongmao-nibi",
+  "category": "pet",
+  "name": "公猫尿闭与泌尿急症",
+  "description": "尿闭识别算例与饮水监测、24小时危险窗口、就医时机判断、拖延致死红线",
+  "path": "home/maoniaobi-gongmao-nibi/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17o"
+ },
+ {
+  "slug": "chongwu-quchongyao-pinpai",
+  "category": "pet",
+  "name": "驱虫药品牌与真假渠道",
+  "description": "大宠爱福来恩用法算例、真假药辨识、渠道比价、假药中毒红线",
+  "path": "home/chongwu-quchongyao-pinpai/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17o"
+ },
+ {
+  "slug": "donggan-zhushli-linsh",
+  "category": "pet",
+  "name": "主食冻干与生骨肉风险",
+  "description": "主食冻干vs零食冻干算例、BARF配比、细菌与营养失衡风险、配方粮兜底红线",
+  "path": "home/donggan-zhushli-linsh/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17o"
+ },
+ {
+  "slug": "chongwu-xunkuan-zhengxiang",
+  "category": "pet",
+  "name": "训犬学校与正向训练",
+  "description": "训犬班价格算例、寄训与主人参与风险、打骂训犬危害、分离焦虑矫正红线",
+  "path": "home/chongwu-xunkuan-zhengxiang/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17o"
  }
 ]
