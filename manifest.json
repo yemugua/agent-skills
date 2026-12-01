@@ -234136,10 +234136,12 @@
  },
  {
   "slug": "yidi-jiuyi-beian",
-  "category": "health/insurance",
+  "category": "finance",
   "name": "异地就医备案流程",
   "description": "异地就医备案流程：流程与材料。实操指南。",
-  "source_batch": "batch468"
+  "source_batch": "biz-P18b",
+  "tier": "quality",
+  "path": "finance/yidi-jiuyi-beian/SKILL.md"
  },
  {
   "slug": "zhyuan-baoxiao-liucheng",
@@ -272457,15 +272459,6 @@
   "name": "社保跨省转移接续办事指南",
   "description": "社保跨省转移接续：养老医保转移算例+线上办理流程+重复缴费退费+断保红线。",
   "path": "finance/shebao-zhuanyi-kuasheng/SKILL.md",
-  "source_batch": "biz-P18b",
-  "tier": "quality"
- },
- {
-  "slug": "yidi-jiuyi-beian-v2",
-  "category": "finance",
-  "name": "异地就医备案与报销全流程",
-  "description": "异地就医备案与报销：比例差异算例+备案渠道+急诊报销+未备案降比例红线。",
-  "path": "finance/yidi-jiuyi-beian-v2/SKILL.md",
   "source_batch": "biz-P18b",
   "tier": "quality"
  },
