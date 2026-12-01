@@ -269121,5 +269121,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P15r"
+ },
+ {
+  "slug": "touka-baod-jizhi",
+  "category": "finance",
+  "tier": "quality",
+  "name": "抽卡保底机制与氪金预算",
+  "description": "抽卡保底机制拆解与氪金预算：期望算例+月卡战令性价比+冲动氪金红线+月度限额",
+  "path": "finance/touka-baod-jizhi/SKILL.md",
+  "source_batch": "biz-P15s"
+ },
+ {
+  "slug": "weichengnian-chongzhi-tuikuan",
+  "category": "finance",
+  "tier": "quality",
+  "name": "未成年充值退款全流程",
+  "description": "未成年游戏充值退款全流程：申诉材料+证据截图+时限+比例算例+伪造证据红线",
+  "path": "finance/weichengnian-chongzhi-tuikuan/SKILL.md",
+  "source_batch": "biz-P15s"
+ },
+ {
+  "slug": "mianni-chongzhi-fanghu",
+  "category": "finance",
+  "tier": "quality",
+  "name": "免密充值与支付防护",
+  "description": "游戏免密充值与支付防护：限额设置+关闭免密路径+指纹密码管理",
+  "path": "finance/mianni-chongzhi-fanghu/SKILL.md",
+  "source_batch": "biz-P15s"
+ },
+ {
+  "slug": "zhanghao-jiaroy-jiufen",
+  "category": "finance",
+  "tier": "quality",
+  "name": "账号交易纠纷与找回包赔",
+  "description": "游戏账号交易纠纷与找回包赔：买号验号清单+交易猫流程+私下交易红线",
+  "path": "finance/zhanghao-jiaroy-jiufen/SKILL.md",
+  "source_batch": "biz-P15s"
+ },
+ {
+  "slug": "daichong-zhekou-fengxian",
+  "category": "finance",
+  "tier": "quality",
+  "name": "代充折扣充值风险",
+  "description": "代充折扣充值风险与识别：黑卡封号算例+正规充值对比",
+  "path": "finance/daichong-zhekou-fengxian/SKILL.md",
+  "source_batch": "biz-P15s"
+ },
+ {
+  "slug": "fangchenmi-shichang-yuer",
+  "category": "finance",
+  "tier": "quality",
+  "name": "防沉迷与时长管理",
+  "description": "未成年人防沉迷与时长管理：时长规则表+家长监护设置+亲子约定模板",
+  "path": "finance/fangchenmi-shichang-yuer/SKILL.md",
+  "source_batch": "biz-P15s"
  }
 ]
