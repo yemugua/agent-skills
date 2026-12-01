@@ -271504,12 +271504,12 @@
   "tier": "quality"
  },
  {
-  "slug": "wanju-xuangou-yueLing",
+  "slug": "wanju-xuangou-yueling",
   "tier": "quality",
   "category": "parenting",
   "name": "玩具选购与月龄匹配",
   "description": "按月龄选玩具、3C标识核查、小零件窒息判定与毒玩具避坑",
-  "path": "parenting/wanju-xuangou-yueLing/SKILL.md",
+  "path": "parenting/wanju-xuangou-yueling/SKILL.md",
   "source_batch": "biz-P17k"
  },
  {
@@ -271522,12 +271522,12 @@
   "source_batch": "biz-P17k"
  },
  {
-  "slug": "chongzhi-tuikuan-weiChengNian",
+  "slug": "chongzhi-tuikuan-weichengnian",
   "tier": "quality",
   "category": "legal",
   "name": "未成年人充值与退款",
   "description": "游戏充值退回算例、退款四步流程、证据保存清单与主播诱导红线",
-  "path": "legal/chongzhi-tuikuan-weiChengNian/SKILL.md",
+  "path": "legal/chongzhi-tuikuan-weichengnian/SKILL.md",
   "source_batch": "biz-P17k"
  },
  {
