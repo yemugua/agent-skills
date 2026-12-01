@@ -272551,5 +272551,59 @@
   "path": "career/guoqi-zhengshigong-gongzi/SKILL.md",
   "source_batch": "biz-P18c",
   "tier": "quality"
+ },
+ {
+  "slug": "laodong-hetong-jiancha",
+  "category": "career",
+  "name": "劳动合同签订与条款检查",
+  "description": "劳动合同签订与条款检查：精品实战技能，覆盖金额算例、可复制模板与红线提醒。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P18d"
+ },
+ {
+  "slug": "wugejin-bisuan",
+  "category": "career",
+  "name": "五险一金缴纳基数与比例速算",
+  "description": "五险一金缴纳基数与比例速算：精品实战技能，覆盖金额算例、可复制模板与红线提醒。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P18d"
+ },
+ {
+  "slug": "gongshang-peichang-liucheng",
+  "category": "career",
+  "name": "工伤认定与赔偿流程",
+  "description": "工伤认定与赔偿流程：精品实战技能，覆盖金额算例、可复制模板与红线提醒。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P18d"
+ },
+ {
+  "slug": "laodong-zhongcai-liucheng",
+  "category": "career",
+  "name": "劳动仲裁申请全流程",
+  "description": "劳动仲裁申请全流程：精品实战技能，覆盖金额算例、可复制模板与红线提醒。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P18d"
+ },
+ {
+  "slug": "lijia-peichang-biaozhun",
+  "category": "career",
+  "name": "离职经济补偿N/N+1/2N标准",
+  "description": "离职经济补偿N/N+1/2N标准：精品实战技能，覆盖金额算例、可复制模板与红线提醒。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P18d"
+ },
+ {
+  "slug": "jianzhi-laowu-jiufen",
+  "category": "career",
+  "name": "兼职与劳务纠纷维权",
+  "description": "兼职与劳务纠纷维权：精品实战技能，覆盖金额算例、可复制模板与红线提醒。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P18d"
  }
 ]
