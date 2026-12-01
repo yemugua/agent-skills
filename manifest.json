@@ -268461,5 +268461,59 @@
   "version": "2.0.0",
   "source_batch": "biz-P15e",
   "path": "finance/dacu-mandi-cehua/SKILL.md"
+ },
+ {
+  "slug": "yingjibao-qingdan-yusuan",
+  "name": "家庭应急包清单与预算",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15f",
+  "path": "finance/yingjibao-qingdan-yusuan/SKILL.md"
+ },
+ {
+  "slug": "shuigu-zijiu-jiucuo",
+  "name": "溺水自救与施救实操",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15f",
+  "path": "health/shuigu-zijiu-jiucuo/SKILL.md"
+ },
+ {
+  "slug": "guomin-xiuke-shibie",
+  "name": "过敏反应与过敏性休克识别",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15f",
+  "path": "health/guomin-xiuke-shibie/SKILL.md"
+ },
+ {
+  "slug": "gaore-jingjue-ertong",
+  "name": "儿童高热惊厥与抽搐应对",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15f",
+  "path": "health/gaore-jingjue-ertong/SKILL.md"
+ },
+ {
+  "slug": "shuidian-ranqi-zongzha",
+  "name": "水电燃气总闸总阀定位与应急",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15f",
+  "path": "finance/shuidian-ranqi-zongzha/SKILL.md"
+ },
+ {
+  "slug": "jiating-dangan-beifen",
+  "name": "家庭重要文件与保险单备份",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15f",
+  "path": "finance/jiating-dangan-beifen/SKILL.md"
  }
 ]
