@@ -265524,5 +265524,53 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P13a"
+ },
+ {
+  "slug": "zhongfeng-kangfu-liucheng",
+  "category": "health",
+  "name": "中风康复黄金期与费用规划",
+  "description": "中风康复黄金期与费用规划：康复项目价表+医保报销算例+居家训练清单，一次用完即见效。",
+  "source_batch": "biz-P13b",
+  "tier": "quality"
+ },
+ {
+  "slug": "baojianpin-huixiao-shibie",
+  "category": "finance",
+  "name": "保健品会销骗局面面观",
+  "description": "保健品会销骗局面面观：免费体检/旅游套路表+话术拆解+退款投诉路径+金额算例，帮老人守住钱袋。",
+  "source_batch": "biz-P13b",
+  "tier": "quality"
+ },
+ {
+  "slug": "houniao-yanglao-jihua",
+  "category": "finance",
+  "name": "候鸟式异地养老成本账",
+  "description": "候鸟式异地养老成本账：南方过冬房租/长租公寓比价+医保异地结算流程，算清再出发。",
+  "source_batch": "biz-P13b",
+  "tier": "quality"
+ },
+ {
+  "slug": "yanglao-jijin-geren",
+  "category": "finance",
+  "name": "个人养老金账户开与税收抵扣账",
+  "description": "个人养老金账户开与税收抵扣账：1.2万/年抵税算例+产品风险分级+提取条件，一次算清开不开。",
+  "source_batch": "biz-P13b",
+  "tier": "quality"
+ },
+ {
+  "slug": "changqi-huli-xian-shenbao",
+  "category": "tool",
+  "name": "长期护理险申请与失能评估",
+  "description": "长期护理险申请与失能评估：评估等级表+待遇算例+申请流程+护理机构比价，失能照护少花钱。",
+  "source_batch": "biz-P13b",
+  "tier": "quality"
+ },
+ {
+  "slug": "laonian-chidai-yingdui",
+  "category": "tool",
+  "name": "老年痴呆早期识别与照护安排",
+  "description": "老年痴呆早期识别与照护安排：十大信号清单+确诊流程+监护/遗嘱安排+照护费用账。",
+  "source_batch": "biz-P13b",
+  "tier": "quality"
  }
 ]
