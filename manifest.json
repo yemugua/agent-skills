@@ -271556,5 +271556,59 @@
   "description": "分龄教育算例、身体界限练习、坏接触识别与强制报告红线",
   "path": "legal/fangxingqin-jiaoyu/SKILL.md",
   "source_batch": "biz-P17k"
+ },
+ {
+  "slug": "hunli-zhici-moban",
+  "category": "wedding",
+  "name": "婚礼致辞与誓词创作",
+  "description": "新郎/父亲致辞算例结构、誓词个性化、忘词预案模板",
+  "path": "wedding/hunli-zhici-moban/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17l"
+ },
+ {
+  "slug": "sanjin-xuangou-kezhong",
+  "category": "finance",
+  "name": "三金选购与克重套路",
+  "description": "克重价vs一口价算例、工费折扣、吊牌作弊识别",
+  "path": "finance/sanjin-xuangou-kezhong/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17l"
+ },
+ {
+  "slug": "jinzhuang-huigou-qudao",
+  "category": "finance",
+  "name": "金条投资与回购渠道",
+  "description": "银行金条算例、回购价差计算、假金条红线",
+  "path": "finance/jinzhuang-huigou-qudao/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17l"
+ },
+ {
+  "slug": "diandang-xingzhuang-shouhui",
+  "category": "finance",
+  "name": "典当金饰与折价",
+  "description": "典当价算例、续当绝当规则、典当行套路识别",
+  "path": "finance/diandang-xingzhuang-shouhui/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17l"
+ },
+ {
+  "slug": "hunyue-caichan-fanhai",
+  "category": "legal",
+  "name": "婚约财产纠纷与悔婚返还",
+  "description": "彩礼返还算例、三金归属、诉讼证据清单",
+  "path": "legal/hunyue-caichan-fanhai/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17l"
+ },
+ {
+  "slug": "gufajin-gongfei-bijia",
+  "category": "finance",
+  "name": "古法金与工艺费比价",
+  "description": "古法金工费算例、硬金空心识别、实心手镯选择",
+  "path": "finance/gufajin-gongfei-bijia/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17l"
  }
 ]
