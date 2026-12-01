@@ -268089,5 +268089,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P14x"
+ },
+ {
+  "slug": "yuju-wanggou-bikeng",
+  "category": "finance",
+  "name": "渔具网购避坑与预算",
+  "description": "渔具网购避坑与预算：台钓/路亚入门预算算例、假饵线组价差、品牌溢价拆解与廉价竿断节风险红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14y"
+ },
+ {
+  "slug": "diaoyu-jindiao-qu",
+  "category": "legal",
+  "name": "禁钓区禁渔期与合法垂钓",
+  "description": "禁钓区/禁渔期与合法垂钓：各地禁钓区查询路径、泥鳅党/锚鱼/电鱼法律红线、处罚算例与休闲垂钓规范。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14y"
+ },
+ {
+  "slug": "heikeng-shoufei-yusuan",
+  "category": "finance",
+  "name": "黑坑收费钓场规则与账",
+  "description": "黑坑/收费钓场规则与账：坑位费算例、回鱼规则拆解、正钓/偷驴区别与钓场套路红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14y"
+ },
+ {
+  "slug": "diaoyu-anquan-fanghu",
+  "category": "health",
+  "name": "野钓安全与防护",
+  "description": "野钓安全与防护：溺水风险场景、高压线红线、蚊虫蛇咬处理、夜间垂钓装备与结伴原则。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14y"
+ },
+ {
+  "slug": "diaoyu-tianqi-bingkou",
+  "category": "finance",
+  "name": "天气压与鱼情判断",
+  "description": "天气压与鱼情判断：气压温度风向影响表、空军原因自查清单、出钓时机算例与天气 App 选择。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14y"
+ },
+ {
+  "slug": "luya-mubiaoyu-xuanze",
+  "category": "finance",
+  "name": "路亚目标鱼与装备匹配",
+  "description": "路亚目标鱼与装备匹配：翘嘴/鲈鱼/黑鱼装备表、雷蛙亮片软虫价差算例、打龟原因与适钓水域说明。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14y"
  }
 ]
