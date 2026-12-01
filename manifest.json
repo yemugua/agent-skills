@@ -269175,5 +269175,59 @@
   "description": "未成年人防沉迷与时长管理：时长规则表+家长监护设置+亲子约定模板",
   "path": "finance/fangchenmi-shichang-yuer/SKILL.md",
   "source_batch": "biz-P15s"
+ },
+ {
+  "slug": "gouliang-maoliang-peibiaop",
+  "category": "finance",
+  "tier": "quality",
+  "name": "狗粮猫粮配料表与成分解读",
+  "description": "看懂配料表与成分表：肉粉/谷物/无谷真相、粗蛋白粗灰分区间表、宣传话术拆解与月度粮费算例。",
+  "path": "finance/gouliang-maoliang-peibiaop/SKILL.md",
+  "source_batch": "biz-P15t"
+ },
+ {
+  "slug": "hangGan-hongpei-liang",
+  "category": "finance",
+  "tier": "quality",
+  "name": "冻干粮烘焙粮鲜粮价差对比",
+  "description": "冻干/烘焙/鲜粮三种工艺价格换算算例、适口性差异、储存红线与自制风险提示。",
+  "path": "finance/hangGan-hongpei-liang/SKILL.md",
+  "source_batch": "biz-P15t"
+ },
+ {
+  "slug": "chufang-chulei-yufang",
+  "category": "finance",
+  "tier": "quality",
+  "name": "处方粮使用边界与价格",
+  "description": "泌尿/肾脏/肠道处方粮场景判断表、价格差算例、须遵医嘱红线与混喂风险。",
+  "path": "finance/chufang-chulei-yufang/SKILL.md",
+  "source_batch": "biz-P15t"
+ },
+ {
+  "slug": "oumego3-yu-you-yusan",
+  "category": "finance",
+  "tier": "quality",
+  "name": "鱼油卵磷脂牛磺酸补充账",
+  "description": "剂量表、年费算例、效果预期分级与过量风险红线。",
+  "path": "finance/oumego3-yu-you-yusan/SKILL.md",
+  "source_batch": "biz-P15t"
+ },
+ {
+  "slug": "guochanliang-pingce-qudao",
+  "category": "finance",
+  "tier": "quality",
+  "name": "国产粮评测与渠道真伪",
+  "description": "防伪码验证步骤、渠道价差算例、品控翻车应对与批次留样红线。",
+  "path": "finance/guochanliang-pingce-qudao/SKILL.md",
+  "source_batch": "biz-P15t"
+ },
+ {
+  "slug": "zhu-liang-guodu-qihiri",
+  "category": "finance",
+  "tier": "quality",
+  "name": "换粮过渡与软便处理",
+  "description": "七日换粮比例表、软便原因排查清单、益生菌成本算例与骤换红线。",
+  "path": "finance/zhu-liang-guodu-qihiri/SKILL.md",
+  "source_batch": "biz-P15t"
  }
 ]
