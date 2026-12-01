@@ -271898,5 +271898,65 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P17q"
+ },
+ {
+  "slug": "jingyingdai-choufei-xuwei",
+  "category": "finance",
+  "name": "经营贷抽贷与续贷",
+  "description": "经营贷抽贷应对：无还本续贷算例、过桥资金成本测算、贷后用途监控要点、炒房挪用红线",
+  "path": "finance/jingyingdai-choufei-xuwei/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17r"
+ },
+ {
+  "slug": "jietiao-guifan-libi",
+  "category": "finance",
+  "name": "借条规范与砍头息",
+  "description": "借条必备要素算例、砍头息违法认定按到手本金、LPR四倍利率上限速算、现金交付红线",
+  "path": "finance/jietiao-guifan-libi/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17r"
+ },
+ {
+  "slug": "liandai-danbao-qianxian",
+  "category": "legal",
+  "name": "连带担保与保证期限",
+  "description": "担保责任算例、一般保证与连带保证区分、6个月保证期间、免责情形、骗保红线",
+  "path": "legal/liandai-danbao-qianxian/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17r"
+ },
+ {
+  "slug": "wangdai-cuishou-weiquan",
+  "category": "legal",
+  "name": "网贷催收与暴力催收维权",
+  "description": "合法还款金额算例、爆通讯录取证清单、12378投诉渠道、协商还款话术、反催收骗局红线",
+  "path": "legal/wangdai-cuishou-weiquan/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17r"
+ },
+ {
+  "slug": "gongchengkuan-tuoiqian-susong",
+  "category": "legal",
+  "name": "工程款拖欠与优先受偿",
+  "description": "垫资利息算例、签证单证据链、18个月优先受偿权、财产保全、诉讼时效红线",
+  "path": "legal/gongchengkuan-tuoiqian-susong/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17r"
+ },
+ {
+  "slug": "yingxinzhang-qixin-guanli",
+  "category": "legal",
+  "name": "账期管理与商票拒付",
+  "description": "账期资金成本算例、票据追索权时限表、贴现成本测算、空头支票红线",
+  "path": "legal/yingxinzhang-qixin-guanli/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17r"
  }
 ]
