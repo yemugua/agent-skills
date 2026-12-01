@@ -272875,5 +272875,59 @@
   "description": "压岁钱怎么给怎么管：给多少/谁给/代管红线，孩子压岁钱财商启蒙",
   "path": "finance/yashuiqian-jiaoyu/SKILL.md",
   "source_batch": "biz-P18h"
+ },
+ {
+  "slug": "xitong-menchuang-xuangou",
+  "tier": "quality",
+  "category": "home",
+  "name": "系统门窗vs普通断桥铝差价怎么算：看型材壁厚/隔热条/五金",
+  "description": "系统门窗vs普通断桥铝差价怎么算：看型材壁厚/隔热条/五金",
+  "path": "home/xitong-menchuang-xuangou/SKILL.md",
+  "source_batch": "biz-P18i"
+ },
+ {
+  "slug": "beijingqiang-cailiao-yusuan",
+  "tier": "quality",
+  "category": "home",
+  "name": "电视背景墙材料预算：木饰面/岩板/乳胶漆造型价差，防翻车",
+  "description": "电视背景墙材料预算：木饰面/岩板/乳胶漆造型价差，防翻车",
+  "path": "home/beijingqiang-cailiao-yusuan/SKILL.md",
+  "source_batch": "biz-P18i"
+ },
+ {
+  "slug": "wuzhudeng-dianwei-buju",
+  "tier": "quality",
+  "category": "home",
+  "name": "无主灯点位布置：筒射灯间距/色温/防眩光，电工费用算例",
+  "description": "无主灯点位布置：筒射灯间距/色温/防眩光，电工费用算例",
+  "path": "home/wuzhudeng-dianwei-buju/SKILL.md",
+  "source_batch": "biz-P18i"
+ },
+ {
+  "slug": "chufang-dongxian-guiluo",
+  "tier": "quality",
+  "category": "home",
+  "name": "厨房动线与水电点位：洗切炒三角/嵌入式电器预留，改水电一次到位",
+  "description": "厨房动线与水电点位：洗切炒三角/嵌入式电器预留，改水电一次到位",
+  "path": "home/chufang-dongxian-guiluo/SKILL.md",
+  "source_batch": "biz-P18i"
+ },
+ {
+  "slug": "weishengjian-huzaopo-duoshui",
+  "tier": "quality",
+  "category": "home",
+  "name": "卫生间坡度与挡水条：干湿分离坡度验收倒水法，防积水返味",
+  "description": "卫生间坡度与挡水条：干湿分离坡度验收倒水法，防积水返味",
+  "path": "home/weishengjian-huzaopo-duoshui/SKILL.md",
+  "source_batch": "biz-P18i"
+ },
+ {
+  "slug": "shoufang-baojie-ruhu",
+  "tier": "quality",
+  "category": "home",
+  "name": "收房开荒保洁与入场顺序：开荒vs精保差别/家具入场顺序，保结验收标准",
+  "description": "收房开荒保洁与入场顺序：开荒vs精保差别/家具入场顺序，保结验收标准",
+  "path": "home/shoufang-baojie-ruhu/SKILL.md",
+  "source_batch": "biz-P18i"
  }
 ]
