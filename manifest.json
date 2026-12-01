@@ -266465,5 +266465,65 @@
   "path": "finance/kanyidao-guanggao-lanjie/SKILL.md",
   "name": "开屏广告摇一摇与广告拦截",
   "description": "开屏广告摇一摇与广告拦截：跳过技巧、拦截工具算例、虚假广告举报、误导点击维权"
+ },
+ {
+  "slug": "fenshi-dianjia-shengqian",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13t",
+  "path": "finance/fenshi-dianjia-shengqian/SKILL.md",
+  "name": "峰谷电与分时电价省钱账",
+  "description": "峰谷电与分时电价省钱账：峰谷时段表+家用电器错峰算例+一户多人口申请+年省金额"
+ },
+ {
+  "slug": "shuiya-xiao-chabiao",
+  "category": "tool",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13t",
+  "path": "tool/shuiya-xiao-chabiao/SKILL.md",
+  "name": "水压小与水电表自查",
+  "description": "水压小与水电表自查：水压不足排查表+表后阀/滤网清洗+报修话术+水表自检步骤"
+ },
+ {
+  "slug": "fanshui-zeren-weiquan",
+  "category": "legal",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13t",
+  "path": "legal/fanshui-zeren-weiquan/SKILL.md",
+  "name": "厨房卫生间返水责任划分",
+  "description": "厨房卫生间返水责任划分：返水原因判定表+物业/楼上责任+疏通费算例+损失赔偿话术"
+ },
+ {
+  "slug": "yeweihui-chengli-liucheng",
+  "category": "legal",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13t",
+  "path": "legal/yeweihui-chengli-liucheng/SKILL.md",
+  "name": "业主委员会成立与物业更换",
+  "description": "业主委员会成立与物业更换：成立流程+投票比例+物业公司比价算例+新旧物业交接红线"
+ },
+ {
+  "slug": "chazha-loudian-yingji",
+  "category": "tool",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13t",
+  "path": "tool/chazha-loudian-yingji/SKILL.md",
+  "name": "家里跳闸断电应急",
+  "description": "家里跳闸断电应急：跳闸原因自查表+复位步骤+漏电信号+电工上门费用算例"
+ },
+ {
+  "slug": "zhuangxiu-yajin-churuzheng",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13t",
+  "path": "finance/zhuangxiu-yajin-churuzheng/SKILL.md",
+  "name": "物业装修押金与出入证退费",
+  "description": "物业装修押金与出入证退费：押金退还时限+扣押金情形应对+违规装修罚款边界+退费话术"
  }
 ]
