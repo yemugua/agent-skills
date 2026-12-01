@@ -272342,5 +272342,59 @@
   "path": "finance/weizhang-shenli/SKILL.md",
   "source_batch": "biz-P17y",
   "tier": "quality"
+ },
+ {
+  "slug": "shengyu-jinti-shenling",
+  "category": "parenting",
+  "name": "生育津贴申领流程",
+  "description": "生育津贴基数算例/材料清单/到账时间与拒发维权",
+  "path": "parenting/shengyu-jinti-shenling/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17z"
+ },
+ {
+  "slug": "chanjia-gongzi-GeSheng",
+  "category": "parenting",
+  "name": "产假天数与工资各省",
+  "description": "各省产假天数算例/津贴vs工资/流产假/三期辞退",
+  "path": "parenting/chanjia-gongzi-GeSheng/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17z"
+ },
+ {
+  "slug": "xinshenger-yibao-yidi",
+  "category": "parenting",
+  "name": "新生儿医保办理与异地",
+  "description": "落地参保算例/报销比例/异地备案/缴费期限",
+  "path": "parenting/xinshenger-yibao-yidi/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17z"
+ },
+ {
+  "slug": "tuiyao-kuanyou-geren",
+  "category": "parenting",
+  "name": "游戏充值与打赏退款",
+  "description": "未成年人退款流程算例/证据清单/客服通道红线",
+  "path": "parenting/tuiyao-kuanyou-geren/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17z"
+ },
+ {
+  "slug": "yuanjian-xingqin-yufang",
+  "category": "parenting",
+  "name": "性教育绘本与性侵预防",
+  "description": "分龄话术/隐私部位/隔空猥亵识别/强制报告",
+  "path": "parenting/yuanjian-xingqin-yufang/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17z"
+ },
+ {
+  "slug": "ertong-yongyao-jiliang",
+  "category": "parenting",
+  "name": "儿童用药安全与剂量",
+  "description": "按体重算例/喂药技巧/误服处理红线",
+  "path": "parenting/ertong-yongyao-jiliang/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17z"
  }
 ]
