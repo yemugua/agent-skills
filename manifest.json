@@ -272174,5 +272174,59 @@
   "path": "health/shiguan-liucheng-feiyong/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P17v"
+ },
+ {
+  "slug": "zhuliang-chengfen-biao",
+  "name": "zhuliang-chengfen-biao",
+  "description": "主粮成分表与选粮：肉粉算例、无谷营销拆解、膨化/烘焙/风干对比、测评带货红线",
+  "category": "pet",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17w"
+ },
+ {
+  "slug": "quangao-huanliang-qiri",
+  "name": "quangao-huanliang-qiri",
+  "description": "换粮七日与软便：换粮比例算例、便便评分、腹泻处理、骤换粮红线",
+  "category": "pet",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17w"
+ },
+ {
+  "slug": "quchongyao-pinpai-pindao",
+  "name": "quchongyao-pinpai-pindao",
+  "description": "宠物驱虫药品牌与渠道：体内外驱虫频率算例、真假药辨别、网上买药红线",
+  "category": "pet",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17w"
+ },
+ {
+  "slug": "maosha-xuanze-duomao",
+  "name": "maosha-xuanze-duomao",
+  "description": "猫砂选择与多猫布置：豆腐砂/膨润土用量算例、砂盆数量n+1法则、尿闭预警、粉尘红线",
+  "category": "pet",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17w"
+ },
+ {
+  "slug": "donggan-pinpai-zhenjia",
+  "name": "donggan-pinpai-zhenjia",
+  "description": "冻干品牌与假货：主食/零食冻干算例、价格异常辨别、渠道验证、三无冻干红线",
+  "category": "pet",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17w"
+ },
+ {
+  "slug": "chufangliang-qindao",
+  "name": "chufangliang-qindao",
+  "description": "处方粮渠道与假货：兽医师开方算例、正规渠道清单、电商假粮辨别、替代粮红线",
+  "category": "pet",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17w"
  }
 ]
