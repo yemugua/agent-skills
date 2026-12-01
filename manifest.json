@@ -266237,5 +266237,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P13o"
+ },
+ {
+  "slug": "daodian-wufang-peichang",
+  "name": "到店无房与预订被砍单",
+  "category": "legal",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13p",
+  "path": "legal/daodian-wufang-peichang/SKILL.md"
+ },
+ {
+  "slug": "bukequxiao-tiaokuan-weiquan",
+  "name": "不可取消条款与免费取消博弈",
+  "category": "legal",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13p",
+  "path": "legal/bukequxiao-tiaokuan-weiquan/SKILL.md"
+ },
+ {
+  "slug": "jiudian-shexiangtou-jiance",
+  "name": "酒店针孔摄像头检测",
+  "category": "tool",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13p",
+  "path": "tool/jiudian-shexiangtou-jiance/SKILL.md"
+ },
+ {
+  "slug": "yajin-teshui-weiquan",
+  "name": "酒店押金拖欠与退房纠纷",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13p",
+  "path": "finance/yajin-teshui-weiquan/SKILL.md"
+ },
+ {
+  "slug": "zhuanjia-jiejiari-zhangjia",
+  "name": "节假日酒店涨价与比价策略",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13p",
+  "path": "finance/zhuanjia-jiejiari-zhangjia/SKILL.md"
+ },
+ {
+  "slug": "pingfen-shuadan-haopfanxian",
+  "name": "酒店评分刷单与好评返现陷阱",
+  "category": "legal",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13p",
+  "path": "legal/pingfen-shuadan-haopfanxian/SKILL.md"
  }
 ]
