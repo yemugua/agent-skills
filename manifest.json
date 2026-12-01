@@ -273469,5 +273469,59 @@
   "path": "finance/waishi-diancan-pingjia/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P18s"
+ },
+ {
+  "name": "婴儿睡眠安全",
+  "slug": "yingertuimian-anquan",
+  "category": "parenting",
+  "description": "婴儿睡眠安全：仰卧/床品极简/同屋不同床，捂捂综合症红线",
+  "path": "parenting/yingertuimian-anquan/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18t"
+ },
+ {
+  "name": "一周辅食排餐表",
+  "slug": "fushi-dazhang-bianzhi",
+  "category": "parenting",
+  "description": "一周辅食排餐表：铁强化米粉优先/三天排新法，盐糖蜂蜜红线",
+  "path": "parenting/fushi-dazhang-bianzhi/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18t"
+ },
+ {
+  "name": "月嫂与月子中心选购",
+  "slug": "yuezi-jiazi-xuangou",
+  "category": "parenting",
+  "description": "月嫂vs月子中心：26天价位算例/合同条款，中介转单跑路",
+  "path": "parenting/yuezi-jiazi-xuangou/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18t"
+ },
+ {
+  "name": "产后康复项目怎么选",
+  "slug": "chanhou-kangfu-shijian",
+  "category": "parenting",
+  "description": "产后康复项目怎么选：盆底肌/腹直肌评估先行，高价套餐红线",
+  "path": "parenting/chanhou-kangfu-shijian/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18t"
+ },
+ {
+  "name": "疫苗接种后反应处理",
+  "slug": "yingeryumiao-fanying",
+  "category": "parenting",
+  "description": "疫苗接种后反应处理：发热红肿对照/就医红线，接种禁忌红线",
+  "path": "parenting/yingeryumiao-fanying/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18t"
+ },
+ {
+  "name": "奶粉选择与转奶",
+  "slug": "baobaofeiyu-bijiao",
+  "category": "parenting",
+  "description": "奶粉选择与转奶：分段切换/七天转奶法，海淘奶粉红线",
+  "path": "parenting/baobaofeiyu-bijiao/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18t"
  }
 ]
