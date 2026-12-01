@@ -267843,5 +267843,47 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P14s"
+ },
+ {
+  "slug": "bingxiang-haodian-sheng",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14t"
+ },
+ {
+  "slug": "xiyiji-chugou-qingxi",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14t"
+ },
+ {
+  "slug": "jinghuash-lvxin-chengben",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14t"
+ },
+ {
+  "slug": "qunuanqi-xuanxing-dianfei",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14t"
+ },
+ {
+  "slug": "saodijiq-xiaoguo",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14t"
+ },
+ {
+  "slug": "renvigongxue-yi-zhuo",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14t"
  }
 ]
