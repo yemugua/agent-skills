@@ -267297,5 +267297,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P14i"
+ },
+ {
+  "slug": "peixun-tuifei-tiaokuan",
+  "category": "legal",
+  "name": "培训机构退费条款与维权",
+  "description": "培训机构退费全流程：退费比例计算、合同陷阱拆解、协商/投诉路径与停业跑路处置。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14j"
+ },
+ {
+  "slug": "peixundai-fenshi-xuefei",
+  "category": "finance",
+  "name": "培训贷与分期学费风险",
+  "description": "培训贷与分期学费识别与处置：利率算例、退学仍需还款边界、诱导贷款话术拆解与征信影响。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14j"
+ },
+ {
+  "slug": "baowjiuye-shibie",
+  "category": "finance",
+  "name": "包就业包分配骗局识别",
+  "description": "包就业包分配承诺识别与处置：就业率话术拆解、合同承诺要点、退款条件算例、真就业服务对比。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14j"
+ },
+ {
+  "slug": "aikecheng-jiucai",
+  "category": "finance",
+  "name": "AI课程与副业课割韭菜拆解",
+  "description": "AI 课程与副业课割韭菜识别：9 元引流课套路、高价课成本拆解、免费替代资源表、退费话术。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14j"
+ },
+ {
+  "slug": "wangke-pingtai-bi",
+  "category": "finance",
+  "name": "主流网课平台比价与免费替代",
+  "description": "主流网课平台比价：价格区间表、课程质量鉴别方法、二手课红线、试听策略与免费替代清单。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14j"
+ },
+ {
+  "slug": "ruankaosh-baokao-zhi",
+  "category": "finance",
+  "name": "软考报考与含金量",
+  "description": "软考报考指南：科目难度与费用表、以考代评职称算例、挂靠红线、备考成本与策略。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14j"
  }
 ]
