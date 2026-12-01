@@ -266692,5 +266692,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P13w"
+ },
+ {
+  "slug": "kaoshi-kaodian-jiudian",
+  "category": "finance",
+  "name": "考点附近酒店与抢订策略",
+  "description": "考点附近酒店与抢订策略：考点公布时间表、涨价曲线算例、退订政策对比与拼房成本分摊。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13x"
+ },
+ {
+  "slug": "lunwen-chachong-jiangzhong",
+  "category": "finance",
+  "name": "论文查重与降重费用账",
+  "description": "论文查重与降重费用账：各系统价差算例、降重服务风险、学术不端红线与自查步骤。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13x"
+ },
+ {
+  "slug": "daopan-wangke-daomai",
+  "category": "legal",
+  "name": "盗版网课与资料倒卖红线",
+  "description": "盗版网课与资料倒卖红线：侵犯著作权认定、卖家/买家责任、替代渠道算例与被起诉应对。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13x"
+ },
+ {
+  "slug": "shengyuandi-daikuan-shenqing",
+  "category": "finance",
+  "name": "生源地助学贷款申请与还款",
+  "description": "生源地助学贷款申请与还款：额度/利率算例、申请材料清单、还款计划与提前还款减免。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13x"
+ },
+ {
+  "slug": "jiangxuejin-pingding-caile",
+  "category": "finance",
+  "name": "奖学金助学金评定与申请",
+  "description": "奖学金助学金评定与申请：评定规则表、材料清单、争议申诉话术与金额算例。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13x"
+ },
+ {
+  "slug": "ershou-jiaocai-huixue",
+  "category": "finance",
+  "name": "二手教材回血与采购比价",
+  "description": "二手教材回血与采购比价：各平台收书价差算例、品相分级、ISBN核对与盗版教材风险。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13x"
  }
 ]
