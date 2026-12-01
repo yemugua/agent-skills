@@ -265727,5 +265727,59 @@
   "source_batch": "biz-P13e",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "shengyu-jintie-shenqing",
+  "category": "finance",
+  "name": "生育津贴与产假工资申领",
+  "description": "生育津贴与产假工资申领：津贴计算公式算例、单位/个人申报流程、异地生育备案操作与材料清单。",
+  "source_batch": "biz-P13f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "pandi-ji-xiufu-bijiao",
+  "category": "health",
+  "name": "产后盆底肌与腹直肌修复比价",
+  "description": "产后盆底肌与腹直肌修复比价：医院康复 vs 私立机构价差算例、仪器套路识别、居家训练清单。",
+  "source_batch": "biz-P13f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "fushi-tianjia-shunxu",
+  "category": "health",
+  "name": "辅食添加顺序与过敏排查",
+  "description": "辅食添加顺序与过敏排查：6-12月龄添加表、新食物观察法、米粉选购买账。",
+  "source_batch": "biz-P13f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhuannai-hunhe-weiya",
+  "category": "finance",
+  "name": "转奶与混合喂养成本账",
+  "description": "转奶与混合喂养成本账：奶粉段数价差、转奶天数表、母乳存储规范。",
+  "source_batch": "biz-P13f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xinshenger-jiancha-qingdan",
+  "category": "health",
+  "name": "新生儿筛查与复查清单",
+  "description": "新生儿足跟血/髋关节B超/黄疸复查清单：筛查项目表、复查费用区间、异常值处置。",
+  "source_batch": "biz-P13f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shiyanshi-jiandai-liucheng",
+  "category": "finance",
+  "name": "试管婴儿流程与费用拆解",
+  "description": "试管婴儿流程与费用拆解：促排/取卵/移植各环节价表、成功率与预算、医保报销范围。",
+  "source_batch": "biz-P13f",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
