@@ -265835,5 +265835,53 @@
   "source_batch": "biz-P13g",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "waobi-daoniao-jiuzhi",
+  "category": "health",
+  "name": "猫尿闭导尿与急救费用",
+  "description": "猫尿闭导尿与急救费用：识别尿闭危险信号、了解导尿/手术价目、预防复发，关键时刻不花冤枉钱。",
+  "source_batch": "biz-P13h",
+  "tier": "quality"
+ },
+ {
+  "slug": "maochuanfu-zhiliao-feiyong",
+  "category": "health",
+  "name": "猫传腹治疗全程费用",
+  "description": "猫传腹治疗全程费用：GS-441524药价差对比、疗程费用算例与正规渠道识别，治好病也守住钱包。",
+  "source_batch": "biz-P13h",
+  "tier": "quality"
+ },
+ {
+  "slug": "chongwu-helisang-yuchuan",
+  "category": "health",
+  "name": "宠物核磁/CT检查选择与麻醉风险",
+  "description": "宠物核磁/CT检查选择与麻醉风险：检查价目表、哪些病值得做、术前评估清单一次讲清。",
+  "source_batch": "biz-P13h",
+  "tier": "quality"
+ },
+ {
+  "slug": "chongwu-baoxian-jupai",
+  "category": "legal",
+  "name": "宠物保险理赔与拒赔应对",
+  "description": "宠物保险理赔与拒赔应对：先天病免责条款解读、理赔材料清单、拒赔申诉话术与保费算例。",
+  "source_batch": "biz-P13h",
+  "tier": "quality"
+ },
+ {
+  "slug": "quan-yaoshang-peichang",
+  "category": "legal",
+  "name": "被狗咬伤责任划分与人用疫苗费用",
+  "description": "被狗咬伤责任划分与人用疫苗费用：犬咬伤处置流程、疫苗价目、养犬人责任法条与协商话术。",
+  "source_batch": "biz-P13h",
+  "tier": "quality"
+ },
+ {
+  "slug": "bangouzheng-nianjian-liucheng",
+  "category": "tool",
+  "name": "办狗证与限养区合规",
+  "description": "办狗证与限养区合规：办证材料、年审费用、禁养犬名录查询与遛狗牵绳处罚标准全流程。",
+  "source_batch": "biz-P13h",
+  "tier": "quality"
  }
 ]
