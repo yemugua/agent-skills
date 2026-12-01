@@ -270166,5 +270166,59 @@
   "path": "health/erlong-yujing-shaicha/SKILL.md",
   "source_batch": "biz-P16k",
   "tier": "quality"
+ },
+ {
+  "slug": "chongwu-xihu-bikeng",
+  "category": "home",
+  "tier": "quality",
+  "name": "chongwu-xihu-bikeng",
+  "description": "宠物洗护 DIY 与店选：洗澡频率算例、人用洗发水危害、剃毛伤毛囊与办卡跑路红线",
+  "path": "home/chongwu-xihu-bikeng/SKILL.md",
+  "source_batch": "biz-P16l"
+ },
+ {
+  "slug": "quchong-jiliang-anquan",
+  "category": "home",
+  "tier": "quality",
+  "name": "quchong-jiliang-anquan",
+  "description": "体内外驱虫与剂量安全：体重算例、犬猫用药差异、心丝虫预防日历与柯基中毒红线",
+  "path": "home/quchong-jiliang-anquan/SKILL.md",
+  "source_batch": "biz-P16l"
+ },
+ {
+  "slug": "wushiyi-jiuzhi-cutu",
+  "category": "home",
+  "tier": "quality",
+  "name": "wushiyi-jiuzhi-cutu",
+  "description": "宠物误食急救与催吐：巧克力/木糖醇/葡萄毒性算例、双氧水催吐边界与盲目催吐红线",
+  "path": "home/wushiyi-jiuzhi-cutu/SKILL.md",
+  "source_batch": "biz-P16l"
+ },
+ {
+  "slug": "shangmen-weiyang-fangkong",
+  "category": "home",
+  "tier": "quality",
+  "name": "shangmen-weiyang-fangkong",
+  "description": "上门喂养与钥匙托管：寄养vs上门成本算例、跑路风控、监控设备与意外责任红线",
+  "path": "home/shangmen-weiyang-fangkong/SKILL.md",
+  "source_batch": "biz-P16l"
+ },
+ {
+  "slug": "dumaoyu-fumao-chuli",
+  "category": "home",
+  "tier": "quality",
+  "name": "dumaoyu-fumao-chuli",
+  "description": "掉毛季梳毛与化毛：梳毛频率算例、化毛膏vs猫草、毛球症信号与剃毛降温误区红线",
+  "path": "home/dumaoyu-fumao-chuli/SKILL.md",
+  "source_batch": "biz-P16l"
+ },
+ {
+  "slug": "liugou-shijian-anquan",
+  "category": "home",
+  "tier": "quality",
+  "name": "liugou-shijian-anquan",
+  "description": "遛狗时间与牵引安全：夏季烫脚温度算例、胸背带选择、伸缩绳风险与牵引纠纷红线",
+  "path": "home/liugou-shijian-anquan/SKILL.md",
+  "source_batch": "biz-P16l"
  }
 ]
