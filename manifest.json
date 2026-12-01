@@ -267189,5 +267189,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P14g"
+ },
+ {
+  "slug": "jiudian-hunyan-qianyue",
+  "category": "finance",
+  "name": "婚宴酒店签约与隐形收费",
+  "description": "婚宴酒店签约：菜单/服务费/开瓶费拆解、桌数弹性条款、试菜要点与定金比例算例。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14h"
+ },
+ {
+  "slug": "hunqing-paolu-weiquan",
+  "category": "finance",
+  "name": "婚庆公司跑路与烂尾维权",
+  "description": "婚庆跑路/烂尾：定金与全款风险表、履约证据清单、追偿算例与就近换供应商应急。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14h"
+ },
+ {
+  "slug": "hunli-quxiao-dingjin",
+  "category": "legal",
+  "name": "婚礼取消与定金损失",
+  "description": "婚礼取消止损：取消时间点损失表、酒店/婚庆定金规则、不可抗力处理与协商减免话术。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14h"
+ },
+ {
+  "slug": "hunche-duidui-zuch",
+  "category": "finance",
+  "name": "婚车队租赁与头车选择",
+  "description": "婚车租赁：市场价目表、扎花车费用、跟车红包习俗算例与蹭婚车纠纷处理。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14h"
+ },
+ {
+  "slug": "xifu-dingzhi-shijian",
+  "category": "finance",
+  "name": "西服定制与婚纱租赁比价",
+  "description": "婚礼着装：定制周期与价段算例、租赁押金/损坏赔偿、购买vs租赁回本分析。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14h"
+ },
+ {
+  "slug": "hundian-dingjin-xieyi",
+  "category": "finance",
+  "name": "定亲见面礼与订婚仪式开支",
+  "description": "订婚开支：见面礼金额区间表、三金/五金预算、订婚宴成本与退婚返还规则。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14h"
  }
 ]
