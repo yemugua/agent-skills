@@ -266405,5 +266405,65 @@
   "version": "2.0.0",
   "source_batch": "biz-P13r",
   "description": "黑下巴泪痕与日常护理：成因表、护理产品价差算例、擦洗步骤与就医信号"
+ },
+ {
+  "slug": "zidongxufei-quxiao",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13s",
+  "path": "finance/zidongxufei-quxiao/SKILL.md",
+  "name": "自动续费取消与退费",
+  "description": "自动续费取消与退费：各平台取消路径表、扣费追溯算例、协商退款话术、投诉渠道"
+ },
+ {
+  "slug": "quanxian-guodu-suquan",
+  "category": "tool",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13s",
+  "path": "tool/quanxian-guodu-suquan/SKILL.md",
+  "name": "APP过度索权与权限管理",
+  "description": "APP过度索权与权限管理：权限必要性清单、关闭步骤、泄露风险、投诉路径"
+ },
+ {
+  "slug": "yanzhengma-hongzha-yingdui",
+  "category": "legal",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13s",
+  "path": "legal/yanzhengma-hongzha-yingdui/SKILL.md",
+  "name": "验证码轰炸与短信轰炸应对",
+  "description": "验证码轰炸与短信轰炸应对：轰炸原理、运营商拦截设置、报警立案标准、索赔算例"
+ },
+ {
+  "slug": "laosao-tuijian-dianhua",
+  "category": "tool",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13s",
+  "path": "tool/laosao-tuijian-dianhua/SKILL.md",
+  "name": "推销电话标记与拦截",
+  "description": "推销电话标记与拦截：拦截APP设置、运营商防打扰、举报路径、标记申诉算例"
+ },
+ {
+  "slug": "huiyuan-zidongkou-zhaohui",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13s",
+  "path": "finance/huiyuan-zidongkou-zhaohui/SKILL.md",
+  "name": "会员自动扣费追回与账号找回",
+  "description": "会员自动扣费追回与账号找回：扣费记录调取、协商话术、支付平台介入、账号申诉流程"
+ },
+ {
+  "slug": "kanyidao-guanggao-lanjie",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13s",
+  "path": "finance/kanyidao-guanggao-lanjie/SKILL.md",
+  "name": "开屏广告摇一摇与广告拦截",
+  "description": "开屏广告摇一摇与广告拦截：跳过技巧、拦截工具算例、虚假广告举报、误导点击维权"
  }
 ]
