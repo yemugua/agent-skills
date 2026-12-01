@@ -267633,5 +267633,59 @@
   "version": "2.0.0",
   "source_batch": "biz-P14o",
   "path": "health/wajiazhuan-zhengji/SKILL.md"
+ },
+ {
+  "slug": "bajian-gutou-qianyin",
+  "category": "health",
+  "name": "bajian-gutou-qianyin",
+  "description": "探颈/圆肩/头前引自查矫正：体态自查表+矫正动作清单+纠正带智商税算例+就医信号",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14p"
+ },
+ {
+  "slug": "yaotong-jiban-jiu",
+  "category": "health",
+  "name": "yaotong-jiban-jiu",
+  "description": "腰突与腰肌劳损急性期应对：保守/手术决策表+护腰使用边界+康复费用算例+姿势红线",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14p"
+ },
+ {
+  "slug": "jianqiaoyan-shubiaoshou",
+  "category": "health",
+  "name": "jianqiaoyan-shubiaoshou",
+  "description": "腕管综合征/腱鞘炎与鼠标手：症状分级+制动护具算例+打封闭红线+职场工效改造",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14p"
+ },
+ {
+  "slug": "chunhou-louniao-kaige",
+  "category": "health",
+  "name": "chunhou-louniao-kaige",
+  "description": "产后漏尿与盆底肌自训：凯格尔正确做法+修复vs手术算例+仪器套路+就医时机",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14p"
+ },
+ {
+  "slug": "anzhuo-mayao-zhenggui",
+  "category": "finance",
+  "name": "anzhuo-mayao-zhenggui",
+  "description": "正规按摩/足疗/采耳选择与消费纠纷：门店资质核查+价目拆解+灰色服务识别红线+纠纷维权算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14p"
+ },
+ {
+  "slug": "tuixing-jiaozheng-langfeiqian",
+  "category": "health",
+  "name": "tuixing-jiaozheng-langfeiqian",
+  "description": "腿型矫正与拇外翻：腿型自查表+矫正鞋垫智商税算例+手术决策+锻炼方案",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14p"
  }
 ]
