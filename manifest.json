@@ -271340,5 +271340,59 @@
   "path": "health/zhuyuan-chuangwei-paidui/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P17g"
+ },
+ {
+  "slug": "jueyu-shiji-jiage",
+  "category": "home",
+  "name": "jueyu-shiji-jiage",
+  "description": "宠物绝育时机与价格：公母差价、术前检查与麻醉方式全算清",
+  "path": "home/jueyu-shiji-jiage/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17h"
+ },
+ {
+  "slug": "jueyu-shuhou-huli",
+  "category": "home",
+  "name": "jueyu-shuhou-huli",
+  "description": "绝育术后护理与并发症：戴圈天数、伤口观察与发胖管理",
+  "path": "home/jueyu-shuhou-huli/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17h"
+ },
+ {
+  "slug": "quanzheng-banli-nianshen",
+  "category": "legal",
+  "name": "quanzheng-banli-nianshen",
+  "description": "犬证办理与年审：流程、费用与限养区避坑",
+  "path": "legal/quanzheng-banli-nianshen/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17h"
+ },
+ {
+  "slug": "faqing-guanli-fangzou",
+  "category": "home",
+  "name": "faqing-guanli-fangzou",
+  "description": "发情期管理与防走失：叫春应对、封窗与牵引全清单",
+  "path": "home/faqing-guanli-fangzou/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17h"
+ },
+ {
+  "slug": "chongwu-tuoyun-jijie",
+  "category": "home",
+  "name": "chongwu-tuoyun-jijie",
+  "description": "宠物托运与季节选择：航空箱标准、资质核查与夏季风险",
+  "path": "home/chongwu-tuoyun-jijie/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17h"
+ },
+ {
+  "slug": "houyuan-fanzhi-shibie",
+  "category": "legal",
+  "name": "houyuan-fanzhi-shibie",
+  "description": "后院繁殖与正规渠道辨别：血统证书、实地参观与遗传病排查",
+  "path": "legal/houyuan-fanzhi-shibie/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17h"
  }
 ]
