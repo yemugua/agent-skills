@@ -266746,5 +266746,47 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P13x"
+ },
+ {
+  "slug": "xiehao-zhuanwang-liucheng",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13y"
+ },
+ {
+  "slug": "haofei-yichang-zhuicha",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13y"
+ },
+ {
+  "slug": "taocan-jiangdang-ban",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13y"
+ },
+ {
+  "slug": "liuliang-tou-pao",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13y"
+ },
+ {
+  "slug": "heyueji-tiqian-jieyue",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13y"
+ },
+ {
+  "slug": "gang-ao-tai-liuliang",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13y"
  }
 ]
