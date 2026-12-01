@@ -270545,5 +270545,59 @@
   "description": "开口里程碑算例、舌系带误区澄清、口吃处理三做三不做与双语影响误区红线",
   "path": "parenting/yuyan-fayu-chikou/SKILL.md",
   "source_batch": "biz-P16r"
+ },
+ {
+  "slug": "luohu-jifen-yinjin",
+  "tier": "quality",
+  "category": "career",
+  "name": "积分落户与人才引进",
+  "description": "各城积分算例、学历/技能证书加分途径、落户中介骗局识别与社保造假红线",
+  "path": "career/luohu-jifen-yinjin/SKILL.md",
+  "source_batch": "biz-P16s"
+ },
+ {
+  "slug": "tanxin-13xin-nianzhongjiang",
+  "tier": "quality",
+  "category": "career",
+  "name": "谈薪与13薪年终奖",
+  "description": "月薪vs年薪算例、年终奖计税方式对比、口头offer风险与到手测算红线",
+  "path": "career/tanxin-13xin-nianzhongjiang/SKILL.md",
+  "source_batch": "biz-P16s"
+ },
+ {
+  "slug": "qiquan-jili-xianjing",
+  "tier": "quality",
+  "category": "career",
+  "name": "期权股权激励价值与陷阱",
+  "description": "行权价算例、限制性股票与期权区别、离职期权作废与签字红线",
+  "path": "career/qiquan-jili-xianjing/SKILL.md",
+  "source_batch": "biz-P16s"
+ },
+ {
+  "slug": "shiyongqi-shecui-peiwan",
+  "tier": "quality",
+  "category": "career",
+  "name": "试用期权益与被辞赔偿",
+  "description": "试用期工资下限算例、社保必缴、违法辞退赔偿N与试用期红线",
+  "path": "career/shiyongqi-shecui-peiwan/SKILL.md",
+  "source_batch": "biz-P16s"
+ },
+ {
+  "slug": "laohe-xieyi-bikeng",
+  "tier": "quality",
+  "category": "career",
+  "name": "劳动合同与竞业协议避坑",
+  "description": "必备条款算例、空白合同风险、竞业限制补偿标准与违约金红线",
+  "path": "career/laohe-xieyi-bikeng/SKILL.md",
+  "source_batch": "biz-P16s"
+ },
+ {
+  "slug": "laodong-zhongcai-zhengju-liucheng",
+  "tier": "quality",
+  "category": "career",
+  "name": "劳动仲裁流程与证据收集",
+  "description": "仲裁时效算例、微信/录音证据合法性、欠薪利息与越级信访红线",
+  "path": "career/laodong-zhongcai-zhengju-liucheng/SKILL.md",
+  "source_batch": "biz-P16s"
  }
 ]
