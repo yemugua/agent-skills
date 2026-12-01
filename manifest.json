@@ -268245,5 +268245,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P15a"
+ },
+ {
+  "slug": "shounaoshi-shangmen-shoufei",
+  "name": "整理师上门服务收费与效果",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15b",
+  "path": "finance/shounaoshi-shangmen-shoufei/SKILL.md"
+ },
+ {
+  "slug": "banjia-chaizhuang-jiaju",
+  "name": "搬家拆装家具与空调拆装费用",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15b",
+  "path": "finance/banjia-chaizhuang-jiaju/SKILL.md"
+ },
+ {
+  "slug": "shangmen-huishou-jiage",
+  "name": "闲置处理与上门回收价格",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15b",
+  "path": "finance/shangmen-huishou-jiage/SKILL.md"
+ },
+ {
+  "slug": "touminghe-shouzuguan-li",
+  "name": "透明盒/标签收纳系统成本",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15b",
+  "path": "finance/touminghe-shouzuguan-li/SKILL.md"
+ },
+ {
+  "slug": "yijushi-shouna-guihua",
+  "name": "一居室/合租收纳规划",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15b",
+  "path": "health/yijushi-shouna-guihua/SKILL.md"
+ },
+ {
+  "slug": "zawu-chouti-dingshiqing",
+  "name": "杂物抽屉与定期清理制度",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15b",
+  "path": "finance/zawu-chouti-dingshiqing/SKILL.md"
  }
 ]
