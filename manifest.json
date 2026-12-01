@@ -272450,5 +272450,59 @@
   "path": "health/kouqiang-jiancha-pinlv/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P18a"
+ },
+ {
+  "slug": "shebao-zhuanyi-kuasheng",
+  "category": "finance",
+  "name": "社保跨省转移接续办事指南",
+  "description": "社保跨省转移接续：养老医保转移算例+线上办理流程+重复缴费退费+断保红线。",
+  "path": "finance/shebao-zhuanyi-kuasheng/SKILL.md",
+  "source_batch": "biz-P18b",
+  "tier": "quality"
+ },
+ {
+  "slug": "yidi-jiuyi-beian-v2",
+  "category": "finance",
+  "name": "异地就医备案与报销全流程",
+  "description": "异地就医备案与报销：比例差异算例+备案渠道+急诊报销+未备案降比例红线。",
+  "path": "finance/yidi-jiuyi-beian-v2/SKILL.md",
+  "source_batch": "biz-P18b",
+  "tier": "quality"
+ },
+ {
+  "slug": "linghuo-jiuye-dangci",
+  "category": "finance",
+  "name": "灵活就业社保档次选择指南",
+  "description": "灵活就业社保档次选择：基数档次算例+职工vs居民医保+断缴影响+挂靠代缴红线。",
+  "path": "finance/linghuo-jiuye-dangci/SKILL.md",
+  "source_batch": "biz-P18b",
+  "tier": "quality"
+ },
+ {
+  "slug": "yiliao-baoxiao-menzhen",
+  "category": "finance",
+  "name": "医保门诊与住院报销规则详解",
+  "description": "医保门诊与住院报销：起付线封顶算例+甲乙丙类+双通道国谈药+丙类全自费红线。",
+  "path": "finance/yiliao-baoxiao-menzhen/SKILL.md",
+  "source_batch": "biz-P18b",
+  "tier": "quality"
+ },
+ {
+  "slug": "manbing-tebing-shenqing",
+  "category": "finance",
+  "name": "门诊慢病特病申请实操指南",
+  "description": "门诊慢病特病申请：病种待遇算例+申请材料清单+异地慢病+材料造假红线。",
+  "path": "finance/manbing-tebing-shenqing/SKILL.md",
+  "source_batch": "biz-P18b",
+  "tier": "quality"
+ },
+ {
+  "slug": "dabing-erci-baoxiao",
+  "category": "finance",
+  "name": "大病保险二次报销申请指南",
+  "description": "大病保险二次报销：起付线分段算例+医疗救助叠加+申请路径+商业补充衔接红线。",
+  "path": "finance/dabing-erci-baoxiao/SKILL.md",
+  "source_batch": "biz-P18b",
+  "tier": "quality"
  }
 ]
