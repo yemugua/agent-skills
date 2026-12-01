@@ -266183,5 +266183,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P13n"
+ },
+ {
+  "slug": "cunkuan-baobian-baodan",
+  "category": "finance",
+  "name": "存款变保单识别与退保",
+  "description": "银行误导销售存款变保险的识别与犹豫期退保：话术拆解、双录调取、12378投诉与损失算例。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13o"
+ },
+ {
+  "slug": "dingqi-tiqian-zhiqu",
+  "category": "finance",
+  "name": "定期提前支取与利息账",
+  "description": "定期提前支取按活期计息的损失测算：靠档计息已取消、部分支取/质押贷款/大额存单转让策略与算例。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13o"
+ },
+ {
+  "slug": "zhuanzhang-chexiao-anzhi",
+  "category": "legal",
+  "name": "转账撤销与延迟到账防诈",
+  "description": "转账被骗的黄金撤销窗口：ATM24小时撤销、延迟到账自撤、紧急止付流程与96110报警话术。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13o"
+ },
+ {
+  "slug": "maochong-kefu-zhaopian",
+  "category": "legal",
+  "name": "冒充客服退款诈骗拆解",
+  "description": "冒充客服退款诈骗话术逐句对照拆解：屏幕共享红线、官方渠道核验三步法与止损步骤。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13o"
+ },
+ {
+  "slug": "shuimian-ka-xiaohu",
+  "category": "finance",
+  "name": "睡眠卡处理与小额管理费",
+  "description": "睡眠银行卡的风险清单与销户流程：费用算例、信用卡销卡销户区别与Ⅰ/Ⅱ/Ⅲ类账户策略。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13o"
+ },
+ {
+  "slug": "xuzi-touzi-shibie",
+  "category": "finance",
+  "name": "虚假投资平台识别",
+  "description": "虚假投资平台识别：保本高息红线、假APP特征、资金归集话术与报警止损算例。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13o"
  }
 ]
