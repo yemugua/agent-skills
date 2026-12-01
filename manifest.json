@@ -268035,5 +268035,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P14w"
+ },
+ {
+  "slug": "lvzhi-langen-jiuhuo",
+  "name": "绿植烂根黄叶自救与换盆",
+  "category": "finance",
+  "path": "finance/lvzhi-langen-jiuhuo/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14x"
+ },
+ {
+  "slug": "duorou-xiahei-fei",
+  "name": "多肉/小黑飞/白粉病防治",
+  "category": "finance",
+  "path": "finance/duorou-xiahei-fei/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14x"
+ },
+ {
+  "slug": "shuiyu-kaigang-chengben",
+  "name": "鱼缸开缸全周期成本",
+  "category": "finance",
+  "path": "finance/shuiyu-kaigang-chengben/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14x"
+ },
+ {
+  "slug": "regdaiyu-yubing-yufang",
+  "name": "热带鱼常见病防治与用药",
+  "category": "finance",
+  "path": "finance/regdaiyu-yubing-yufang/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14x"
+ },
+ {
+  "slug": "shuigui-dongmian-fang",
+  "name": "水龟/陆龟饲养与冬眠管理",
+  "category": "finance",
+  "path": "finance/shuigui-dongmian-fang/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14x"
+ },
+ {
+  "slug": "huapen-peitu-goumai",
+  "name": "花盆/土壤/工具网购避坑",
+  "category": "finance",
+  "path": "finance/huapen-peitu-goumai/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14x"
  }
 ]
