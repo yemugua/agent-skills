@@ -267735,5 +267735,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P14q"
+ },
+ {
+  "slug": "peijing-baofei-chaika",
+  "category": "finance",
+  "name": "配镜费用拆解与防坑",
+  "description": "配镜费用拆解与防坑：镜片折射率/镜框加价/验光方式与网上配镜，含算例与红线",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14r"
+ },
+ {
+  "slug": "ertong-kongjing-lijiao",
+  "category": "finance",
+  "name": "儿童近视防控手段比价",
+  "description": "儿童近视防控手段比价：OK镜/离焦镜片/低浓度阿托品年费算例、适应症与智商税识别",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14r"
+ },
+ {
+  "slug": "yinxing-yanjing-huli",
+  "category": "health",
+  "name": "隐形眼镜美瞳安全佩戴",
+  "description": "隐形眼镜/美瞳安全佩戴：周期选择、硅水凝胶对比、护理成本与角膜感染信号",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14r"
+ },
+ {
+  "slug": "laohhua-yanjing-shipei",
+  "category": "finance",
+  "name": "老花镜渐进多焦点验配",
+  "description": "老花镜/渐进多焦点验配：度数变化表、渐进片价格算例与验配机构选择",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14r"
+ },
+ {
+  "slug": "ganyan-rengong-lei",
+  "category": "health",
+  "name": "干眼症分级与人工泪液选择",
+  "description": "干眼症分级与人工泪液选择：自查表、品类价差算例与就医信号",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14r"
+ },
+ {
+  "slug": "taiyangjing-pianguang",
+  "category": "finance",
+  "name": "太阳镜偏光镜选购",
+  "description": "太阳镜/偏光镜选购：UV400标准、偏光vs普通价差算例与劣质墨镜红线",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14r"
  }
 ]
