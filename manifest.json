@@ -268755,5 +268755,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P15k"
+ },
+ {
+  "slug": "nianhuo-yushou-bikeng",
+  "category": "finance",
+  "name": "年货节预售与电商礼盒防坑",
+  "description": "年货节预售定金尾款规则与礼盒防坑：含算例、话术与红线清单。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15l"
+ },
+ {
+  "slug": "lihe-tihuoxian-guoqi",
+  "category": "finance",
+  "name": "购物卡提货券过期与兑换",
+  "description": "购物卡/提货券有效期、兑换与过期维权：含算例、话术与红线清单。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15l"
+ },
+ {
+  "slug": "baijiu-songli-nianfen",
+  "category": "finance",
+  "name": "白酒送礼年份与真伪",
+  "description": "白酒送礼选酒年份识别与真伪验证：含算例、话术与红线清单。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15l"
+ },
+ {
+  "slug": "nianyefan-banzhipin",
+  "category": "finance",
+  "name": "年夜饭预订与预制年菜",
+  "description": "年夜饭酒店套餐、预制菜与自制成本对比：含算例、话术与红线清单。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15l"
+ },
+ {
+  "slug": "songli-hongxian-zhiwu",
+  "category": "legal",
+  "name": "送礼对象红线与拒收处理",
+  "description": "给公务员、教师、医生送礼的规定边界与拒收应对：含算例、话术与红线清单。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15l"
+ },
+ {
+  "slug": "banshouli-yusuan-jian",
+  "category": "finance",
+  "name": "伴手礼预算与闲置礼物处理",
+  "description": "伴手礼各场合预算表与闲置礼物转卖：含算例、话术与红线清单。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15l"
  }
 ]
