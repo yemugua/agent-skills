@@ -270800,5 +270800,59 @@
   "description": "二手表回收与保值：回收折价算例、行情查询、渠道对比与掉包调换红线。",
   "path": "finance/ershou-shoubiao-huishou/SKILL.md",
   "source_batch": "biz-P16w"
+ },
+ {
+  "slug": "yizhu-youxiao-duozhong",
+  "tier": "quality",
+  "category": "legal",
+  "name": "遗嘱形式与效力",
+  "description": "遗嘱形式与效力：自书/代书/公证遗嘱要件算例、多份遗嘱冲突处理、见证人要求与无效情形红线。",
+  "path": "legal/yizhu-youxiao-duozhong/SKILL.md",
+  "source_batch": "biz-P16x"
+ },
+ {
+  "slug": "jicheng-jiufen-xieshang",
+  "tier": "quality",
+  "category": "legal",
+  "name": "继承纠纷与兄弟姐妹争产",
+  "description": "继承纠纷与兄弟姐妹争产：法定继承顺序分配算例、协商话术模板、诉讼时效与遗产清单红线。",
+  "path": "legal/jicheng-jiufen-xieshang/SKILL.md",
+  "source_batch": "biz-P16x"
+ },
+ {
+  "slug": "yanglaoyuan-hetong-bikeng",
+  "tier": "quality",
+  "category": "legal",
+  "name": "养老院合同与押金",
+  "description": "养老院合同与押金：入住协议费用算例、星级资质核查、预付费风险识别与押金退还红线。",
+  "path": "legal/yanglaoyuan-hetong-bikeng/SKILL.md",
+  "source_batch": "biz-P16x"
+ },
+ {
+  "slug": "bushanyang-laoren-houguo",
+  "tier": "quality",
+  "category": "legal",
+  "name": "赡养义务与不赡养后果",
+  "description": "赡养义务与不赡养后果：赡养费标准算例、精神赡养要求、遗弃罪边界与家庭调解红线。",
+  "path": "legal/bushanyang-laoren-houguo/SKILL.md",
+  "source_batch": "biz-P16x"
+ },
+ {
+  "slug": "huanghunlian-caichan-guanli",
+  "tier": "quality",
+  "category": "finance",
+  "name": "黄昏恋与再婚财产",
+  "description": "黄昏恋与再婚财产：婚前财产隔离算例、子女沟通话术、婚内财产协议写法与防骗红线。",
+  "path": "finance/huanghunlian-caichan-guanli/SKILL.md",
+  "source_batch": "biz-P16x"
+ },
+ {
+  "slug": "yifang-yanglao-juyi",
+  "tier": "quality",
+  "category": "legal",
+  "name": "以房养老与投资型养老骗局",
+  "description": "以房养老与投资型养老骗局：倒按揭算例、会员制养老识别、保健品与旅游团套路拆解、报警红线。",
+  "path": "legal/yifang-yanglao-juyi/SKILL.md",
+  "source_batch": "biz-P16x"
  }
 ]
