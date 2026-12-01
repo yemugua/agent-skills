@@ -271621,20 +271621,20 @@
   "source_batch": "biz-P17m"
  },
  {
-  "slug": "hehuoren-guquan-fenPei",
+  "slug": "hehuoren-guquan-fenpei",
   "category": "startup",
   "name": "合伙人股权分配与散伙",
   "description": "股权分配算例、合伙协议必备条款、退伙条款、口头合伙红线",
-  "path": "startup/hehuoren-guquan-fenPei/SKILL.md",
+  "path": "startup/hehuoren-guquan-fenpei/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P17m"
  },
  {
-  "slug": "zhuce-gongsi-zhuCe",
+  "slug": "zhuce-gongsi-zhuce",
   "category": "finance",
   "name": "公司注册与注册资本",
   "description": "认缴vs实缴算例、个体户vs公司选择、地址挂靠、虚高注册资本红线",
-  "path": "finance/zhuce-gongsi-zhuCe/SKILL.md",
+  "path": "finance/zhuce-gongsi-zhuce/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P17m"
  },
