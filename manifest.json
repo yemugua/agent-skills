@@ -265572,5 +265572,59 @@
   "description": "老年痴呆早期识别与照护安排：十大信号清单+确诊流程+监护/遗嘱安排+照护费用账。",
   "source_batch": "biz-P13b",
   "tier": "quality"
+ },
+ {
+  "slug": "diandongche-xinguobiao-xuan",
+  "name": "diandongche-xinguobiao-xuan",
+  "category": "finance",
+  "description": "电动自行车新国标选购与上牌：3C认证核查、旧车置换补贴算例、铅酸vs锂电成本对比、上牌全流程",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13c"
+ },
+ {
+  "slug": "moto-jiazhao-kaoshi",
+  "name": "moto-jiazhao-kaoshi",
+  "category": "tool",
+  "description": "摩托车驾照考取全流程：D/E/F照差别、报名培训费算例、扣分规则与保险上浮账",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13c"
+ },
+ {
+  "slug": "dianchi-zhulin-huandian",
+  "name": "dianchi-zhulin-huandian",
+  "category": "tool",
+  "description": "电动车换电与电池租赁成本账：换电月卡、买断、租电池三方算例，含衰减折旧",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13c"
+ },
+ {
+  "slug": "jiudai-daijia-feiyong",
+  "name": "jiudai-daijia-feiyong",
+  "category": "finance",
+  "description": "酒后代驾价格与事故责任账：平台价目对比、深夜加价算例、代驾事故责任划分与理赔",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13c"
+ },
+ {
+  "slug": "tingche-nuoche-liucheng",
+  "name": "tingche-nuoche-liucheng",
+  "category": "tool",
+  "description": "停车挪车与堵车占位处理：114/12123挪车流程、私占车位应对话术、地锁法律边界",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13c"
+ },
+ {
+  "slug": "chenghuoche-tupiao-gonglue",
+  "name": "chenghuoche-tupiao-gonglue",
+  "category": "finance",
+  "description": "火车抢票策略：候补成功率时段表、跨站买票算例、退改签费用表",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13c"
  }
 ]
