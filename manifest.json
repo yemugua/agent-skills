@@ -273685,5 +273685,59 @@
   "path": "pet/chongwu-shiyi-diaozheng/SKILL.md",
   "source_batch": "biz-P18w",
   "tier": "quality"
+ },
+ {
+  "slug": "xingquban-xuanze-shuiwei",
+  "category": "education",
+  "name": "兴趣班怎么选不踩坑",
+  "description": "试课/师资/课时包避坑，大额预付费红线",
+  "path": "education/xingquban-xuanze-shuiwei/SKILL.md",
+  "source_batch": "biz-P18x",
+  "tier": "quality"
+ },
+ {
+  "slug": "shaoer-gangqin-kaoji",
+  "category": "education",
+  "name": "少儿钢琴考级与陪练",
+  "description": "考级费用/陪练平台价差，证书含金量判断",
+  "path": "education/shaoer-gangqin-kaoji/SKILL.md",
+  "source_batch": "biz-P18x",
+  "tier": "quality"
+ },
+ {
+  "slug": "ertong-yachi-wugou",
+  "category": "education",
+  "name": "儿童窝沟封闭与涂氟",
+  "description": "最佳年龄/公立预约流程，私立溢价算例",
+  "path": "education/ertong-yachi-wugou/SKILL.md",
+  "source_batch": "biz-P18x",
+  "tier": "quality"
+ },
+ {
+  "slug": "shaoyou-yong-huiyuanke",
+  "category": "education",
+  "name": "少儿游泳班选择",
+  "description": "教练配比/水质/课时包红线，溺水急救常识",
+  "path": "education/shaoyou-yong-huiyuanke/SKILL.md",
+  "source_batch": "biz-P18x",
+  "tier": "quality"
+ },
+ {
+  "slug": "ertong-sanguang-kuangjing",
+  "category": "education",
+  "name": "儿童散光与配镜",
+  "description": "散光矫正时机/眼轴监测，眼镜店配镜vs医院验光",
+  "path": "education/ertong-sanguang-kuangjing/SKILL.md",
+  "source_batch": "biz-P18x",
+  "tier": "quality"
+ },
+ {
+  "slug": "ertong-jinshi-fangkong-shicao",
+  "category": "education",
+  "name": "儿童近视防控实操进阶",
+  "description": "低浓度阿托品/OK镜适配红线，户外两小时执行法",
+  "path": "education/ertong-jinshi-fangkong-shicao/SKILL.md",
+  "source_batch": "biz-P18x",
+  "tier": "quality"
  }
 ]
