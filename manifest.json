@@ -266638,5 +266638,59 @@
   "path": "tool/ershou-shu-duozhuayu/SKILL.md",
   "name": "二手书出手与收书比价",
   "description": "多抓鱼/孔夫子/闲鱼收盗价差算例+品相定级+包邮成本"
+ },
+ {
+  "slug": "baojie-kaihuang-bijia",
+  "category": "finance",
+  "name": "开荒保洁与小时工比价",
+  "description": "开荒保洁与小时工比价：按平米/按小时报价算例、开荒套餐拆解、加项套路识别与验收清单。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13w"
+ },
+ {
+  "slug": "ayi-tiaodan-hetong",
+  "category": "legal",
+  "name": "家政阿姨跳单与合同条款",
+  "description": "家政阿姨跳单与合同条款：中介/平台/私签模式对比、跳单法律边界、合同必备条款与换人流程。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13w"
+ },
+ {
+  "slug": "ifu-sunhuai-peichang",
+  "category": "finance",
+  "name": "家政损坏物品赔偿与责任",
+  "description": "家政损坏物品赔偿与责任：贵重物品保管清单、损坏定损算例、家政保险与协商话术。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13w"
+ },
+ {
+  "slug": "shuiguan-shutong-bijia",
+  "category": "tool",
+  "name": "管道疏通与上门维修比价",
+  "description": "管道疏通与上门维修比价：疏通费用套路表、几十与几百价差拆解、自行疏通方法与防乱收费话术。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13w"
+ },
+ {
+  "slug": "kaiso-gongsi-bei",
+  "category": "legal",
+  "name": "开锁换锁公司选择与备案",
+  "description": "开锁换锁公司选择与备案：正规开锁备案核验、价格区间、智能锁安装费算例与强开风险。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13w"
+ },
+ {
+  "slug": "shanzhai-kefu-fang",
+  "category": "legal",
+  "name": "搜到山寨售后客服识别",
+  "description": "搜到山寨售后客服识别：假官网特征、官方客服核实渠道、乱收费清单算例与被骗后追款。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13w"
  }
 ]
