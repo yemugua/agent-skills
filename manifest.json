@@ -247622,11 +247622,12 @@
   "source_batch": "pipe106"
  },
  {
-  "slug": "twowheel-gongxiang-dian单che-shiyong",
+  "slug": "twowheel-gongxiang-dianche-shiyong",
   "category": "two-wheels",
   "name": "共享电单车的使用规则与押金纠纷",
   "description": "共享电单车的使用规则与押金纠纷：分步骤实操指南，覆盖规则、操作流程、常见坑与维权渠道。",
-  "source_batch": "pipe107"
+  "source_batch": "pipe107",
+  "path": "twowheel-gongxiang-dianche-shiyong/SKILL.md"
  },
  {
   "slug": "twowheel-moto-riding-rumen",
