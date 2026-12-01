@@ -236803,10 +236803,12 @@
  },
  {
   "slug": "luying-zhuangbei-qingdan",
-  "category": "outdoor/camping",
-  "name": "露营装备",
-  "description": "露营装备：流程与避坑。实操指南。",
-  "source_batch": "batch498"
+  "category": "finance",
+  "name": "露营装备清单与首套预算",
+  "description": "露营装备清单与首套预算：必备清单分级、入门 vs 进阶算例、营地费用与租赁 vs 购买决策，第一次露营不花冤枉钱。",
+  "source_batch": "biz-P14c",
+  "tier": "quality",
+  "version": "2.0.0"
  },
  {
   "slug": "dayinji-weihu",
@@ -266926,5 +266928,50 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P14b"
+ },
+ {
+  "slug": "jingqu-menpiao-taocan",
+  "category": "finance",
+  "name": "景区门票套票与园中园拆解",
+  "description": "景区门票套票与园中园拆解：套票/单项/观光车组合算例、半价免票政策、黄牛票风险与错峰票价，买前一笔账。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14c"
+ },
+ {
+  "slug": "lvyou-nianka-zhi",
+  "category": "finance",
+  "name": "旅游年卡值不值",
+  "description": "旅游年卡值不值：多景区年卡价格对比、回本次数算例、限制条款拆解与适用人群判断，买卡前先算回本账。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14c"
+ },
+ {
+  "slug": "dijia-yiriyou-shibie",
+  "category": "legal",
+  "name": "低价一日游与购物团套路",
+  "description": "低价一日游与购物团套路：低于成本团识别表、强制消费取证方法、退团费用算例与投诉渠道，报团前对照自查。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14c"
+ },
+ {
+  "slug": "lianjia-hangban-xingli",
+  "category": "finance",
+  "name": "廉价航空行李额与隐藏费用",
+  "description": "廉价航空行李额与隐藏费用：行李额比价表、超重费算例、值机费与退改签规则拆解，买低价票前算清总价。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14c"
+ },
+ {
+  "slug": "jichang-xiuxishi-bijia",
+  "category": "finance",
+  "name": "机场休息室与接送机比价",
+  "description": "机场休息室与接送机比价：休息室单次/年卡/信用卡权益算例、接送机平台比价与免费方式汇总，出行前算清权益账。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14c"
  }
 ]
