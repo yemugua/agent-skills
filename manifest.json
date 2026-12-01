@@ -266027,5 +266027,53 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P13k"
+ },
+ {
+  "slug": "manting-menban-shenbao",
+  "category": "finance",
+  "title": "门诊慢病与门特待遇申请",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13l"
+ },
+ {
+  "slug": "yidai-jiuyi-beian-liucheng",
+  "category": "finance",
+  "title": "异地就医备案与直接结算",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13l"
+ },
+ {
+  "slug": "jiacai-yile-baoxiao",
+  "category": "finance",
+  "title": "甲乙类药与自费药报销账",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13l"
+ },
+ {
+  "slug": "jibing-fuyin-zhengming",
+  "category": "tool",
+  "title": "病历复印与诊断证明办理",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13l"
+ },
+ {
+  "slug": "dtp-yaofang-waigou",
+  "category": "finance",
+  "title": "外购处方与DTP药房购药",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13l"
+ },
+ {
+  "slug": "riyanshoushu-zhuyuantian",
+  "category": "finance",
+  "title": "日间手术与住院天数费用",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13l"
  }
 ]
