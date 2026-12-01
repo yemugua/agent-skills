@@ -273577,5 +273577,59 @@
   "path": "startup/xianxia-men-dian-zulin-fang-keng/SKILL.md",
   "source_batch": "biz-P18u",
   "slug": "xianxia-men-dian-zulin-fang-keng"
+ },
+ {
+  "tier": "quality",
+  "category": "travel",
+  "name": "无人机旅行合规",
+  "description": "无人机旅行合规：禁飞区查询/实名登记/景区报备，黑飞处罚红线",
+  "path": "travel/wurenji-lvxing-guifan/SKILL.md",
+  "source_batch": "biz-P18v",
+  "slug": "wurenji-lvxing-guifan"
+ },
+ {
+  "tier": "quality",
+  "category": "travel",
+  "name": "无人机责任险",
+  "description": "无人机责任险与第三者责任：保费算例/砸人砸车理赔，豁免条款",
+  "path": "travel/wurenji-baoxian-lvyou/SKILL.md",
+  "source_batch": "biz-P18v",
+  "slug": "wurenji-baoxian-lvyou"
+ },
+ {
+  "tier": "quality",
+  "category": "travel",
+  "name": "快递保价规则",
+  "description": "快递寄贵重物品：保价vs理赔上限算例，保价单填法与开箱验货",
+  "path": "travel/kuaidi-baojia-guiZe/SKILL.md",
+  "source_batch": "biz-P18v",
+  "slug": "kuaidi-baojia-guiZe"
+ },
+ {
+  "tier": "quality",
+  "category": "travel",
+  "name": "快递代收风险",
+  "description": "快递放代收点风险：丢件责任划分/签收红线，取件码安全",
+  "path": "travel/kuaidi-daiishou-fengxian/SKILL.md",
+  "source_batch": "biz-P18v",
+  "slug": "kuaidi-daiishou-fengxian"
+ },
+ {
+  "tier": "quality",
+  "category": "travel",
+  "name": "快递柜超时拒收",
+  "description": "快递柜超时与拒收：超时费规则/退回流程，派件电话轰炸投诉",
+  "path": "travel/fengchao-chao-shi-qujian/SKILL.md",
+  "source_batch": "biz-P18v",
+  "slug": "fengchao-chao-shi-qujian"
+ },
+ {
+  "tier": "quality",
+  "category": "travel",
+  "name": "快递损坏理赔",
+  "description": "快递损坏理赔：外包装破损拍照/证据链，赔偿标准与投诉时限",
+  "path": "travel/kuaidi-sunhuai-lipei/SKILL.md",
+  "source_batch": "biz-P18v",
+  "slug": "kuaidi-sunhuai-lipei"
  }
 ]
