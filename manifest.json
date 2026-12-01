@@ -271448,5 +271448,59 @@
   "description": "健身补剂与智商税：蛋白粉需求算例、肌酸使用方案、氮泵与其他补剂分级、左旋等智商税红线，只买对的不买贵的。",
   "path": "fitness/buji-zhishangshui-shibie/SKILL.md",
   "source_batch": "biz-P17i"
+ },
+ {
+  "slug": "tixu-dianrenshi-xuanze",
+  "category": "beauty",
+  "name": "剃须刀选择与剃须步骤",
+  "description": "往复vs旋转选型算例+刀头更换周期+剃须泡用法+刮伤处理与共用红线",
+  "path": "beauty/tixu-dianrenshi-xuanze/SKILL.md",
+  "source_batch": "biz-P17j",
+  "tier": "quality"
+ },
+ {
+  "slug": "huxing-sheji-xiuhu",
+  "category": "beauty",
+  "name": "胡型设计与修胡",
+  "description": "络腮胡留须算例+脸型配胡型+修胡工具步骤+拔胡子风险红线",
+  "path": "beauty/huxing-sheji-xiuhu/SKILL.md",
+  "source_batch": "biz-P17j",
+  "tier": "quality"
+ },
+ {
+  "slug": "faxianxian-fangtuo-shibie",
+  "category": "beauty",
+  "name": "发际线与防脱产品辨别",
+  "description": "M型发际自查算例+非那雄胺/米诺地尔费用+生发液骗局+植发合同红线",
+  "path": "beauty/faxianxian-fangtuo-shibie/SKILL.md",
+  "source_batch": "biz-P17j",
+  "tier": "quality"
+ },
+ {
+  "slug": "nanshi-faxing-lianxing",
+  "category": "beauty",
+  "name": "男士发型与脸型匹配",
+  "description": "圆/长/方脸发型算例+烫染伤发成本+染发测试+tony沟通拒推销话术红线",
+  "path": "beauty/nanshi-faxing-lianxing/SKILL.md",
+  "source_batch": "biz-P17j",
+  "tier": "quality"
+ },
+ {
+  "slug": "xifuzhuang-dingzhi-bikeng",
+  "category": "finance",
+  "name": "西装定制与婚礼西装避坑",
+  "description": "半毛衬/全毛衬价格算例+量体试身流程+面料支数克重+定制跑路付款红线",
+  "path": "finance/xifuzhuang-dingzhi-bikeng/SKILL.md",
+  "source_batch": "biz-P17j",
+  "tier": "quality"
+ },
+ {
+  "slug": "nanke-jiubian-zhenggui",
+  "category": "health",
+  "name": "正规男科与壮阳骗局避坑",
+  "description": "莆田男科消费算例+泌尿外科挂号路径+仿制药选择+壮阳产品非法添加红线",
+  "path": "health/nanke-jiubian-zhenggui/SKILL.md",
+  "source_batch": "biz-P17j",
+  "tier": "quality"
  }
 ]
