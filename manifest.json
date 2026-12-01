@@ -269067,5 +269067,59 @@
   "version": "2.0.0",
   "source_batch": "biz-P15q",
   "description": "奶茶加盟实地考察与风险"
+ },
+ {
+  "slug": "jianshenka-nianka-huiyuan",
+  "category": "finance",
+  "name": "健身卡/年卡/转让卡消费与退卡",
+  "description": "健身卡/年卡/转让卡消费与退卡：年卡摊算、倒闭前兆识别、转让流程费、退卡维权话术与预售卡红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15r"
+ },
+ {
+  "slug": "sijiao-kebao-tuifei",
+  "category": "finance",
+  "name": "私教课包购买与退费",
+  "description": "私教课包购买与退费：课时单价算例、逼单话术拆解、停课条款、教练离职追回路径与大额课包红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15r"
+ },
+ {
+  "slug": "tijlan-buji-zhihui",
+  "category": "finance",
+  "name": "体测与蛋白粉/肌酸等补剂账",
+  "description": "体测与蛋白粉/肌酸等补剂账：体测数据解读、补剂年费算例、必需与智商税分级、三无补剂红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15r"
+ },
+ {
+  "slug": "chaoyi-jihua-diaozheng",
+  "category": "finance",
+  "name": "增肌/减脂计划制定与调整",
+  "description": "增肌/减脂计划制定与调整：训练容量表、饮食热量算例、平台期调整方法与过度训练红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15r"
+ },
+ {
+  "slug": "tilian-shangbing-chuli",
+  "category": "health",
+  "name": "训练伤病与延迟性酸痛处理",
+  "description": "训练伤病与延迟性酸痛处理：DOMS 应对、腰膝疼痛就医信号、护具选择算例与带伤训练红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15r"
+ },
+ {
+  "slug": "malasong-baoming-xunlian",
+  "category": "finance",
+  "name": "马拉松报名与备赛成本",
+  "description": "马拉松报名与备赛成本：赛事报名费、装备清单算例、训练周期表与心脏筛查红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15r"
  }
 ]
