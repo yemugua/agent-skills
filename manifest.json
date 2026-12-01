@@ -268917,5 +268917,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P15n"
+ },
+ {
+  "slug": "daichan-qingdan-yusuan",
+  "name": "待产包清单与囤货预算",
+  "description": "分档预算算例、必买与智商税对照表、纸尿裤码数囤货公式、二手转让渠道与红线",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15o"
+ },
+ {
+  "slug": "juandan-zhao-langguang-shuoming",
+  "name": "新生儿黄疸与足底血筛查",
+  "description": "黄疸值对照表、照蓝光决策与费用算例、足底血异常追踪流程、拖延就医红线",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15o"
+ },
+ {
+  "slug": "naifen-yang-mao-bi",
+  "name": "奶粉段位与羊奶/有机真相",
+  "description": "各段位价格算例、羊奶粉溢价拆解、海淘风险、转奶红线",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15o"
+ },
+ {
+  "slug": "naiping-xiaodu-yongpin",
+  "name": "奶瓶消毒/吸奶器等小家电选购",
+  "description": "设备价格算例、必买vs可省清单、二手吸奶器红线、背奶成本账",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15o"
+ },
+ {
+  "slug": "ergu-pianju-hudub",
+  "name": "儿保体检月龄与生长曲线",
+  "description": "体检月龄表、生长曲线解读、骨密度/微量元素骗局、儿保自费项算例",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15o"
+ },
+ {
+  "slug": "chantou-fuji-fenli",
+  "name": "产后腹直肌分离与康复机构",
+  "description": "自测方法、机构套餐价差算例、家庭训练优先方案、过度治疗红线",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15o"
  }
 ]
