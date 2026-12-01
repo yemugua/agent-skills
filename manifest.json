@@ -265416,5 +265416,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P12y"
+ },
+ {
+  "slug": "jiating-guangfu-huokou",
+  "name": "jiating-guangfu-huokou",
+  "description": "家庭屋顶光伏投资回本账：装机容量算例、卖电收益、并网申请流程、回本年限公式",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P12z"
+ },
+ {
+  "slug": "huwai-chuneng-xuanxing",
+  "name": "huwai-chuneng-xuanxing",
+  "description": "户外电源与便携储能选购：Wh容量换算、露营/应急场景算例、品牌差价",
+  "category": "tool",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P12z"
+ },
+ {
+  "slug": "fangche-dianlu-gaizao",
+  "name": "fangche-dianlu-gaizao",
+  "description": "房车自驾电路与驻车空调用电账：电池容量、逆变器选型算例、营地补电费用",
+  "category": "tool",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P12z"
+ },
+ {
+  "slug": "chainuan-zhuche-dan",
+  "name": "chainuan-zhuche-dan",
+  "description": "柴油驻车加热器安装与使用成本：柴暖油耗算例、安装价差、年检合规",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P12z"
+ },
+ {
+  "slug": "lvben-diya-jiechu",
+  "name": "lvben-diya-jiechu",
+  "description": "车辆抵押解除与绿本拿回流程：贷款结清后步骤、解押费用、4S代办坑",
+  "category": "legal",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P12z"
+ },
+ {
+  "slug": "ershouche-zhihuan-pingu",
+  "name": "ershouche-zhihuan-pingu",
+  "description": "二手车置换评估与残值谈判：残值公式、车商压价话术、置换补贴叠加算例",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P12z"
  }
 ]
