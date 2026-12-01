@@ -267987,5 +267987,53 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P14v"
+ },
+ {
+  "name": "惠民保/普惠保值不值得投",
+  "slug": "puhuibao-canshen",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14w"
+ },
+ {
+  "name": "医疗垫付与绿通服务实操",
+  "slug": "yiliao-dianfu-liucheng",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14w"
+ },
+ {
+  "name": "特药/外购药报销",
+  "slug": "teyao-waigou-baoxiao",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14w"
+ },
+ {
+  "name": "质子重离子与高端医疗覆盖",
+  "slug": "zhizi-zhonglizi-fuwai",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14w"
+ },
+ {
+  "name": "伤残鉴定标准与身故金理赔",
+  "slug": "shangujin-jianding-biaozhun",
+  "category": "legal",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14w"
+ },
+ {
+  "name": "保险自动扣款与账户安全险",
+  "slug": "zidong-koukuan-baoxian",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14w"
  }
 ]
