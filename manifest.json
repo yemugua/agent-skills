@@ -269019,5 +269019,53 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P15p"
+ },
+ {
+  "slug": "naile-campin-gongji",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15q",
+  "description": "奶茶咖啡月度消费攻略"
+ },
+ {
+  "slug": "diandan-gongjve-canyin",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15q",
+  "description": "点单攻略与隐藏菜单"
+ },
+ {
+  "slug": "kafeijin-anquan-xhongxie",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15q",
+  "description": "咖啡因安全摄入与心悸"
+ },
+ {
+  "slug": "zhifumo-naijing-biaoshi",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15q",
+  "description": "植脂末/奶精与真奶标识"
+ },
+ {
+  "slug": "lianmingkuan-shouji-xianzhi",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15q",
+  "description": "联名款/限定款消费陷阱"
+ },
+ {
+  "slug": "naile-jiammeng-shicha",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15q",
+  "description": "奶茶加盟实地考察与风险"
  }
 ]
