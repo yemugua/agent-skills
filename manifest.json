@@ -271315,11 +271315,11 @@
   "source_batch": "biz-P17g"
  },
  {
-  "slug": "yibao-dingdian-gousYao",
+  "slug": "yibao-dingdian-gouyao",
   "category": "finance",
   "name": "医保定点与院外购药",
   "description": "定点选择算例、处方外流双通道、药品比价与套刷红线。",
-  "path": "finance/yibao-dingdian-gousYao/SKILL.md",
+  "path": "finance/yibao-dingdian-gouyao/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P17g"
  },
