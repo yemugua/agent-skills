@@ -272497,5 +272497,59 @@
   "path": "finance/dabing-erci-baoxiao/SKILL.md",
   "source_batch": "biz-P18b",
   "tier": "quality"
+ },
+ {
+  "slug": "gangwei-biao-shaixuan",
+  "category": "career",
+  "name": "岗位表筛选与报岗策略",
+  "description": "公务员事业单位岗位表筛选：限制条件算例+三不限岗位+冷门岗位挖掘+乡镇岗权衡+报岗改报红线。",
+  "path": "career/gangwei-biao-shaixuan/SKILL.md",
+  "source_batch": "biz-P18c",
+  "tier": "quality"
+ },
+ {
+  "slug": "sanZhiYiFu-xiangCun",
+  "category": "career",
+  "name": "三支一扶与基层项目服务指南",
+  "description": "三支一扶与基层项目：服务期算例+期满转编政策+西部计划对比+期满出路选择+毁约服务期红线。",
+  "path": "career/sanZhiYiFu-xiangCun/SKILL.md",
+  "source_batch": "biz-P18c",
+  "tier": "quality"
+ },
+ {
+  "slug": "ChaoshiQiangGang",
+  "category": "career",
+  "name": "国企秋招网申与笔试准备",
+  "description": "国企央企秋招：网申通过率算例+笔试行测与专业知识+央企国企招聘差异+简历筛选红线。",
+  "path": "career/ChaoshiQiangGang/SKILL.md",
+  "source_batch": "biz-P18c",
+  "tier": "quality"
+ },
+ {
+  "slug": "yinHang-qunmian",
+  "category": "career",
+  "name": "银行群面与半结构化面试",
+  "description": "银行校招面试：无领导小组角色算例+半结构化高频问题+自我介绍模板+考察指标压力应对+造假入职红线。",
+  "path": "career/yinHang-qunmian/SKILL.md",
+  "source_batch": "biz-P18c",
+  "tier": "quality"
+ },
+ {
+  "slug": "xuanTiaoSheng-tiaoJian",
+  "category": "career",
+  "name": "选调生报考条件与发展路径",
+  "description": "选调生报考：定向选调vs普通选调算例+基层服务期+镀金与沉没成本+遴选出路+借调不转编红线。",
+  "path": "career/xuanTiaoSheng-tiaoJian/SKILL.md",
+  "source_batch": "biz-P18c",
+  "tier": "quality"
+ },
+ {
+  "slug": "guoQi-zhengShiGong-gongZi",
+  "category": "career",
+  "name": "国企正式工与劳务派遣辨别",
+  "description": "国企用工身份辨别：正式工与派遣工薪资算例+同工同酬法规+转正路径+外包陷阱识别+合同工冒充正式工红线。",
+  "path": "career/guoQi-zhengShiGong-gongZi/SKILL.md",
+  "source_batch": "biz-P18c",
+  "tier": "quality"
  }
 ]
