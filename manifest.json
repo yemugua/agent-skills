@@ -270638,5 +270638,59 @@
   "description": "查重率算例、安全降重技巧排序、代写买卖论文风险链与撤稿撤学位红线",
   "path": "education/lunwen-chazhong-jiangzhong/SKILL.md",
   "source_batch": "biz-P16t"
+ },
+ {
+  "slug": "jingdong-plus-huiben",
+  "tier": "quality",
+  "category": "finance",
+  "name": "京东PLUS会员与京豆回本",
+  "description": "京东PLUS会员与京豆回本：PLUS价算例、京豆抵现、东券叠加与运费券红线。",
+  "path": "finance/jingdong-plus-huiben/SKILL.md",
+  "source_batch": "biz-P16u"
+ },
+ {
+  "slug": "jingdong-baitiao-fenqi",
+  "tier": "quality",
+  "category": "finance",
+  "name": "京东白条分期与利息",
+  "description": "京东白条分期与利息：分期费率算例、免息期、金条利率对比与上征信红线。",
+  "path": "finance/jingdong-baitiao-fenqi/SKILL.md",
+  "source_batch": "biz-P16u"
+ },
+ {
+  "slug": "jingdong-jiabaoguan-30t",
+  "tier": "quality",
+  "category": "finance",
+  "name": "京东30天价保实操",
+  "description": "京东30天价保实操：价保入口算例、客服补差话术、超期处理与改价返券红线。",
+  "path": "finance/jingdong-jiabaoguan-30t/SKILL.md",
+  "source_batch": "biz-P16u"
+ },
+ {
+  "slug": "jingdong-ziying-panbie",
+  "tier": "quality",
+  "category": "finance",
+  "name": "自营与POP店铺判别",
+  "description": "自营与POP店铺判别：自营标识、售后差异、假货渠道与店铺评分红线。",
+  "path": "finance/jingdong-ziying-panbie/SKILL.md",
+  "source_batch": "biz-P16u"
+ },
+ {
+  "slug": "shanmu-huiyuandian-bijia",
+  "tier": "quality",
+  "category": "finance",
+  "name": "山姆/Costco仓储超市会员回本",
+  "description": "山姆/Costco会员回本：会员费算例、自有品牌、代购加价与大包装浪费红线。",
+  "path": "finance/shanmu-huiyuandian-bijia/SKILL.md",
+  "source_batch": "biz-P16u"
+ },
+ {
+  "slug": "linqishipin-goumai",
+  "tier": "quality",
+  "category": "finance",
+  "name": "临期食品购买与保质期",
+  "description": "临期食品购买与保质期：临期折扣算例、保质期计算、储存条件与假折扣红线。",
+  "path": "finance/linqishipin-goumai/SKILL.md",
+  "source_batch": "biz-P16u"
  }
 ]
