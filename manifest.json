@@ -272396,5 +272396,59 @@
   "path": "parenting/ertong-yongyao-jiliang/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P17z"
+ },
+ {
+  "slug": "liugan-gamao-qubie",
+  "category": "health",
+  "name": "流感与感冒区别",
+  "description": "流感症状重、突发高热全身酸痛，感冒轻，甲流48小时内用奥司他韦，把握疫苗与隔离时机。",
+  "path": "health/liugan-gamao-qubie/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18a"
+ },
+ {
+  "slug": "nuru-xiaodu-geli",
+  "category": "health",
+  "name": "诺如病毒消毒与隔离",
+  "description": "诺如病毒含氯消毒灭活、酒精无效；呕吐物处理七步、隔离期72小时与带病入园红线。",
+  "path": "health/nuru-xiaodu-geli/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18a"
+ },
+ {
+  "slug": "xueyang-yi-jiance",
+  "category": "health",
+  "name": "血氧仪使用与缺氧识别",
+  "description": "血氧标准读数、呼吸频率、俯卧位通气、沉默性缺氧识别与拖延就医红线。",
+  "path": "health/xueyang-yi-jiance/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18a"
+ },
+ {
+  "slug": "xi-bi-fangfa-xuanze",
+  "category": "health",
+  "name": "洗鼻方法与洗鼻器选择",
+  "description": "生理盐水/高渗盐水配比算例、器具选择、儿童洗鼻要点与自来水洗鼻红线。",
+  "path": "health/xi-bi-fangfa-xuanze/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18a"
+ },
+ {
+  "slug": "jinyin-yaxiang-guyao",
+  "category": "health",
+  "name": "金毓婷亚向假药辨药",
+  "description": "正规渠道价格算例、批准文号查询、防伪验证三步与代购假药红线。",
+  "path": "health/jinyin-yaxiang-guyao/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18a"
+ },
+ {
+  "slug": "kouqiang-jiancha-pinlv",
+  "category": "health",
+  "name": "口腔检查频率与洗牙",
+  "description": "半年洗牙算例、洗牙谣言辟谣、低价洗牙套路识别与忍痛拖成重病红线。",
+  "path": "health/kouqiang-jiancha-pinlv/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18a"
  }
 ]
