@@ -270491,5 +270491,59 @@
   "description": "免费领鸡蛋算例、专家讲座话术拆解、包治百病识别与举报红线",
   "path": "health/baojianpin-huixiao-kenglao/SKILL.md",
   "source_batch": "biz-P16q"
+ },
+ {
+  "slug": "anquanzuoyi-fanzhuan-i-size",
+  "tier": "quality",
+  "category": "parenting",
+  "name": "安全座椅选购与反向安装",
+  "description": "安全座椅i-Size标准算例、反向安装时长判断、抱娃坐车风险量化与二手座椅收存红线",
+  "path": "parenting/anquanzuoyi-fanzhuan-i-size/SKILL.md",
+  "source_batch": "biz-P16r"
+ },
+ {
+  "slug": "naifen-chongtiao-duanwei",
+  "tier": "quality",
+  "category": "parenting",
+  "name": "奶粉冲调与段位选择",
+  "description": "奶粉冲调水温算例、转奶过渡方案、海淘与国产注册识别与假粉罐鉴别红线",
+  "path": "parenting/naifen-chongtiao-duanwei/SKILL.md",
+  "source_batch": "biz-P16r"
+ },
+ {
+  "slug": "fushi-tianjia-minjie",
+  "tier": "quality",
+  "category": "parenting",
+  "name": "辅食添加与过敏排查",
+  "description": "6月龄辅食添加顺序算例、高敏食物引入方法、儿童酱油噱头识别与盐糖红线",
+  "path": "parenting/fushi-tianjia-minjie/SKILL.md",
+  "source_batch": "biz-P16r"
+ },
+ {
+  "slug": "yimiao-buzhong-liucheng",
+  "tier": "quality",
+  "category": "parenting",
+  "name": "疫苗接种与延迟补种",
+  "description": "一类二类程序算例、自费疫苗优先级排序、接种反应处理与发热接种红线",
+  "path": "parenting/yimiao-buzhong-liucheng/SKILL.md",
+  "source_batch": "biz-P16r"
+ },
+ {
+  "slug": "xingzaoshu-shibie-jiuzhen",
+  "tier": "quality",
+  "category": "parenting",
+  "name": "性早熟识别与就医",
+  "description": "发育征兆识别算例、骨龄检测解读、抑制针适应症判断与增高针滥用红线",
+  "path": "parenting/xingzaoshu-shibie-jiuzhen/SKILL.md",
+  "source_batch": "biz-P16r"
+ },
+ {
+  "slug": "yuyan-fayu-chikou",
+  "tier": "quality",
+  "category": "parenting",
+  "name": "语言发育与说话晚",
+  "description": "开口里程碑算例、舌系带误区澄清、口吃处理三做三不做与双语影响误区红线",
+  "path": "parenting/yuyan-fayu-chikou/SKILL.md",
+  "source_batch": "biz-P16r"
  }
 ]
