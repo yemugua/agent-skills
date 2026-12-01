@@ -268863,5 +268863,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P15m"
+ },
+ {
+  "slug": "zuanjie-gia-xuangou",
+  "name": "zuanjie-gia-xuangou",
+  "description": "钻戒选购与回收价决策：4C标准表、GIA证书核验、品牌溢价算例、回收折价率红线、定制 vs 品牌怎么选",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15n"
+ },
+ {
+  "slug": "hunsha-zu-buyu-bi",
+  "name": "hunsha-zu-buyu-bi",
+  "description": "租婚纱 vs 买婚纱 vs 跟妆比价：租金档位算例、改衣费陷阱、试纱定金红线、敬酒服搭配省钱方案",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15n"
+ },
+ {
+  "slug": "hunqing-yincang-xiaofei",
+  "name": "hunqing-yincang-xiaofei",
+  "description": "婚庆公司隐形消费拆解：报价单逐项算例、四大金刚单订 vs 套餐、加项话术反制、定金比例红线",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15n"
+ },
+ {
+  "slug": "jiudian-zuixiao-xiaofei",
+  "name": "jiudian-zuixiao-xiaofei",
+  "description": "婚宴酒店最低消费与酒水自带：档期谈判话术、服务费/开瓶费算例、菜单升级套路、退桌规则红线",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15n"
+ },
+ {
+  "slug": "hunnao-disu-weiquan",
+  "name": "hunnao-disu-weiquan",
+  "description": "婚闹低俗环节拒绝与维权：伴娘保护话术、酒店取消环节条款、婚闹侵权算例、报警边界",
+  "category": "legal",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15n"
+ },
+ {
+  "slug": "hunli-yusuan-chaohi",
+  "name": "hunli-yusuan-chaohi",
+  "description": "婚礼预算表与超支撑点：分项预算模板、超支常见项算例、婚礼贷风险、止损决策红线",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15n"
  }
 ]
