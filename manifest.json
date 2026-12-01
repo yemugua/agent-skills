@@ -269835,5 +269835,65 @@
   "version": "2.0.0",
   "source_batch": "biz-P16e",
   "path": "finance/dianzi-laji-huishou-zhan/SKILL.md"
+ },
+ {
+  "slug": "banJiu-huiben-jizhang",
+  "category": "finance",
+  "name": "办酒回本测算与礼簿记账",
+  "description": "办酒回本测算与礼簿记账：办酒成本算例、礼簿登记规范、收礼对账方法与办酒敛财举报红线",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P16f",
+  "path": "finance/banJiu-huiben-jizhang/SKILL.md"
+ },
+ {
+  "slug": "yanxi-bijia-taocan",
+  "category": "finance",
+  "name": "酒店宴席比价与桌数调整",
+  "description": "酒店宴席比价与桌数调整：各档酒店每桌算例、酒水自带谈判话术、临时加桌退桌规则与定金红线",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P16f",
+  "path": "finance/yanxi-bijia-taocan/SKILL.md"
+ },
+ {
+  "slug": "dingzhidanGao-dingjin",
+  "category": "finance",
+  "name": "生日蛋糕定制与退改",
+  "description": "生日蛋糕定制与退改：蛋糕价档算例、定金规则、翻车维权话术与蛋糕刺客红线",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P16f",
+  "path": "finance/dingzhidanGao-dingjin/SKILL.md"
+ },
+ {
+  "slug": "weigui-banjiu-juBao",
+  "category": "legal",
+  "name": "违规酒席/升学宴红线",
+  "description": "违规酒席/升学宴红线：党员干部教师医生办酒规定、移风易俗限桌、被举报后果与合规办酒边界",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P16f",
+  "path": "legal/weigui-banjiu-juBao/SKILL.md"
+ },
+ {
+  "slug": "nongcun-banjiu-beian",
+  "category": "finance",
+  "name": "农村坝坝宴报备与食品安全",
+  "description": "农村坝坝宴报备与食品安全：聚餐报备流程、农村厨师资质、食材留样算例与宴席中毒责任红线",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P16f",
+  "path": "finance/nongcun-banjiu-beian/SKILL.md"
+ },
+ {
+  "slug": "yanxi-yanqi-tuiding",
+  "category": "finance",
+  "name": "宴席延期/取消与退费",
+  "description": "宴席延期/取消与退费：不可抗力退桌算例、改期谈判话术、订金与定金区别与全损红线",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P16f",
+  "path": "finance/yanxi-yanqi-tuiding/SKILL.md"
  }
 ]
