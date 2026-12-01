@@ -271778,5 +271778,65 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P17o"
+ },
+ {
+  "slug": "gaokong-paowu-zhuizze",
+  "category": "legal",
+  "name": "高空抛物与坠物追责",
+  "description": "高空抛物追责算例、整楼补偿规则、监控与报警取证、家长责任红线",
+  "path": "legal/gaokong-paowu-zhuizze/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17p"
+ },
+ {
+  "slug": "zhaoyin-shouquan-kaicha",
+  "category": "legal",
+  "name": "噪音扰民取证与报警",
+  "description": "噪音标准表、取证算例、110报警话术、调解与起诉红线",
+  "path": "legal/zhaoyin-shouquan-kaicha/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17p"
+ },
+ {
+  "slug": "loudao-duiwu-jubao",
+  "category": "legal",
+  "name": "楼道堆物与消防通道",
+  "description": "堆物算例、96119消防举报、清理流程、堵塞追责红线",
+  "path": "legal/loudao-duiwu-jubao/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17p"
+ },
+ {
+  "slug": "yeweihui-licheng-juxuan",
+  "category": "legal",
+  "name": "业委会成立与解聘物业",
+  "description": "双过半表决算例、业委会成立流程、物业交接清单、拒绝撤场红线",
+  "path": "legal/yeweihui-licheng-juxuan/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17p"
+ },
+ {
+  "slug": "gonggong-shouyi-gongshi",
+  "category": "legal",
+  "name": "小区公共收益与物业费公示",
+  "description": "广告/停车收益算例、公示要求、查账函模板、挪用红线",
+  "path": "legal/gonggong-shouyi-gongshi/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17p"
+ },
+ {
+  "slug": "wuye-qianfei-shuibu",
+  "category": "legal",
+  "name": "物业催缴欠费与限水断电",
+  "description": "欠费诉讼算例、服务不达标抗辩、断水断电违法、违约金调减红线",
+  "path": "legal/wuye-qianfei-shuibu/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P17p"
  }
 ]
