@@ -269607,5 +269607,59 @@
   "path": "finance/huaxue-zhuangbei-shouzu/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P16a"
+ },
+ {
+  "slug": "tongzhuangshui-zhenwei-jianbie",
+  "category": "finance",
+  "name": "桶装水真伪与水站选择",
+  "description": "桶装水真伪与水站选择：精品实操指南，含算例、话术与红线。",
+  "path": "finance/tongzhuangshui-zhenwei-jianbie/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P16b"
+ },
+ {
+  "slug": "jingshui-lvxin-huangou",
+  "category": "finance",
+  "name": "净水器换芯渠道与原装价差",
+  "description": "净水器换芯渠道与原装价差：精品实操指南，含算例、话术与红线。",
+  "path": "finance/jingshui-lvxin-huangou/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P16b"
+ },
+ {
+  "slug": "quanwu-jingshui-fangan",
+  "category": "finance",
+  "name": "全屋净水/软水机/前置配置",
+  "description": "全屋净水/软水机/前置配置：精品实操指南，含算例、话术与红线。",
+  "path": "finance/quanwu-jingshui-fangan/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P16b"
+ },
+ {
+  "slug": "ercigongshui-shuixiang",
+  "category": "finance",
+  "name": "二次供水与水箱清洗",
+  "description": "二次供水与水箱清洗：精品实操指南，含算例、话术与红线。",
+  "path": "finance/ercigongshui-shuixiang/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P16b"
+ },
+ {
+  "slug": "shuifei-jieti-yichang",
+  "category": "finance",
+  "name": "阶梯水价与水费异常",
+  "description": "阶梯水价与水费异常：精品实操指南，含算例、话术与红线。",
+  "path": "finance/shuifei-jieti-yichang/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P16b"
+ },
+ {
+  "slug": "tingshui-huifu-fangzhi",
+  "category": "finance",
+  "name": "停水恢复与家庭储水",
+  "description": "停水恢复与家庭储水：精品实操指南，含算例、话术与红线。",
+  "path": "finance/tingshui-huifu-fangzhi/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P16b"
  }
 ]
