@@ -270962,5 +270962,59 @@
   "description": "午睡与午休文化：时长算例、趴睡危害、咖啡因小睡时机与办公室午睡红线。",
   "path": "health/wushui-shichang-kexue/SKILL.md",
   "source_batch": "biz-P16z"
+ },
+ {
+  "slug": "qiangpiao-houbu-jiasubao",
+  "tier": "quality",
+  "category": "travel",
+  "name": "12306抢票候补与加速包套路",
+  "description": "12306抢票候补与加速包套路：候补成功率算例、放票时间节奏、加速包无效原理与代抢风险红线。",
+  "path": "travel/qiangpiao-houbu-jiasubao/SKILL.md",
+  "source_batch": "biz-P17a"
+ },
+ {
+  "slug": "gaotie-gaichian-tuipiao",
+  "tier": "quality",
+  "category": "travel",
+  "name": "高铁改签退票与误车",
+  "description": "高铁改签退票与误车：退票费阶梯算例、改签一次规则、误车当日补救与开车后改签红线。",
+  "path": "travel/gaotie-gaichian-tuipiao/SKILL.md",
+  "source_batch": "biz-P17a"
+ },
+ {
+  "slug": "xueshengpiao-zizhi-heyan",
+  "tier": "quality",
+  "category": "travel",
+  "name": "学生票资质与优惠区间",
+  "description": "学生票资质与优惠区间：核验流程算例、区间不符补差、免票儿童申报与冒用资质红线。",
+  "path": "travel/xueshengpiao-zizhi-heyan/SKILL.md",
+  "source_batch": "biz-P17a"
+ },
+ {
+  "slug": "gaotie-nei-xingwei-guize",
+  "tier": "quality",
+  "category": "travel",
+  "name": "高铁不文明行为与处罚",
+  "description": "高铁不文明行为与处罚：吸烟罚款拘留算例、霸座应对取证、外放记录与失信禁乘红线。",
+  "path": "travel/gaotie-nei-xingwei-guize/SKILL.md",
+  "source_batch": "biz-P17a"
+ },
+ {
+  "slug": "gaotie-xingli-weijinpin",
+  "tier": "quality",
+  "category": "travel",
+  "name": "高铁行李与违禁品清单",
+  "description": "高铁行李与违禁品清单：充电宝限量Wh算例、白酒刀具限带规格、大件托运与藏带红线。",
+  "path": "travel/gaotie-xingli-weijinpin/SKILL.md",
+  "source_batch": "biz-P17a"
+ },
+ {
+  "slug": "chongdianbao-160wh",
+  "tier": "quality",
+  "category": "travel",
+  "name": "充电宝3C与容量新规",
+  "description": "充电宝3C与容量新规：160Wh换算算例、3C标识自查、召回批次查询与托运禁止红线。",
+  "path": "travel/chongdianbao-160wh/SKILL.md",
+  "source_batch": "biz-P17a"
  }
 ]
