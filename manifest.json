@@ -267933,5 +267933,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P14u"
+ },
+ {
+  "name": "lvju-minsu-yuezu",
+  "title": "旅居长租/月租民宿避坑",
+  "slug": "lvju-minsu-yuezu",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14v"
+ },
+ {
+  "name": "fanxiang-lvyou-lengmen",
+  "title": "反向旅游与冷门小城省钱",
+  "slug": "fanxiang-lvyou-lengmen",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14v"
+ },
+ {
+  "name": "bishang-bihan-shiyi",
+  "title": "避寒避暑旅居地选择与健康准备",
+  "slug": "bishang-bihan-shiyi",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14v"
+ },
+ {
+  "name": "jingqu-xiaojiaotong",
+  "title": "景区小交通/索道/观光车避坑",
+  "slug": "jingqu-xiaojiaotong",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14v"
+ },
+ {
+  "name": "zaike-chuanwei-anquan",
+  "title": "出海/海岛/漂流项目安全与维权",
+  "slug": "zaike-chuanwei-anquan",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14v"
+ },
+ {
+  "name": "tekzhongbing-lvyou-yusuan",
+  "title": "特种兵旅游预算与健康红线",
+  "slug": "tekzhongbing-lvyou-yusuan",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14v"
  }
 ]
