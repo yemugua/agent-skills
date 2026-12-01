@@ -269775,5 +269775,65 @@
   "version": "2.0.0",
   "source_batch": "biz-P16d",
   "path": "finance/daiji-xiaohao-shengdian/SKILL.md"
+ },
+ {
+  "slug": "huishou-shouji-yajia",
+  "category": "finance",
+  "name": "旧手机回收价与平台比价",
+  "description": "旧手机回收价与平台比价：爱回收/转转/闲鱼报价算例、验机压价话术拆解、隐私清除步骤与当面交易红线",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P16e",
+  "path": "finance/huishou-shouji-yajia/SKILL.md"
+ },
+ {
+  "slug": "shuju-qianyi-weixin",
+  "category": "finance",
+  "name": "换机数据迁移与微信备份",
+  "description": "换机数据迁移与微信备份：一键换机对比、微信聊天记录迁移步骤、备份恢复验证与丢失记录红线",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P16e",
+  "path": "finance/shuju-qianyi-weixin/SKILL.md"
+ },
+ {
+  "slug": "ishouji-gaizao-yongtu",
+  "category": "finance",
+  "name": "旧手机改造备用机/监控/遥控",
+  "description": "旧手机改造备用机/监控/遥控：改造方案清单、改造成本算例、电池鼓包风险与断更系统红线",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P16e",
+  "path": "finance/ishouji-gaizao-yongtu/SKILL.md"
+ },
+ {
+  "slug": "iudianao-shengji-gutai",
+  "category": "finance",
+  "name": "旧电脑加装内存/换固态升级",
+  "description": "旧电脑加装内存/换固态升级：升级前性价比判断、内存/固态价格算例、兼容性查询与过度升级红线",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P16e",
+  "path": "finance/iudianao-shengji-gutai/SKILL.md"
+ },
+ {
+  "slug": "iupad-pingban-huishou",
+  "category": "finance",
+  "name": "旧平板/相机/无人机回收与置换",
+  "description": "旧平板/相机/无人机回收与置换：残值表、置换补贴算例、官换机识别与电池问题压价红线",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P16e",
+  "path": "finance/iupad-pingban-huishou/SKILL.md"
+ },
+ {
+  "slug": "dianzi-laji-huishou-zhan",
+  "category": "finance",
+  "name": "电子垃圾环保回收与以旧换新",
+  "description": "电子垃圾环保回收与以旧换新：回收站点查找、以旧换新补贴算例、数据销毁红线与电池丢弃风险",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P16e",
+  "path": "finance/dianzi-laji-huishou-zhan/SKILL.md"
  }
 ]
