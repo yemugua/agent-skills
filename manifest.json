@@ -267885,5 +267885,53 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P14t"
+ },
+ {
+  "slug": "wangyueche-jiajia-weiquan",
+  "category": "finance",
+  "name": "wangyueche-jiajia-weiquan",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14u"
+ },
+ {
+  "slug": "hangban-yanwu-suohei",
+  "category": "finance",
+  "name": "hangban-yanwu-suohei",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14u"
+ },
+ {
+  "slug": "gaotie-zhongzhuan-qiang",
+  "category": "finance",
+  "name": "gaotie-zhongzhuan-qiang",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14u"
+ },
+ {
+  "slug": "wupin-yiluo-zhuihui",
+  "category": "finance",
+  "name": "wupin-yiluo-zhuihui",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14u"
+ },
+ {
+  "slug": "jiazhao-guoqi-huany",
+  "category": "legal",
+  "name": "jiazhao-guoqi-huany",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14u"
+ },
+ {
+  "slug": "dongchijixu-hangxu",
+  "category": "finance",
+  "name": "dongchijixu-hangxu",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14u"
  }
 ]
