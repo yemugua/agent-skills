@@ -272767,5 +272767,59 @@
   "path": "pet/chongwu-jifen-haoyong/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P18f"
+ },
+ {
+  "slug": "jianli-yiyezhi-paiban",
+  "category": "career",
+  "name": "简历一页纸排版",
+  "description": "字号行距页边距参数表+两页压一页删留优先级+排版自查清单。",
+  "path": "career/jianli-yiyezhi-paiban/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18g"
+ },
+ {
+  "slug": "jianli-xingweici-lianghua",
+  "category": "career",
+  "name": "简历动词与量化改写",
+  "description": "动词升级表+量化公式与算例+假量化与简历造假红线。",
+  "path": "career/jianli-xingweici-lianghua/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18g"
+ },
+ {
+  "slug": "offer-tanxin-shijian",
+  "category": "career",
+  "name": "offer谈薪时机与话术",
+  "description": "谈薪时机表+区间回应话术+基本工资优先算例+接offer前书面确认清单。",
+  "path": "career/offer-tanxin-shijian/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18g"
+ },
+ {
+  "slug": "ruzhili-ruizhuan-zhengzhuang",
+  "category": "career",
+  "name": "入职体检不合格复查复检",
+  "description": "常见不合格项干预+复查复检权利路径+乙肝检测红线。",
+  "path": "career/ruzhili-ruizhuan-zhengzhuang/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18g"
+ },
+ {
+  "slug": "beijingdiaocha-shuomingshu",
+  "category": "career",
+  "name": "背景调查授权书陷阱",
+  "description": "背调授权书审查表+前雇主红线+时间差异算例+争议话术。",
+  "path": "career/beijingdiaocha-shuomingshu/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18g"
+ },
+ {
+  "slug": "jianzhi-tuiguang-fanyong",
+  "category": "career",
+  "name": "招聘培训费刷单骗局识别",
+  "description": "招聘变培训/刷单变押金识别表+维权路径+拒绝话术。",
+  "path": "career/jianzhi-tuiguang-fanyong/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18g"
  }
 ]
