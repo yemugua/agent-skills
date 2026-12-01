@@ -270383,5 +270383,59 @@
   "tier": "quality",
   "path": "finance/waimai-yinsi-dizhi/SKILL.md",
   "source_batch": "biz-P16o"
+ },
+ {
+  "slug": "diandongche-shangpai-xinguobiao",
+  "tier": "quality",
+  "category": "legal",
+  "name": "电动车上牌与新国标合规",
+  "description": "新国标参数算例、上牌流程材料、超标车过渡期、改装解速处罚红线",
+  "path": "legal/diandongche-shangpai-xinguobiao/SKILL.md",
+  "source_batch": "biz-P16p"
+ },
+ {
+  "slug": "diandongche-chongdian-fanghuo",
+  "tier": "quality",
+  "category": "home",
+  "name": "电动车充电与防火",
+  "description": "充电时长算例、飞线入户危害、楼道禁停、换电柜、起火逃生红线",
+  "path": "home/diandongche-chongdian-fanghuo/SKILL.md",
+  "source_batch": "biz-P16p"
+ },
+ {
+  "slug": "diandongche-xuangou-yusuan",
+  "tier": "quality",
+  "category": "home",
+  "name": "电动车选购与电池类型",
+  "description": "锂电vs铅酸算例、续航虚标识别、二手过户、拼装车红线",
+  "path": "home/diandongche-xuangou-yusuan/SKILL.md",
+  "source_batch": "biz-P16p"
+ },
+ {
+  "slug": "diandongche-shigu-zeren",
+  "tier": "quality",
+  "category": "legal",
+  "name": "电动车事故责任与保险",
+  "description": "撞人责任算例、第三者险、逆行车道规则、私了红线",
+  "path": "legal/diandongche-shigu-zeren/SKILL.md",
+  "source_batch": "biz-P16p"
+ },
+ {
+  "slug": "toukui-3c-xuanze",
+  "tier": "quality",
+  "category": "home",
+  "name": "头盔3C认证与佩戴",
+  "description": "3C标识查验算例、头盔类型、佩戴寿命、假盔红线",
+  "path": "home/toukui-3c-xuanze/SKILL.md",
+  "source_batch": "biz-P16p"
+ },
+ {
+  "slug": "xiaoyudao-xingche-anquan",
+  "tier": "quality",
+  "category": "home",
+  "name": "雨天骑行与刹车安全",
+  "description": "湿滑制动算例、积水路段、碟刹鼓刹保养、胎压、推行红线",
+  "path": "home/xiaoyudao-xingche-anquan/SKILL.md",
+  "source_batch": "biz-P16p"
  }
 ]
