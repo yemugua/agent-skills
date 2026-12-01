@@ -266351,5 +266351,59 @@
   "description": "体脂秤与运动手环比价：测量误差表、价位段算例与APP会员套路",
   "slug": "tizhixheng-xuangou-bijia",
   "path": "finance/tizhixheng-xuangou-bijia/SKILL.md"
+ },
+ {
+  "slug": "maoluan-nao-luanbiao",
+  "name": "猫乱尿乱标与猫砂盆策略",
+  "category": "tool",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13r",
+  "description": "猫乱尿乱标与猫砂盆策略：n+1数量公式、位置/类型排查、猫砂价差算例与纠偏步骤"
+ },
+ {
+  "slug": "gou-puren-baochong-xunlian",
+  "name": "狗扑人爆冲与正向训练",
+  "category": "tool",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13r",
+  "description": "狗扑人爆冲与正向训练：四周随行训练步骤、胸背/头套选型算例、训犬师收费行情与惩罚红线"
+ },
+ {
+  "slug": "xinmao-daojia-yingji",
+  "name": "新猫到家应激与多猫引入",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13r",
+  "description": "新猫到家应激与多猫引入：隔离期天数表、费洛蒙费用算例、打架止损信号与应激红线"
+ },
+ {
+  "slug": "maosha-leixing-bijia",
+  "name": "猫砂类型与月度消耗账",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13r",
+  "description": "猫砂类型与月度消耗账：豆腐/膨润土/混合价差算例、月用量公式、除臭神器智商税清单"
+ },
+ {
+  "slug": "gou-jianshi-luanshi",
+  "name": "狗捡食拒食训练与中毒急救",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13r",
+  "description": "狗捡食拒食训练与中毒急救：拒食训练步骤、户外捡食风险、中毒症状表与就医费用算例"
+ },
+ {
+  "slug": "mao-heixiayin-leihen",
+  "name": "黑下巴泪痕与日常护理",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13r",
+  "description": "黑下巴泪痕与日常护理：成因表、护理产品价差算例、擦洗步骤与就医信号"
  }
 ]
