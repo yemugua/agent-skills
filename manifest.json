@@ -267027,5 +267027,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P14d"
+ },
+ {
+  "slug": "lifadian-banka-taolu",
+  "category": "finance",
+  "name": "理发店办卡套路与余额处置",
+  "description": "理发店办卡套路拆解：办卡话术识别、储值余额法律边界、店铺跑路维权算例与余额清零应对。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14e"
+ },
+ {
+  "slug": "tanfa-ranfa-baojia",
+  "category": "finance",
+  "name": "烫染发报价与药水价差",
+  "description": "烫染发报价拆解：价目表解读、药水档次价差算例、学徒练手风险识别与过敏测试红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14e"
+ },
+ {
+  "slug": "toufa-tuofa-jiuyi",
+  "category": "health",
+  "name": "脱发就医与植发决策",
+  "description": "脱发就医分级与植发决策：雄脱分级判断、药物费用算例、植发价格公式与假植发机构识别。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14e"
+ },
+ {
+  "slug": "ranfaji-guomin-ceshi",
+  "category": "health",
+  "name": "染发剂过敏与自染风险",
+  "description": "染发剂过敏识别与自染安全：成分表关键成分、耳后测试步骤、过敏处置流程与自染省钱算例。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14e"
+ },
+ {
+  "slug": "nanshi-tixu-gongju",
+  "category": "tool",
+  "name": "男士剃须工具选购",
+  "description": "男士剃须工具选购：手动/电动价差算例、刀头更换周期、须后水作用与预算段推荐。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14e"
+ },
+ {
+  "slug": "nanshi-lifabook-barbershop",
+  "category": "finance",
+  "name": "男士理发店与快剪比价",
+  "description": "男士理发店比价：barbershop/快剪/10元快理价差算例、服务内容差异与办卡折扣拆解。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14e"
  }
 ]
