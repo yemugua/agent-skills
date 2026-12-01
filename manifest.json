@@ -273523,5 +273523,59 @@
   "path": "parenting/baobaofeiyu-bijiao/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P18t"
+ },
+ {
+  "tier": "quality",
+  "category": "startup",
+  "name": "baitan-jinhuo-qudao",
+  "description": "摆摊进货：1688/本地批发市场对比，起订量与样品测试，尾货红线",
+  "path": "startup/baitan-jinhuo-qudao/SKILL.md",
+  "source_batch": "biz-P18u",
+  "slug": "baitan-jinhuo-qudao"
+ },
+ {
+  "tier": "quality",
+  "category": "startup",
+  "name": "xiaochi-che-zhengjian",
+  "description": "小吃车与流动摊合规：食品摊贩备案/健康证，城管区域红线",
+  "path": "startup/xiaochi-che-zhengjian/SKILL.md",
+  "source_batch": "biz-P18u",
+  "slug": "xiaochi-che-zhengjian"
+ },
+ {
+  "tier": "quality",
+  "category": "startup",
+  "name": "canyin-banzheng-liucheng",
+  "description": "餐饮开店办证顺序：营业执照→食品经营许可→消防，办证中介红线",
+  "path": "startup/canyin-banzheng-liucheng/SKILL.md",
+  "source_batch": "biz-P18u",
+  "slug": "canyin-banzheng-liucheng"
+ },
+ {
+  "tier": "quality",
+  "category": "startup",
+  "name": "nai-cha-he-huo-fang-keng",
+  "description": "奶茶餐饮合伙开店：股权/出资/退出条款，口头合伙红线",
+  "path": "startup/nai-cha-he-huo-fang-keng/SKILL.md",
+  "source_batch": "biz-P18u",
+  "slug": "nai-cha-he-huo-fang-keng"
+ },
+ {
+  "tier": "quality",
+  "category": "startup",
+  "name": "dianpu-yingye-shijian-ce",
+  "description": "小店营业时间测算：人流时段/人工成本，熬夜班红线",
+  "path": "startup/dianpu-yingye-shijian-ce/SKILL.md",
+  "source_batch": "biz-P18u",
+  "slug": "dianpu-yingye-shijian-ce"
+ },
+ {
+  "tier": "quality",
+  "category": "startup",
+  "name": "xianxia-men-dian-zulin-fang-keng",
+  "description": "线下店租谈判：免租期/递增条款/转让费，顶手费陷阱",
+  "path": "startup/xianxia-men-dian-zulin-fang-keng/SKILL.md",
+  "source_batch": "biz-P18u",
+  "slug": "xianxia-men-dian-zulin-fang-keng"
  }
 ]
