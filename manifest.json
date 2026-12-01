@@ -271016,5 +271016,59 @@
   "description": "充电宝3C与容量新规：160Wh换算算例、3C标识自查、召回批次查询与托运禁止红线。",
   "path": "travel/chongdianbao-160wh/SKILL.md",
   "source_batch": "biz-P17a"
+ },
+ {
+  "slug": "jiaxiao-xuanze-fengxian",
+  "tier": "quality",
+  "category": "finance",
+  "name": "驾校选择与低价套路",
+  "description": "驾校选择与低价套路：学费构成算例、低价班后续收费、外包教练识别、吃拿卡要举报渠道与退费红线。",
+  "path": "finance/jiaxiao-xuanze-fengxian/SKILL.md",
+  "source_batch": "biz-P17b"
+ },
+ {
+  "slug": "xiaofen-xuefa-jiem",
+  "tier": "quality",
+  "category": "legal",
+  "name": "学法减分与买卖分数",
+  "description": "学法减分与买卖分数：学法减分流程与算例、免分途径盘点、买卖分数违法后果、销分代办红线。",
+  "path": "legal/xiaofen-xuefa-jiem/SKILL.md",
+  "source_batch": "biz-P17b"
+ },
+ {
+  "slug": "weizhang-fuyi-shensu",
+  "tier": "quality",
+  "category": "legal",
+  "name": "违章复议与申诉",
+  "description": "违章复议与申诉：违章申诉算例、证据保全方法、复议期限计算、成功率与材料红线。",
+  "path": "legal/weizhang-fuyi-shensu/SKILL.md",
+  "source_batch": "biz-P17b"
+ },
+ {
+  "slug": "kuabeng-siya-liucheng",
+  "tier": "quality",
+  "category": "finance",
+  "name": "小剐蹭私了与报险决策",
+  "description": "小剐蹭私了与报险决策：私了金额算例、报险保费上浮测算、逃逸后果认定、私了后患红线。",
+  "path": "finance/kuabeng-siya-liucheng/SKILL.md",
+  "source_batch": "biz-P17b"
+ },
+ {
+  "slug": "rending-shu-fuhe",
+  "tier": "quality",
+  "category": "legal",
+  "name": "交通事故责任认定与复核",
+  "description": "交通事故责任认定与复核：责任划分算例、认定书内容核对、复核期限、拒签与不领认定书红线。",
+  "path": "legal/rending-shu-fuhe/SKILL.md",
+  "source_batch": "biz-P17b"
+ },
+ {
+  "slug": "sanzhexian-eDu-xuanze",
+  "tier": "quality",
+  "category": "finance",
+  "name": "三者险额度与免赔条款",
+  "description": "三者险额度与免赔条款：100万vs300万保费算例、不计免赔条款、涉水险场景、保费上浮红线。",
+  "path": "finance/sanzhexian-eDu-xuanze/SKILL.md",
+  "source_batch": "biz-P17b"
  }
 ]
