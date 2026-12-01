@@ -267513,5 +267513,65 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P14m"
+ },
+ {
+  "slug": "shouji-xiutu-app",
+  "name": "手机修图APP选择与进阶",
+  "description": "手机修图APP选择与进阶：醒图/美图/免费vs付费算例、预设滤镜坑与隐私授权红线",
+  "category": "tool",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14n",
+  "path": "tool/shouji-xiutu-app/SKILL.md"
+ },
+ {
+  "slug": "xiutu-jiedan-baojia",
+  "name": "修图接单与定价",
+  "description": "修图接单与定价：精修/批量价目表、平台抽成算例、接单渠道与盗图维权",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14n",
+  "path": "finance/xiutu-jiedan-baojia/SKILL.md"
+ },
+ {
+  "slug": "tanshi-jiadan-yusuan",
+  "name": "探店达人起步与接单账",
+  "description": "探店达人起步与接单账：素人探店报价表、免费换vs收费算例、平台规则红线与合同要点",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14n",
+  "path": "finance/tanshi-jiadan-yusuan/SKILL.md"
+ },
+ {
+  "slug": "doujiantouliu-yusuan",
+  "name": "短视频投流与自然流",
+  "description": "短视频投流与自然流：DO+/千川预算算例、ROI计算公式、止损线与坑位陷阱",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14n",
+  "path": "finance/doujiantouliu-yusuan/SKILL.md"
+ },
+ {
+  "slug": "zhibo-weijin-ci",
+  "name": "直播违规与禁词红线",
+  "description": "直播违规与禁词红线：禁词类别表、限流封禁后果、申诉流程与合规话术替换",
+  "category": "legal",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14n",
+  "path": "legal/zhibo-weijin-ci/SKILL.md"
+ },
+ {
+  "slug": "mcn-qianyue-kan",
+  "name": "MCN签约与达人分成",
+  "description": "MCN签约与达人分成：合同条款坑、分成比例算例、解约条件与保底陷阱识别",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14n",
+  "path": "finance/mcn-qianyue-kan/SKILL.md"
  }
 ]
