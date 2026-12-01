@@ -270437,5 +270437,59 @@
   "description": "湿滑制动算例、积水路段、碟刹鼓刹保养、胎压、推行红线",
   "path": "home/xiaoyudao-xingche-anquan/SKILL.md",
   "source_batch": "biz-P16p"
+ },
+ {
+  "slug": "zhongyao-zhuayao-olddaijian",
+  "tier": "quality",
+  "category": "health",
+  "name": "中药抓药与代煎避坑",
+  "description": "中药药房比价算例、代煎避坑清单、真假药师识别与重复抓药红线",
+  "path": "health/zhongyao-zhuayao-olddaijian/SKILL.md",
+  "source_batch": "biz-P16q"
+ },
+ {
+  "slug": "tuina-zhenggu-fengxian",
+  "tier": "quality",
+  "category": "health",
+  "name": "推拿正骨风险与门店选择",
+  "description": "正骨损伤案例算例、资质核查三步、颈骨暴力手法识别与加重病情红线",
+  "path": "health/tuina-zhenggu-fengxian/SKILL.md",
+  "source_batch": "biz-P16q"
+ },
+ {
+  "slug": "yangshengguan-banka-paolu",
+  "tier": "quality",
+  "category": "health",
+  "name": "养生馆办卡与跑路",
+  "description": "养生馆办卡算例、淋巴排毒骗局拆解、免费体验套路与退款红线",
+  "path": "health/yangshengguan-banka-paolu/SKILL.md",
+  "source_batch": "biz-P16q"
+ },
+ {
+  "slug": "minggui-yaocai-jiabi",
+  "tier": "quality",
+  "category": "health",
+  "name": "名贵药材鉴别与掺假",
+  "description": "虫草/燕窝/阿胶克价算例、硫熏打蜡识别、替代品与旅游购物红线",
+  "path": "health/minggui-yaocai-jiabi/SKILL.md",
+  "source_batch": "biz-P16q"
+ },
+ {
+  "slug": "yaojiu-zipei-zhongdu",
+  "tier": "quality",
+  "category": "health",
+  "name": "药酒自配与乌头碱中毒",
+  "description": "泡酒药材算例、乌头碱剂量与中毒表现、外用内服区别与中毒急救红线",
+  "path": "health/yaojiu-zipei-zhongdu/SKILL.md",
+  "source_batch": "biz-P16q"
+ },
+ {
+  "slug": "baojianpin-huixiao-kenglao",
+  "tier": "quality",
+  "category": "health",
+  "name": "保健品会销坑老与神药骗局",
+  "description": "免费领鸡蛋算例、专家讲座话术拆解、包治百病识别与举报红线",
+  "path": "health/baojianpin-huixiao-kenglao/SKILL.md",
+  "source_batch": "biz-P16q"
  }
 ]
