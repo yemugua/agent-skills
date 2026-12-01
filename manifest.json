@@ -272120,5 +272120,59 @@
   "description": "非法集资收益算例、代理退保黑产、犹豫期与12378投诉话术",
   "path": "finance/yangling-juzi-shanwei/SKILL.md",
   "source_batch": "biz-P17u"
+ },
+ {
+  "slug": "hpv-yuyue-nianling",
+  "category": "health",
+  "name": "HPV疫苗预约与年龄扩龄",
+  "description": "HPV疫苗预约与年龄扩龄指南：九价/四价/二价选择算例、社区预约话术、黄牛代抢风险、异地接种流程与退款红线。",
+  "path": "health/hpv-yuyue-nianling/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17v"
+ },
+ {
+  "slug": "tct-hpv-lianhe",
+  "category": "health",
+  "name": "TCT与HPV联合筛查",
+  "description": "TCT与HPV联合筛查指南：筛查间隔算例、阳性结果随访路径、锥切手术适应症与过度治疗红线。",
+  "path": "health/tct-hpv-lianhe/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17v"
+ },
+ {
+  "slug": "yingdaoyan-fanfu-yongyao",
+  "category": "health",
+  "name": "阴道炎反复与洗液误区",
+  "description": "阴道炎反复发作与洗液误区指南：细菌性/霉菌性/滴虫性鉴别算例、栓剂规范用药、洗液过度清洁危害与护理品智商税红线。",
+  "path": "health/yingdaoyan-fanfu-yongyao/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17v"
+ },
+ {
+  "slug": "tongjing-yongyao-hongtang",
+  "category": "health",
+  "name": "痛经用药与红糖水误区",
+  "description": "痛经用药与红糖水误区指南：布洛芬剂量算例、原发性/继发性痛经鉴别、就诊时机与忍痛红线。",
+  "path": "health/tongjing-yongyao-hongtang/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17v"
+ },
+ {
+  "slug": "ruxian-zijian-suifang",
+  "category": "health",
+  "name": "乳腺自检与结节随访",
+  "description": "乳腺自检与结节随访指南：自检手法与时机算例、BI-RADS分级解读、钼靶与B超选择、增生误区红线。",
+  "path": "health/ruxian-zijian-suifang/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17v"
+ },
+ {
+  "slug": "shiguan-liucheng-feiyong",
+  "category": "health",
+  "name": "试管婴儿流程与费用",
+  "description": "试管婴儿流程与费用指南：促排用药算例、一代/二代/三代试管选择、成功率预期与\"包成功\"骗局红线。",
+  "path": "health/shiguan-liucheng-feiyong/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17v"
  }
 ]
