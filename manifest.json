@@ -267687,5 +267687,53 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P14p"
+ },
+ {
+  "slug": "yatao-yinxing-quan",
+  "name": "隐形牙套 vs 金属托槽全周期账",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14q"
+ },
+ {
+  "slug": "zhongyati-jicai-baoxiao",
+  "name": "种植牙集采降价与医保报销",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14q"
+ },
+ {
+  "slug": "ertong-yake-guahao",
+  "name": "儿童牙科首诊与窝沟封闭/涂氟",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14q"
+ },
+ {
+  "slug": "yaoyi-zhensuo-bi",
+  "name": "口腔诊所 vs 公立口腔医院比价",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14q"
+ },
+ {
+  "slug": "yaotong-yabing-liucheng",
+  "name": "牙疼应急处置与就诊分级",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14q"
+ },
+ {
+  "slug": "meibai-tiemian-fengxian",
+  "name": "牙齿美白与贴面风险",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14q"
  }
 ]
