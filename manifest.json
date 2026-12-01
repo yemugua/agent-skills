@@ -270746,5 +270746,59 @@
   "description": "境外医疗与领事保护：旅行保险算例、12308 求助流程、就医步骤与垫付红线。",
   "path": "cross-border/jingwai-yiliao-jiuyuan/SKILL.md",
   "source_batch": "biz-P16v"
+ },
+ {
+  "slug": "shoubiao-xuangou-yusuan",
+  "tier": "quality",
+  "category": "finance",
+  "name": "手表选购与机芯类型",
+  "description": "手表选购与机芯类型：机械/石英/智能三机芯误差与养护成本算例、预算分级、上弦保养与假表鉴定红线。",
+  "path": "finance/shoubiao-xuangou-yusuan/SKILL.md",
+  "source_batch": "biz-P16w"
+ },
+ {
+  "slug": "ertong-shoubiao-yinsi",
+  "tier": "quality",
+  "category": "finance",
+  "name": "儿童电话手表选购与隐私",
+  "description": "儿童电话手表选购与隐私：定位精度算例、通话白名单、隐私泄露风险与拍照偷录红线。",
+  "path": "finance/ertong-shoubiao-yinsi/SKILL.md",
+  "source_batch": "biz-P16w"
+ },
+ {
+  "slug": "yundong-shoubiao-gongneng",
+  "tier": "quality",
+  "category": "finance",
+  "name": "运动手表功能与数据",
+  "description": "运动手表功能与数据：心率血氧准确度算例、睡眠监测、数据参考边界与医疗误导红线。",
+  "path": "finance/yundong-shoubiao-gongneng/SKILL.md",
+  "source_batch": "biz-P16w"
+ },
+ {
+  "slug": "shoubiao-baoyang-xiuhli",
+  "tier": "quality",
+  "category": "finance",
+  "name": "手表保养与维修避坑",
+  "description": "手表保养与维修避坑：洗油周期算例、换电池价格表、划痕修复与乱换件红线。",
+  "path": "finance/shoubiao-baoyang-xiuhli/SKILL.md",
+  "source_batch": "biz-P16w"
+ },
+ {
+  "slug": "gaofang-biao-juquan",
+  "tier": "quality",
+  "category": "finance",
+  "name": "高仿表与假表维权",
+  "description": "高仿表与假表维权：高仿档位算例、鉴定渠道、平台投诉流程与售假举报红线。",
+  "path": "finance/gaofang-biao-juquan/SKILL.md",
+  "source_batch": "biz-P16w"
+ },
+ {
+  "slug": "ershou-shoubiao-huishou",
+  "tier": "quality",
+  "category": "finance",
+  "name": "二手表回收与保值",
+  "description": "二手表回收与保值：回收折价算例、行情查询、渠道对比与掉包调换红线。",
+  "path": "finance/ershou-shoubiao-huishou/SKILL.md",
+  "source_batch": "biz-P16w"
  }
 ]
