@@ -272012,5 +272012,59 @@
   "path": "home/zizhi-shiwu-anquan/SKILL.md",
   "source_batch": "biz-P17s",
   "tier": "quality"
+ },
+ {
+  "slug": "lixiao-shouxu-qingdan",
+  "tier": "quality",
+  "category": "college-life",
+  "name": "Lixiao Shouxu Qingdan",
+  "description": "离校手续与档案去向：离校清单算例、档案转出、党组织转接与档案自持红线",
+  "path": "college-life/lixiao-shouxu-qingdan/SKILL.md",
+  "source_batch": "biz-P17t"
+ },
+ {
+  "slug": "biyezheng-buling-chenwei",
+  "tier": "quality",
+  "category": "college-life",
+  "name": "Biyezheng Buling Chenwei",
+  "description": "毕业证学位证领取与补办：领取流程、丢失证明补办、图像采集与押证违法红线",
+  "path": "college-life/biyezheng-buling-chenwei/SKILL.md",
+  "source_batch": "biz-P17t"
+ },
+ {
+  "slug": "peixundai-biye-xianjing",
+  "tier": "quality",
+  "category": "finance",
+  "name": "Peixundai Biye Xianjing",
+  "description": "培训贷与毕业生入职陷阱：培训贷算例、扣押证件、传销招聘与刷单骗局红线",
+  "path": "finance/peixundai-biye-xianjing/SKILL.md",
+  "source_batch": "biz-P17t"
+ },
+ {
+  "slug": "biyepai-sheying-cehua",
+  "tier": "quality",
+  "category": "college-life",
+  "name": "Biyepai Sheying Cehua",
+  "description": "毕业照拍摄与跟拍预算：学士服拍摄算例、全班合影、无人机与跟拍加价红线",
+  "path": "college-life/biyepai-sheying-cehua/SKILL.md",
+  "source_batch": "biz-P17t"
+ },
+ {
+  "slug": "zhuxuedaikuan-huankuan-kaishi",
+  "tier": "quality",
+  "category": "finance",
+  "name": "Zhuxuedaikuan Huankuan Kaishi",
+  "description": "助学贷款还款开始：还款计划算例、提前还款、逾期影响与宽限期红线",
+  "path": "finance/zhuxuedaikuan-huankuan-kaishi/SKILL.md",
+  "source_batch": "biz-P17t"
+ },
+ {
+  "slug": "sanfanghuiyue-weiYueJin",
+  "tier": "quality",
+  "category": "college-life",
+  "name": "Sanfanghuiyue Weiyuejin",
+  "description": "三方协议毁约与违约金：毁约流程算例、违约金上限、换offer与空白三方红线",
+  "path": "college-life/sanfanghuiyue-weiYueJin/SKILL.md",
+  "source_batch": "biz-P17t"
  }
 ]
