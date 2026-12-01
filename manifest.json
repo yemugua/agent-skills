@@ -267573,5 +267573,65 @@
   "version": "2.0.0",
   "source_batch": "biz-P14n",
   "path": "finance/mcn-qianyue-kan/SKILL.md"
+ },
+ {
+  "slug": "shipin-tianjiaji-kanpai",
+  "name": "食品配料表添加剂解读",
+  "description": "食品配料表添加剂解读：常见添加剂分类速查表、高危信号识别、儿童食品选择标准与性价比算例",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14o",
+  "path": "health/shipin-tianjiaji-kanpai/SKILL.md"
+ },
+ {
+  "slug": "cangu-chufang-weisheng",
+  "name": "餐厅后厨卫生暗访与选店",
+  "description": "餐厅后厨卫生暗访与选店：明厨亮灶判断方法、差评卫生信号识别、疑似食物中毒应急步骤与举报奖励算例",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14o",
+  "path": "health/cangu-chufang-weisheng/SKILL.md"
+ },
+ {
+  "slug": "wailei-dian-zhengshu",
+  "name": "外卖商家证照与无证经营",
+  "description": "外卖商家证照与无证经营：双证查询步骤、无证举报流程、十倍赔偿算例与平台连带责任维权",
+  "category": "legal",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14o",
+  "path": "legal/wailei-dian-zhengshu/SKILL.md"
+ },
+ {
+  "slug": "ershou-yan-you-bianzhi",
+  "name": "食用油变质与选择",
+  "description": "食用油变质与选择：常见油类烟点与性价比对比表、开封后保质期、哈喇味危害识别与桶装小瓶装算例",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14o",
+  "path": "health/ershou-yan-you-bianzhi/SKILL.md"
+ },
+ {
+  "slug": "lengdong-shipin-anquan",
+  "name": "冷冻食品选购与解冻安全",
+  "description": "冷冻食品选购与解冻安全：冷链断链信号识别、解冻方式对比、复冻红线与分装省钱算例",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14o",
+  "path": "health/lengdong-shipin-anquan/SKILL.md"
+ },
+ {
+  "slug": "wajiazhuan-zhengji",
+  "name": "假鸡蛋注水肉谣言与真问题",
+  "description": "假鸡蛋注水肉等谣言与真问题：谣言辟谣速查表、真实风险清单、买肉验肉步骤与维权算例",
+  "category": "health",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14o",
+  "path": "health/wajiazhuan-zhengji/SKILL.md"
  }
 ]
