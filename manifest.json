@@ -269837,14 +269837,14 @@
   "path": "finance/dianzi-laji-huishou-zhan/SKILL.md"
  },
  {
-  "slug": "banJiu-huiben-jizhang",
+  "slug": "banjiu-huiben-jizhang",
   "category": "finance",
   "name": "办酒回本测算与礼簿记账",
   "description": "办酒回本测算与礼簿记账：办酒成本算例、礼簿登记规范、收礼对账方法与办酒敛财举报红线",
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P16f",
-  "path": "finance/banJiu-huiben-jizhang/SKILL.md"
+  "path": "finance/banjiu-huiben-jizhang/SKILL.md"
  },
  {
   "slug": "yanxi-bijia-taocan",
@@ -269857,24 +269857,24 @@
   "path": "finance/yanxi-bijia-taocan/SKILL.md"
  },
  {
-  "slug": "dingzhidanGao-dingjin",
+  "slug": "dingzhidangao-dingjin",
   "category": "finance",
   "name": "生日蛋糕定制与退改",
   "description": "生日蛋糕定制与退改：蛋糕价档算例、定金规则、翻车维权话术与蛋糕刺客红线",
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P16f",
-  "path": "finance/dingzhidanGao-dingjin/SKILL.md"
+  "path": "finance/dingzhidangao-dingjin/SKILL.md"
  },
  {
-  "slug": "weigui-banjiu-juBao",
+  "slug": "weigui-banjiu-jubao",
   "category": "legal",
   "name": "违规酒席/升学宴红线",
   "description": "违规酒席/升学宴红线：党员干部教师医生办酒规定、移风易俗限桌、被举报后果与合规办酒边界",
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P16f",
-  "path": "legal/weigui-banjiu-juBao/SKILL.md"
+  "path": "legal/weigui-banjiu-jubao/SKILL.md"
  },
  {
   "slug": "nongcun-banjiu-beian",
