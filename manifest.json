@@ -255801,7 +255801,8 @@
   "description": "二手房资金监管：监管账户vs直付风险对比、定金-首付-尾款支付节点与解押过户顺序、被中介劝「免监管」时的损失算例。",
   "tier": "quality",
   "version": "2.0.0",
-  "source_batch": "biz-P6c"
+  "source_batch": "biz-P6c",
+  "path": "finance/ershoufang-zijin-jianguan/SKILL.md"
  },
  {
   "slug": "caichan-baoquan-shenqing",
@@ -270274,5 +270275,59 @@
   "tier": "quality",
   "path": "health/ai-zhishaicha-shiyi/SKILL.md",
   "source_batch": "biz-P16m"
+ },
+ {
+  "slug": "maifang-shoufu-rending",
+  "category": "finance",
+  "name": "首套二套认定与首付规划",
+  "description": "首套二套认定与首付规划：认房不认贷规则算例+首付比例测算+公积金vs商贷组合+假流水红线",
+  "tier": "quality",
+  "path": "finance/maifang-shoufu-rending/SKILL.md",
+  "source_batch": "biz-P16n"
+ },
+ {
+  "slug": "fangdai-lilv-lpr",
+  "category": "finance",
+  "name": "房贷利率LPR与提前还款",
+  "description": "房贷利率LPR与提前还款：等额本息vs本金算例+提前还款最佳时点+违约金+转贷陷阱红线",
+  "tier": "quality",
+  "path": "finance/fangdai-lilv-lpr/SKILL.md",
+  "source_batch": "biz-P16n"
+ },
+ {
+  "slug": "shoulouchu-kanfang-qianbi",
+  "category": "finance",
+  "name": "售楼处看房避坑清单",
+  "description": "售楼处看房避坑：沙盘样板间话术算例+公摊得房率+腰线层槽钢层+五证不全红线",
+  "tier": "quality",
+  "path": "finance/shoulouchu-kanfang-qianbi/SKILL.md",
+  "source_batch": "biz-P16n"
+ },
+ {
+  "slug": "ershoufang-jianguan-bikan",
+  "category": "finance",
+  "name": "二手房交易资金监管避坑",
+  "description": "二手房资金监管避坑：中介费谈判算例+查封抵押核查+满五唯一税费+私下过户红线",
+  "tier": "quality",
+  "path": "finance/ershoufang-jianguan-bikan/SKILL.md",
+  "source_batch": "biz-P16n"
+ },
+ {
+  "slug": "zhuangxiu-quanbao-zengxiang",
+  "category": "finance",
+  "name": "装修全包半包与增项",
+  "description": "装修全包半包与增项：合同价算例+增项识别+水电改造猫腻+保修条款红线",
+  "tier": "quality",
+  "path": "finance/zhuangxiu-quanbao-zengxiang/SKILL.md",
+  "source_batch": "biz-P16n"
+ },
+ {
+  "slug": "yanfang-konggu-loushui",
+  "category": "finance",
+  "name": "验房流程与问题维权",
+  "description": "验房流程与问题维权：空鼓开裂清单算例+闭水试验+拒收条件+物业费红线",
+  "tier": "quality",
+  "path": "finance/yanfang-konggu-loushui/SKILL.md",
+  "source_batch": "biz-P16n"
  }
 ]
