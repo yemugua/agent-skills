@@ -273739,5 +273739,59 @@
   "path": "education/ertong-jinshi-fangkong-shicao/SKILL.md",
   "source_batch": "biz-P18x",
   "tier": "quality"
+ },
+ {
+  "slug": "manghe-baohe-chaojia",
+  "category": "video",
+  "name": "盲盒炒价与价差套利",
+  "description": "隐藏款概率拆解、抽盒机算力账、二级市场价差与接盘红线",
+  "path": "video/manghe-baohe-chaojia/SKILL.md",
+  "source_batch": "biz-P18y",
+  "tier": "quality"
+ },
+ {
+  "slug": "guzi-chigu-huandai",
+  "category": "video",
+  "name": "吃谷入坑与痛包预算",
+  "description": "吧唧/立牌/色纸价位表、痛包DIY预算、代购跑路红线",
+  "path": "video/guzi-chigu-huandai/SKILL.md",
+  "source_batch": "biz-P18y",
+  "tier": "quality"
+ },
+ {
+  "slug": "shouchen-shuzi-zhenjia",
+  "category": "video",
+  "name": "手办正品与盗版鉴别",
+  "description": "GSC/T社刻印识别、闲鱼购入验货流程",
+  "path": "video/shouchen-shuzi-zhenjia/SKILL.md",
+  "source_batch": "biz-P18y",
+  "tier": "quality"
+ },
+ {
+  "slug": "jipiao-choupan-bijia",
+  "category": "video",
+  "name": "集邮与纪念币预约比价",
+  "description": "银行预约流程、市场溢价、发行量与炒作红线",
+  "path": "video/jipiao-choupan-bijia/SKILL.md",
+  "source_batch": "biz-P18y",
+  "tier": "quality"
+ },
+ {
+  "slug": "wenwan-shouchuan-xuanze",
+  "category": "video",
+  "name": "手串挑选与盘玩保养",
+  "description": "小叶紫檀/星月菩提价差、盘玩保养、染料做旧红线",
+  "path": "video/wenwan-shouchuan-xuanze/SKILL.md",
+  "source_batch": "biz-P18y",
+  "tier": "quality"
+ },
+ {
+  "slug": "zihua-vlog-shijia",
+  "category": "video",
+  "name": "旅行vlog拍摄剪辑实操",
+  "description": "分镜清单、卡点音乐版权、平台流量分成算例",
+  "path": "video/zihua-vlog-shijia/SKILL.md",
+  "source_batch": "biz-P18y",
+  "tier": "quality"
  }
 ]
