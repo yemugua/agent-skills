@@ -267351,5 +267351,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P14j"
+ },
+ {
+  "slug": "chongwu-jiyang-bijia",
+  "category": "finance",
+  "name": "宠物寄养方式比价",
+  "description": "宠物店/医院/家庭寄养三种方式价差算例、节假日涨价规律、应激观察清单与意外责任约定模板。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14k"
+ },
+ {
+  "slug": "chongwu-tuoyun-liucheng",
+  "category": "tool",
+  "name": "宠物航空托运全流程",
+  "description": "宠物有氧舱/随机托运费用算例、检疫证明办理步骤、短鼻犬高温禁运红线与应激准备清单。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14k"
+ },
+ {
+  "slug": "daichong-chuxing-cehua",
+  "category": "finance",
+  "name": "携宠出游与宠物友好住宿",
+  "description": "携宠出游全流程：友好酒店筛选方法、押金清洁费算例、景点宠物政策查询渠道与装备清单。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14k"
+ },
+ {
+  "slug": "chongwu-yunche-yingji",
+  "category": "health",
+  "name": "宠物晕车与车内安全",
+  "description": "宠物晕车信号识别表、晕车药使用红线、安全带/航空箱选择算例与夏季车内中暑急救。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14k"
+ },
+ {
+  "slug": "chongwu-raomin-tousu",
+  "category": "legal",
+  "name": "宠物扰民投诉与被投诉应对",
+  "description": "宠物噪音异味被投诉的应对流程、调解话术模板、处罚标准与养犬公约边界。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14k"
+ },
+ {
+  "slug": "chongwu-binzang-liucheng",
+  "category": "health",
+  "name": "宠物临终关怀与殡葬",
+  "description": "宠物安乐决策参考、火化/埋葬价目算例、无证殡葬机构的坑与纪念服务选择。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14k"
  }
 ]
