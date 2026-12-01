@@ -268407,5 +268407,59 @@
   "version": "2.0.0",
   "source_batch": "biz-P15d",
   "path": "legal/xiaoxiangquuan-paizhao/SKILL.md"
+ },
+ {
+  "slug": "linqi-shipin-haotemai",
+  "name": "临期食品折扣店薅羊毛",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15e",
+  "path": "finance/linqi-shipin-haotemai/SKILL.md"
+ },
+ {
+  "slug": "huiyuandian-yuesuan-ce",
+  "name": "山姆开市客会员店值不值",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15e",
+  "path": "finance/huiyuandian-yuesuan-ce/SKILL.md"
+ },
+ {
+  "slug": "jiaqian-bufu-jieshuan",
+  "name": "超市价签标价不符与缺斤短两",
+  "category": "legal",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15e",
+  "path": "legal/jiaqian-bufu-jieshuan/SKILL.md"
+ },
+ {
+  "slug": "shengxian-app-duibi",
+  "name": "生鲜APP比价与坏果赔付",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15e",
+  "path": "finance/shengxian-app-duibi/SKILL.md"
+ },
+ {
+  "slug": "shequ-tuangou-fengxian",
+  "name": "社群团购与团长跑路",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15e",
+  "path": "finance/shequ-tuangou-fengxian/SKILL.md"
+ },
+ {
+  "slug": "dacu-mandi-cehua",
+  "name": "大促满减凑单与价保",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15e",
+  "path": "finance/dacu-mandi-cehua/SKILL.md"
  }
 ]
