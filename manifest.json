@@ -269337,5 +269337,59 @@
   "path": "finance/baihuo-lengjingqi-qingdan/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P15v"
+ },
+ {
+  "slug": "kuandai-xuTanfei-tiSu",
+  "category": "finance",
+  "name": "宽带续费迁移提速谈判",
+  "description": "宽带续费价vs新户价算例+携号转网威胁话术+迁移流程+提速包智商税红线",
+  "path": "finance/kuandai-xuTanfei-tiSu/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P15w"
+ },
+ {
+  "slug": "huiyuan-pinche-gongxiang",
+  "category": "finance",
+  "name": "会员拼车合租",
+  "description": "视频音乐会员年卡拼车算例+拼车渠道风险+共享账号风控+主账号红线",
+  "path": "finance/huiyuan-pinche-gongxiang/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P15w"
+ },
+ {
+  "slug": "ziDongxufe-huiyuan-quxiao",
+  "category": "finance",
+  "name": "自动续费取消与退费",
+  "description": "各平台自动续费取消路径表+扣款追回话术+会员刺客识别+投诉渠道",
+  "path": "finance/ziDongxufe-huiyuan-quxiao/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P15w"
+ },
+ {
+  "slug": "wangpan-huiyuan-bi",
+  "category": "finance",
+  "name": "网盘会员比价与限速",
+  "description": "百度阿里迅雷会员价差算例+限速策略+多盘组合方案+隐私风险红线",
+  "path": "finance/wangpan-huiyuan-bi/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P15w"
+ },
+ {
+  "slug": "youxizhuji-dingyue",
+  "category": "finance",
+  "name": "游戏主机与订阅服务",
+  "description": "PS5/Switch/XGPU年费算例+光盘vs数字+二手游戏回血+锁服红线",
+  "path": "finance/youxizhuji-dingyue/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P15w"
+ },
+ {
+  "slug": "gaunggao-zifu-xixi",
+  "category": "finance",
+  "name": "付费自习共享办公健身房对比",
+  "description": "三类场所月费算例+适用人群+预售卡风险+跑路预兆红线",
+  "path": "finance/gaunggao-zifu-xixi/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P15w"
  }
 ]
