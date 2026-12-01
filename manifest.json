@@ -272066,5 +272066,59 @@
   "description": "三方协议毁约与违约金：毁约流程算例、违约金上限、换offer与空白三方红线",
   "path": "college-life/sanfanghuiyue-weiyuejin/SKILL.md",
   "source_batch": "biz-P17t"
+ },
+ {
+  "slug": "yanglingjin-jisuan-goucheng",
+  "tier": "quality",
+  "category": "finance",
+  "name": "养老金计算与构成",
+  "description": "基础+个人账户养老金算例、缴费档次选择、视同缴费认定与档案红线",
+  "path": "finance/yanglingjin-jisuan-goucheng/SKILL.md",
+  "source_batch": "biz-P17u"
+ },
+ {
+  "slug": "shebao-duanjiao-bujiao",
+  "tier": "quality",
+  "category": "finance",
+  "name": "社保断缴补缴与灵活就业",
+  "description": "断缴影响算例、灵活就业vs挂靠对比、补缴政策与挂靠违法红线",
+  "path": "finance/shebao-duanjiao-bujiao/SKILL.md",
+  "source_batch": "biz-P17u"
+ },
+ {
+  "slug": "tuixiu-di-rending",
+  "tier": "quality",
+  "category": "finance",
+  "name": "退休地认定与多地缴费",
+  "description": "10年退休地算例、临时账户识别、归集转移操作与重复参保红线",
+  "path": "finance/tuixiu-di-rending/SKILL.md",
+  "source_batch": "biz-P17u"
+ },
+ {
+  "slug": "geren-yanglingjin-hu",
+  "tier": "quality",
+  "category": "finance",
+  "name": "个人养老金账户与抵税",
+  "description": "12000元额度抵税算例、开户薅羊毛、产品选择与提前支取红线",
+  "path": "finance/geren-yanglingjin-hu/SKILL.md",
+  "source_batch": "biz-P17u"
+ },
+ {
+  "slug": "nianjianxian-irr-bijia",
+  "tier": "quality",
+  "category": "finance",
+  "name": "年金险与增额寿收益对比",
+  "description": "IRR计算算例、演示利率vs保底利率、销售误导识别与12378红线",
+  "path": "finance/nianjianxian-irr-bijia/SKILL.md",
+  "source_batch": "biz-P17u"
+ },
+ {
+  "slug": "yangling-juzi-shanwei",
+  "tier": "quality",
+  "category": "finance",
+  "name": "养老集资骗局与退保维权",
+  "description": "非法集资收益算例、代理退保黑产、犹豫期与12378投诉话术",
+  "path": "finance/yangling-juzi-shanwei/SKILL.md",
+  "source_batch": "biz-P17u"
  }
 ]
