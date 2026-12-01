@@ -273361,5 +273361,59 @@
   "description": "长途旅行随身药箱：晕车/腹泻/感冒常备清单，入境禁药红线",
   "path": "travel/chuxing-jiankang-daiyao/SKILL.md",
   "source_batch": "biz-P18q"
+ },
+ {
+  "name": "民宿选房差评怎么读",
+  "slug": "minsuxuan-fang-chaxiang",
+  "category": "travel",
+  "description": "民宿选房差评怎么读",
+  "path": "travel/minsuxuan-fang-chaxiang/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18r"
+ },
+ {
+  "name": "民宿退订时间线",
+  "slug": "minsutui-ding-shijian",
+  "category": "travel",
+  "description": "民宿退订时间线",
+  "path": "travel/minsutui-ding-shijian/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18r"
+ },
+ {
+  "name": "酒店房型选择",
+  "slug": "jiudian-fangxing-xuanze",
+  "category": "travel",
+  "description": "酒店房型选择",
+  "path": "travel/jiudian-fangxing-xuanze/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18r"
+ },
+ {
+  "name": "出境流量包比较",
+  "slug": "chujing-liuliangbao-bijiao",
+  "category": "travel",
+  "description": "出境流量包比较",
+  "path": "travel/chujing-liuliangbao-bijiao/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18r"
+ },
+ {
+  "name": "旅游签证材料清单",
+  "slug": "lvyou-qianzheng-cailliao",
+  "category": "travel",
+  "description": "旅游签证材料清单",
+  "path": "travel/lvyou-qianzheng-cailliao/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18r"
+ },
+ {
+  "name": "跟团游合同审查",
+  "slug": "lvyou-he-tong-shencha",
+  "category": "travel",
+  "description": "跟团游合同审查",
+  "path": "travel/lvyou-he-tong-shencha/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18r"
  }
 ]
