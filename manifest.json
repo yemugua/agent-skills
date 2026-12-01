@@ -266830,5 +266830,47 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P13z"
+ },
+ {
+  "slug": "chuangdian-xuanbi-jia",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14a"
+ },
+ {
+  "slug": "shafa-kejibu-pi",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14a"
+ },
+ {
+  "slug": "shimu-jiaju-shibie",
+  "category": "tool",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14a"
+ },
+ {
+  "slug": "zheguanglian-dingzhi",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14a"
+ },
+ {
+  "slug": "xianyu-chujiaju-liucheng",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14a"
+ },
+ {
+  "slug": "jiaju-weixiu-buyao",
+  "category": "tool",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14a"
  }
 ]
