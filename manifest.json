@@ -272605,5 +272605,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P18d"
+ },
+ {
+  "slug": "daijia-heidaijia-shibie",
+  "category": "travel",
+  "name": "正规代驾平台与黑代驾识别",
+  "description": "资质核验三步+保险覆盖一句话筛查+马甲转私单套路+5000元事故代价算例+取消订单改私付红线。",
+  "path": "travel/daijia-heidaijia-shibie/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18d"
+ },
+ {
+  "slug": "daijia-jiaoche-jiancha",
+  "category": "travel",
+  "name": "代驾交车检查与泊车交接",
+  "description": "接车基线60秒录像+灯档窗门位五字诀+电瓶泡水千元级算例+新剐蹭当天报备流程+私了与隔天举证红线。",
+  "path": "travel/daijia-jiaoche-jiancha/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18d"
+ },
+ {
+  "slug": "daijia-fapiao-baoxiao",
+  "category": "travel",
+  "name": "代驾发票开具与商务报销",
+  "description": "电子发票申请路径+税号核对+报销三件套+企业版95折年省288元算例+虚开与个人抬头红线。",
+  "path": "travel/daijia-fapiao-baoxiao/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18d"
+ },
+ {
+  "slug": "daijia-jiaochen-anquan-shezhi",
+  "category": "travel",
+  "name": "代驾叫车流程与下单安全设置",
+  "description": "定位纠偏+预约单选择+车牌核对+行程分享录音偏航告警四开关+关闭安全功能与捎人红线。",
+  "path": "travel/daijia-jiaochen-anquan-shezhi/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18d"
+ },
+ {
+  "slug": "daijia-changtui-kuacheng",
+  "category": "travel",
+  "name": "代驾长途与跨城服务约定",
+  "description": "85公里506元vs380元算例+四件事留痕模板+组合方案对比+中途加价与交钥匙红线。",
+  "path": "travel/daijia-changtui-kuacheng/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18d"
+ },
+ {
+  "slug": "daijia-quxiao-gaiqi",
+  "category": "travel",
+  "name": "代驾预约改期与取消费",
+  "description": "接单前后取消费差算例+预约单免费改期+误触退款话术+恶意取消与伪造截图红线。",
+  "path": "travel/daijia-quxiao-gaiqi/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P18d"
  }
 ]
