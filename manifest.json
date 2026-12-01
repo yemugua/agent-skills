@@ -270003,5 +270003,59 @@
   "path": "finance/wuyan-hangban-xuanze/SKILL.md",
   "source_batch": "biz-P16h",
   "tier": "quality"
+ },
+ {
+  "slug": "guobu-jiadian-huanxin",
+  "category": "finance",
+  "name": "guobu-jiadian-huanxin",
+  "description": "家电以旧换新国补申领：补贴资格核验、品类上限、算例与先涨价后补贴红线。",
+  "path": "finance/guobu-jiadian-huanxin/SKILL.md",
+  "source_batch": "biz-P16i",
+  "tier": "quality"
+ },
+ {
+  "slug": "shouji-guobu-shenling",
+  "category": "finance",
+  "name": "shouji-guobu-shenling",
+  "description": "手机平板国补入口与上限：价档算例、线上线下差异、翻新机辨识与资格占用红线。",
+  "path": "finance/shouji-guobu-shenling/SKILL.md",
+  "source_batch": "biz-P16i",
+  "tier": "quality"
+ },
+ {
+  "slug": "dacu-shijian-gonglve",
+  "category": "finance",
+  "name": "dacu-shijian-gonglve",
+  "description": "双11/618大促时间表与攻略：预售现货时点、定金膨胀算例、先涨后降识别与凑单红线。",
+  "path": "finance/dacu-shijian-gonglve/SKILL.md",
+  "source_batch": "biz-P16i",
+  "tier": "quality"
+ },
+ {
+  "slug": "jiabao-shenqing-liucheng",
+  "category": "finance",
+  "name": "jiabao-shenqing-liucheng",
+  "description": "价保申请与降价补偿：价保期规则、客服补差话术、超期算例与退款重拍红线。",
+  "path": "finance/jiabao-shenqing-liucheng/SKILL.md",
+  "source_batch": "biz-P16i",
+  "tier": "quality"
+ },
+ {
+  "slug": "coufan-jisuan-coufang",
+  "category": "finance",
+  "name": "coufan-jisuan-coufang",
+  "description": "跨店满减凑单数学：满减门槛算例、凑单退款实操、先退后拍风险与套购红线。",
+  "path": "finance/coufan-jisuan-coufang/SKILL.md",
+  "source_batch": "biz-P16i",
+  "tier": "quality"
+ },
+ {
+  "slug": "xiaoliang-gongju-bijia",
+  "category": "finance",
+  "name": "xiaoliang-gongju-bijia",
+  "description": "历史价比价工具与克重虚标：历史价查询、净含量算例、规格缩水识别与赠品维权红线。",
+  "path": "finance/xiaoliang-gongju-bijia/SKILL.md",
+  "source_batch": "biz-P16i",
+  "tier": "quality"
  }
 ]
