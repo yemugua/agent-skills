@@ -273037,5 +273037,59 @@
   "description": "宽带断网排障五步：光猫红灯/LOID丢失/WiFi满格没网，报修话术与上门验收",
   "path": "tech/kuandai-guzhang-paicha/SKILL.md",
   "source_batch": "biz-P18k"
+ },
+ {
+  "slug": "jiushouji-gujia-huibi",
+  "tier": "quality",
+  "category": "tech",
+  "name": "旧手机回收估价避坑：线上估价与上门压价的价差真相，拆机报告压价话术反制",
+  "description": "旧手机回收估价避坑：线上估价与上门压价的价差真相，拆机报告压价话术反制",
+  "path": "tech/jiushouji-gujia-huibi/SKILL.md",
+  "source_batch": "biz-P18l"
+ },
+ {
+  "slug": "shouji-yifujiaoyi-anquan",
+  "tier": "quality",
+  "category": "tech",
+  "name": "二手手机面交安全：验机流程/资金担保/平台官方验机，防调包防跑单",
+  "description": "二手手机面交安全：验机流程/资金担保/平台官方验机，防调包防跑单",
+  "path": "tech/shouji-yifujiaoyi-anquan/SKILL.md",
+  "source_batch": "biz-P18l"
+ },
+ {
+  "slug": "xuexi-pingban-xuanze",
+  "tier": "quality",
+  "category": "tech",
+  "name": "学习平板怎么选：家长管控/护眼认证/系统生态对比，防游戏侧门",
+  "description": "学习平板怎么选：家长管控/护眼认证/系统生态对比，防游戏侧门",
+  "path": "tech/xuexi-pingban-xuanze/SKILL.md",
+  "source_batch": "biz-P18l"
+ },
+ {
+  "slug": "zhuomian-buzhi-yusuan",
+  "tier": "quality",
+  "category": "tech",
+  "name": "工位桌面布置预算：显示器支架/键鼠/灯光档位价差，颈椎角度与健康红线",
+  "description": "工位桌面布置预算：显示器支架/键鼠/灯光档位价差，颈椎角度与健康红线",
+  "path": "tech/zhuomian-buzhi-yusuan/SKILL.md",
+  "source_batch": "biz-P18l"
+ },
+ {
+  "slug": "shouji-huandianchi-qudao",
+  "tier": "quality",
+  "category": "tech",
+  "name": "手机换电池渠道对比：官方与第三方价差/电池品质差异，防水失效红线",
+  "description": "手机换电池渠道对比：官方与第三方价差/电池品质差异，防水失效红线",
+  "path": "tech/shouji-huandianchi-qudao/SKILL.md",
+  "source_batch": "biz-P18l"
+ },
+ {
+  "slug": "ershou-shuma-baoyang",
+  "tier": "quality",
+  "category": "tech",
+  "name": "二手数码验货宝与质保：平台验机报告怎么读/7天无理由/卖家跑路维权",
+  "description": "二手数码验货宝与质保：平台验机报告怎么读/7天无理由/卖家跑路维权",
+  "path": "tech/ershou-shuma-baoyang/SKILL.md",
+  "source_batch": "biz-P18l"
  }
 ]
