@@ -269949,5 +269949,59 @@
   "path": "finance/chongwu-bake-daiyan/SKILL.md",
   "source_batch": "biz-P16g",
   "tier": "quality"
+ },
+ {
+  "slug": "jifen-yongzhen-huixue",
+  "category": "finance",
+  "name": "jifen-yongzhen-huixue",
+  "description": "信用卡积分防过期与回血：各银行过期规则、兑换比价算例、积分合家合并与黄牛收积分风险红线。",
+  "path": "finance/jifen-yongzhen-huixue/SKILL.md",
+  "source_batch": "biz-P16h",
+  "tier": "quality"
+ },
+ {
+  "slug": "hangcheng-licheng-duihuan",
+  "category": "finance",
+  "name": "hangcheng-licheng-duihuan",
+  "description": "航空里程兑换入门：里程票价值算例、淡季兑换时机、代购里程风险与账号被盗红线。",
+  "path": "finance/hangcheng-licheng-duihuan/SKILL.md",
+  "source_batch": "biz-P16h",
+  "tier": "quality"
+ },
+ {
+  "slug": "jiudian-zhiding-vs-ota",
+  "category": "finance",
+  "name": "jiudian-zhiding-vs-ota",
+  "description": "酒店直订与OTA比价：价差算例、会员礼遇价值、直订礼遇与取消政策差异红线。",
+  "path": "finance/jiudian-zhiding-vs-ota/SKILL.md",
+  "source_batch": "biz-P16h",
+  "tier": "quality"
+ },
+ {
+  "slug": "chaoishou-jiufang-buchang",
+  "category": "finance",
+  "name": "chaoishou-jiufang-buchang",
+  "description": "酒店超售与被拒房应对：现场谈判话术、安置酒店算例、补偿标准与签字红线。",
+  "path": "finance/chaoishou-jiufang-buchang/SKILL.md",
+  "source_batch": "biz-P16h",
+  "tier": "quality"
+ },
+ {
+  "slug": "jiudian-yajin-dongjie",
+  "category": "finance",
+  "name": "jiudian-yajin-dongjie",
+  "description": "酒店押金冻结与免押：预授权解冻周期算例、免押信用分通道、扣押金申诉与投诉红线。",
+  "path": "finance/jiudian-yajin-dongjie/SKILL.md",
+  "source_batch": "biz-P16h",
+  "tier": "quality"
+ },
+ {
+  "slug": "wuyan-hangban-xuanze",
+  "category": "finance",
+  "name": "wuyan-hangban-xuanze",
+  "description": "红眼航班与错峰低价：红眼航班算例、错峰日历、行李费与安全风险红线。",
+  "path": "finance/wuyan-hangban-xuanze/SKILL.md",
+  "source_batch": "biz-P16h",
+  "tier": "quality"
  }
 ]
