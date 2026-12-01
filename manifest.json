@@ -267135,5 +267135,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P14f"
+ },
+ {
+  "slug": "zhengjianzhao-bijia",
+  "category": "finance",
+  "name": "证件照门店比价与重拍政策",
+  "description": "证件照门店价目对比（海马体/天真蓝/照相馆）、重拍规则争取、电子照用途与性价比算例。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14g"
+ },
+ {
+  "slug": "yinglou-xuanpian-taolu",
+  "category": "finance",
+  "name": "影楼选片加钱套路与拒加钱话术",
+  "description": "影楼低价套餐拆解、加片单价算例、底片归属约定、精修谈判与现场拒加钱话术。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14g"
+ },
+ {
+  "slug": "ertong-xiezhao-yuepai",
+  "category": "finance",
+  "name": "儿童写真亲子照约拍比价",
+  "description": "儿童写真：工作室 vs 个人摄影师价差、服装化妆费拆解、底片交付与退改规则。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14g"
+ },
+ {
+  "slug": "renxiangquan-zhaopian",
+  "category": "legal",
+  "name": "照片肖像权与摄影师版权维权",
+  "description": "约拍照片著作权与肖像权归属、商用授权边界、私房照泄露维权路径与删除请求。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14g"
+ },
+ {
+  "slug": "wurenji-shiming-dengji",
+  "category": "finance",
+  "name": "无人机实名登记与禁飞区合规",
+  "description": "无人机实名登记流程、禁飞区查询、黑飞处罚算例与第三者责任险购买。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14g"
+ },
+ {
+  "slug": "ershou-xiangji-huishou",
+  "category": "finance",
+  "name": "二手相机镜头回收与闲置出账",
+  "description": "二手相机/镜头：回收价 vs 闲鱼自出算例、霉斑灰点验机、快门数核验与防骗。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14g"
  }
 ]
