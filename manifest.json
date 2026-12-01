@@ -271502,5 +271502,59 @@
   "path": "health/nanke-jiubian-zhenggui/SKILL.md",
   "source_batch": "biz-P17j",
   "tier": "quality"
+ },
+ {
+  "slug": "wanju-xuangou-yueLing",
+  "tier": "quality",
+  "category": "parenting",
+  "name": "玩具选购与月龄匹配",
+  "description": "按月龄选玩具、3C标识核查、小零件窒息判定与毒玩具避坑",
+  "path": "parenting/wanju-xuangou-yueLing/SKILL.md",
+  "source_batch": "biz-P17k"
+ },
+ {
+  "slug": "weixian-wanju-qingdan",
+  "tier": "quality",
+  "category": "parenting",
+  "name": "危险玩具清单与误吞急救",
+  "description": "磁力珠/纽扣电池误吞时间算例、高危玩具清单、误吞急救与就医流程",
+  "path": "parenting/weixian-wanju-qingdan/SKILL.md",
+  "source_batch": "biz-P17k"
+ },
+ {
+  "slug": "chongzhi-tuikuan-weiChengNian",
+  "tier": "quality",
+  "category": "legal",
+  "name": "未成年人充值与退款",
+  "description": "游戏充值退回算例、退款四步流程、证据保存清单与主播诱导红线",
+  "path": "legal/chongzhi-tuikuan-weiChengNian/SKILL.md",
+  "source_batch": "biz-P17k"
+ },
+ {
+  "slug": "shaiwa-yinsi-bianjie",
+  "tier": "quality",
+  "category": "legal",
+  "name": "晒娃隐私与儿童照片保护",
+  "description": "晒娃界限自检算例、照片泄露渠道、隐私公约模板与滥用照片红线",
+  "path": "legal/shaiwa-yinsi-bianjie/SKILL.md",
+  "source_batch": "biz-P17k"
+ },
+ {
+  "slug": "fangzou-fanggu-anquan",
+  "tier": "quality",
+  "category": "parenting",
+  "name": "防走失防拐与安全演练",
+  "description": "走失黄金时间算例、防拐话术演练、装备清单与陌生人套路对照",
+  "path": "parenting/fangzou-fanggu-anquan/SKILL.md",
+  "source_batch": "biz-P17k"
+ },
+ {
+  "slug": "fangxingqin-jiaoyu",
+  "tier": "quality",
+  "category": "legal",
+  "name": "儿童防性侵教育",
+  "description": "分龄教育算例、身体界限练习、坏接触识别与强制报告红线",
+  "path": "legal/fangxingqin-jiaoyu/SKILL.md",
+  "source_batch": "biz-P17k"
  }
 ]
