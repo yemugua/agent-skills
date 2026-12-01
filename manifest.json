@@ -265238,41 +265238,47 @@
   "category": "tool",
   "name": "无痛胃肠镜预约与准备清单",
   "description": "无痛胃肠镜预约与准备清单：麻醉评估要点、肠道准备时间表、费用自付算例。",
-  "source_batch": "biz-P12v"
+  "source_batch": "biz-P12v",
+  "tier": "quality"
  },
  {
   "slug": "tang13-huomen",
   "category": "health",
   "name": "碳13碳14呼气试验选择与治疗账",
   "description": "碳13碳14呼气试验选择与治疗账：阳性四联治疗算例、复查周期与家庭防护。",
-  "source_batch": "biz-P12v"
+  "source_batch": "biz-P12v",
+  "tier": "quality"
  },
  {
   "slug": "dongtai-xuetang-jiance",
   "category": "health",
   "name": "动态血糖仪选购与医保报销",
   "description": "动态血糖仪选购与医保报销：试纸年账、校准误区、报销路径算例。",
-  "source_batch": "biz-P12v"
+  "source_batch": "biz-P12v",
+  "tier": "quality"
  },
  {
   "slug": "ct-zengqiang-xuanke",
   "category": "tool",
   "name": "CT平扫vs增强vs核磁检查选择",
   "description": "CT平扫vs增强vs核磁检查选择：辐射量对比、增强剂风险、自费比例算例。",
-  "source_batch": "biz-P12v"
+  "source_batch": "biz-P12v",
+  "tier": "quality"
  },
  {
   "slug": "jiazhuanXian-chaosheng-jiedu",
   "category": "health",
   "name": "甲状腺超声报告分级解读与穿刺决策",
   "description": "甲状腺超声报告分级解读与穿刺决策：TI-RADS分级表、随访间隔、穿刺费用算例。",
-  "source_batch": "biz-P12v"
+  "source_batch": "biz-P12v",
+  "tier": "quality"
  },
  {
   "slug": "yibao-menZhen-tongchou",
   "category": "finance",
   "name": "门诊统筹与医保个账报销账",
   "description": "门诊统筹与医保个账报销账：起付线、报销比例算例、家庭共济绑定步骤。",
-  "source_batch": "biz-P12v"
+  "source_batch": "biz-P12v",
+  "tier": "quality"
  }
 ]
