@@ -271135,12 +271135,12 @@
   "source_batch": "biz-P17d"
  },
  {
-  "slug": "jianying-jiji-shiyong",
+  "slug": "jianying-jianji-shiyong",
   "tier": "quality",
   "category": "video",
   "name": "剪映剪辑与字幕实操",
   "description": "时间线分割变速算例、卡点节奏公式、字幕样式批量套用与素材版权红线。",
-  "path": "video/jianying-jiji-shiyong/SKILL.md",
+  "path": "video/jianying-jianji-shiyong/SKILL.md",
   "source_batch": "biz-P17d"
  },
  {
@@ -271153,21 +271153,21 @@
   "source_batch": "biz-P17d"
  },
  {
-  "slug": "wuquan-tesucai-sucai",
+  "slug": "wuquan-sucai-yinyue",
   "tier": "quality",
   "category": "video",
   "name": "免版权素材与商用音乐",
   "description": "素材站检索算例、CC0与授权类型对比、商用范围判定与误用侵权红线。",
-  "path": "video/wuquan-tesucai-sucai/SKILL.md",
+  "path": "video/wuquan-sucai-yinyue/SKILL.md",
   "source_batch": "biz-P17d"
  },
  {
-  "slug": "qihao-lengqtdong-cesuo",
+  "slug": "qihao-lengqidong-shensu",
   "tier": "quality",
   "category": "finance",
   "name": "起号冷启动与限流申诉",
   "description": "冷启动7天发帖算例、养号误区清单、敏感词自检与违规申诉话术红线。",
-  "path": "finance/qihao-lengqtdong-cesuo/SKILL.md",
+  "path": "finance/qihao-lengqidong-shensu/SKILL.md",
   "source_batch": "biz-P17d"
  },
  {
