@@ -267405,5 +267405,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P14k"
+ },
+ {
+  "slug": "tijian-taocan-bijia",
+  "category": "health",
+  "name": "体检套餐选择与加项套路",
+  "description": "不同年龄体检套餐对照表、高价加项智商税算例、机构比价与报告解读服务选择。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14l"
+ },
+ {
+  "slug": "jiankangzheng-tijian",
+  "category": "health",
+  "name": "健康证体检办理",
+  "description": "健康证行业类别划分、体检项目清单、费用算例、办理周期与复检流程。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14l"
+ },
+ {
+  "slug": "gaoniaozhi-gaoxuezhi-yufang",
+  "category": "health",
+  "name": "高尿酸高血脂饮食与复查",
+  "description": "尿酸/血脂指标对照表、复查周期安排、饮食调整算例与用药红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14l"
+ },
+ {
+  "slug": "feijiejing-suifang-jihua",
+  "category": "health",
+  "name": "肺结节随访计划与焦虑管理",
+  "description": "结节分级对照表、随访周期安排、CT辐射顾虑算例与过度治疗红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14l"
+ },
+ {
+  "slug": "youmenluogan-genchu",
+  "category": "health",
+  "name": "幽门螺杆菌检测与根除治疗",
+  "description": "检测方法价差算例、四联疗法全流程、全家筛查逻辑与复感预防。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14l"
+ },
+ {
+  "slug": "jiazhdian-buma-xiangmu",
+  "category": "health",
+  "name": "家庭自测设备选购",
+  "description": "血压计/血糖仪/血氧仪价差算例、准确度校验方法、与医院设备对比及测量规范。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14l"
  }
 ]
