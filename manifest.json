@@ -269229,5 +269229,59 @@
   "description": "七日换粮比例表、软便原因排查清单、益生菌成本算例与骤换红线。",
   "path": "finance/zhu-liang-guodu-qihiri/SKILL.md",
   "source_batch": "biz-P15t"
+ },
+ {
+  "slug": "maoshe-houyuan-bianshi",
+  "category": "finance",
+  "tier": "quality",
+  "name": "猫舍/后院猫/领养渠道识别",
+  "description": "后院猫特征清单、价格区间算例、领养购买成本对比与定金红线。",
+  "path": "finance/maoshe-houyuan-bianshi/SKILL.md",
+  "source_batch": "biz-P15u"
+ },
+ {
+  "slug": "jiemao-yingjii-qi-shiying",
+  "category": "finance",
+  "tier": "quality",
+  "name": "接猫到家应激期处理",
+  "description": "应激期日历、躲藏拒食应对、隔离间布置成本算例与强制互动红线。",
+  "path": "finance/jiemao-yingjii-qi-shiying/SKILL.md",
+  "source_batch": "biz-P15u"
+ },
+ {
+  "slug": "duomao-jiashao-jieshao",
+  "category": "finance",
+  "tier": "quality",
+  "name": "多猫家庭引入与资源分配",
+  "description": "介绍流程表、双碗双砂盆成本算例、打架干预步骤与应激升级就医红线。",
+  "path": "finance/duomao-jiashao-jieshao/SKILL.md",
+  "source_batch": "biz-P15u"
+ },
+ {
+  "slug": "maoqi-maoqiu-zheng",
+  "category": "health",
+  "tier": "quality",
+  "name": "毛球症/便秘/猫草化毛",
+  "description": "症状分级表、化毛产品年费算例、就医信号与便秘应急红线。",
+  "path": "health/maoqi-maoqiu-zheng/SKILL.md",
+  "source_batch": "biz-P15u"
+ },
+ {
+  "slug": "maomao-guomin-yingdui",
+  "category": "health",
+  "tier": "quality",
+  "name": "猫毛过敏应对与家居除毛",
+  "description": "过敏分级、粘毛器净化器年费算例、洗鼻药物方案与弃养红线。",
+  "path": "health/maomao-guomin-yingdui/SKILL.md",
+  "source_batch": "biz-P15u"
+ },
+ {
+  "slug": "maopin-xingge-xuangou",
+  "category": "finance",
+  "tier": "quality",
+  "name": "品种猫性格与选公母",
+  "description": "品种性格表、绝育后差异、发腮真相与冲动养猫红线。",
+  "path": "finance/maopin-xingge-xuangou/SKILL.md",
+  "source_batch": "biz-P15u"
  }
 ]
