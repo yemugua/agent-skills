@@ -271070,5 +271070,59 @@
   "description": "三者险额度与免赔条款：100万vs300万保费算例、不计免赔条款、涉水险场景、保费上浮红线。",
   "path": "finance/sanzhexian-edu-xuanze/SKILL.md",
   "source_batch": "biz-P17b"
+ },
+ {
+  "slug": "quanwu-dingzhi-baojia",
+  "tier": "quality",
+  "category": "home",
+  "name": "全屋定制报价与增项",
+  "description": "全屋定制投影vs展开面积计价换算算例、板材ENF/E0等级选择、五金封边与见光板等增项谈判清单及合同红线。",
+  "path": "home/quanwu-dingzhi-baojia/SKILL.md",
+  "source_batch": "biz-P17c"
+ },
+ {
+  "slug": "zhuanxiu-dengguang-sewen",
+  "tier": "quality",
+  "category": "home",
+  "name": "灯光设计与色温选择",
+  "description": "全屋色温选择算例（2700-3000K/4000K两档）、无主灯射灯布局间距、防眩显色频闪检测与光污染红线。",
+  "path": "home/zhuanxiu-dengguang-sewen/SKILL.md",
+  "source_batch": "biz-P17c"
+ },
+ {
+  "slug": "weishengjian-ganshi-fenli",
+  "tier": "quality",
+  "category": "home",
+  "name": "卫生间干湿分离与返味",
+  "description": "淋浴区坡度挡水条尺寸算例、深水封防臭地漏与存水弯选型、返味0元到贵的逐条排查清单。",
+  "path": "home/weishengjian-ganshi-fenli/SKILL.md",
+  "source_batch": "biz-P17c"
+ },
+ {
+  "slug": "chufang-dongxian-taimian",
+  "tier": "quality",
+  "category": "home",
+  "name": "厨房动线与台面高度",
+  "description": "高低台身高公式算例、洗切炒动线布局、大单槽台下盆取舍与台面悬空支撑红线。",
+  "path": "home/chufang-dongxian-taimian/SKILL.md",
+  "source_batch": "biz-P17c"
+ },
+ {
+  "slug": "dinuan-shengwen-nenghao",
+  "tier": "quality",
+  "category": "home",
+  "name": "地暖安装与能耗",
+  "description": "盘管间距算例与升温时间预期、壁挂炉供水温度节能设定、供回水温差与保压验收红线。",
+  "path": "home/dinuan-shengwen-nenghao/SKILL.md",
+  "source_batch": "biz-P17c"
+ },
+ {
+  "slug": "duanqiao-lv-geyin",
+  "tier": "quality",
+  "category": "home",
+  "name": "断桥铝窗户与临街隔音",
+  "description": "壁厚1.8mm国标算例、系统窗与普通断桥铝对比、Low-E与夹胶玻璃配置及临街隔音实测红线。",
+  "path": "home/duanqiao-lv-geyin/SKILL.md",
+  "source_batch": "biz-P17c"
  }
 ]
