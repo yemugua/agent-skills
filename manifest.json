@@ -273307,5 +273307,59 @@
   "description": "雨伞骨架挑选：玻纤vs铝合金/自动开合故障率，抗风等级",
   "path": "home/yusan-guge-baijiu/SKILL.md",
   "source_batch": "biz-P18p"
+ },
+ {
+  "slug": "lianhang-xingl-e-goumai",
+  "tier": "quality",
+  "category": "travel",
+  "name": "廉航行李额拆解",
+  "description": "廉航行李额拆解：基票vs行李加购算例，登机口补购红线",
+  "path": "travel/lianhang-xingl-e-goumai/SKILL.md",
+  "source_batch": "biz-P18q"
+ },
+ {
+  "slug": "zhuanji-xianjie-shijian",
+  "tier": "quality",
+  "category": "travel",
+  "name": "转机衔接时间",
+  "description": "转机衔接时间：同航司联程vs分开买，行李直挂/误机赔偿差异",
+  "path": "travel/zhuanji-xianjie-shijian/SKILL.md",
+  "source_batch": "biz-P18q"
+ },
+ {
+  "slug": "jipiao-tuijian-goumai",
+  "tier": "quality",
+  "category": "travel",
+  "name": "机票购买时机",
+  "description": "机票购买时机：提前多少天/周二周三票价低谷，大数据杀熟对冲",
+  "path": "travel/jipiao-tuijian-goumai/SKILL.md",
+  "source_batch": "biz-P18q"
+ },
+ {
+  "slug": "anquan-daochao-tuipiao",
+  "tier": "quality",
+  "category": "travel",
+  "name": "航班取消退票",
+  "description": "航班取消退票：航司违约全额退/代金券套路，拒收代金券话术",
+  "path": "travel/anquan-daochao-tuipiao/SKILL.md",
+  "source_batch": "biz-P18q"
+ },
+ {
+  "slug": "jingji-cang-haodongxian",
+  "tier": "quality",
+  "category": "travel",
+  "name": "经济舱选座避坑",
+  "description": "经济舱选座避坑：应急出口排/最后三排噪音，选座费值不值",
+  "path": "travel/jingji-cang-haodongxian/SKILL.md",
+  "source_batch": "biz-P18q"
+ },
+ {
+  "slug": "chuxing-jiankang-daiyao",
+  "tier": "quality",
+  "category": "travel",
+  "name": "长途旅行随身药箱",
+  "description": "长途旅行随身药箱：晕车/腹泻/感冒常备清单，入境禁药红线",
+  "path": "travel/chuxing-jiankang-daiyao/SKILL.md",
+  "source_batch": "biz-P18q"
  }
 ]
