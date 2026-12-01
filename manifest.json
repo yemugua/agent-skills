@@ -269501,11 +269501,11 @@
   "source_batch": "biz-P15y"
  },
  {
-  "slug": "binyi-liucheng-feiYong",
+  "slug": "binyi-liucheng-feiyong",
   "category": "finance",
   "name": "殡仪流程与费用清单",
   "description": "殡仪全流程步骤、各环节价目算例、一条龙vs自办比价与强制消费红线。",
-  "path": "finance/binyi-liucheng-feiYong/SKILL.md",
+  "path": "finance/binyi-liucheng-feiyong/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P15z"
  },
@@ -269546,11 +269546,11 @@
   "source_batch": "biz-P15z"
  },
  {
-  "slug": "zangli-yusuan-kongZhi",
+  "slug": "zangli-yusuan-kongzhi",
   "category": "finance",
   "name": "葬礼预算与殡葬消费陷阱",
   "description": "分档预算算例、殡葬暴利环节拆解、迷信用品溢价与理性消费红线。",
-  "path": "finance/zangli-yusuan-kongZhi/SKILL.md",
+  "path": "finance/zangli-yusuan-kongzhi/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P15z"
  }
