@@ -271178,5 +271178,59 @@
   "description": "千川/DOU+投产比算例、止损线设定、自然流量撬动与烧钱换量红线。",
   "path": "finance/touliu-roi-cesuan/SKILL.md",
   "source_batch": "biz-P17d"
+ },
+ {
+  "slug": "baitan-xuke-zheng",
+  "category": "side-hustle",
+  "name": "摆摊合规与占道经营",
+  "description": "摆摊证/夜市摊位申请流程、城管执法应对与合规区域查询，附占道经营被没收物品维权的红线提醒",
+  "path": "side-hustle/baitan-xuke-zheng/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17e"
+ },
+ {
+  "slug": "tanwei-dian-cesuan",
+  "category": "side-hustle",
+  "name": "摊位选点与人流测算",
+  "description": "摆摊选点的试摊算例、高峰时段判断、同行分布观察与转让费谈判，附高价接摊被坑的红线提醒",
+  "path": "side-hustle/tanwei-dian-cesuan/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17e"
+ },
+ {
+  "slug": "dingjia-danpin-celue",
+  "category": "side-hustle",
+  "name": "摆摊定价与剩货处理",
+  "description": "摆摊单品定价算例、成本损耗控制、试吃转化技巧与压价竞争应对，附亏本倾销的红线提醒",
+  "path": "side-hustle/dingjia-danpin-celue/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17e"
+ },
+ {
+  "slug": "shangpu-zhuanrang-qianzhai",
+  "category": "finance",
+  "name": "商铺转让与前任债务",
+  "description": "商铺转让费测算、原店主债务排查清单、房东同意变更流程与优先承租权，附接手即背债的红线提醒",
+  "path": "finance/shangpu-zhuanrang-qianzhai/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17e"
+ },
+ {
+  "slug": "jiameng-huiben-juece",
+  "category": "finance",
+  "name": "加盟回本测算与解约",
+  "description": "加盟费回本测算算例、物料捆绑识别、解约条件核查与谈判策略，附盲目签约的红线提醒",
+  "path": "finance/jiameng-huiben-juece/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17e"
+ },
+ {
+  "slug": "kaiye-huiben-yusuan",
+  "category": "finance",
+  "name": "开业活动与回本测算",
+  "description": "小店开业折扣设计算例、排队活动策划、开业预算表与雇托风险，附虚假宣传被罚的红线提醒",
+  "path": "finance/kaiye-huiben-yusuan/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17e"
  }
 ]
