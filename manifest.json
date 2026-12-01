@@ -266525,5 +266525,65 @@
   "path": "finance/zhuangxiu-yajin-churuzheng/SKILL.md",
   "name": "物业装修押金与出入证退费",
   "description": "物业装修押金与出入证退费：押金退还时限+扣押金情形应对+违规装修罚款边界+退费话术"
+ },
+ {
+  "slug": "yasuiqian-daihui-zhang",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13u",
+  "path": "finance/yasuiqian-daihui-zhang/SKILL.md",
+  "name": "孩子压岁钱代收与归属",
+  "description": "压岁钱法律归属+保管挪用边界+记账模板+教育金规划算例"
+ },
+ {
+  "slug": "lingdao-suili-biaozhun",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13u",
+  "path": "finance/lingdao-suili-biaozhun/SKILL.md",
+  "name": "领导随礼与同事结婚随礼",
+  "description": "不同关系随礼区间表+同事众筹边界+不随礼的话术+回礼规则"
+ },
+ {
+  "slug": "renqingzhang-jizhang",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13u",
+  "path": "finance/renqingzhang-jizhang/SKILL.md",
+  "name": "人情账记账与还礼规则",
+  "description": "礼簿模板+还礼倍数规则+多年不还的处理+人情断舍离边界"
+ },
+ {
+  "slug": "zuodong-qingke-yusuan",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13u",
+  "path": "finance/zuodong-qingke-yusuan/SKILL.md",
+  "name": "做东请客点菜与买单预算",
+  "description": "人数配菜公式+酒水档次算例+各预算段菜单+买单争议处理"
+ },
+ {
+  "slug": "songli-hongxian-gongzhi",
+  "category": "legal",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13u",
+  "path": "legal/songli-hongxian-gongzhi/SKILL.md",
+  "name": "给老师医生送礼红线与合规",
+  "description": "公职人员收礼标准+医生红包退还机制+替代感谢方式+被退回的处理"
+ },
+ {
+  "slug": "baitian-manyue-li",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13u",
+  "path": "finance/baitian-manyue-li/SKILL.md",
+  "name": "满月酒百日宴升学宴操办与回礼",
+  "description": "办酒成本算例+收礼记账+回礼伴手礼清单+不办酒的告知话术"
  }
 ]
