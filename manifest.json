@@ -271610,5 +271610,59 @@
   "path": "finance/gufajin-gongfei-bijia/SKILL.md",
   "tier": "quality",
   "source_batch": "biz-P17l"
+ },
+ {
+  "slug": "chuangye-fupan-xianshi",
+  "category": "startup",
+  "name": "创业失败复盘与止损",
+  "description": "现金流断裂算例、止损线设定、裸辞风险测算、沉没成本红线",
+  "path": "startup/chuangye-fupan-xianshi/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17m"
+ },
+ {
+  "slug": "hehuoren-guquan-fenPei",
+  "category": "startup",
+  "name": "合伙人股权分配与散伙",
+  "description": "股权分配算例、合伙协议必备条款、退伙条款、口头合伙红线",
+  "path": "startup/hehuoren-guquan-fenPei/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17m"
+ },
+ {
+  "slug": "zhuce-gongsi-zhuCe",
+  "category": "finance",
+  "name": "公司注册与注册资本",
+  "description": "认缴vs实缴算例、个体户vs公司选择、地址挂靠、虚高注册资本红线",
+  "path": "finance/zhuce-gongsi-zhuCe/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17m"
+ },
+ {
+  "slug": "daizhang-fapiao-guanli",
+  "category": "finance",
+  "name": "代记账与发票管理",
+  "description": "代账费算例、开票规范、虚开后果、发票丢失红线",
+  "path": "finance/daizhang-fapiao-guanli/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17m"
+ },
+ {
+  "slug": "butie-shenbao-liucheng",
+  "category": "finance",
+  "name": "创业补贴申领与高企认定",
+  "description": "一次性补贴算例、高企申报材料清单、专精特新、代申报骗局红线",
+  "path": "finance/butie-shenbao-liucheng/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17m"
+ },
+ {
+  "slug": "rongzi-tiaokuan-fengxian",
+  "category": "startup",
+  "name": "融资条款与对赌风险",
+  "description": "估值谈判算例、清算优先权、一票否决权、个人担保红线",
+  "path": "startup/rongzi-tiaokuan-fengxian/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P17m"
  }
 ]
