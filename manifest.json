@@ -244370,10 +244370,13 @@
  },
  {
   "slug": "ershou-shouji-yanji",
-  "category": "digital/buy",
-  "name": "二手手机验机",
-  "description": "二手手机验机：流程与避坑。实操指南。",
-  "source_batch": "pipe43"
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13v",
+  "path": "finance/ershou-shouji-yanji/SKILL.md",
+  "name": "二手手机验机与避坑",
+  "description": "扩容机/魔改机/有锁机识别表+爱思验机步骤+验机宝费用算例+到手价对比"
  },
  {
   "slug": "shouji-jian-dao",
@@ -266585,5 +266588,55 @@
   "path": "finance/baitian-manyue-li/SKILL.md",
   "name": "满月酒百日宴升学宴操办与回礼",
   "description": "办酒成本算例+收礼记账+回礼伴手礼清单+不办酒的告知话术"
+ },
+ {
+  "slug": "daoshoudao-yingdui",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13v",
+  "path": "finance/daoshoudao-yingdui/SKILL.md",
+  "name": "闲鱼到手刀与恶意压价应对",
+  "description": "到手刀话术拆解+拒收/部分退款处置+平台介入话术+损失算例"
+ },
+ {
+  "slug": "xianyu-jintuikuan-eg",
+  "category": "legal",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13v",
+  "path": "legal/xianyu-jintuikuan-eg/SKILL.md",
+  "name": "二手交易仅退款与恶意退货应对",
+  "description": "卖家维权流程+证据清单+平台申诉话术+小额诉讼算例"
+ },
+ {
+  "slug": "ershou-bao-jianding",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13v",
+  "path": "finance/ershou-bao-jianding/SKILL.md",
+  "name": "二手奢侈品包鉴定与估价",
+  "description": "鉴定渠道费用表+得物/红布林抽成算例+假包风险+回收vs寄卖比价"
+ },
+ {
+  "slug": "ershou-jiaju-yunfei",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13v",
+  "path": "finance/ershou-jiaju-yunfei/SKILL.md",
+  "name": "二手家具家电运费与拆装成本",
+  "description": "大件物流比价算例+拆装费谈个话术+同城面交安全清单"
+ },
+ {
+  "slug": "ershou-shu-duozhuayu",
+  "category": "tool",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13v",
+  "path": "tool/ershou-shu-duozhuayu/SKILL.md",
+  "name": "二手书出手与收书比价",
+  "description": "多抓鱼/孔夫子/闲鱼收盗价差算例+品相定级+包邮成本"
  }
 ]
