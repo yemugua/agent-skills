@@ -268701,5 +268701,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P15j"
+ },
+ {
+  "slug": "xiyi-ningzhu-chengben",
+  "category": "finance",
+  "name": "洗衣产品单价对比与省钱方案",
+  "description": "洗衣产品单价对比与省钱方案：精品实操指南，含算例、模板与红线清单。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15k"
+ },
+ {
+  "slug": "84-xiaodu-hunyong",
+  "category": "health",
+  "name": "84消毒液与洁厕灵混用中毒防范",
+  "description": "84消毒液与洁厕灵混用中毒防范：精品实操指南，含算例、模板与红线清单。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15k"
+ },
+ {
+  "slug": "chuyou-ji-qiangchi",
+  "category": "finance",
+  "name": "重油污清洁剂选择与成本对比",
+  "description": "重油污清洁剂选择与成本对比：精品实操指南，含算例、模板与红线清单。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15k"
+ },
+ {
+  "slug": "rihua-jimin-chengfen",
+  "category": "health",
+  "name": "日化致敏成分自查清单",
+  "description": "日化致敏成分自查清单：精品实操指南，含算例、模板与红线清单。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15k"
+ },
+ {
+  "slug": "zhanglang-yimie-chengben",
+  "category": "finance",
+  "name": "蟑螂蚂蚁果蝇灭除成本方案",
+  "description": "蟑螂蚂蚁果蝇灭除成本方案：精品实操指南，含算例、模板与红线清单。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15k"
+ },
+ {
+  "slug": "rhnua-fangfan-jimi",
+  "category": "finance",
+  "name": "防潮防霉与驱蚊用品采购账",
+  "description": "防潮防霉与驱蚊用品采购账：精品实操指南，含算例、模板与红线清单。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P15k"
  }
 ]
