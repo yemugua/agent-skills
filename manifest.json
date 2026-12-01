@@ -269283,5 +269283,59 @@
   "description": "品种性格表、绝育后差异、发腮真相与冲动养猫红线。",
   "path": "finance/maopin-xingge-xuangou/SKILL.md",
   "source_batch": "biz-P15u"
+ },
+ {
+  "slug": "jiawu-fengong-pai",
+  "category": "finance",
+  "name": "家务分工与值日表",
+  "description": "家务分工模板+外包保洁vs自做算例+孩子家务年龄表+互相埋怨调解话术",
+  "path": "finance/jiawu-fengong-pai/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P15v"
+ },
+ {
+  "slug": "yizhou-caipu-maicai",
+  "category": "finance",
+  "name": "一周菜谱与买菜清单",
+  "description": "一周食材成本算例+周末备菜流程+冷冻备餐+买菜清单模板+剩菜处理红线",
+  "path": "finance/yizhou-caipu-maicai/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P15v"
+ },
+ {
+  "slug": "52zhou-cunqian-fa",
+  "category": "finance",
+  "name": "52周/365存钱法实操",
+  "description": "52周/365天两种存钱法对比算例+失败中断处理+存钱目标拆解+挪用红线",
+  "path": "finance/52zhou-cunqian-fa/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P15v"
+ },
+ {
+  "slug": "jiachang-zhanghu-gongtong",
+  "category": "finance",
+  "name": "家庭共同账户与基金设置",
+  "description": "共同账户比例算例+教育基金/应急金分配+透明度红线+私房钱风险",
+  "path": "finance/jiachang-zhanghu-gongtong/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P15v"
+ },
+ {
+  "slug": "jieaoye-shengwu-zhong",
+  "category": "health",
+  "name": "戒熬夜与生物钟调整",
+  "description": "生物钟原理+渐进提前法+睡前清单+补觉误区红线",
+  "path": "health/jieaoye-shengwu-zhong/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P15v"
+ },
+ {
+  "slug": "baihuo-lengjingqi-qingdan",
+  "category": "finance",
+  "name": "清单购物与冷静期",
+  "description": "24小时冷静期规则+购物车满减陷阱+囤货上限表+冲动消费红线",
+  "path": "finance/baihuo-lengjingqi-qingdan/SKILL.md",
+  "tier": "quality",
+  "source_batch": "biz-P15v"
  }
 ]
