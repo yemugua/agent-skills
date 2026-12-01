@@ -265931,5 +265931,53 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P13i"
+ },
+ {
+  "slug": "chichu-yiwu-shibeix",
+  "category": "legal",
+  "title": "外卖吃出异物取证与十倍赔偿",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13j"
+ },
+ {
+  "slug": "shipin-guoqi-jubao",
+  "category": "legal",
+  "title": "食品过期与变质举报流程",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13j"
+ },
+ {
+  "slug": "waimai-sale-chaoshi",
+  "category": "finance",
+  "title": "外卖洒了超时送错赔偿标准",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13j"
+ },
+ {
+  "slug": "yupian-bufu-xuanchuan",
+  "category": "legal",
+  "title": "实物与图片不符维权",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13j"
+ },
+ {
+  "slug": "chaping-baofu-qufen",
+  "category": "legal",
+  "title": "差评遭报复与商家骚扰应对",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13j"
+ },
+ {
+  "slug": "yuzhicai-zhiqing-quan",
+  "category": "finance",
+  "title": "预制菜知情权与溢价争议",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13j"
  }
 ]
