@@ -265470,5 +265470,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P12z"
+ },
+ {
+  "slug": "caill-fanhai-tiaojian",
+  "name": "caill-fanhai-tiaojian",
+  "description": "彩礼返还条件与金额界定：返还法定情形表、三金/改口费算例、诉讼时效",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13a"
+ },
+ {
+  "slug": "hunqian-xieyi-caichan",
+  "name": "hunqian-xieyi-caichan",
+  "description": "婚前财产协议与房产加名利弊：协议必备条款、加名/不加名算例、公证费用",
+  "category": "legal",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13a"
+ },
+ {
+  "slug": "fenjia-xieyi-xiongdi",
+  "name": "fenjia-xieyi-xiongdi",
+  "description": "兄弟分家协议与宅基地分割：协议模板要点、宅基地确权流程、见证人红线",
+  "category": "legal",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13a"
+ },
+ {
+  "slug": "hunnei-zengyu-gift",
+  "name": "hunnei-zengyu-gift",
+  "description": "婚内赠与与共同财产界定：赠与可撤销情形、工资/奖金/股票归属表、离婚分割算例",
+  "category": "finance",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13a"
+ },
+ {
+  "slug": "banlu-fuqi-caichan",
+  "name": "banlu-fuqi-caichan",
+  "description": "半路夫妻财产与继承安排：再婚婚前公证、继子女继承权边界、遗嘱建议",
+  "category": "legal",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13a"
+ },
+ {
+  "slug": "jizi-nv-jicheng-bianjie",
+  "name": "jizi-nv-jicheng-bianjie",
+  "description": "继子女继承权与抚养义务认定：形成扶养关系判定、遗产份额算例、赡养义务边界",
+  "category": "legal",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P13a"
  }
 ]
