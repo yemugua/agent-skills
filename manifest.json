@@ -265673,5 +265673,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P13d"
+ },
+ {
+  "slug": "yigui-dingzhi-baojia",
+  "category": "tool",
+  "name": "全屋定制衣柜报价拆解",
+  "description": "全屋定制衣柜报价拆解：投影面积vs展开面积换算算例、板材与五金核对表、增项清单与签约话术。",
+  "source_batch": "biz-P13e",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "weishengjian-huitian-yanshou",
+  "category": "tool",
+  "name": "下沉式卫生间回填与闭水验收",
+  "description": "下沉式卫生间回填与闭水验收：回填材料价差对照、二次排水要点、48小时闭水流程与楼下渗漏追责路径。",
+  "source_batch": "biz-P13e",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dayashi-yanshui-bijiao",
+  "category": "tool",
+  "name": "水管打压验收与漏水排查",
+  "description": "水管打压验收与漏水排查：0.8MPa标准值与保压时长、验收记录表模板、隐蔽工程拍照存证与漏水责任划分。",
+  "source_batch": "biz-P13e",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "wuzhudeng-sheji-yusuan",
+  "category": "tool",
+  "name": "无主灯设计与灯光预算",
+  "description": "无主灯设计与灯光预算：射灯/灯带数量照度算例、色温分区表、电路改造与吊顶增项预算清单。",
+  "source_batch": "biz-P13e",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "kuangshi-yaoshi-dianwang",
+  "category": "tool",
+  "name": "全屋WiFi组网与面板AP选型",
+  "description": "全屋WiFi组网与面板AP选型：AC+AP vs Mesh 成本算例、弱电箱改造清单、宽带入户改桥接协商话术。",
+  "source_batch": "biz-P13e",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chucun-guijiao-bing",
+  "category": "finance",
+  "name": "甲醛检测与除醛机构套路",
+  "description": "甲醛检测与除醛机构套路：CMA检测费用算例、自购检测仪误差边界、除醛公司报价拆解与通风成本对比。",
+  "source_batch": "biz-P13e",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
