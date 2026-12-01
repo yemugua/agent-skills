@@ -271965,7 +271965,8 @@
   "name": "宠物友好餐厅与酒店消费",
   "description": "带宠进店费用算例+友好标识核实+押金规则+宠物扰民红线",
   "path": "home/chongwu-youhao-xiaofei/SKILL.md",
-  "source_batch": "biz-P17s"
+  "source_batch": "biz-P17s",
+  "tier": "quality"
  },
  {
   "slug": "liulang-tnr-juzhu",
@@ -271973,7 +271974,8 @@
   "name": "流浪猫救助与TNR",
   "description": "TNR流程算例+投喂争议处理+绝育放归+群护冲突红线",
   "path": "home/liulang-tnr-juzhu/SKILL.md",
-  "source_batch": "biz-P17s"
+  "source_batch": "biz-P17s",
+  "tier": "quality"
  },
  {
   "slug": "chongwu-boker-bianxian",
@@ -271981,7 +271983,8 @@
   "name": "萌宠账号变现与商单",
   "description": "接广告报价算例+平台报备流程+动物福利红线",
   "path": "home/chongwu-boker-bianxian/SKILL.md",
-  "source_batch": "biz-P17s"
+  "source_batch": "biz-P17s",
+  "tier": "quality"
  },
  {
   "slug": "chongwu-yongpin-pihuo",
@@ -271989,7 +271992,8 @@
   "name": "宠物用品批发与比价",
   "description": "批发货源算例+拼多多比价+假货识别+临期粮红线",
   "path": "home/chongwu-yongpin-pihuo/SKILL.md",
-  "source_batch": "biz-P17s"
+  "source_batch": "biz-P17s",
+  "tier": "quality"
  },
  {
   "slug": "chongwu-zerenxian-lipei",
@@ -271997,7 +272001,8 @@
   "name": "宠物责任险与咬人理赔",
   "description": "责任险算例+咬人赔偿流程+误伤第三人+拒赔红线",
   "path": "legal/chongwu-zerenxian-lipei/SKILL.md",
-  "source_batch": "biz-P17s"
+  "source_batch": "biz-P17s",
+  "tier": "quality"
  },
  {
   "slug": "zizhi-shiwu-anquan",
@@ -272005,6 +272010,7 @@
   "name": "宠物自制食品与冻干自制",
   "description": "猫饭狗饭成本算例+营养配比钙磷比+长期纯肉红线",
   "path": "home/zizhi-shiwu-anquan/SKILL.md",
-  "source_batch": "biz-P17s"
+  "source_batch": "biz-P17s",
+  "tier": "quality"
  }
 ]
