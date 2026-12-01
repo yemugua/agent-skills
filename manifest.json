@@ -270112,5 +270112,59 @@
   "path": "beauty/hufu-pinjia-xuesheng/SKILL.md",
   "source_batch": "biz-P16j",
   "tier": "quality"
+ },
+ {
+  "slug": "zhongtingqi-xuanze-shipei",
+  "category": "health",
+  "name": "助听器选配与验配陷阱",
+  "description": "助听器验配流程、价格档位算例、线上模拟验配的坑与试戴期红线。",
+  "path": "health/zhongtingqi-xuanze-shipei/SKILL.md",
+  "source_batch": "biz-P16k",
+  "tier": "quality"
+ },
+ {
+  "slug": "tulong-yuanyin-jiuzhen",
+  "category": "health",
+  "name": "突发性耳聋72小时急救",
+  "description": "突聋症状识别、就医时间窗算例、激素治疗流程与拖延致聋红线。",
+  "path": "health/tulong-yuanyin-jiuzhen/SKILL.md",
+  "source_batch": "biz-P16k",
+  "tier": "quality"
+ },
+ {
+  "slug": "erduo-qingjie-wucha",
+  "category": "health",
+  "name": "掏耳与耳道清洁误区",
+  "description": "棉签掏耳风险、耵聍自洁算例、采耳店风险与油耳干耳区别红线。",
+  "path": "health/erduo-qingjie-wucha/SKILL.md",
+  "source_batch": "biz-P16k",
+  "tier": "quality"
+ },
+ {
+  "slug": "erji-yinliang-tingli",
+  "category": "health",
+  "name": "耳机音量与听力保护",
+  "description": "60-60原则算例、耳机类型对比、听力损伤信号与降噪耳机红线。",
+  "path": "health/erji-yinliang-tingli/SKILL.md",
+  "source_batch": "biz-P16k",
+  "tier": "quality"
+ },
+ {
+  "slug": "choufei-erya-touzu",
+  "category": "health",
+  "name": "坐飞机潜水耳压平衡",
+  "description": "耳压平衡手法算例、航空性中耳炎处理、感冒不飞与鼓膜穿孔红线。",
+  "path": "health/choufei-erya-touzu/SKILL.md",
+  "source_batch": "biz-P16k",
+  "tier": "quality"
+ },
+ {
+  "slug": "erlong-yujing-shaicha",
+  "category": "health",
+  "name": "各年龄段听力筛查与预警",
+  "description": "新生儿筛查解读、儿童听力里程碑算例、老年性耳聋征兆与基因检测红线。",
+  "path": "health/erlong-yujing-shaicha/SKILL.md",
+  "source_batch": "biz-P16k",
+  "tier": "quality"
  }
 ]
