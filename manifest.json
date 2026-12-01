@@ -266973,5 +266973,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P14c"
+ },
+ {
+  "slug": "guobu-shuma-butie",
+  "category": "finance",
+  "name": "国补数码补贴申领与限制",
+  "description": "国补数码补贴申领与限制：补贴品类清单、申领步骤、价格上限算例与叠加优惠限制，一次算清能省多少钱。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14d"
+ },
+ {
+  "slug": "shuma-baoxiu-rexian-cha",
+  "category": "finance",
+  "name": "手机保修查询与激活时间",
+  "description": "手机保修查询与激活时间：序列号查询步骤、激活时间验证、二手机过保算例与官方检测点，买前验保不吃亏。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14d"
+ },
+ {
+  "slug": "jinhua-yanbao-tiaokuan",
+  "category": "legal",
+  "name": "延保服务条款与理赔",
+  "description": "延保服务条款与理赔：延保与厂保区别表、理赔流程、免责条款坑与保费算例，买前看清什么不赔。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14d"
+ },
+ {
+  "slug": "shouji-jinshui-weixiu-z",
+  "category": "legal",
+  "name": "手机进水摔坏维修争议",
+  "description": "手机进水摔坏维修争议：人为损坏认定、私拆失去保修红线、官方与第三方价差算例与检测报告使用。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14d"
+ },
+ {
+  "slug": "guoban-gangban-shouji",
+  "category": "finance",
+  "name": "国行港版美版手机差异与保修",
+  "description": "国行港版美版手机差异与保修：版本价差算例、保修政策表、有锁机风险与双卡支持差异，买前算清差价。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14d"
+ },
+ {
+  "slug": "shouji-jihuo-xiaohao",
+  "category": "tool",
+  "name": "二手手机激活锁与账户锁风险",
+  "description": "二手手机激活锁与账户锁风险：隐藏ID识别、交割前退出账号清单、被锁定维权算例与平台验机流程。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P14d"
  }
 ]
