@@ -281354,5 +281354,59 @@
   "description": "隐血试纸家用判断策略规则",
   "path": "health/yinxue-shizhi-jia-yong-pandu-ceyue-guizhe/SKILL.md",
   "source_batch": "biz-P24h"
+ },
+ {
+  "slug": "jianli-xiangmu-jingli-star-xiefa-guizhe",
+  "tier": "quality",
+  "category": "career",
+  "name": "简历项目经历STAR写法规则",
+  "description": "简历项目经历STAR写法规则：情境任务/行动结果/量化数据，只写职责不写成果红线",
+  "path": "career/jianli-xiangmu-jingli-star-xiefa-guizhe/SKILL.md",
+  "source_batch": "biz-P24i"
+ },
+ {
+  "slug": "jianli-guanjianci-duiqi-zhaopin-shixin-guizhe",
+  "tier": "quality",
+  "category": "career",
+  "name": "简历关键词对齐招聘守信规则",
+  "description": "简历关键词对齐招聘守信规则：JD词汇复用/技能命名一致/机筛逻辑，一份简历海投红线",
+  "path": "career/jianli-guanjianci-duiqi-zhaopin-shixin-guizhe/SKILL.md",
+  "source_batch": "biz-P24i"
+ },
+ {
+  "slug": "jianli-toudi-qudao-fenji-celue-guizhe",
+  "tier": "quality",
+  "category": "career",
+  "name": "简历投递渠道分层策略规则",
+  "description": "简历投递渠道分层策略规则：官网/招聘平台/内推优先级，只走一个渠道红线",
+  "path": "career/jianli-toudi-qudao-fenji-celue-guizhe/SKILL.md",
+  "source_batch": "biz-P24i"
+ },
+ {
+  "slug": "jianli-fujian-geshi-mingming-guizhe-ceyue",
+  "tier": "quality",
+  "category": "career",
+  "name": "简历附件格式命名规则策略",
+  "description": "简历附件格式命名规则策略：PDF格式/文件名规范/邮件正文，发word乱码红线",
+  "path": "career/jianli-fujian-geshi-mingming-guizhe-ceyue/SKILL.md",
+  "source_batch": "biz-P24i"
+ },
+ {
+  "slug": "jianli-shaixu-shijian-duiqi-ceyue-jiangju",
+  "tier": "quality",
+  "category": "career",
+  "name": "简历筛选时间对齐策略讲究",
+  "description": "简历筛选时间对齐策略讲究：HR查看高峰/周一投递/职位新鲜度，职位挂半年还投红线",
+  "path": "career/jianli-shaixu-shijian-duiqi-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P24i"
+ },
+ {
+  "slug": "jianli-shanchu-mingan-xinxi-shixin-guizhe",
+  "tier": "quality",
+  "category": "career",
+  "name": "简历删除敏感信息守信规则",
+  "description": "简历删除敏感信息守信规则：身份证号/家庭住址/证件照隐私，简历泄密红线",
+  "path": "career/jianli-shanchu-mingan-xinxi-shixin-guizhe/SKILL.md",
+  "source_batch": "biz-P24i"
  }
 ]
