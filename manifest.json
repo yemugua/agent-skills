@@ -275137,5 +275137,53 @@
   "description": "商贷审批全流程：面签材料清单、银行流水怎么算合格、收入证明与负债比、批贷/放款时间线、拒贷原因排查，附月供收入比算例与拒贷转全款决策红线。",
   "path": "finance/daikuan-shenpi-liucheng/SKILL.md",
   "source_batch": "biz-P19v"
+ },
+ {
+  "slug": "hongbao-fengxian-shibie",
+  "category": "safety",
+  "name": "红包封面与假红包钓鱼",
+  "description": "红包封面与假红包钓鱼：识别『领红包』诈骗话术与假封面链接，扫陌生码前先核来源，捂住付款码与验证码。",
+  "tier": "quality",
+  "source_batch": "biz-P19w"
+ },
+ {
+  "slug": "zhuanzhang-yanzheng-jizhi",
+  "category": "safety",
+  "name": "转账延迟到账设置",
+  "description": "转账延迟到账设置：微信/支付宝开通24小时延迟到账与撤回路径，转账备注留证据，防诈骗转账先设闸。",
+  "tier": "quality",
+  "source_batch": "biz-P19w"
+ },
+ {
+  "slug": "zhuan-cuozhang-huizhui2",
+  "category": "safety",
+  "name": "转错账追回路径",
+  "description": "转错账追回路径：第一时间联系银行与平台冻结、报警立案回执、不当得利起诉流程，切勿私自扣对方款。",
+  "tier": "quality",
+  "source_batch": "biz-P19w"
+ },
+ {
+  "slug": "weixin-e-du-tiaozheng",
+  "category": "safety",
+  "name": "微信支付宝限额调整",
+  "description": "微信支付宝限额调整：单日/单笔限额在哪改、银行卡快捷支付额度上限对照，解除限额的正确渠道与风险。",
+  "tier": "quality",
+  "source_batch": "biz-P19w"
+ },
+ {
+  "slug": "zhifu-mima-zhaohui",
+  "category": "safety",
+  "name": "支付密码与账号找回",
+  "description": "支付密码与账号找回：本人自助找回路径与实名信息保护要点，识别『代找回』骗局，不给陌生人验证码。",
+  "tier": "quality",
+  "source_batch": "biz-P19w"
+ },
+ {
+  "slug": "qinqie-zhanghu-jianguan",
+  "category": "safety",
+  "name": "老人孩子支付管控",
+  "description": "老人孩子支付管控：亲属卡额度设置、免密支付与青少年模式关闭路径、游戏充值退款与盗刷追责流程。",
+  "tier": "quality",
+  "source_batch": "biz-P19w"
  }
 ]
