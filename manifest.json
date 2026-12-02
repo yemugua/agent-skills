@@ -280886,5 +280886,59 @@
   "description": "蛋白摄入怎么分配、少食多餐怎么安排、吞咽安全怎么做，讲明白，并守住\"只喝粥当营养\"的红线。",
   "path": "health/laoren-yangyang-can-shijian-jiangju/SKILL.md",
   "source_batch": "biz-P23y"
+ },
+ {
+  "slug": "chongwu-leihen-chuli-yuanyin-paicha",
+  "name": "宠物泪痕处理原因排查",
+  "description": "宠物泪痕处理原因排查：饮食/鼻泪管/品种因素排查顺序与护理规范，禁用手硬擦",
+  "tier": "quality",
+  "category": "pet",
+  "path": "pet/chongwu-leihen-chuli-yuanyin-paicha/SKILL.md",
+  "source_batch": "biz-P23z"
+ },
+ {
+  "slug": "yousquan-xunlian-ruomen-shijianbiao",
+  "name": "幼犬训练入门时间表",
+  "description": "幼犬训练入门时间表：定点排便/社交期/口令一致性分周龄执行，禁打骂式训练",
+  "tier": "quality",
+  "category": "pet",
+  "path": "pet/yousquan-xunlian-ruomen-shijianbiao/SKILL.md",
+  "source_batch": "biz-P23z"
+ },
+ {
+  "slug": "youmao-shiying-huanjing-buzhi-guizhe",
+  "name": "幼猫适应环境布置规则",
+  "description": "幼猫适应环境布置规则：躲藏点/垂直空间/渐进放风节奏，禁到家就硬抱",
+  "tier": "quality",
+  "category": "pet",
+  "path": "pet/youmao-shiying-huanjing-buzhi-guizhe/SKILL.md",
+  "source_batch": "biz-P23z"
+ },
+ {
+  "slug": "chongwu-yazhi-jiancha-zhouqi-ceyue",
+  "name": "宠物牙齿检查周期策略",
+  "description": "宠物牙齿检查周期策略：口臭信号/刷牙习惯建立/麻醉洗牙评估，禁长期不护理",
+  "tier": "quality",
+  "category": "pet",
+  "path": "pet/chongwu-yazhi-jiancha-zhouqi-ceyue/SKILL.md",
+  "source_batch": "biz-P23z"
+ },
+ {
+  "slug": "chongwu-yumao-liangshe-panduan-shunxu",
+  "name": "宠物粮粮量判断顺序",
+  "description": "宠物粮粮量判断顺序：体重/年龄/活动量换算与体况校准，禁自由采食不限量",
+  "tier": "quality",
+  "category": "pet",
+  "path": "pet/chongwu-yumao-liangshe-panduan-shunxu/SKILL.md",
+  "source_batch": "biz-P23z"
+ },
+ {
+  "slug": "chongwu-laoonian-shuimian-bianhua-guizhe",
+  "name": "宠物老年睡眠变化规则",
+  "description": "宠物老年睡眠变化规则：时长/夜醒/位置变化判别老化与疾病，禁当懒觉不当病",
+  "tier": "quality",
+  "category": "pet",
+  "path": "pet/chongwu-laoonian-shuimian-bianhua-guizhe/SKILL.md",
+  "source_batch": "biz-P23z"
  }
 ]
