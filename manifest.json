@@ -274693,5 +274693,65 @@
   "version": "2.0.0",
   "source_batch": "biz-P19n",
   "path": "health/yanbing-jiuzhen-kexuanze/SKILL.md"
+ },
+ {
+  "slug": "xinyongka-fenqi-shouxu",
+  "category": "finance",
+  "name": "信用卡分期手续费真实利率换算",
+  "description": "月费率vs年化APR算例，提前还款仍收费红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19o",
+  "path": "finance/xinyongka-fenqi-shouxu/SKILL.md"
+ },
+ {
+  "slug": "xinyongka-tie-e-shengji",
+  "category": "finance",
+  "name": "信用卡提额技巧与陷阱",
+  "description": "临时额度陷阱与代办提额骗局，频繁硬查征信红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19o",
+  "path": "finance/xinyongka-tie-e-shengji/SKILL.md"
+ },
+ {
+  "slug": "xinyongka-jingwai-shouka",
+  "category": "finance",
+  "name": "境外刷卡与货币转换费",
+  "description": "全币种卡/免货币转换算例，动态货币转换DCC红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19o",
+  "path": "finance/xinyongka-jingwai-shouka/SKILL.md"
+ },
+ {
+  "slug": "xinyongka-fuxihuo-mianxi",
+  "category": "finance",
+  "name": "宽限期与全额罚息",
+  "description": "还款日vs账单日与免息期最大化，容时容差规则与尾差罚息红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19o",
+  "path": "finance/xinyongka-fuxihuo-mianxi/SKILL.md"
+ },
+ {
+  "slug": "xinyongka-jifen-bianxian",
+  "category": "finance",
+  "name": "信用卡积分变现",
+  "description": "万分价值算法与最优兑换渠道算例，积分到期清零红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19o",
+  "path": "finance/xinyongka-jifen-bianxian/SKILL.md"
+ },
+ {
+  "slug": "xinyongka-taoxian-fengxian2",
+  "category": "finance",
+  "name": "套现风控与降额封卡",
+  "description": "跳码/大额整数刷卡特征识别，套现入刑红线与合规周转替代。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19o",
+  "path": "finance/xinyongka-taoxian-fengxian2/SKILL.md"
  }
 ]
