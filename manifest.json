@@ -277100,5 +277100,59 @@
   "tier": "quality",
   "path": "legal/linmut-caifazheng-shenqing/SKILL.md",
   "source_batch": "biz-P21g"
+ },
+ {
+  "slug": "zhongdianggong-jifei-bijia",
+  "name": "钟点工计费比价",
+  "description": "钟点工计费比价：按小时与包月算例对比、超时计费核查，私下换人无保障红线",
+  "category": "home",
+  "tier": "quality",
+  "path": "home/zhongdianggong-jifei-bijia/SKILL.md",
+  "source_batch": "biz-P21h"
+ },
+ {
+  "slug": "banjia-dianhua-baojia-fangxiang",
+  "name": "搬家公司电话报价坑",
+  "description": "搬家公司电话报价坑：低价引流套路、加价项清单、电话必问清单，超低价必加价红线",
+  "category": "home",
+  "tier": "quality",
+  "path": "home/banjia-dianhua-baojia-fangxiang/SKILL.md",
+  "source_batch": "biz-P21h"
+ },
+ {
+  "slug": "yuesao-dengji-jiuge",
+  "name": "月嫂等级与价格",
+  "description": "月嫂等级与价格：证书查验、试工观察清单、价格档位算例，无证上岗红线",
+  "category": "home",
+  "tier": "quality",
+  "path": "home/yuesao-dengji-jiuge/SKILL.md",
+  "source_batch": "biz-P21h"
+ },
+ {
+  "slug": "jiadian-qingxi-shangmen",
+  "name": "家电清洗服务上门",
+  "description": "家电清洗服务上门：油烟机/空调/洗衣机拆洗价格、深度与免拆洗区别，拆坏不赔红线",
+  "category": "home",
+  "tier": "quality",
+  "path": "home/jiadian-qingxi-shangmen/SKILL.md",
+  "source_batch": "biz-P21h"
+ },
+ {
+  "slug": "baomu-beidiao-jianshi",
+  "name": "保姆背调事项",
+  "description": "保姆背调事项：健康证/无犯罪记录/前雇主回访清单，身份不明红线",
+  "category": "home",
+  "tier": "quality",
+  "path": "home/baomu-beidiao-jianshi/SKILL.md",
+  "source_batch": "biz-P21h"
+ },
+ {
+  "slug": "jiazheng-hetong-bixie",
+  "name": "家政合同必写条款",
+  "description": "家政合同必写条款：责任划分、损坏赔偿、解除条件模板，口头约定红线",
+  "category": "home",
+  "tier": "quality",
+  "path": "home/jiazheng-hetong-bixie/SKILL.md",
+  "source_batch": "biz-P21h"
  }
 ]
