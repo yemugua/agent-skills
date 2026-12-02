@@ -278852,5 +278852,65 @@
   "version": "2.0.0",
   "source_batch": "biz-P22m",
   "date": "2026-12-03"
+ },
+ {
+  "slug": "renzhizheng-shaicha-shiji",
+  "name": "认知症筛查时机",
+  "category": "health",
+  "path": "health/renzhizheng-shaicha-shiji/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P22n",
+  "date": "2026-12-03"
+ },
+ {
+  "slug": "laoren-yiyu-shibie-jiuji",
+  "name": "老人抑郁识别就醫",
+  "category": "health",
+  "path": "health/laoren-yiyu-shibie-jiuji/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P22n",
+  "date": "2026-12-03"
+ },
+ {
+  "slug": "kongchao-peiban-fangshi",
+  "name": "空巢陪伴方式",
+  "category": "health",
+  "path": "health/kongchao-peiban-fangshi/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P22n",
+  "date": "2026-12-03"
+ },
+ {
+  "slug": "laoren-shejiao-canyu-tujing",
+  "name": "老人社交参与途径",
+  "category": "health",
+  "path": "health/laoren-shejiao-canyu-tujing/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P22n",
+  "date": "2026-12-03"
+ },
+ {
+  "slug": "laoren-xinli-guanhuai-huati",
+  "name": "老人心理关怀话术",
+  "category": "health",
+  "path": "health/laoren-xinli-guanhuai-huati/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P22n",
+  "date": "2026-12-03"
+ },
+ {
+  "slug": "peizhen-yiwang-jilu-daijian",
+  "name": "陪诊一网记录代检",
+  "category": "health",
+  "path": "health/peizhen-yiwang-jilu-daijian/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P22n",
+  "date": "2026-12-03"
  }
 ]
