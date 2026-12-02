@@ -275982,5 +275982,59 @@
   "description": "电子保单归档管理：邮箱+云盘双备份清单与查证方法，含保单过期失保红线。",
   "path": "finance/baodan-dianzi-guaili/SKILL.md",
   "source_batch": "biz-P20l"
+ },
+ {
+  "slug": "rulou-mensuo-shengji",
+  "name": "入户门锁升级",
+  "description": "A级换C级锁芯与智能锁价差，低价锁芯红线",
+  "tier": "quality",
+  "category": "safety",
+  "path": "safety/rulou-mensuo-shengji/SKILL.md",
+  "source_batch": "biz-P20m"
+ },
+ {
+  "slug": "maoyan-fandao-gaizhuang",
+  "name": "猫眼与门缝防盗",
+  "description": "反猫眼防范与门挡器，装监控扰邻红线",
+  "tier": "quality",
+  "category": "safety",
+  "path": "safety/maoyan-fandao-gaizhuang/SKILL.md",
+  "source_batch": "biz-P20m"
+ },
+ {
+  "slug": "fangdaowang-chuanghu-anzhuang",
+  "name": "窗户防盗网安装",
+  "description": "防盗网留逃生活门，全封死红线",
+  "tier": "quality",
+  "category": "safety",
+  "path": "safety/fangdaowang-chuanghu-anzhuang/SKILL.md",
+  "source_batch": "biz-P20m"
+ },
+ {
+  "slug": "chumen-anquan-jiancha",
+  "name": "出门安全检查清单",
+  "description": "水电气门窗六步反锁顺序，只关不锁红线",
+  "tier": "quality",
+  "category": "safety",
+  "path": "safety/chumen-anquan-jiancha/SKILL.md",
+  "source_batch": "biz-P20m"
+ },
+ {
+  "slug": "duju-xinren-lianluo",
+  "name": "独居信任联络",
+  "description": "钥匙托管与平安暗号，藏钥匙门口红线",
+  "tier": "quality",
+  "category": "safety",
+  "path": "safety/duju-xinren-lianluo/SKILL.md",
+  "source_batch": "biz-P20m"
+ },
+ {
+  "slug": "kuaidi-yin-si-fangfan",
+  "name": "快递隐私防护",
+  "description": "面单涂抹与虚拟号代收，真实姓名暴露红线",
+  "tier": "quality",
+  "category": "safety",
+  "path": "safety/kuaidi-yin-si-fangfan/SKILL.md",
+  "source_batch": "biz-P20m"
  }
 ]
