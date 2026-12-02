@@ -278576,5 +278576,59 @@
   "description": "抑酸剂/黏膜保护剂/促动力药饭前饭后规则与联用错误自查",
   "path": "health/weiyao-fuyong-shijianbiao/SKILL.md",
   "source_batch": "biz-P22h"
+ },
+ {
+  "slug": "mianrong-shibie-shixiao-jiejue",
+  "name": "mianrong-shibie-shixiao-jiejue",
+  "description": "面容识别失效解决：清洁传感器/重录面容/送修判断，胶带贴传感器红线",
+  "tier": "quality",
+  "category": "tech",
+  "path": "tech/mianrong-shibie-shixiao-jiejue/SKILL.md",
+  "source_batch": "biz-P22i"
+ },
+ {
+  "slug": "weicha-chongdiankou-weixiu-panduan",
+  "name": "weicha-chongdiankou-weixiu-panduan",
+  "description": "尾插充电口维修判断：清灰/换线/送修标准，金属物硬捅红线",
+  "tier": "quality",
+  "category": "tech",
+  "path": "tech/weicha-chongdiankou-weixiu-panduan/SKILL.md",
+  "source_batch": "biz-P22i"
+ },
+ {
+  "slug": "xinhao-cha-panduan-hesuan",
+  "name": "xinhao-cha-panduan-hesuan",
+  "description": "信号差判断核算：SIM/基带/运营商三层排查，盲买信号放大器红线",
+  "tier": "quality",
+  "category": "tech",
+  "path": "tech/xinhao-cha-panduan-hesuan/SKILL.md",
+  "source_batch": "biz-P22i"
+ },
+ {
+  "slug": "shouji-kadun-qingli-jihsuan",
+  "name": "shouji-kadun-qingli-jihsuan",
+  "description": "手机卡顿清理核算：存储/后台/重启收益，一键清理大师红线",
+  "tier": "quality",
+  "category": "tech",
+  "path": "tech/shouji-kadun-qingli-jihsuan/SKILL.md",
+  "source_batch": "biz-P22i"
+ },
+ {
+  "slug": "shouji-fashang-chuli-shunxu",
+  "name": "shouji-fashang-chuli-shunxu",
+  "description": "手机发烫处理顺序：降亮度/停重载/摘壳，放冰箱降温红线",
+  "tier": "quality",
+  "category": "tech",
+  "path": "tech/shouji-fashang-chuli-shunxu/SKILL.md",
+  "source_batch": "biz-P22i"
+ },
+ {
+  "slug": "ershou-shouji-shuju-chedi-qingchu",
+  "name": "ershou-shouji-shuju-chedi-qingchu",
+  "description": "二手手机彻底清除数据：退出账号/防恢复覆写，只恢复出厂红线",
+  "tier": "quality",
+  "category": "tech",
+  "path": "tech/ershou-shouji-shuju-chedi-qingchu/SKILL.md",
+  "source_batch": "biz-P22i"
  }
 ]
