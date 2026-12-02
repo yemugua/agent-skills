@@ -275820,5 +275820,59 @@
   "description": "续签涨幅谈判、提前通知期与闪涨赶人应对",
   "path": "home/zufang-zhouqi-xugzu/SKILL.md",
   "source_batch": "biz-P20i"
+ },
+ {
+  "slug": "zhibanfei-jiaoyu-jizheng",
+  "tier": "quality",
+  "category": "career",
+  "name": "值班费与加班界定",
+  "description": "值班与加班工资差计算、变相值班抵加班的认定与补差维权",
+  "path": "career/zhibanfei-jiaoyu-jizheng/SKILL.md",
+  "source_batch": "biz-P20j"
+ },
+ {
+  "slug": "diaoxiu-yibanti-huanxian",
+  "tier": "quality",
+  "category": "career",
+  "name": "调休兑现与过期",
+  "description": "调休有效期计算、离职未休折算、口头承诺调休留痕追讨",
+  "path": "career/diaoxiu-yibanti-huanxian/SKILL.md",
+  "source_batch": "biz-P20j"
+ },
+ {
+  "slug": "nianzhongjiang-fangshi-yusuan",
+  "tier": "quality",
+  "category": "career",
+  "name": "年终奖计发方式与预算",
+  "description": "年终奖月薪倍数计算、单独计税对比省税算例、口头年终奖取证",
+  "path": "career/nianzhongjiang-fangshi-yusuan/SKILL.md",
+  "source_batch": "biz-P20j"
+ },
+ {
+  "slug": "lizhi-shouxu-shijianbiao",
+  "tier": "quality",
+  "category": "career",
+  "name": "离职手续与时间表",
+  "description": "离职交接期节点、社保公积金截止、离职证明与自动离职风险",
+  "path": "career/lizhi-shouxu-shijianbiao/SKILL.md",
+  "source_batch": "biz-P20j"
+ },
+ {
+  "slug": "gangwei-diaodong-quanyi",
+  "tier": "quality",
+  "category": "career",
+  "name": "岗位调动与权益保护",
+  "description": "岗位调动合理性审查、降薪调岗拒绝话术、被迫离职法定理由",
+  "path": "career/gangwei-diaodong-quanyi/SKILL.md",
+  "source_batch": "biz-P20j"
+ },
+ {
+  "slug": "gongling-shijian-yongtu",
+  "tier": "quality",
+  "category": "career",
+  "name": "工龄与年假计算",
+  "description": "连续与累计工龄认定、年假天数折算公式、重签合同工龄清零防范",
+  "path": "career/gongling-shijian-yongtu/SKILL.md",
+  "source_batch": "biz-P20j"
  }
 ]
