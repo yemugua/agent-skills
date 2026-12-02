@@ -281192,5 +281192,59 @@
   "category": "home",
   "path": "home/zhuangxiu-shigong-linli-goutong-guizhe-ceyue/SKILL.md",
   "source_batch": "biz-P24e"
+ },
+ {
+  "slug": "gaosu-etc-guzhang-chuli-shunxu-guizhe",
+  "name": "高速ETC故障处理顺序规则",
+  "description": "高速ETC故障处理顺序规则：读卡失败/走人工车道/设备售后，杆下倒车红线",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/gaosu-etc-guzhang-chuli-shunxu-guizhe/SKILL.md",
+  "source_batch": "biz-P24f"
+ },
+ {
+  "slug": "jiayouzhan-jiayou-baoxiao-pingzheng-guizhe",
+  "name": "加油站加油报销凭证规则",
+  "description": "加油站加油报销凭证规则：开票抬头/小票保存/电子发票时限，加油不开发票红线",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/jiayouzhan-jiayou-baoxiao-pingzheng-guizhe/SKILL.md",
+  "source_batch": "biz-P24f"
+ },
+ {
+  "slug": "chedui-shigu-baoxian-lipei-liucheng-guizhe",
+  "name": "车辆事故保险理赔流程规则",
+  "description": "车辆事故保险理赔流程规则：48小时报案/现场取证/定损协商，私了后报案红线",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/chedui-shigu-baoxian-lipei-liucheng-guizhe/SKILL.md",
+  "source_batch": "biz-P24f"
+ },
+ {
+  "slug": "zixing-jianshi-jiaohuan-liucheng-guizhe-ceyue",
+  "name": "自行协商快处流程规则策略",
+  "description": "自行协商快处流程规则策略：快处APP/责任认定书/撤离现场，小事故堵路等交警红线",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/zixing-jianshi-jiaohuan-liucheng-guizhe-ceyue/SKILL.md",
+  "source_batch": "biz-P24f"
+ },
+ {
+  "slug": "chedui-niannjiansheng-lidai-hesuan-guizhe",
+  "name": "车辆年审礼代核算规则",
+  "description": "车辆年审礼代核算规则：代办选择/费用对比/资料清单，黄牛代办红线",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/chedui-niannjiansheng-lidai-hesuan-guizhe/SKILL.md",
+  "source_batch": "biz-P24f"
+ },
+ {
+  "slug": "chedui-shiyong-nianxian-huanjie-jiangju",
+  "name": "车辆使用年限环节讲究",
+  "description": "车辆使用年限环节讲究：6年内免检/10年以上年检频次/报废标准，脱审上路红线",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/chedui-shiyong-nianxian-huanjie-jiangju/SKILL.md",
+  "source_batch": "biz-P24f"
  }
 ]
