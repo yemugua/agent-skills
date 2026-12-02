@@ -275029,5 +275029,59 @@
   "description": "交接清单/交接单陷阱/客户资源归属规则/扣工资索赔算例",
   "path": "career/lizhi-jiaojie-fengxian/SKILL.md",
   "source_batch": "biz-P19t"
+ },
+ {
+  "slug": "diaoding-xiachen-jiagu",
+  "tier": "quality",
+  "category": "home",
+  "name": "吊顶下沉开裂排查：龙骨间距与石膏板接缝处理",
+  "description": "龙骨间距标准表/错缝嵌缝处理/重做费用算例/裂缝直接批腻子红线",
+  "path": "home/diaoding-xiachen-jiagu/SKILL.md",
+  "source_batch": "biz-P19u"
+ },
+ {
+  "slug": "fangshui-chongzuo-shigong",
+  "tier": "quality",
+  "category": "home",
+  "name": "卫生间防水重做：闭水试验48小时与涂刷遍数",
+  "description": "两遍十字交叉涂刷/48小时闭水验收/4㎡重做费用算例/只刷一遍红线",
+  "path": "home/fangshui-chongzuo-shigong/SKILL.md",
+  "source_batch": "biz-P19u"
+ },
+ {
+  "slug": "weishengjian-fanwei-paicha",
+  "tier": "quality",
+  "category": "home",
+  "name": "卫生间返味排查：地漏存水弯排风逆止阀",
+  "description": "三步定位表/水封补水纪律/全套防臭改造算例/盖味凑合红线",
+  "path": "home/weishengjian-fanwei-paicha/SKILL.md",
+  "source_batch": "biz-P19u"
+ },
+ {
+  "slug": "diban-qigong-chuli",
+  "tier": "quality",
+  "category": "home",
+  "name": "地板起拱与缝隙：伸缩缝预留与受潮判定",
+  "description": "原因判定表/拆边放缝复位/泡水换板与整屋重铺算例",
+  "path": "home/diban-qigong-chuli/SKILL.md",
+  "source_batch": "biz-P19u"
+ },
+ {
+  "slug": "chuanghu-luofeng-fengtiao",
+  "tier": "quality",
+  "category": "home",
+  "name": "窗户漏风密封：密封条更换与发泡胶修补",
+  "description": "四部位对照表/EPDM换条算例/冬季冷凝水处理/薄胶凑合红线",
+  "path": "home/chuanghu-luofeng-fengtiao/SKILL.md",
+  "source_batch": "biz-P19u"
+ },
+ {
+  "slug": "dinuan-bure-paicha",
+  "tier": "quality",
+  "category": "home",
+  "name": "地暖不热排查：排气水温与水力失衡",
+  "description": "四步排查表/锅炉水压0.8bar红线/清洗调试费用算例",
+  "path": "home/dinuan-bure-paicha/SKILL.md",
+  "source_batch": "biz-P19u"
  }
 ]
