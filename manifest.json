@@ -273973,5 +273973,65 @@
   "version": "2.0.0",
   "source_batch": "biz-P19b",
   "path": "finance/daikuan-xinzheng-lilv/SKILL.md"
+ },
+ {
+  "slug": "ershouche-tiaobiao-shibie",
+  "category": "car",
+  "name": "二手车调表车识别",
+  "description": "调表车识别：保养记录/OBD里程/磨损比对三招排查，附多付1.7万损失算例与合同兜底条款。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19c",
+  "path": "car/ershouche-tiaobiao-shibie/SKILL.md"
+ },
+ {
+  "slug": "ershouche-shigu-che-chaxun",
+  "category": "car",
+  "name": "二手车事故车排查",
+  "description": "事故车排查：出险记录查询+ABC柱/泡水实检流程，附3万元差价算例与退一赔三条款模板。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19c",
+  "path": "car/ershouche-shigu-che-chaxun/SKILL.md"
+ },
+ {
+  "slug": "ershouche-hetong-dingjin",
+  "category": "car",
+  "name": "二手车合同与定金",
+  "description": "二手车合同与定金：车况描述/过户时间/违约责任必备条款，附双倍定金与10%赔偿算例与可复制条款模板。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19c",
+  "path": "car/ershouche-hetong-dingjin/SKILL.md"
+ },
+ {
+  "slug": "ershouche-guohu-jiayige",
+  "category": "car",
+  "name": "二手车过户与迁档费用",
+  "description": "过户与迁档费用：本地过户/跨省迁档费用明细与算例，附限迁排放与指标红线、当日过户操作步骤。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19c",
+  "path": "car/ershouche-guohu-jiayige/SKILL.md"
+ },
+ {
+  "slug": "ershouche-dijia-taolu",
+  "category": "car",
+  "name": "二手车低价套路识别",
+  "description": "低价套路识别：抵押查封车/背户车/营运转非对照表，附5.8万打水漂算例与免费查证清单。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19c",
+  "path": "car/ershouche-dijia-taolu/SKILL.md"
+ },
+ {
+  "slug": "ershouche-baoxian-guohu",
+  "category": "car",
+  "name": "二手车保险过户与重投",
+  "description": "二手车保险过户与重投：交强险随车批改/商业险退保重投算例对比，附空档期脱保红线与办理步骤。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19c",
+  "path": "car/ershouche-baoxian-guohu/SKILL.md"
  }
 ]
