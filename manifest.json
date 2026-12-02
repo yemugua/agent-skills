@@ -280130,5 +280130,59 @@
   "description": "手机数据备份周期把握：云端/电脑/换机迁移，只存一处红线",
   "path": "tech/shouji-shuju-beifen-zhouqi-pengwo/SKILL.md",
   "source_batch": "biz-P23k"
+ },
+ {
+  "slug": "dayi-shouna-fangchong-guizhe",
+  "tier": "quality",
+  "category": "home",
+  "name": "大衣换季收纳防虫规则",
+  "description": "大衣换季收纳防虫规则：干洗后收/透木衣架/防虫剂位置，带污直接入柜红线",
+  "path": "home/dayi-shouna-fangchong-guizhe/SKILL.md",
+  "source_batch": "biz-P23l"
+ },
+ {
+  "slug": "zhenzhishan-qiqui-chuli-fangshi",
+  "tier": "quality",
+  "category": "home",
+  "name": "针织衫起球处理方式",
+  "description": "针织衫起球处理方式：毛球修剪器/手捡/洗涤翻面，用手硬拽毛球红线",
+  "path": "home/zhenzhishan-qiqui-chuli-fangshi/SKILL.md",
+  "source_batch": "biz-P23l"
+ },
+ {
+  "slug": "niuzai-waitao-xi-shui-guizhe",
+  "tier": "quality",
+  "category": "home",
+  "name": "牛仔外套洗水规则",
+  "description": "牛仔外套洗水规则：冷水翻面/少洗为佳/晾干方式，热水机洗掉色变形红线",
+  "path": "home/niuzai-waitao-xi-shui-guizhe/SKILL.md",
+  "source_batch": "biz-P23l"
+ },
+ {
+  "slug": "sijin-xi-fa-baocun-fangfa",
+  "tier": "quality",
+  "category": "home",
+  "name": "丝巾系法保存方法",
+  "description": "丝巾系法保存方法：打结收纳/防皱/清洗方式，系死结存放红线",
+  "path": "home/sijin-xi-fa-baocun-fangfa/SKILL.md",
+  "source_batch": "biz-P23l"
+ },
+ {
+  "slug": "maozi-dingxing-shouna-ceyue",
+  "tier": "quality",
+  "category": "home",
+  "name": "帽子定形收纳策略",
+  "description": "帽子定形收纳策略：帽撑/叠放禁忌/防尘，压扁塞抽屉红线",
+  "path": "home/maozi-dingxing-shouna-ceyue/SKILL.md",
+  "source_batch": "biz-P23l"
+ },
+ {
+  "slug": "moging-jingpian-baoyang-shijianbiao",
+  "tier": "quality",
+  "category": "home",
+  "name": "墨镜镜片保养时间表",
+  "description": "墨镜镜片保养时间表：擦拭方式/存放温度/镀膜保护，用衣角干擦红线",
+  "path": "home/moging-jingpian-baoyang-shijianbiao/SKILL.md",
+  "source_batch": "biz-P23l"
  }
 ]
