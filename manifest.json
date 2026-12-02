@@ -280988,5 +280988,53 @@
   "category": "health",
   "path": "health/jianshenfang-tingka-shenqing-fangfa-jieju/SKILL.md",
   "source_batch": "biz-P24a"
+ },
+ {
+  "slug": "tiwenji-shiyong-fangfa-fenji-guizhe",
+  "name": "体温计使用方法分级规则",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/tiwenji-shiyong-fangfa-fenji-guizhe/SKILL.md",
+  "source_batch": "biz-P24b"
+ },
+ {
+  "slug": "yaoxiang-zhengli-zhouqi-jiangju",
+  "name": "家庭药箱整理周期讲究",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/yaoxiang-zhengli-zhouqi-jiangju/SKILL.md",
+  "source_batch": "biz-P24b"
+ },
+ {
+  "slug": "manbing-fuyao-shijianbiao-jieju",
+  "name": "慢病复药时间表结局",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/manbing-fuyao-shijianbiao-jieju/SKILL.md",
+  "source_batch": "biz-P24b"
+ },
+ {
+  "slug": "shuye-jieshu-hou-guancha-guizhe-fenceng",
+  "name": "输液结束后观察规则分层",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/shuye-jieshu-hou-guancha-guizhe-fenceng/SKILL.md",
+  "source_batch": "biz-P24b"
+ },
+ {
+  "slug": "tijian-qian-zhunbei-jinzhi-shijianbiao",
+  "name": "体检前准备禁忌时间表",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/tijian-qian-zhunbei-jinzhi-shijianbiao/SKILL.md",
+  "source_batch": "biz-P24b"
+ },
+ {
+  "slug": "xueya-jia-celiang-duibi-fangfa-tixi",
+  "name": "家庭血压测量对比方法体系",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/xueya-jia-celiang-duibi-fangfa-tixi/SKILL.md",
+  "source_batch": "biz-P24b"
  }
 ]
