@@ -281036,5 +281036,53 @@
   "category": "health",
   "path": "health/xueya-jia-celiang-duibi-fangfa-tixi/SKILL.md",
   "source_batch": "biz-P24b"
+ },
+ {
+  "slug": "fushi-tianjia-shunxu-shijianbiao-guizhe",
+  "name": "辅食添加顺序时间表规则",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/fushi-tianjia-shunxu-shijianbiao-guizhe/SKILL.md",
+  "source_batch": "biz-P24c"
+ },
+ {
+  "slug": "ertong-jimiao-bu_zhong-shijianbiao-fenceng",
+  "name": "儿童疫苗补种时间表分层",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/ertong-jimiao-bu_zhong-shijianbiao-fenceng/SKILL.md",
+  "source_batch": "biz-P24c"
+ },
+ {
+  "slug": "ertong-huanya-huli-jihsuan-guizhe",
+  "name": "儿童换牙护理核算规则",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/ertong-huanya-huli-jihsuan-guizhe/SKILL.md",
+  "source_batch": "biz-P24c"
+ },
+ {
+  "slug": "ertong-shili-shaicha-zhouqi-ceyue",
+  "name": "儿童视力筛查周期策略",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/ertong-shili-shaicha-zhouqi-ceyue/SKILL.md",
+  "source_batch": "biz-P24c"
+ },
+ {
+  "slug": "ertong-shengao-jilu-quxian-jiangju",
+  "name": "儿童身高记录曲线讲究",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/ertong-shengao-jilu-quxian-jiangju/SKILL.md",
+  "source_batch": "biz-P24c"
+ },
+ {
+  "slug": "ertong-fenfangshui-jieduans-ceyue-guizhe",
+  "name": "儿童分房睡阶段策略规则",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/ertong-fenfangshui-jieduans-ceyue-guizhe/SKILL.md",
+  "source_batch": "biz-P24c"
  }
 ]
