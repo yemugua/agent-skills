@@ -279590,5 +279590,59 @@
   "category": "home",
   "path": "home/qingke-chifan-yusuan-jianxiang/SKILL.md",
   "source_batch": "biz-P23a"
+ },
+ {
+  "slug": "yinger-chuangdian-xuanze-guizhe",
+  "name": "婴儿床垫选择规则",
+  "description": "婴儿床垫选择：硬度尺寸透气硬指标与软床垫捂口鼻红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/yinger-chuangdian-xuanze-guizhe/SKILL.md",
+  "source_batch": "biz-P23b"
+ },
+ {
+  "slug": "yinger-yiwu-xuanze-caizhi-guizhe",
+  "name": "婴儿衣物选择材质规则",
+  "description": "婴儿衣物材质选择：A类纯棉标签三查与甲醛味衣物红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/yinger-yiwu-xuanze-caizhi-guizhe/SKILL.md",
+  "source_batch": "biz-P23b"
+ },
+ {
+  "slug": "naiping-xuangou-rongliang-duibi",
+  "name": "奶瓶选购容量对比",
+  "description": "奶瓶选购容量对比：月龄容量奶嘴号对照与杂牌奶瓶红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/naiping-xuangou-rongliang-duibi/SKILL.md",
+  "source_batch": "biz-P23b"
+ },
+ {
+  "slug": "hengwenhu-shiyong-anquan-guizhe",
+  "name": "恒温壶使用安全规则",
+  "description": "恒温壶使用安全：温度设置与柠檬酸除垢、反复千滚水红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/hengwenhu-shiyong-anquan-guizhe/SKILL.md",
+  "source_batch": "biz-P23b"
+ },
+ {
+  "slug": "yinglifushi-gongju-qingdan",
+  "name": "婴儿辅食工具清单",
+  "description": "婴儿辅食工具清单：必买五件300元封顶与成套高价套装红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/yinglifushi-gongju-qingdan/SKILL.md",
+  "source_batch": "biz-P23b"
+ },
+ {
+  "slug": "yinglifac-cazuo-anquan",
+  "name": "婴儿理发操作安全",
+  "description": "婴儿理发操作安全：静音理发器睡剪囟门绕行与剪刀乱剪红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/yinglifac-cazuo-anquan/SKILL.md",
+  "source_batch": "biz-P23b"
  }
 ]
