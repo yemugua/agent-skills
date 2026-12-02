@@ -281678,5 +281678,59 @@
   "category": "finance",
   "path": "finance/baodan-nian-du-jianshi-shijian-ceyue-jiangju/SKILL.md",
   "source_batch": "biz-P24n"
+ },
+ {
+  "slug": "yanglaoxian-nianxian-leiji-guizhe-jihsuan-ceyue",
+  "name": "养老保险年限累计规则核算策略",
+  "description": "养老保险年限累计规则核算策略：15年门槛/多地缴纳合并/断缴影响，断缴就清零红线",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/yanglaoxian-nianxian-leiji-guizhe-jihsuan-ceyue/SKILL.md",
+  "source_batch": "biz-P24o"
+ },
+ {
+  "slug": "yibao-yidi-jiuyi-baoxili-duibi-shijianbiao-guizhe",
+  "name": "医保异地就医报销对比时间表规则",
+  "description": "医保异地就医报销对比时间表规则：备案先行/比例差异/临时就医，没备案直接住院红线",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/yibao-yidi-jiuyi-baoxili-duibi-shijianbiao-guizhe/SKILL.md",
+  "source_batch": "biz-P24o"
+ },
+ {
+  "slug": "tuixiu-jin-lingqudi-queding-fangfa-jiangju-guizhe",
+  "name": "退休金领取地确定方法讲究规则",
+  "description": "退休金领取地确定方法讲究规则：户籍优先/累计十年/多地归集，多地参保不管红线",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/tuixiu-jin-lingqudi-queding-fangfa-jiangju-guizhe/SKILL.md",
+  "source_batch": "biz-P24o"
+ },
+ {
+  "slug": "yibaoka-jiating-gongji-shexiang-guizhe-fenceng",
+  "name": "医保卡家庭共济设向规则分层",
+  "description": "医保卡家庭共济设向规则分层：绑定亲属/共济范围/个人账户与统筹区别，全家共用一张卡红线",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/yibaoka-jiating-gongji-shexiang-guizhe-fenceng/SKILL.md",
+  "source_batch": "biz-P24o"
+ },
+ {
+  "slug": "shiyejin-shenling-tiaojian-liucheng-shijianbiao-guizhe",
+  "name": "失业金申领条件流程时间表规则",
+  "description": "失业金申领条件流程时间表规则：缴满一年/非本人意愿/月时限，主动辞职不领红线",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/shiyejin-shenling-tiaojian-liucheng-shijianbiao-guizhe/SKILL.md",
+  "source_batch": "biz-P24o"
+ },
+ {
+  "slug": "dangancunfang-tuoshan-shixin-guizhe-ceyue",
+  "name": "档案存放托守信规则策略",
+  "description": "档案存放托守信规则策略：人才中心/单位存档/自持失效，档案自持拆封红线",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/dangancunfang-tuoshan-shixin-guizhe-ceyue/SKILL.md",
+  "source_batch": "biz-P24o"
  }
 ]
