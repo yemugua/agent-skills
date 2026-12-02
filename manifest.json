@@ -279182,5 +279182,53 @@
   "category": "safety",
   "path": "safety/yishao-tangshang-cushil-shijianbiao/SKILL.md",
   "source_batch": "biz-P22s"
+ },
+ {
+  "slug": "kaoyan-baoming-liucheng-shiji",
+  "name": "掌握考研预报名与正式报名的时间窗口、填报要点与缴费截止节点，避免错过确认期导致报名作废。",
+  "tier": "quality",
+  "category": "education",
+  "path": "education/kaoyan-baoming-liucheng-shiji/SKILL.md",
+  "source_batch": "biz-P22t"
+ },
+ {
+  "slug": "kaoyan-xianchang-huowangshang-queren",
+  "name": "梳理现场确认与网上确认的办理方式、材料清单、证件照规格与审核时限，确保一次通过。",
+  "tier": "quality",
+  "category": "education",
+  "path": "education/kaoyan-xianchang-huowangshang-queren/SKILL.md",
+  "source_batch": "biz-P22t"
+ },
+ {
+  "slug": "kaoyan-jiaocai-xuangou-biijia",
+  "name": "按科目对比官方指定教材与主流教辅的价格口碑与购书预算，避免买全套盗版踩坑。",
+  "tier": "quality",
+  "category": "education",
+  "path": "education/kaoyan-jiaocai-xuangou-biijia/SKILL.md",
+  "source_batch": "biz-P22t"
+ },
+ {
+  "slug": "dayin-zhun-kaozheng-shiji",
+  "name": "明确准考证开放打印时间、多渠道备份方法与信息核对要点，杜绝考试当天才发现无法打印。",
+  "tier": "quality",
+  "category": "education",
+  "path": "education/dayin-zhun-kaozheng-shiji/SKILL.md",
+  "source_batch": "biz-P22t"
+ },
+ {
+  "slug": "kaodian-zhusu-yuding-ceyue",
+  "name": "按考点位置规划住宿半径、比价预订时机与房间筛选标准，避免临考远距离奔波。",
+  "tier": "quality",
+  "category": "education",
+  "path": "education/kaodian-zhusu-yuding-ceyue/SKILL.md",
+  "source_batch": "biz-P22t"
+ },
+ {
+  "slug": "kaoshi-yongpin-qingdan-hesuan",
+  "name": "逐项核对考点文具规定与禁带物品清单，给出透明文具袋整理模板与备用件预算。",
+  "tier": "quality",
+  "category": "education",
+  "path": "education/kaoshi-yongpin-qingdan-hesuan/SKILL.md",
+  "source_batch": "biz-P22t"
  }
 ]
