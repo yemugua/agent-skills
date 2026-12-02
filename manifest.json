@@ -281138,5 +281138,59 @@
   "tier": "quality",
   "path": "car/cheliang-zhengjian-daiyongqi-jieju-fenceng/SKILL.md",
   "source_batch": "biz-P24d"
+ },
+ {
+  "slug": "ershoufang-wuye-jiaogec-qingdan-guizhe",
+  "name": "二手房物业交割清单规则",
+  "description": "二手房物业交割清单规则：欠费查询/水电气过户/车位绑定，过户不查欠费红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/ershoufang-wuye-jiaogec-qingdan-guizhe/SKILL.md",
+  "source_batch": "biz-P24e"
+ },
+ {
+  "slug": "fangwu-loushui-weixiu-zeren-fenji-guizhe",
+  "name": "房屋漏水维修责任分层规则",
+  "description": "房屋漏水维修责任分层规则：保修期内/楼上责任/公共部位，自费修他人责任红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/fangwu-loushui-weixiu-zeren-fenji-guizhe/SKILL.md",
+  "source_batch": "biz-P24e"
+ },
+ {
+  "slug": "wuyefei-zhengyi-shenbi-celue-guizhe",
+  "name": "物业费争议申辩策略规则",
+  "description": "物业费争议申辩策略规则：服务不达标取证/协商减免/法律途径，拒缴被诉违约红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/wuyefei-zhengyi-shenbi-celue-guizhe/SKILL.md",
+  "source_batch": "biz-P24e"
+ },
+ {
+  "slug": "dianti-kunren-qiujux-liucheng-shixin-guizhe",
+  "name": "电梯困人求救流程守信规则",
+  "description": "电梯困人求救流程守信规则：按警铃/不动位置/等待救援，扒门自救红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/dianti-kunren-qiujux-liucheng-shixin-guizhe/SKILL.md",
+  "source_batch": "biz-P24e"
+ },
+ {
+  "slug": "xiaoqu-menjin-xitong-shiyong-guizhe-fenceng",
+  "name": "小区门禁系统使用规则分层",
+  "description": "小区门禁系统使用规则分层：访客授权/门禁卡保管/备用方案，外借门禁卡红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/xiaoqu-menjin-xitong-shiyong-guizhe-fenceng/SKILL.md",
+  "source_batch": "biz-P24e"
+ },
+ {
+  "slug": "zhuangxiu-shigong-linli-goutong-guizhe-ceyue",
+  "name": "装修施工邻里沟通规则策略",
+  "description": "装修施工邻里沟通规则策略：提前打招呼/时段约定/噪音控制，周末噪音施工红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/zhuangxiu-shigong-linli-goutong-guizhe-ceyue/SKILL.md",
+  "source_batch": "biz-P24e"
  }
 ]
