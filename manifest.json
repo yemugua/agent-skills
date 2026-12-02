@@ -274333,5 +274333,65 @@
   "version": "2.0.0",
   "source_batch": "biz-P19h",
   "path": "legal/zhengwu-app-shiling/SKILL.md"
+ },
+ {
+  "slug": "paotui-dan-jiegu",
+  "category": "side-hustle",
+  "name": "跑腿单接单",
+  "description": "跑腿接单：平台抽成、接单时段选择与顺路单规划，交通违章自担红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19i",
+  "path": "side-hustle/paotui-dan-jiegu/SKILL.md"
+ },
+ {
+  "slug": "daipaidui-shoufei-guize",
+  "category": "side-hustle",
+  "name": "代排队服务收费规则",
+  "description": "代排队服务：医院/政务/景区收费标准与话术，黄牛红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19i",
+  "path": "side-hustle/daipaidui-shoufei-guize/SKILL.md"
+ },
+ {
+  "slug": "shangmen-weiyang-shoufei",
+  "category": "side-hustle",
+  "name": "上门喂养与照料收费",
+  "description": "上门喂养与照料：宠物/植物收费表与进门责任红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19i",
+  "path": "side-hustle/shangmen-weiyang-shoufei/SKILL.md"
+ },
+ {
+  "slug": "tuoguan-yunying-canyin",
+  "category": "side-hustle",
+  "name": "小店托管运营",
+  "description": "小店托管运营：档口/餐饮托管分成与合同要点，口头协议红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19i",
+  "path": "side-hustle/tuoguan-yunying-canyin/SKILL.md"
+ },
+ {
+  "slug": "daozhen-peizhen-fuwu",
+  "category": "side-hustle",
+  "name": "陪诊服务",
+  "description": "陪诊服务：收费标准与服务边界，医疗建议红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19i",
+  "path": "side-hustle/daozhen-peizhen-fuwu/SKILL.md"
+ },
+ {
+  "slug": "daijia-guzhang-shangmen",
+  "category": "side-hustle",
+  "name": "上门维修与家电安装",
+  "description": "上门维修与家电安装：加价套路与平台/私单价差，乱收费投诉红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19i",
+  "path": "side-hustle/daijia-guzhang-shangmen/SKILL.md"
  }
 ]
