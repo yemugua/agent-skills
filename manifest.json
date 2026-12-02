@@ -245839,10 +245839,12 @@
  },
  {
   "slug": "dianhua-zhapian-laoren",
-  "category": "elder/anti-fraud",
-  "name": "老人电话诈骗剧本",
-  "description": "老人电话诈骗剧本：流程与避坑。实操指南。",
-  "source_batch": "pipe62"
+  "category": "safety",
+  "name": "老人电话诈骗防识",
+  "description": "老人电话诈骗防识：保健品与冒充公检法话术拆解，独自转账红线。",
+  "source_batch": "biz-P20y",
+  "tier": "quality",
+  "path": "safety/dianhua-zhapian-laoren/SKILL.md"
  },
  {
   "slug": "yilao-yiliaojiufei",
@@ -276621,5 +276623,50 @@
   "tier": "quality",
   "path": "pet/chongwu-quchong-shijianbiao/SKILL.md",
   "source_batch": "biz-P20x"
+ },
+ {
+  "slug": "shua-jian-jianzhi-shibie",
+  "category": "safety",
+  "name": "刷单兼职识别",
+  "description": "刷单兼职识别：佣金话术、垫付套路与先交押金红线，含话术拆解与止损算例。",
+  "tier": "quality",
+  "path": "safety/shua-jian-jianzhi-shibie/SKILL.md",
+  "source_batch": "biz-P20y"
+ },
+ {
+  "slug": "rije-gongzi-jieqing",
+  "category": "safety",
+  "name": "日结工资结算",
+  "description": "日结工资结算：工时记录、结算凭证与押证件上岗红线，含欠薪维权路径。",
+  "tier": "quality",
+  "path": "safety/rije-gongzi-jieqing/SKILL.md",
+  "source_batch": "biz-P20y"
+ },
+ {
+  "slug": "shuzu-yuan-shipian-shibie",
+  "category": "safety",
+  "name": "打字员骗局识别",
+  "description": "打字员骗局识别：入门费、拉人头与高薪低门槛红线，含收费加码算例。",
+  "tier": "quality",
+  "path": "safety/shuzu-yuan-shipian-shibie/SKILL.md",
+  "source_batch": "biz-P20y"
+ },
+ {
+  "slug": "wangluo-pingtai-zhaohui",
+  "category": "safety",
+  "name": "平台资金找回",
+  "description": "平台资金找回：报警材料清单、止付时限与官方渠道，找黑客追款红线。",
+  "tier": "quality",
+  "path": "safety/wangluo-pingtai-zhaohui/SKILL.md",
+  "source_batch": "biz-P20y"
+ },
+ {
+  "slug": "ai-huansheng-zhapian",
+  "category": "safety",
+  "name": "AI换声诈骗识别",
+  "description": "AI换声诈骗识别：家人语音核验暗号设置，单凭声音转账红线。",
+  "tier": "quality",
+  "path": "safety/ai-huansheng-zhapian/SKILL.md",
+  "source_batch": "biz-P20y"
  }
 ]
