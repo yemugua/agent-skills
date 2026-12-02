@@ -279428,5 +279428,59 @@
   "category": "finance",
   "path": "finance/fangzi-huanxiao-shengji-panduan/SKILL.md",
   "source_batch": "biz-P22x"
+ },
+ {
+  "slug": "jianshenfang-bijia-shiban-yusuan",
+  "name": "jianshenfang-bijia-shiban-yusuan",
+  "description": "健身房比价试办预算：距离/器械/淋浴/时段，冲办卡送课红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/jianshenfang-bijia-shiban-yusuan/SKILL.md",
+  "source_batch": "biz-P22y"
+ },
+ {
+  "slug": "tuancaoke-cika-nianka-duibi",
+  "name": "tuancaoke-cika-nianka-duibi",
+  "description": "团操课次卡年卡对比：出勤频率反算单价，冲动办年卡红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/tuancaoke-cika-nianka-duibi/SKILL.md",
+  "source_batch": "biz-P22y"
+ },
+ {
+  "slug": "youyongka-xuanze-jijie-ceyue",
+  "name": "youyongka-xuanze-jijie-ceyue",
+  "description": "游泳卡选择季节策略：恒温/开放期/限次，冬天无法用年卡红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/youyongka-xuanze-jijie-ceyue/SKILL.md",
+  "source_batch": "biz-P22y"
+ },
+ {
+  "slug": "jianshen-hetong-kuanshi-yuedu",
+  "name": "jianshen-hetong-kuanshi-yuedu",
+  "description": "健身合同款式阅读：退卡条款/转卡费/自动续费，口头承诺不落纸红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/jianshen-hetong-kuanshi-yuedu/SKILL.md",
+  "source_batch": "biz-P22y"
+ },
+ {
+  "slug": "sijiao-ke-dabao-jiaocai-jihsuan",
+  "name": "sijiao-ke-dabao-jiaocai-jihsuan",
+  "description": "私教课打包教材核算：课时单价/教练流动，一次性囤几十节红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/sijiao-ke-dabao-jiaocai-jihsuan/SKILL.md",
+  "source_batch": "biz-P22y"
+ },
+ {
+  "slug": "jianshenfang-paolu-tixing-jihe",
+  "name": "jianshenfang-paolu-tixing-jihe",
+  "description": "健身房跑路提醒集合：预付费风险/投诉渠道，大额预储值红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/jianshenfang-paolu-tixing-jihe/SKILL.md",
+  "source_batch": "biz-P22y"
  }
 ]
