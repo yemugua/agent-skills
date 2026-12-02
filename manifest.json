@@ -276465,5 +276465,59 @@
   "category": "health",
   "path": "health/xueye-xunhuan-jiufu/SKILL.md",
   "source_batch": "biz-P20u"
+ },
+ {
+  "slug": "jiadian-zaoyin-paicha",
+  "name": "家电噪音排查",
+  "tier": "quality",
+  "category": "home",
+  "description": "家电噪音排查：要点、算例与红线。",
+  "path": "home/jiadian-zaoyin-paicha/SKILL.md",
+  "source_batch": "biz-P20v"
+ },
+ {
+  "slug": "bingxiang-fengmen-mifengjiao",
+  "name": "冰箱门封条更换",
+  "tier": "quality",
+  "category": "home",
+  "description": "冰箱门封条更换：要点、算例与红线。",
+  "path": "home/bingxiang-fengmen-mifengjiao/SKILL.md",
+  "source_batch": "biz-P20v"
+ },
+ {
+  "slug": "xiwanji-yongyan-tiaoshi",
+  "name": "洗碗机用盐与亮碟剂",
+  "tier": "quality",
+  "category": "home",
+  "description": "洗碗机用盐与亮碟剂：要点、算例与红线。",
+  "path": "home/xiwanji-yongyan-tiaoshi/SKILL.md",
+  "source_batch": "biz-P20v"
+ },
+ {
+  "slug": "saodijiqi-sunhao-zhouqi",
+  "name": "扫地机耗材更换周期",
+  "tier": "quality",
+  "category": "home",
+  "description": "扫地机耗材更换周期：要点、算例与红线。",
+  "path": "home/saodijiqi-sunhao-zhouqi/SKILL.md",
+  "source_batch": "biz-P20v"
+ },
+ {
+  "slug": "kongqijinghua-lvxin-genghuan",
+  "name": "净化器滤芯更换",
+  "tier": "quality",
+  "category": "home",
+  "description": "净化器滤芯更换：要点、算例与红线。",
+  "path": "home/kongqijinghua-lvxin-genghuan/SKILL.md",
+  "source_batch": "biz-P20v"
+ },
+ {
+  "slug": "jiashigi-shuizhi-fangfan",
+  "name": "加湿器水质选择",
+  "tier": "quality",
+  "category": "home",
+  "description": "加湿器水质选择：要点、算例与红线。",
+  "path": "home/jiashigi-shuizhi-fangfan/SKILL.md",
+  "source_batch": "biz-P20v"
  }
 ]
