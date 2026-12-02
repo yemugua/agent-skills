@@ -280238,5 +280238,59 @@
   "description": "外卖餐品安全查验规则：包装完好/温度/生熟分离，包装漏汤不拍照红线",
   "path": "home/waimai-canyin-anquan-jiuncha-guizhe/SKILL.md",
   "source_batch": "biz-P23m"
+ },
+ {
+  "slug": "rexhen-shenchao-shijianbiao-ceyue",
+  "name": "热身拉伸时间表策略",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/rexhen-shenchao-shijianbiao-ceyue/SKILL.md",
+  "source_batch": "biz-P23n",
+  "description": "热身拉伸时间表策略：按运动类型排动态热身与静态拉伸的先后与时长配比，规避上来就压腿的受伤红线。"
+ },
+ {
+  "slug": "liliang-xunlian-jianjin-jihsuan",
+  "name": "力量训练渐进核算",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/liliang-xunlian-jianjin-jihsuan/SKILL.md",
+  "source_batch": "biz-P23n",
+  "description": "力量训练渐进核算：加重节奏、组间休息、力竭控制的量化公式与算例，规避天天大重量导致过劳受伤的红线。"
+ },
+ {
+  "slug": "paobu-couzi-luodi-jiuzheng-guizhe",
+  "name": "跑步落地姿势纠正规则",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/paobu-couzi-luodi-jiuzheng-guizhe/SKILL.md",
+  "source_batch": "biz-P23n",
+  "description": "跑步落地姿势纠正规则：步频、重心、触地方式的量化标准与自查方法，规避后跟着地猛踩的损伤红线。"
+ },
+ {
+  "slug": "yundong-huifu-shijian-jiangju",
+  "name": "运动恢复时间讲究",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/yundong-huifu-shijian-jiangju/SKILL.md",
+  "source_batch": "biz-P23n",
+  "description": "运动恢复时间讲究：同肌群48小时法则、睡眠与补水量的量化标准，规避天天练同一部位的红线。"
+ },
+ {
+  "slug": "jirou-suontong-chuli-jieju",
+  "name": "肌肉酸痛处理结局",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/jirou-suontong-chuli-jieju/SKILL.md",
+  "source_batch": "biz-P23n",
+  "description": "肌肉酸痛处理结局：DOMS分级、冷热敷时机与继续训练判断的量化标准，规避剧痛还硬练的红线。"
+ },
+ {
+  "slug": "yundong-huju-xuanze-shiuyong-guizhe",
+  "name": "运动护具选择使用规则",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/yundong-huju-xuanze-shiuyong-guizhe/SKILL.md",
+  "source_batch": "biz-P23n",
+  "description": "运动护具选择使用规则：护膝/护腕/护腰的适应症、佩戴时机与等级选择，规避全程戴护具当依赖的红线。"
  }
 ]
