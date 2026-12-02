@@ -276249,5 +276249,59 @@
   "path": "parenting/ertong-shuishian-guilty/SKILL.md",
   "source_batch": "biz-P20q",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chemo-tiehou-yanhou",
+  "name": "贴膜后验收：气泡/畸变标准，劣质膜异味红线",
+  "description": "贴膜完成后按气泡、畸变、清晰度、异味四项逐条验收，给出合格标准与复贴话术，劣质异味膜当场拒收。",
+  "category": "car",
+  "tier": "quality",
+  "path": "car/chemo-tiehou-yanhou/SKILL.md",
+  "source_batch": "biz-P20r"
+ },
+ {
+  "slug": "cheyi-shiyong-jihsuan",
+  "name": "车衣适用算账：年均价/损伤场景",
+  "description": "按年均价和实际损伤场景算清车衣值不值得贴，给出算例与决策话术，劣质车衣掉胶伤漆红线。",
+  "category": "car",
+  "tier": "quality",
+  "path": "car/cheyi-shiyong-jihsuan/SKILL.md",
+  "source_batch": "biz-P20r"
+ },
+ {
+  "slug": "jiluyi-qudian-shezhi",
+  "name": "记录仪取电设置：停车监控/保险盒取电",
+  "description": "行车记录仪取电方式对比与设置：停车监控、保险盒降压线、阅读灯取电，私改电路保险失效红线。",
+  "category": "car",
+  "tier": "quality",
+  "path": "car/jiluyi-qudian-shezhi/SKILL.md",
+  "source_batch": "biz-P20r"
+ },
+ {
+  "slug": "anquanyizuo-guazhou-shiyong",
+  "name": "安全座椅反向安装：体重分阶段，提前正向红线",
+  "description": "按体重/身高分阶段确定安全座椅反向安装时长，给出切换标准与安装检查清单，提前换正向红线。",
+  "category": "car",
+  "tier": "quality",
+  "path": "car/anquanyizuo-guazhou-shiyong/SKILL.md",
+  "source_batch": "biz-P20r"
+ },
+ {
+  "slug": "che-nei-baiwu-yinhsi",
+  "name": "车内物品隐私：贵重物不露/后备箱收纳",
+  "description": "车内物品摆放隐私清单：贵重物不外露、后备箱收纳、离开前检查口诀，留物招贼红线。",
+  "category": "car",
+  "tier": "quality",
+  "path": "car/che-nei-baiwu-yinhsi/SKILL.md",
+  "source_batch": "biz-P20r"
+ },
+ {
+  "slug": "youliang-jingao-shiyong",
+  "name": "机油标号解读：粘度含义/换油周期",
+  "description": "解读机油标号粘度含义，按里程与工况定换油周期，混用不同品牌机油红线。",
+  "category": "car",
+  "tier": "quality",
+  "path": "car/youliang-jingao-shiyong/SKILL.md",
+  "source_batch": "biz-P20r"
  }
 ]
