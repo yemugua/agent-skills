@@ -274753,5 +274753,65 @@
   "version": "2.0.0",
   "source_batch": "biz-P19o",
   "path": "finance/xinyongka-taoxian-fengxian2/SKILL.md"
+ },
+ {
+  "slug": "kouqiang-zhengjii-shiyi",
+  "category": "health",
+  "name": "口腔正畸时机与方式选择",
+  "description": "隐形牙套vs托槽价差算例，成年正畸限制与时机判断。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19p",
+  "path": "health/kouqiang-zhengjii-shiyi/SKILL.md"
+ },
+ {
+  "slug": "xiya-pinzhou-jieshi",
+  "category": "health",
+  "name": "洗牙频率与牙结石处理",
+  "description": "半年一次洗牙与医保报销规则，洁牙推销话术拆解。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19p",
+  "path": "health/xiya-pinzhou-jieshi/SKILL.md"
+ },
+ {
+  "slug": "zhichi-baoliu-panduan",
+  "category": "health",
+  "name": "智齿拔与不拔判断",
+  "description": "发炎记录与邻牙影响评估，发炎期拔牙红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19p",
+  "path": "health/zhichi-baoliu-panduan/SKILL.md"
+ },
+ {
+  "slug": "zhongya-fengxian-tiaojian",
+  "category": "health",
+  "name": "种植牙条件评估",
+  "description": "骨量与糖尿病等禁忌评估，未满18岁禁种红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19p",
+  "path": "health/zhongya-fengxian-tiaojian/SKILL.md"
+ },
+ {
+  "slug": "kaoqiya-quexian-xiufu",
+  "category": "health",
+  "name": "烤瓷牙崩瓷与重做决策",
+  "description": "崩瓷处理与保修期重做收费规则，低价种植引流红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19p",
+  "path": "health/kaoqiya-quexian-xiufu/SKILL.md"
+ },
+ {
+  "slug": "buya-hou-yanghu",
+  "category": "health",
+  "name": "补牙后护理与脱落处理",
+  "description": "材料硬化期护理与咬合调整，补牙脱落免费修复权。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19p",
+  "path": "health/buya-hou-yanghu/SKILL.md"
  }
 ]
