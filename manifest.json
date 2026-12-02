@@ -276830,5 +276830,59 @@
   "tier": "quality",
   "path": "startup/xianyu-shouhou-kefu-huashu/SKILL.md",
   "source_batch": "biz-P21b"
+ },
+ {
+  "slug": "yushou-dingjin-tuihai",
+  "name": "yushou-dingjin-tuihai",
+  "description": "电商预售定金：定金订金区别/尾款时间轴/过期不退红线",
+  "category": "finance",
+  "tier": "quality",
+  "path": "finance/yushou-dingjin-tuihai/SKILL.md",
+  "source_batch": "biz-P21c"
+ },
+ {
+  "slug": "bijia-lishi-jiage",
+  "name": "bijia-lishi-jiage",
+  "description": "历史价格查询：比价工具/先涨后降识别/假促销红线",
+  "category": "finance",
+  "tier": "quality",
+  "path": "finance/bijia-lishi-jiage/SKILL.md",
+  "source_batch": "biz-P21c"
+ },
+ {
+  "slug": "hujyuan-xufei-piquan",
+  "name": "hujyuan-xufei-piquan",
+  "description": "会员自动续费维权：关闭入口/扣款追回/免密扣款红线",
+  "category": "finance",
+  "tier": "quality",
+  "path": "finance/hujyuan-xufei-piquan/SKILL.md",
+  "source_batch": "biz-P21c"
+ },
+ {
+  "slug": "shipin-huiyuan-pubuche",
+  "name": "shipin-huiyuan-pubuche",
+  "description": "视频会员拼车：主副号权益/渠道风险/账号倒卖红线",
+  "category": "finance",
+  "tier": "quality",
+  "path": "finance/shipin-huiyuan-pubuche/SKILL.md",
+  "source_batch": "biz-P21c"
+ },
+ {
+  "slug": "duo-pingtai-manjian-dabie",
+  "name": "duo-pingtai-manjian-dabie",
+  "description": "多平台满减对比：跨店凑单/津贴叠加/凑单退款红线",
+  "category": "finance",
+  "tier": "quality",
+  "path": "finance/duo-pingtai-manjian-dabie/SKILL.md",
+  "source_batch": "biz-P21c"
+ },
+ {
+  "slug": "wangyueche-youhuijuan-dieijia",
+  "name": "wangyueche-youhuijuan-dieijia",
+  "description": "网约车优惠券叠加：新人券/高峰溢价/黑车抢单红线",
+  "category": "finance",
+  "tier": "quality",
+  "path": "finance/wangyueche-youhuijuan-dieijia/SKILL.md",
+  "source_batch": "biz-P21c"
  }
 ]
