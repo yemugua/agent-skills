@@ -277640,5 +277640,59 @@
   "category": "video",
   "path": "video/shipin-daochu-canshu/SKILL.md",
   "source_batch": "biz-P21q"
+ },
+ {
+  "slug": "jiufang-fanxin-yusuan-chaifen",
+  "name": "旧房翻新预算拆解",
+  "description": "旧房翻新预算拆解：硬装/软装/家电占比算例与低价全包陷阱识别，签增项条款红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/jiufang-fanxin-yusuan-chaifen/SKILL.md",
+  "source_batch": "biz-P21r"
+ },
+ {
+  "slug": "qiangmian-fanxin-shigong",
+  "name": "墙面翻新施工",
+  "description": "墙面翻新：铲墙/挂网/乳胶漆工序与报价核对，跳过基层处理红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/qiangmian-fanxin-shigong/SKILL.md",
+  "source_batch": "biz-P21r"
+ },
+ {
+  "slug": "dianlu-laohua-gaizao",
+  "name": "电路老化改造",
+  "description": "电路老化改造：回路规划/空开选型/换线算例，铝线不换红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/dianlu-laohua-gaizao/SKILL.md",
+  "source_batch": "biz-P21r"
+ },
+ {
+  "slug": "huanchuang-yusuan-duibi",
+  "name": "换窗预算对比",
+  "description": "换窗预算对比：断桥铝/塑钢价差与型材算例，非标尺寸加价红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/huanchuang-yusuan-duibi/SKILL.md",
+  "source_batch": "biz-P21r"
+ },
+ {
+  "slug": "weishengjian-fanxin-shunxi",
+  "name": "卫生间翻新顺序",
+  "description": "卫生间翻新顺序：水电/防水/瓦工工序与工期表，先贴砖后防水红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/weishengjian-fanxin-shunxi/SKILL.md",
+  "source_batch": "biz-P21r"
+ },
+ {
+  "slug": "chufang-fanxin-yusuan-yongli",
+  "name": "厨房翻新预算用力",
+  "description": "厨房翻新预算用力：橱柜/台面/电器配比算例，隐藏增项红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/chufang-fanxin-yusuan-yongli/SKILL.md",
+  "source_batch": "biz-P21r"
  }
 ]
