@@ -278684,5 +278684,59 @@
   "category": "parenting",
   "path": "parenting/baozaoqi-daiyushiji/SKILL.md",
   "source_batch": "biz-P22j"
+ },
+ {
+  "slug": "jingqu-zhusu-sijian-ceyue",
+  "name": "景区住宿季节策略：淡旺季价差与提前预订窗口",
+  "tier": "quality",
+  "category": "travel",
+  "description": "景区住宿季节策略：淡旺季价差与提前预订窗口",
+  "path": "travel/jingqu-zhusu-sijian-ceyue/SKILL.md",
+  "source_batch": "biz-P22k"
+ },
+ {
+  "slug": "zijia-you-guihua-luxian-ceyue",
+  "name": "自驾游规划路线策略：里程分配与备选路线",
+  "tier": "quality",
+  "category": "travel",
+  "description": "自驾游规划路线策略：里程分配与备选路线",
+  "path": "travel/zijia-you-guihua-luxian-ceyue/SKILL.md",
+  "source_batch": "biz-P22k"
+ },
+ {
+  "slug": "fuwuqu-jiayou-paihai-jiezhou",
+  "name": "服务区加油排洪节奏：加油时机与错峰用餐",
+  "tier": "quality",
+  "category": "travel",
+  "description": "服务区加油排洪节奏：加油时机与错峰用餐",
+  "path": "travel/fuwuqu-jiayou-paihai-jiezhou/SKILL.md",
+  "source_batch": "biz-P22k"
+ },
+ {
+  "slug": "chenei-guoye-anquan-panduan",
+  "name": "车内过夜安全判断：选址通风与门锁",
+  "tier": "quality",
+  "category": "travel",
+  "description": "车内过夜安全判断：选址通风与门锁",
+  "path": "travel/chenei-guoye-anquan-panduan/SKILL.md",
+  "source_batch": "biz-P22k"
+ },
+ {
+  "slug": "zhangpeng-luying-didian-xuanze",
+  "name": "帐篷露营地地点选择：平整度排水与背风",
+  "tier": "quality",
+  "category": "travel",
+  "description": "帐篷露营地地点选择：平整度排水与背风",
+  "path": "travel/zhangpeng-luying-didian-xuanze/SKILL.md",
+  "source_batch": "biz-P22k"
+ },
+ {
+  "slug": "dongji-zijia-anquan-ceyue",
+  "name": "冬季自驾安全策略：防滑链油液与车速",
+  "tier": "quality",
+  "category": "travel",
+  "description": "冬季自驾安全策略：防滑链油液与车速",
+  "path": "travel/dongji-zijia-anquan-ceyue/SKILL.md",
+  "source_batch": "biz-P22k"
  }
 ]
