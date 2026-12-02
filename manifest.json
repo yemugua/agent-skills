@@ -280724,5 +280724,59 @@
   "description": "家庭网络密码管理规则：默认密码必改/访客网络/定期更换，用默认admin红线",
   "path": "tech/jiating-wangluo-mima-guanli-guizhe/SKILL.md",
   "source_batch": "biz-P23v"
+ },
+ {
+  "slug": "dingzhigui-jijia-fangshi-biijia-guizhe",
+  "tier": "quality",
+  "category": "home",
+  "name": "dingzhigui-jijia-fangshi-biijia-guizhe",
+  "description": "定制柜计价方式比价规则：投影面积vs展开面积/五金另计/板材价内含，只听报价单价红线",
+  "path": "home/dingzhigui-jijia-fangshi-biijia-guizhe/SKILL.md",
+  "source_batch": "biz-P23w"
+ },
+ {
+  "slug": "dingzhigui-bancai-huanbao-dengji-shixin",
+  "tier": "quality",
+  "category": "home",
+  "name": "dingzhigui-bancai-huanbao-dengji-shixin",
+  "description": "定制柜板材环保等级守信：ENF/E0/E1区分/证书查验/数量控制，只看商家自标红线",
+  "path": "home/dingzhigui-bancai-huanbao-dengji-shixin/SKILL.md",
+  "source_batch": "biz-P23w"
+ },
+ {
+  "slug": "weikuan-liuyalong-jiezhou-jiangju",
+  "tier": "quality",
+  "category": "home",
+  "name": "weikuan-liuyalong-jiezhou-jiangju",
+  "description": "装修尾款留押节奏讲究：5-10%比例/验收后付/保修条款，一完工全付红线",
+  "path": "home/weikuan-liuyalong-jiezhou-jiangju/SKILL.md",
+  "source_batch": "biz-P23w"
+ },
+ {
+  "slug": "gongqi-tiaokuan-shixin-pengwo-ceyue",
+  "tier": "quality",
+  "category": "home",
+  "name": "gongqi-tiaokuan-shixin-pengwo-ceyue",
+  "description": "装修工期条款守信把握策略：开工日期/延期赔偿/停工约定，口头承诺工期红线",
+  "path": "home/gongqi-tiaokuan-shixin-pengwo-ceyue/SKILL.md",
+  "source_batch": "biz-P23w"
+ },
+ {
+  "slug": "zhuangxiu-shouhou-baoxiu-liucheng-guizhe",
+  "tier": "quality",
+  "category": "home",
+  "name": "zhuangxiu-shouhou-baoxiu-liucheng-guizhe",
+  "description": "装修售后保修流程规则：保修清单/两年起算/报修方式，验收后不存凭证红线",
+  "path": "home/zhuangxiu-shouhou-baoxiu-liucheng-guizhe/SKILL.md",
+  "source_batch": "biz-P23w"
+ },
+ {
+  "slug": "guzhang-fanhua-jiangju-baoliu-pengwo",
+  "tier": "quality",
+  "category": "home",
+  "name": "guzhang-fanhua-jiangju-baoliu-pengwo",
+  "description": "装修返华讲究保留把握：隐蔽工程照片/水电路图/材料小票，竣工不索要图纸红线",
+  "path": "home/guzhang-fanhua-jiangju-baoliu-pengwo/SKILL.md",
+  "source_batch": "biz-P23w"
  }
 ]
