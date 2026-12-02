@@ -279968,5 +279968,59 @@
   "description": "走亲戚打包回礼规则：回礼对等/临别赠予，嫌回礼轻伤和气红线",
   "path": "finance/zouqinqi-dabao-huili-guizhe/SKILL.md",
   "source_batch": "biz-P23h"
+ },
+ {
+  "slug": "chongwu-wodian-caizhi-xuanze",
+  "name": "chongwu-wodian-caizhi-xuanze",
+  "description": "宠物窝垫材质选择：可拆洗/保暖/防滑，直接放地板无垫红线",
+  "tier": "quality",
+  "category": "pet",
+  "path": "pet/chongwu-wodian-caizhi-xuanze/SKILL.md",
+  "source_batch": "biz-P23i"
+ },
+ {
+  "slug": "chongwu-qianyinsheng-shiyong-guizhe",
+  "name": "chongwu-qianyinsheng-shiyong-guizhe",
+  "description": "宠物牵引绳使用规则：胸背带/长度/松紧，脖子套项圈硬拉红线",
+  "tier": "quality",
+  "category": "pet",
+  "path": "pet/chongwu-qianyinsheng-shiyong-guizhe/SKILL.md",
+  "source_batch": "biz-P23i"
+ },
+ {
+  "slug": "chongwu-yifu-shiying-panduan",
+  "name": "chongwu-yifu-shiying-panduan",
+  "description": "宠物衣服适宜判断：短毛/低温/皮肤保护，长期穿衣捂皮肤红线",
+  "tier": "quality",
+  "category": "pet",
+  "path": "pet/chongwu-yifu-shiying-panduan/SKILL.md",
+  "source_batch": "biz-P23i"
+ },
+ {
+  "slug": "maozhuaban-baifang-huandai-ceyue",
+  "name": "maozhuaban-baifang-huandai-ceyue",
+  "description": "猫抓板摆放换代策略：高度/位置/淘汰周期，只有一块抓板红线",
+  "tier": "quality",
+  "category": "pet",
+  "path": "pet/maozhuaban-baifang-huandai-ceyue/SKILL.md",
+  "source_batch": "biz-P23i"
+ },
+ {
+  "slug": "chongwu-linshi-jijiu-bao-types",
+  "name": "chongwu-linshi-jijiu-bao-types",
+  "description": "宠物临时急救包类型：止血/碘伏/体温计，用人药给宠红线",
+  "tier": "quality",
+  "category": "pet",
+  "path": "pet/chongwu-linshi-jijiu-bao-types/SKILL.md",
+  "source_batch": "biz-P23i"
+ },
+ {
+  "slug": "chongwu-laohua-qianzhao-guizhe",
+  "name": "chongwu-laohua-qianzhao-guizhe",
+  "description": "宠物老化前兆规则：关节/食欲/睡眠变化，老年不看医红线",
+  "tier": "quality",
+  "category": "pet",
+  "path": "pet/chongwu-laohua-qianzhao-guizhe/SKILL.md",
+  "source_batch": "biz-P23i"
  }
 ]
