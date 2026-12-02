@@ -279698,5 +279698,59 @@
   "category": "health",
   "path": "health/hanchao-huazhang-shibie-chuli/SKILL.md",
   "source_batch": "biz-P23c"
+ },
+ {
+  "slug": "zhishi-fufei-kecheng-tiaoxuan",
+  "category": "education",
+  "name": "知识付费课程挑选",
+  "description": "知识付费课程挑选：试听、口碑与退款条款核查，包过承诺红线。",
+  "path": "education/zhishi-fufei-kecheng-tiaoxuan/SKILL.md",
+  "source_batch": "biz-P23d",
+  "tier": "quality"
+ },
+ {
+  "slug": "zaixian-kecheng-pianju-shibie",
+  "category": "education",
+  "name": "在线课程骗局识别",
+  "description": "在线课程骗局识别：饥饿营销与虚假就业率核查，分期付培训费红线。",
+  "path": "education/zaixian-kecheng-pianju-shibie/SKILL.md",
+  "source_batch": "biz-P23d",
+  "tier": "quality"
+ },
+ {
+  "slug": "xueli-zaojia-shibie-houguo",
+  "category": "education",
+  "name": "学历造假识别与后果",
+  "description": "学历造假识别与后果：学信网核验与背调风险，办假证红线。",
+  "path": "education/xueli-zaojia-shibie-houguo/SKILL.md",
+  "source_batch": "biz-P23d",
+  "tier": "quality"
+ },
+ {
+  "slug": "zhengshu-hanjinliang-panduan",
+  "category": "education",
+  "name": "证书含金量判断",
+  "description": "证书含金量判断：发证机构与官方备案核验，山寨协会证书红线。",
+  "path": "education/zhengshu-hanjinliang-panduan/SKILL.md",
+  "source_batch": "biz-P23d",
+  "tier": "quality"
+ },
+ {
+  "slug": "zhigye-jineng-zhengshenling-liucheng",
+  "category": "education",
+  "name": "职业技能证书申领流程",
+  "description": "职业技能证书申领流程：目录内证书与补贴申领，考完忘了申领红线。",
+  "path": "education/zhigye-jineng-zhengshenling-liucheng/SKILL.md",
+  "source_batch": "biz-P23d",
+  "tier": "quality"
+ },
+ {
+  "slug": "jiaoshi-zigezheng-bekao-jiezhou",
+  "category": "education",
+  "name": "教师资格证备考节奏",
+  "description": "教师资格证备考节奏：科目搭配与面试试讲，裸考碰运气红线。",
+  "path": "education/jiaoshi-zigezheng-bekao-jiezhou/SKILL.md",
+  "source_batch": "biz-P23d",
+  "tier": "quality"
  }
 ]
