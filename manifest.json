@@ -275233,5 +275233,59 @@
   "description": "洗发水表活/硅油/蛋白成分速查表、按发质选品三步法、蛋白过载脆断处理，附化妆品宣称生发违规红线。",
   "path": "beauty/hufapin-chengfen-dabiao/SKILL.md",
   "source_batch": "biz-P19x"
+ },
+ {
+  "slug": "jingzhui-lashen-shiyong",
+  "tier": "quality",
+  "category": "health",
+  "name": "颈椎拉伸实用动作",
+  "description": "办公间隙拉伸+枕头高度选择，含大力甩头红线",
+  "path": "health/jingzhui-lashen-shiyong/SKILL.md",
+  "source_batch": "biz-P19y"
+ },
+ {
+  "slug": "yaotui-chenshi-laashen",
+  "tier": "quality",
+  "category": "health",
+  "name": "晨起腰腿拉筋序列",
+  "description": "腘绳肌/髂胫束晨起拉伸，含弹震式拉筋红线",
+  "path": "health/yaotui-chenshi-laashen/SKILL.md",
+  "source_batch": "biz-P19y"
+ },
+ {
+  "slug": "yundong-reushen-liucheng",
+  "tier": "quality",
+  "category": "health",
+  "name": "运动前热身流程",
+  "description": "动态vs静态拉伸时机，含直接冲刺红线",
+  "path": "health/yundong-reushen-liucheng/SKILL.md",
+  "source_batch": "biz-P19y"
+ },
+ {
+  "slug": "niushang-48hs-chuzhi",
+  "tier": "quality",
+  "category": "health",
+  "name": "扭伤48小时处理",
+  "description": "RICE原则与冰敷时长，含揉搓热敷红线",
+  "path": "health/niushang-48hs-chuzhi/SKILL.md",
+  "source_batch": "biz-P19y"
+ },
+ {
+  "slug": "laoguang-jianbu-kangfu",
+  "tier": "quality",
+  "category": "health",
+  "name": "肩部劳损康复",
+  "description": "爬墙/钟摆练习，含暴力吊单杠红线",
+  "path": "health/laoguang-jianbu-kangfu/SKILL.md",
+  "source_batch": "biz-P19y"
+ },
+ {
+  "slug": "paozu-xijie-jiaofu",
+  "tier": "quality",
+  "category": "health",
+  "name": "跑步膝预防",
+  "description": "髂胫束/股四头肌强化+10%加量红线",
+  "path": "health/paozu-xijie-jiaofu/SKILL.md",
+  "source_batch": "biz-P19y"
  }
 ]
