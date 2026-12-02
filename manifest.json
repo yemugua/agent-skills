@@ -276992,5 +276992,59 @@
   "tier": "quality",
   "path": "education/puhui-dai-gaiban/SKILL.md",
   "source_batch": "biz-P21e"
+ },
+ {
+  "slug": "yinhxing-jifen-duihuan",
+  "name": "yinhxing-jifen-duihuan",
+  "description": "信用卡/银行积分兑换：积分价值估算与礼品折算，积分清零红线",
+  "category": "finance",
+  "tier": "quality",
+  "path": "finance/yinhxing-jifen-duihuan/SKILL.md",
+  "source_batch": "biz-P21f"
+ },
+ {
+  "slug": "kuahang-zhuanzhang-shouxu",
+  "name": "kuahang-zhuanzhang-shouxu",
+  "description": "跨行转账手续费与到账时间：大额时段选择/手机银行免费，陌生账户转账红线",
+  "category": "finance",
+  "tier": "quality",
+  "path": "finance/kuahang-zhuanzhang-shouxu/SKILL.md",
+  "source_batch": "biz-P21f"
+ },
+ {
+  "slug": "waihui-duihuan-eidu",
+  "name": "waihui-duihuan-eidu",
+  "description": "个人外汇兑换额度：年度5万美元/现钞现汇区别，私下换汇红线",
+  "category": "finance",
+  "tier": "quality",
+  "path": "finance/waihui-duihuan-eidu/SKILL.md",
+  "source_batch": "biz-P21f"
+ },
+ {
+  "slug": "yinhxingka-nianfei-mianchu",
+  "name": "yinhxingka-nianfei-mianchu",
+  "description": "银行卡年费与小额管理费减免：一类户政策/睡眠卡处理，小额账户费扣除红线",
+  "category": "finance",
+  "tier": "quality",
+  "path": "finance/yinhxingka-nianfei-mianchu/SKILL.md",
+  "source_batch": "biz-P21f"
+ },
+ {
+  "slug": "zhanghu-dongjie-jiechu",
+  "name": "zhanghu-dongjie-jiechu",
+  "description": "银行账户冻结解除：司法冻结/风控冻结流程，找中介解冻红线",
+  "category": "finance",
+  "tier": "quality",
+  "path": "finance/zhanghu-dongjie-jiechu/SKILL.md",
+  "source_batch": "biz-P21f"
+ },
+ {
+  "slug": "cunku-lilv-duibi-jianglin",
+  "name": "cunku-lilv-duibi-jianglin",
+  "description": "存款利率比价与加息技巧：大额存单转让/民营银行利率，存款保险上限外风险红线",
+  "category": "finance",
+  "tier": "quality",
+  "path": "finance/cunku-lilv-duibi-jianglin/SKILL.md",
+  "source_batch": "biz-P21f"
  }
 ]
