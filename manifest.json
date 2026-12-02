@@ -276938,5 +276938,59 @@
   "tier": "quality",
   "path": "safety/dianneti-zhadao-yufang/SKILL.md",
   "source_batch": "biz-P21d"
+ },
+ {
+  "slug": "wangke-tuifei-tiaokuan",
+  "name": "wangke-tuifei-tiaokuan",
+  "description": "网课退费条款：按进度退费算例，分期贷买课红线",
+  "category": "education",
+  "tier": "quality",
+  "path": "education/wangke-tuifei-tiaokuan/SKILL.md",
+  "source_batch": "biz-P21e"
+ },
+ {
+  "slug": "xueli-jigou-zige-hecha",
+  "name": "xueli-jigou-zige-hecha",
+  "description": "学历机构资质：办学许可/备案查询，包过承诺红线",
+  "category": "education",
+  "tier": "quality",
+  "path": "education/xueli-jigou-zige-hecha/SKILL.md",
+  "source_batch": "biz-P21e"
+ },
+ {
+  "slug": "chengren-gaokao-baoming-liucheng",
+  "name": "chengren-gaokao-baoming-liucheng",
+  "description": "成人高考报名流程：时间轴/现场确认，替考红线",
+  "category": "education",
+  "tier": "quality",
+  "path": "education/chengren-gaokao-baoming-liucheng/SKILL.md",
+  "source_batch": "biz-P21e"
+ },
+ {
+  "slug": "xueji-dangan-yizhuan",
+  "name": "xueji-dangan-yizhuan",
+  "description": "学籍档案转递：机要通道/存档单位，个人自带档案红线",
+  "category": "education",
+  "tier": "quality",
+  "path": "education/xueji-dangan-yizhuan/SKILL.md",
+  "source_batch": "biz-P21e"
+ },
+ {
+  "slug": "jiaoshi-zige-zheng-shika",
+  "name": "jiaoshi-zige-zheng-shika",
+  "description": "教师资格证笔试：科目搭配/面试流程，裸考侥幸红线",
+  "category": "education",
+  "tier": "quality",
+  "path": "education/jiaoshi-zige-zheng-shika/SKILL.md",
+  "source_batch": "biz-P21e"
+ },
+ {
+  "slug": "puhui-dai-gaiban",
+  "name": "puhui-dai-gaiban",
+  "description": "助学贷款还款：宽限期/利息计算，逾期征信红线",
+  "category": "education",
+  "tier": "quality",
+  "path": "education/puhui-dai-gaiban/SKILL.md",
+  "source_batch": "biz-P21e"
  }
 ]
