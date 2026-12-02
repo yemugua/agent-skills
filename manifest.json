@@ -280940,5 +280940,53 @@
   "category": "pet",
   "path": "pet/chongwu-laoonian-shuimian-bianhua-guizhe/SKILL.md",
   "source_batch": "biz-P23z"
+ },
+ {
+  "slug": "jianshenfang-chuwugui-shiyong-guizhe",
+  "name": "健身房储物柜使用规则",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/jianshenfang-chuwugui-shiyong-guizhe/SKILL.md",
+  "source_batch": "biz-P24a"
+ },
+ {
+  "slug": "jianshenfang-xizao-liucheng-shijianbiao",
+  "name": "健身房洗澡流程时间表",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/jianshenfang-xizao-liucheng-shijianbiao/SKILL.md",
+  "source_batch": "biz-P24a"
+ },
+ {
+  "slug": "tuanke-yueke-shijian-ceyue",
+  "name": "团课约课时间策略",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/tuanke-yueke-shijian-ceyue/SKILL.md",
+  "source_batch": "biz-P24a"
+ },
+ {
+  "slug": "sijiao-tuik-chutiao-jihsuan-fangfa",
+  "name": "私教退课处理核算方法",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/sijiao-tuik-chutiao-jihsuan-fangfa/SKILL.md",
+  "source_batch": "biz-P24a"
+ },
+ {
+  "slug": "jianshenfang-huiyuan-zhuanrang-liucheng-guizhe",
+  "name": "健身房会员转让流程规则",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/jianshenfang-huiyuan-zhuanrang-liucheng-guizhe/SKILL.md",
+  "source_batch": "biz-P24a"
+ },
+ {
+  "slug": "jianshenfang-tingka-shenqing-fangfa-jieju",
+  "name": "健身房停卡申请方法结局",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/jianshenfang-tingka-shenqing-fangfa-jieju/SKILL.md",
+  "source_batch": "biz-P24a"
  }
 ]
