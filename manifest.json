@@ -275179,5 +275179,59 @@
   "description": "老人孩子支付管控：亲属卡额度设置、免密支付与青少年模式关闭路径、游戏充值退款与盗刷追责流程。",
   "tier": "quality",
   "source_batch": "biz-P19w"
+ },
+ {
+  "slug": "biaodai-genghuan-gongju",
+  "tier": "quality",
+  "category": "beauty",
+  "name": "手表表带更换：材质价差/工具选择",
+  "description": "手表表带更换：真皮/硅胶/金属/尼龙材质价差对照、生耳批工具清单与自换步骤、专柜换带砍价话术，附自行拆表红线与保值率提醒。",
+  "path": "beauty/biaodai-genghuan-gongju/SKILL.md",
+  "source_batch": "biz-P19x"
+ },
+ {
+  "slug": "baobao-wujin-yanghu",
+  "tier": "quality",
+  "category": "beauty",
+  "name": "包包五金氧化处理：氧化斑擦除/保护膜贴",
+  "description": "包包五金氧化分级处理：擦银布/牙膏/白醋分度擦除、贴膜防氧化流程、拉链润滑技巧，附五金镀层磨穿不可逆红线。",
+  "path": "beauty/baobao-wujin-yanghu/SKILL.md",
+  "source_batch": "biz-P19x"
+ },
+ {
+  "slug": "dianchuifeng-hufa-xuanze",
+  "tier": "quality",
+  "category": "beauty",
+  "name": "电吹风与护发：负离子/水离子宣传拆解",
+  "description": "吹风机选购：恒温/负离子/水离子宣传价值对照、风速温控才是核心指标、护发吹法四步，附高温档定点伤发红线。",
+  "path": "beauty/dianchuifeng-hufa-xuanze/SKILL.md",
+  "source_batch": "biz-P19x"
+ },
+ {
+  "slug": "kouhong-sehao-xuanze",
+  "tier": "quality",
+  "category": "beauty",
+  "name": "口红色号挑选：肤色冷暖测试/试色技巧",
+  "description": "口红色号挑选：静脉/金银饰/晒后反应冷暖自测、专柜与网购试色技巧、素颜显色原则，附代购假色验真与假口红风险红线。",
+  "path": "beauty/kouhong-sehao-xuanze/SKILL.md",
+  "source_batch": "biz-P19x"
+ },
+ {
+  "slug": "xiangshui-liuyan-shiyong",
+  "tier": "quality",
+  "category": "beauty",
+  "name": "香水留香与喷法：浓淡场合/喷洒部位",
+  "description": "香水浓度场合匹配表、滋润打底与喷洒部位留香延长法、分装假香验真三步，附假香水分装皮肤风险红线。",
+  "path": "beauty/xiangshui-liuyan-shiyong/SKILL.md",
+  "source_batch": "biz-P19x"
+ },
+ {
+  "slug": "hufapin-chengfen-dabiao",
+  "tier": "quality",
+  "category": "beauty",
+  "name": "护发成分表解读：硅油/蛋白质修复",
+  "description": "洗发水表活/硅油/蛋白成分速查表、按发质选品三步法、蛋白过载脆断处理，附化妆品宣称生发违规红线。",
+  "path": "beauty/hufapin-chengfen-dabiao/SKILL.md",
+  "source_batch": "biz-P19x"
  }
 ]
