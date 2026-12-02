@@ -279644,5 +279644,59 @@
   "category": "parenting",
   "path": "parenting/yinglifac-cazuo-anquan/SKILL.md",
   "source_batch": "biz-P23b"
+ },
+ {
+  "slug": "pifuguomin-chuli-guizhe-yongyao",
+  "name": "皮肤过敏处理规则用药",
+  "description": "皮肤过敏处理规则用药：抗组胺药与激素药膏的分寸、精确算例与红线提醒，一次使用即见效。",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/pifuguomin-chuli-guizhe-yongyao/SKILL.md",
+  "source_batch": "biz-P23c"
+ },
+ {
+  "slug": "shizhen-yingdui-huli-jihsuan",
+  "name": "湿疹应对护理核算",
+  "description": "湿疹应对护理核算：保湿用量、洗澡水温衣物硬指标与偏方洗剂红线，一次使用即见效。",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/shizhen-yingdui-huli-jihsuan/SKILL.md",
+  "source_batch": "biz-P23c"
+ },
+ {
+  "slug": "jiaoqi-chuli-yongyao-fangshi",
+  "name": "脚气处理用药方式",
+  "description": "脚气处理用药方式：联苯苄唑疗程、鞋袜同步与症状消失即停药红线，一次使用即见效。",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/jiaoqi-chuli-yongyao-fangshi/SKILL.md",
+  "source_batch": "biz-P23c"
+ },
+ {
+  "slug": "banrenti-huazhang-biije-fenji",
+  "name": "斑块体癣辨别分级",
+  "description": "斑块体癣辨别分级：环形皮损特征、真菌镜检与自行涂皮炎平红线，一次使用即见效。",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/banrenti-huazhang-biije-fenji/SKILL.md",
+  "source_batch": "biz-P23c"
+ },
+ {
+  "slug": "caoshuang-pifu-guizhe-yufang",
+  "name": "冻疮皮肤规则预防",
+  "description": "冻疮皮肤规则预防：保暖复温、破溃处理与火烤雪搓红线，一次使用即见效。",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/caoshuang-pifu-guizhe-yufang/SKILL.md",
+  "source_batch": "biz-P23c"
+ },
+ {
+  "slug": "hanchao-huazhang-shibie-chuli",
+  "name": "汗渍花斑识别处理",
+  "description": "汗渍花斑识别处理：多汗部位特征、透气衣物与共用毛巾红线，一次使用即见效。",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/hanchao-huazhang-shibie-chuli/SKILL.md",
+  "source_batch": "biz-P23c"
  }
 ]
