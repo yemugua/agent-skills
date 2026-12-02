@@ -274867,5 +274867,59 @@
   "path": "side-hustle/cheliang-guakao-fengxian/SKILL.md",
   "source_batch": "biz-P19q",
   "slug": "cheliang-guakao-fengxian"
+ },
+ {
+  "tier": "quality",
+  "category": "finance",
+  "slug": "chedai-jieqing-liucheng",
+  "name": "chedai-jieqing-liucheng",
+  "description": "车贷结清流程：绿本拿回/解押办理，拖延解押红线",
+  "path": "finance/chedai-jieqing-liucheng/SKILL.md",
+  "source_batch": "biz-P19r"
+ },
+ {
+  "tier": "quality",
+  "category": "finance",
+  "slug": "chedai-yuqi-chuzhi",
+  "name": "chedai-yuqi-chuzhi",
+  "description": "车贷逾期与拖车：宽限期/拖车费合法性，暴力拖车维权",
+  "path": "finance/chedai-yuqi-chuzhi/SKILL.md",
+  "source_batch": "biz-P19r"
+ },
+ {
+  "tier": "quality",
+  "category": "finance",
+  "slug": "chedai-tiqian-jiesuan",
+  "name": "chedai-tiqian-jiesuan",
+  "description": "车贷提前结清算例：违约金/剩余利息，退保与GPS拆除",
+  "path": "finance/chedai-tiqian-jiesuan/SKILL.md",
+  "source_batch": "biz-P19r"
+ },
+ {
+  "tier": "quality",
+  "category": "finance",
+  "slug": "chedai-zu-zhi-fangkeng",
+  "name": "chedai-zu-zhi-fangkeng",
+  "description": "零首付购车陷阱：融资租赁vs贷款，低价引流合同红线",
+  "path": "finance/chedai-zu-zhi-fangkeng/SKILL.md",
+  "source_batch": "biz-P19r"
+ },
+ {
+  "tier": "quality",
+  "category": "finance",
+  "slug": "chedai-banli-yaojian",
+  "name": "chedai-banli-yaojian",
+  "description": "车贷申请与征信：流水要求/首付比例算例，包装流水红线",
+  "path": "finance/chedai-banli-yaojian/SKILL.md",
+  "source_batch": "biz-P19r"
+ },
+ {
+  "tier": "quality",
+  "category": "finance",
+  "slug": "chedai-jieqing-guohu",
+  "name": "chedai-jieqing-guohu",
+  "description": "贷款车过户与继承：未解押不能过户，继承解押路径",
+  "path": "finance/chedai-jieqing-guohu/SKILL.md",
+  "source_batch": "biz-P19r"
  }
 ]
