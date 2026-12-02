@@ -277694,5 +277694,59 @@
   "category": "home",
   "path": "home/chufang-fanxin-yusuan-yongli/SKILL.md",
   "source_batch": "biz-P21r"
+ },
+ {
+  "slug": "jianli-toudi-shiji",
+  "name": "简历投递时机",
+  "description": "HR 筛简历节奏/周内时段，定向投替代海投",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/jianli-toudi-shiji/SKILL.md",
+  "source_batch": "biz-P21s"
+ },
+ {
+  "slug": "dianhua-mianshi-yingdui",
+  "name": "电话面试应对",
+  "description": "环境准备/常见追问应对，礼貌改期话术",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/dianhua-mianshi-yingdui/SKILL.md",
+  "source_batch": "biz-P21s"
+ },
+ {
+  "slug": "shipin-mianshi-shebei",
+  "name": "视频面试设备",
+  "description": "光线/背景/网卡断连预案与迟到红线",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/shipin-mianshi-shebei/SKILL.md",
+  "source_batch": "biz-P21s"
+ },
+ {
+  "slug": "xinzi-qiwang-huida-fashu",
+  "name": "薪资期望回答话术",
+  "description": "区间反问/总包拆解/涨幅锚定，含算例",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/xinzi-qiwang-huida-fashu/SKILL.md",
+  "source_batch": "biz-P21s"
+ },
+ {
+  "slug": "mianshi-fanwen-jingxuan",
+  "name": "反问环节精选",
+  "description": "团队/成长/考核类问题清单与使用方法",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/mianshi-fanwen-jingxuan/SKILL.md",
+  "source_batch": "biz-P21s"
+ },
+ {
+  "slug": "tiaocao-shouxi-shijianbiao",
+  "name": "跳槽交接时间表",
+  "description": "提离职/交接期/入职衔接逐周表，社保算例",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/tiaocao-shouxi-shijianbiao/SKILL.md",
+  "source_batch": "biz-P21s"
  }
 ]
