@@ -1,3 +1,12 @@
+---
+name: 养老社区实地考察
+description: 养老社区床位费/护理等级考察与预订金风险红线
+tier: quality
+version: 2.0.0
+category: finance
+source_batch: biz-P20o
+---
+
 # 养老社区实地考察清单
 
 一句话：看养老社区不能只看样板间，重点查床位费结构、护理等级怎么评定、餐费医疗配套，以及预订金的退还规则。

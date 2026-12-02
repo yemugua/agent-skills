@@ -1,3 +1,12 @@
+---
+name: 养老理财选购
+description: 养老理财净值型风险等级解读与保本话术红线
+tier: quality
+version: 2.0.0
+category: finance
+source_batch: biz-P20o
+---
+
 # 养老理财选购：净值型与风险等级
 
 一句话：养老理财是净值型产品，不保本不保收益，"稳健"不等于"保本"，选产品先看风险等级和净值曲线，再看业绩比较基准。

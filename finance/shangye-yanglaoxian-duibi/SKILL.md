@@ -1,3 +1,12 @@
+---
+name: 商业养老保险
+description: 年金险与增额寿对比及演示利率误导红线
+tier: quality
+version: 2.0.0
+category: finance
+source_batch: biz-P20o
+---
+
 # 商业养老保险：年金险与增额寿对比
 
 一句话：年金险是"活多久领多久"，增额终身寿是"账户按预定利率滚存、灵活减保"，养老选哪个取决于你要现金流还是灵活储备。

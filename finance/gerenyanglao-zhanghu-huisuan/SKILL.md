@@ -1,3 +1,12 @@
+---
+name: 个人养老金账户
+description: 个人养老金开户/抵税算例与退休前流动性锁定红线
+tier: quality
+version: 2.0.0
+category: finance
+source_batch: biz-P20o
+---
+
 # 个人养老金账户：开户/抵税算例
 
 一句话：个人养老金账户是"抵税换流动性"——每年最多存12000元，按你的边际税率直接省税，但钱退休前基本取不出来。
