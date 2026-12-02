@@ -282002,5 +282002,59 @@
   "category": "home",
   "path": "home/jingshuiqi-lvxin-genghuan-zhouqi-jihsuan-guizhe-jiangju/SKILL.md",
   "source_batch": "biz-P24t"
+ },
+ {
+  "slug": "xianqiehua-pingcha-yanghu-huanshui-guizhe-fenceng",
+  "name": "xianqiehua-pingcha-yanghu-huanshui-guizhe-fenceng",
+  "description": "鲜切花瓶插养护换水规则分层：两日一换/45度剪根/水位高度，只添水不换水红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/xianqiehua-pingcha-yanghu-huanshui-guizhe-fenceng/SKILL.md",
+  "source_batch": "biz-P24u"
+ },
+ {
+  "slug": "xianhua-huqi-yanzhang-fangfa-jiangju-ceyue-guizhe",
+  "name": "xianhua-huqi-yanzhang-fangfa-jiangju-ceyue-guizhe",
+  "description": "鲜花花期延长方法讲究策略：营养剂/避光降温/乙烯远离，和水果同放红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/xianhua-huqi-yanzhang-fangfa-jiangju-ceyue-guizhe/SKILL.md",
+  "source_batch": "biz-P24u"
+ },
+ {
+  "slug": "shifei-zhouqi-yicu-yiyue-shijianbiao-guizhe-fenceng",
+  "name": "shifei-zhouqi-yicu-yiyue-shijianbiao-guizhe-fenceng",
+  "description": "施肥周期一次一约时间表规则分层：生长季薄肥/休眠停肥/肥害识别，浓肥烧根红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/shifei-zhouqi-yicu-yiyue-shijianbiao-guizhe-fenceng/SKILL.md",
+  "source_batch": "biz-P24u"
+ },
+ {
+  "slug": "duorou-kongshui-jiezou-shijianbiao-shixin-guizhe-ceyue",
+  "name": "duorou-kongshui-jiezou-shijianbiao-shixin-guizhe-ceyue",
+  "description": "多肉控水节奏时间表守信规则：干透浇透/季节调整/徒长判断，天天喷水红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/duorou-kongshui-jiezou-shijianbiao-shixin-guizhe-ceyue/SKILL.md",
+  "source_batch": "biz-P24u"
+ },
+ {
+  "slug": "yangtai-caiyuan-yumiao-yizai-liucheng-guizhe-jiangju",
+  "name": "yangtai-caiyuan-yumiao-yizai-liucheng-guizhe-jiangju",
+  "description": "阳台菜园育苗移栽流程规则讲究：播种深度/间苗/带土移栽，苗挤一堆不移栽红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/yangtai-caiyuan-yumiao-yizai-liucheng-guizhe-jiangju/SKILL.md",
+  "source_batch": "biz-P24u"
+ },
+ {
+  "slug": "huapen-xuangou-cailiao-duibi-guizhe-ceyue-fenceng",
+  "name": "huapen-xuangou-cailiao-duibi-guizhe-ceyue-fenceng",
+  "description": "花盆选购材料对比规则策略分层：陶盆透气/塑料轻便/托盘配套，只看颜值不选透气红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/huapen-xuangou-cailiao-duibi-guizhe-ceyue-fenceng/SKILL.md",
+  "source_batch": "biz-P24u"
  }
 ]
