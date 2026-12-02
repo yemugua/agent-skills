@@ -275658,5 +275658,59 @@
   "description": "厨房油烟接公共烟道与止逆阀安装验收，直排外墙红线",
   "path": "home/chufang-jiayong-paizhou/SKILL.md",
   "source_batch": "biz-P20f"
+ },
+ {
+  "slug": "huanping-baoxiu-luujing",
+  "tier": "quality",
+  "category": "tech",
+  "name": "换屏价格与保修",
+  "description": "手机换屏官方与第三方价差测算、保修条款核对，非官方拆机失去保修红线",
+  "path": "tech/huanping-baoxiu-luujing/SKILL.md",
+  "source_batch": "biz-P20g"
+ },
+ {
+  "slug": "neicun-kuorong-fengxian",
+  "tier": "quality",
+  "category": "tech",
+  "name": "手机内存扩容",
+  "description": "手机内存扩容扩容板方案与价差、掉盘丢数据风险，扩容前不备份数据的红线",
+  "path": "tech/neicun-kuorong-fengxian/SKILL.md",
+  "source_batch": "biz-P20g"
+ },
+ {
+  "slug": "ershou-yanji-jiandian",
+  "tier": "quality",
+  "category": "tech",
+  "name": "二手手机验机清单",
+  "description": "二手手机验机全流程：电池循环、摄像头进灰、维修史核验，无验机报告不付款红线",
+  "path": "tech/ershou-yanji-jiandian/SKILL.md",
+  "source_batch": "biz-P20g"
+ },
+ {
+  "slug": "shouji-dianchi-jiankang",
+  "tier": "quality",
+  "category": "tech",
+  "name": "电池健康与更换",
+  "description": "手机电池健康度监测、85%更换阈值与官方/第三方更换价差，虚标电池红线",
+  "path": "tech/shouji-dianchi-jiankang/SKILL.md",
+  "source_batch": "biz-P20g"
+ },
+ {
+  "slug": "peijian-yuanzhuang-shibie",
+  "tier": "quality",
+  "category": "tech",
+  "name": "原装配件鉴别",
+  "description": "数据线充电器耳机等原装配件鉴别方法：序列号验证与MFi认证查询，高仿线材红线",
+  "path": "tech/peijian-yuanzhuang-shibie/SKILL.md",
+  "source_batch": "biz-P20g"
+ },
+ {
+  "slug": "xitong-jiangji-beifen",
+  "tier": "quality",
+  "category": "tech",
+  "name": "系统降级与备份",
+  "description": "手机系统降级的SHSH签名限制、升级前全量备份方法，强行降级变砖红线",
+  "path": "tech/xitong-jiangji-beifen/SKILL.md",
+  "source_batch": "biz-P20g"
  }
 ]
