@@ -274453,5 +274453,65 @@
   "version": "2.0.0",
   "source_batch": "biz-P19j",
   "path": "legal/zhuangxiu-baozhengjin-tui/SKILL.md"
+ },
+ {
+  "slug": "yichan-chengren-xianzhi",
+  "category": "legal",
+  "name": "遗产继承人范围与顺序",
+  "description": "遗产继承人范围与顺序：法定继承顺序与代位继承算例，尽赡养义务多分。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19k",
+  "path": "legal/yichan-chengren-xianzhi/SKILL.md"
+ },
+ {
+  "slug": "yizhu-duozhong-xingshi",
+  "category": "legal",
+  "name": "遗嘱形式与效力要件",
+  "description": "遗嘱形式与效力：自书/代书/打印/录像遗嘱要件，形式缺陷无效红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19k",
+  "path": "legal/yizhu-duozhong-xingshi/SKILL.md"
+ },
+ {
+  "slug": "jicheng-fangqi-shengming",
+  "category": "legal",
+  "name": "继承权放弃声明书",
+  "description": "继承权放弃声明：书面/公证/时限要求，债务连带与反悔红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19k",
+  "path": "legal/jicheng-fangqi-shengming/SKILL.md"
+ },
+ {
+  "slug": "yichan-zhaiwu-qingchang",
+  "category": "legal",
+  "name": "遗产债务清偿顺序",
+  "description": "遗产债务清偿：先税后债/限定继承算例，垫付费用优先追偿。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19k",
+  "path": "legal/yichan-zhaiwu-qingchang/SKILL.md"
+ },
+ {
+  "slug": "yinhang-cunkuan-jicheng",
+  "category": "legal",
+  "name": "存款与理财遗产支取",
+  "description": "存款理财遗产支取：小额免公证与公证/法院两条路径，银行拒付应对。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19k",
+  "path": "legal/yinhang-cunkuan-jicheng/SKILL.md"
+ },
+ {
+  "slug": "shengqian-guohu-shijian",
+  "category": "legal",
+  "name": "生前过户与继承对比",
+  "description": "生前过户vs继承：税费风险算例对照，老人意愿保护红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19k",
+  "path": "legal/shengqian-guohu-shijian/SKILL.md"
  }
 ]
