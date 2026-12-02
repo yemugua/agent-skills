@@ -277478,5 +277478,59 @@
   "category": "travel",
   "path": "travel/yewai-yinshui-chuli/SKILL.md",
   "source_batch": "biz-P21n"
+ },
+ {
+  "slug": "jingshenke-guhao-shouzhen",
+  "name": "jingshenke-guhao-shouzhen",
+  "description": "精神科挂号首诊：选科室与症状描述准备，自行停药红线",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/jingshenke-guhao-shouzhen/SKILL.md",
+  "source_batch": "biz-P21o"
+ },
+ {
+  "slug": "xinli-zixun-shoufei-qudao",
+  "name": "xinli-zixun-shoufei-qudao",
+  "description": "心理咨询收费渠道：医院/机构价差与验资质，天价套餐红线",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/xinli-zixun-shoufei-qudao/SKILL.md",
+  "source_batch": "biz-P21o"
+ },
+ {
+  "slug": "shimian-feiyaogan-ganyu",
+  "name": "shimian-feiyaogan-ganyu",
+  "description": "失眠非药物干预：睡眠卫生与刺激控制，长期安眠药红线",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/shimian-feiyaogan-ganyu/SKILL.md",
+  "source_batch": "biz-P21o"
+ },
+ {
+  "slug": "xinli-rexian-jijiu",
+  "name": "xinli-rexian-jijiu",
+  "description": "心理热线求助：全国热线与危机识别，独自硬扛红线",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/xinli-rexian-jijiu/SKILL.md",
+  "source_batch": "biz-P21o"
+ },
+ {
+  "slug": "kangyiyao-fuyong-guizhe",
+  "name": "kangyiyao-fuyong-guizhe",
+  "description": "抗抑郁药复诊规则：起效周期与减量流程，感觉好了就停药红线",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/kangyiyao-fuyong-guizhe/SKILL.md",
+  "source_batch": "biz-P21o"
+ },
+ {
+  "slug": "jiaoluzheng-yundong-ganyu",
+  "name": "jiaoluzheng-yundong-ganyu",
+  "description": "焦虑运动干预：有氧频率与正念练习，过量咖啡因红线",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/jiaoluzheng-yundong-ganyu/SKILL.md",
+  "source_batch": "biz-P21o"
  }
 ]
