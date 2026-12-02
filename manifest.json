@@ -279860,5 +279860,59 @@
   "description": "婚礼次场布置预算对比：次场vs主场/简化配置，为面子铺张红线",
   "path": "wedding/hunli-cichang-buzhi-yusuan-duibi/SKILL.md",
   "source_batch": "biz-P23f"
+ },
+ {
+  "slug": "banyun-sunhuai-suoquan-liucheng",
+  "tier": "quality",
+  "category": "home",
+  "name": "banyun-sunhuai-suoquan-liucheng",
+  "description": "搬运损坏索赔流程：当场验收/拍照留证，签收后才发现维权难红线",
+  "path": "home/banyun-sunhuai-suoquan-liucheng/SKILL.md",
+  "source_batch": "biz-P23g"
+ },
+ {
+  "slug": "changtu-banjia-yusuan-duibi",
+  "tier": "quality",
+  "category": "home",
+  "name": "changtu-banjia-yusuan-duibi",
+  "description": "长途搬家预算对比：物流vs专车vs拼车，低价模糊报价红线",
+  "path": "home/changtu-banjia-yusuan-duibi/SKILL.md",
+  "source_batch": "biz-P23g"
+ },
+ {
+  "slug": "banjia-rongzhai-shunxu-jiangju",
+  "tier": "quality",
+  "category": "home",
+  "name": "banjia-rongzhai-shunxu-jiangju",
+  "description": "搬家入宅顺序讲究：大件先行/水电先通，当天再乱翻箱红线",
+  "path": "home/banjia-rongzhai-shunxu-jiangju/SKILL.md",
+  "source_batch": "biz-P23g"
+ },
+ {
+  "slug": "laofang-tuizu-huifu-yuanyang-guizhe",
+  "tier": "quality",
+  "category": "home",
+  "name": "laofang-tuizu-huifu-yuanyang-guizhe",
+  "description": "老房退租恢复原样规则：打孔补墙/保洁验收，随意粉刷押金扣光红线",
+  "path": "home/laofang-tuizu-huifu-yuanyang-guizhe/SKILL.md",
+  "source_batch": "biz-P23g"
+ },
+ {
+  "slug": "dabao-cailiao-qingdan-hesuan",
+  "tier": "quality",
+  "category": "home",
+  "name": "dabao-cailiao-qingdan-hesuan",
+  "description": "打包材料清单核算：纸箱/胶带/缠绕膜用量，高价套装红线",
+  "path": "home/dabao-cailiao-qingdan-hesuan/SKILL.md",
+  "source_batch": "biz-P23g"
+ },
+ {
+  "slug": "guijia-dianzi-pingmug-fangzhuang",
+  "tier": "quality",
+  "category": "home",
+  "name": "guijia-dianzi-pingmug-fangzhuang",
+  "description": "贵重电子屏木防震装框：泡沫/木架/朝向标记，裸屏运输红线",
+  "path": "home/guijia-dianzi-pingmug-fangzhuang/SKILL.md",
+  "source_batch": "biz-P23g"
  }
 ]
