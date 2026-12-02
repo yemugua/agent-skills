@@ -278792,5 +278792,65 @@
   "description": "失业日常成本盘点：存款 runway/开支压缩，裸辞不盘点红线",
   "path": "career/shiye-riqua-chengben-pengsuan/SKILL.md",
   "source_batch": "biz-P22l"
+ },
+ {
+  "slug": "chunjie-songli-yusuan-fenceng",
+  "name": "春节送礼预算分层",
+  "category": "home",
+  "path": "home/chunjie-songli-yusuan-fenceng/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P22m",
+  "date": "2026-12-03"
+ },
+ {
+  "slug": "hongbao-anpai-qinshu-guizhe",
+  "name": "红包安排亲属规则",
+  "category": "home",
+  "path": "home/hongbao-anpai-qinshu-guizhe/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P22m",
+  "date": "2026-12-03"
+ },
+ {
+  "slug": "chunjie-nianyefan-cailiao-jihsuan",
+  "name": "春节年夜饭材料核算",
+  "category": "home",
+  "path": "home/chunjie-nianyefan-cailiao-jihsuan/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P22m",
+  "date": "2026-12-03"
+ },
+ {
+  "slug": "fuzi-chunlian-xuangu-tiushi",
+  "name": "福字春联选贴提示",
+  "category": "home",
+  "path": "home/fuzi-chunlian-xuangu-tiushi/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P22m",
+  "date": "2026-12-03"
+ },
+ {
+  "slug": "yanhuabaozhu-anquan-hesuan",
+  "name": "烟花爆竹安全核算",
+  "category": "home",
+  "path": "home/yanhuabaozhu-anquan-hesuan/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P22m",
+  "date": "2026-12-03"
+ },
+ {
+  "slug": "chunjie-dasao-chuji-shunxu",
+  "name": "春节大扫除顺序",
+  "category": "home",
+  "path": "home/chunjie-dasao-chuji-shunxu/SKILL.md",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P22m",
+  "date": "2026-12-03"
  }
 ]
