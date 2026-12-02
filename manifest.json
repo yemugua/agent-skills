@@ -278036,5 +278036,59 @@
   "description": "摊位装饰引流：灯光招牌陈列技巧",
   "path": "side-hustle/tanwei-zhuangshi-yinliu/SKILL.md",
   "source_batch": "biz-P21x"
+ },
+ {
+  "slug": "jipiao-shiji-yusuan",
+  "name": "机票时机与预算：提前周期与周二三低价",
+  "tier": "quality",
+  "category": "travel",
+  "description": "机票时机与预算：提前周期与周二三低价",
+  "path": "travel/jipiao-shiji-yusuan/SKILL.md",
+  "source_batch": "biz-P21y"
+ },
+ {
+  "slug": "gaotie-houbu-celue",
+  "name": "高铁候补策略：候补下单与多车次多席别",
+  "tier": "quality",
+  "category": "travel",
+  "description": "高铁候补策略：候补下单与多车次多席别",
+  "path": "travel/gaotie-houbu-celue/SKILL.md",
+  "source_batch": "biz-P21y"
+ },
+ {
+  "slug": "chepiao-gaiqian-guizhe",
+  "name": "车票改签规则：改签窗口与退票费阶梯",
+  "tier": "quality",
+  "category": "travel",
+  "description": "车票改签规则：改签窗口与退票费阶梯",
+  "path": "travel/chepiao-gaiqian-guizhe/SKILL.md",
+  "source_batch": "biz-P21y"
+ },
+ {
+  "slug": "yanwu-chuli-liucheng",
+  "name": "航班延误处理：延误险、食宿申领与改签优先级",
+  "tier": "quality",
+  "category": "travel",
+  "description": "航班延误处理：延误险、食宿申领与改签优先级",
+  "path": "travel/yanwu-chuli-liucheng/SKILL.md",
+  "source_batch": "biz-P21y"
+ },
+ {
+  "slug": "zhuanji-gonglve-shijian",
+  "name": "转机攻略：联程vs分段与最短衔接时间",
+  "tier": "quality",
+  "category": "travel",
+  "description": "转机攻略：联程vs分段与最短衔接时间",
+  "path": "travel/zhuanji-gonglve-shijian/SKILL.md",
+  "source_batch": "biz-P21y"
+ },
+ {
+  "slug": "xingli-qingdan-feiji",
+  "name": "乘机行李清单：液体限制与充电宝规定",
+  "tier": "quality",
+  "category": "travel",
+  "description": "乘机行李清单：液体限制与充电宝规定",
+  "path": "travel/xingli-qingdan-feiji/SKILL.md",
+  "source_batch": "biz-P21y"
  }
 ]
