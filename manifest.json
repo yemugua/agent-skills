@@ -280346,5 +280346,59 @@
   "path": "home/bingxiang-yiwai-tingji-shipin-jiuji/SKILL.md",
   "source_batch": "biz-P23o",
   "description": "冰箱意外停机食物救济：关门保温时长、哪些先吃与异味判断标准，规避闻着没味就吃的红线。"
+ },
+ {
+  "slug": "yiwu-chuansle-jiuji-fenli-guizhe",
+  "name": "yiwu-chuansle-jiuji-fenli-guizhe",
+  "description": "衣物串色救济分离规则：84氧泡、染色诊断、同色共洗，新衣首次混洗红线",
+  "path": "home/yiwu-chuansle-jiuji-fenli-guizhe/SKILL.md",
+  "tier": "quality",
+  "category": "home",
+  "source_batch": "biz-P23p"
+ },
+ {
+  "slug": "baifiyufahuang-huifu-fangfa-types",
+  "name": "baifiyufahuang-huifu-fangfa-types",
+  "description": "白衣服发黄恢复方法类型：氧漂、小苏打、暴晒禁忌，用84直接倒红线",
+  "path": "home/baifiyufahuang-huifu-fangfa-types/SKILL.md",
+  "tier": "quality",
+  "category": "home",
+  "source_batch": "biz-P23p"
+ },
+ {
+  "slug": "xiyiji-tongzijing-jiezhou",
+  "name": "xiyiji-tongzijing-jiezhou",
+  "description": "洗衣机桶自净节奏：每月自清洁、滤网清理、留门通风，一年不洗桶红线",
+  "path": "home/xiyiji-tongzijing-jiezhou/SKILL.md",
+  "tier": "quality",
+  "category": "home",
+  "source_batch": "biz-P23p"
+ },
+ {
+  "slug": "xibiao-tubiao-shibie-shiyong-guizhe",
+  "name": "xibiao-tubiao-shibie-shiyong-guizhe",
+  "description": "洗标图标识别使用规则：水温、漂白、熨烫标志，不看洗标直接机洗红线",
+  "path": "home/xibiao-tubiao-shibie-shiyong-guizhe/SKILL.md",
+  "tier": "quality",
+  "category": "home",
+  "source_batch": "biz-P23p"
+ },
+ {
+  "slug": "shenqian-se-fenxi-pengwo",
+  "name": "shenqian-se-fenxi-pengwo",
+  "description": "深浅色分洗把握：首次掉色测试、固色盐、洗涤剂选择，深浅混洗偷懒红线",
+  "path": "home/shenqian-se-fenxi-pengwo/SKILL.md",
+  "tier": "quality",
+  "category": "home",
+  "source_batch": "biz-P23p"
+ },
+ {
+  "slug": "tiexin-yiwu-shouxiji-fenceng",
+  "name": "tiexin-yiwu-shouxiji-fenceng",
+  "description": "贴身衣物手洗分层：内衣专洗、洗剂残留、晾晒方式，袜子内衣同盆红线",
+  "path": "home/tiexin-yiwu-shouxiji-fenceng/SKILL.md",
+  "tier": "quality",
+  "category": "home",
+  "source_batch": "biz-P23p"
  }
 ]
