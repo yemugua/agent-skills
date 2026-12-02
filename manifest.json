@@ -277424,5 +277424,59 @@
   "description": "多肉配土方案与成本核算：颗粒比例与铺面石选择，全园土闷根红线。",
   "path": "home/duorou-tu-dan-peizhi/SKILL.md",
   "source_batch": "biz-P21m"
+ },
+ {
+  "slug": "luying-xuanchi-anquan",
+  "name": "露营选址安全",
+  "description": "远离河道与高草地选营地，含地形风险评估表、汛期天气核查清单与避险话术。",
+  "tier": "quality",
+  "category": "travel",
+  "path": "travel/luying-xuanchi-anquan/SKILL.md",
+  "source_batch": "biz-P21n"
+ },
+ {
+  "slug": "hutwai-chuanyi-cengci",
+  "name": "户外穿衣三层法",
+  "description": "排汗/保暖/防风三层系统选材与温度对应公式，棉质贴身失温风险红线。",
+  "tier": "quality",
+  "category": "travel",
+  "path": "travel/hutwai-chuanyi-cengci/SKILL.md",
+  "source_batch": "biz-P21n"
+ },
+ {
+  "slug": "fangwenchong-peifang-shiyong",
+  "name": "防蚊虫配方使用",
+  "description": "DEET/派卡瑞丁浓度选择表与儿童孕妇适用说明，蚊香密闭帐篷中毒红线。",
+  "tier": "quality",
+  "category": "travel",
+  "path": "travel/fangwenchong-peifang-shiyong/SKILL.md",
+  "source_batch": "biz-P21n"
+ },
+ {
+  "slug": "yexiao-zhaoming-xuanze",
+  "name": "户外照明选择",
+  "description": "头灯/营地灯流明参数对照与续航估算公式，强光直射他人礼仪红线。",
+  "tier": "quality",
+  "category": "travel",
+  "path": "travel/yexiao-zhaoming-xuanze/SKILL.md",
+  "source_batch": "biz-P21n"
+ },
+ {
+  "slug": "luying-liji-shouqi",
+  "name": "露营垃圾收拾",
+  "description": "无痕露营垃圾分类打包清单与装车容量核算，就地掩埋污染红线。",
+  "tier": "quality",
+  "category": "travel",
+  "path": "travel/luying-liji-shouqi/SKILL.md",
+  "source_batch": "biz-P21n"
+ },
+ {
+  "slug": "yewai-yinshui-chuli",
+  "name": "野外饮水处理",
+  "description": "烧开时间/滤芯孔径/化学消毒剂量三方案对比表，生水直饮寄生虫红线。",
+  "tier": "quality",
+  "category": "travel",
+  "path": "travel/yewai-yinshui-chuli/SKILL.md",
+  "source_batch": "biz-P21n"
  }
 ]
