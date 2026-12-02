@@ -281948,5 +281948,59 @@
   "tier": "quality",
   "path": "home/zhuarong-yifu-qiqiu-shouli-fangfa-guizhe-ceyue/SKILL.md",
   "source_batch": "biz-P24s"
+ },
+ {
+  "slug": "xihong-yitiji-xuangou-duibi-guizhe-ceyue",
+  "name": "xihong-yitiji-xuangou-duibi-guizhe-ceyue",
+  "description": "洗烘一体机选购对比规则策略：热泵vs冷凝/容量差异/烘干效果，鼓吹烘洗全能红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/xihong-yitiji-xuangou-duibi-guizhe-ceyue/SKILL.md",
+  "source_batch": "biz-P24t"
+ },
+ {
+  "slug": "hongganji-rebeng-rongliang-jihsuan-guizhe-fenceng",
+  "name": "hongganji-rebeng-rongliang-jihsuan-guizhe-fenceng",
+  "description": "烘干机热泵容量核算规则分层：家庭人口/堆叠安装/能耗对比，选小容量反复烘红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/hongganji-rebeng-rongliang-jihsuan-guizhe-fenceng/SKILL.md",
+  "source_batch": "biz-P24t"
+ },
+ {
+  "slug": "xiyiji-rongliang-xuangou-shiying-guizhe-jiangju-ceyue",
+  "name": "xiyiji-rongliang-xuangou-shiying-guizhe-jiangju-ceyue",
+  "description": "洗衣机容量选购适应规则讲究策略：家庭人数/床品需求/水位适配，盲目大容量费水红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/xiyiji-rongliang-xuangou-shiying-guizhe-jiangju-ceyue/SKILL.md",
+  "source_batch": "biz-P24t"
+ },
+ {
+  "slug": "xiwanji-anzhuang-tiaojian-duibi-guizhe-fenceng",
+  "name": "xiwanji-anzhuang-tiaojian-duibi-guizhe-fenceng",
+  "description": "洗碗机安装条件对比规则分层：嵌入式改造/台式摆放/进出水要求，硬塞窄柜红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/xiwanji-anzhuang-tiaojian-duibi-guizhe-fenceng/SKILL.md",
+  "source_batch": "biz-P24t"
+ },
+ {
+  "slug": "dianreshuiqi-rongliang-xuangou-shiying-guizhe-ceyue",
+  "name": "dianreshuiqi-rongliang-xuangou-shiying-guizhe-ceyue",
+  "description": "电热水器容量选购适应规则策略：人数/洗澡习惯/冬季衰减，小容量全家排队洗红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/dianreshuiqi-rongliang-xuangou-shiying-guizhe-ceyue/SKILL.md",
+  "source_batch": "biz-P24t"
+ },
+ {
+  "slug": "jingshuiqi-lvxin-genghuan-zhouqi-jihsuan-guizhe-jiangju",
+  "name": "jingshuiqi-lvxin-genghuan-zhouqi-jihsuan-guizhe-jiangju",
+  "description": "净水器滤芯更换周期核算规则讲究：RO膜寿命/前置滤芯/水质影响，超期使用红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/jingshuiqi-lvxin-genghuan-zhouqi-jihsuan-guizhe-jiangju/SKILL.md",
+  "source_batch": "biz-P24t"
  }
 ]
