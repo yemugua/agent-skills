@@ -274633,5 +274633,65 @@
   "version": "2.0.0",
   "source_batch": "biz-P19m",
   "path": "finance/cunkuan-baoxian-50wan/SKILL.md"
+ },
+ {
+  "slug": "jinshi-shoushu-fufa-xuanze",
+  "category": "health",
+  "name": "近视手术复查与用眼恢复",
+  "description": "近视手术后干眼/眩光恢复周期表，一月内化眼妆红线与复查节点清单。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19n",
+  "path": "health/jinshi-shoushu-fufa-xuanze/SKILL.md"
+ },
+ {
+  "slug": "baineizhang-rengong-tijing",
+  "category": "health",
+  "name": "人工晶体选择",
+  "description": "白内障人工晶体单焦/多焦/散光矫正价差算例与医保报销范围。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19n",
+  "path": "health/baineizhang-rengong-tijing/SKILL.md"
+ },
+ {
+  "slug": "qingguangyan-yandiyao-jiankong",
+  "category": "health",
+  "name": "青光眼眼压监测与用药依从",
+  "description": "青光眼滴眼液手法、眼压随访频率与擅自停药红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19n",
+  "path": "health/qingguangyan-yandiyao-jiankong/SKILL.md"
+ },
+ {
+  "slug": "ganyan-rengong-leixing-xuanze",
+  "category": "health",
+  "name": "人工泪液类型选择",
+  "description": "干眼人工泪液含防腐剂红线、滴用频率与分级就医线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19n",
+  "path": "health/ganyan-rengong-leixing-xuanze/SKILL.md"
+ },
+ {
+  "slug": "shiwangmo-shishi-gaojing",
+  "category": "health",
+  "name": "视网膜脱离征兆与黄金48小时",
+  "description": "闪光感/飞蚊骤增识别，黄金48小时处理与剧烈运动红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19n",
+  "path": "health/shiwangmo-shishi-gaojing/SKILL.md"
+ },
+ {
+  "slug": "yanbing-jiuzhen-kexuanze",
+  "category": "health",
+  "name": "眼科就诊科室选择",
+  "description": "眼底/青光/屈光/眼表专科挂号对照与私立眼科溢价算例。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19n",
+  "path": "health/yanbing-jiuzhen-kexuanze/SKILL.md"
  }
 ]
