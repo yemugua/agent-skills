@@ -277748,5 +277748,59 @@
   "category": "career",
   "path": "career/tiaocao-shouxi-shijianbiao/SKILL.md",
   "source_batch": "biz-P21s"
+ },
+ {
+  "slug": "kaixue-wenju-cgoumai",
+  "name": "开学文具采购清单与批发价对比",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/kaixue-wenju-cgoumai/SKILL.md",
+  "source_batch": "biz-P21t",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dianzi-cidian-shiyong-fencun",
+  "name": "电子词典使用分寸与查词边界",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/dianzi-cidian-shiyong-fencun/SKILL.md",
+  "source_batch": "biz-P21t",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dayin-ziliao-chengben",
+  "name": "打印资料成本对比与合规边界",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/dayin-ziliao-chengben/SKILL.md",
+  "source_batch": "biz-P21t",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "cuoti-shuli-zhouqi",
+  "name": "错题整理周期与订正方法",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/cuoti-shuli-zhouqi/SKILL.md",
+  "source_batch": "biz-P21t",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shuji-yufang-jinshi",
+  "name": "书包护脊与预防近视日常管理",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/shuji-yufang-jinshi/SKILL.md",
+  "source_batch": "biz-P21t",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xuexi-jihua-shijianbiao",
+  "name": "学习计划时间表与番茄钟落地",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/xuexi-jihua-shijianbiao/SKILL.md",
+  "source_batch": "biz-P21t",
+  "version": "2.0.0"
  }
 ]
