@@ -282164,5 +282164,59 @@
   "category": "parenting",
   "path": "parenting/ertong-youyong-zhuangbei-shijian-ceyue-jiangju-guizhe/SKILL.md",
   "source_batch": "biz-P24w"
+ },
+ {
+  "slug": "diandongche-yupi-shiyong-guizhe-jiangju-ceyue",
+  "name": "diandongche-yupi-shiyong-guizhe-jiangju-ceyue",
+  "description": "电动车雨披使用规则讲究策略：尺寸选大不选小/不遮后视/收车晾晒，雨天披着全遮头红线",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/diandongche-yupi-shiyong-guizhe-jiangju-ceyue/SKILL.md",
+  "source_batch": "biz-P24x"
+ },
+ {
+  "slug": "diandongche-zuodian-tihuan-shiying-guizhe-fenceng",
+  "name": "diandongche-zuodian-tihuan-shiying-guizhe-fenceng",
+  "description": "电动车坐垫替换适应规则分层：冬夏垫/海绵塌陷/防滑固定，垫子松动不处理红线",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/diandongche-zuodian-tihuan-shiying-guizhe-fenceng/SKILL.md",
+  "source_batch": "biz-P24x"
+ },
+ {
+  "slug": "diandongche-houshijing-tiaozheng-guizhe-shixin-ceyue",
+  "name": "diandongche-houshijing-tiaozheng-guizhe-shixin-ceyue",
+  "description": "电动车后视镜调整规则守信策略：坐姿视角/盲区/镜面清洁，镜子形同虚设红线",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/diandongche-houshijing-tiaozheng-guizhe-shixin-ceyue/SKILL.md",
+  "source_batch": "biz-P24x"
+ },
+ {
+  "slug": "diandongche-jiaodeng-guizhe-shiyong-guizhe-jiangju",
+  "name": "diandongche-jiaodeng-guizhe-shiyong-guizhe-jiangju",
+  "description": "电动车脚蹬规则使用讲究：助力辨别/脚蹬回位/链条保养，脚蹬不收刮蹭行人红线",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/diandongche-jiaodeng-guizhe-shiyong-guizhe-jiangju/SKILL.md",
+  "source_batch": "biz-P24x"
+ },
+ {
+  "slug": "diandongche-suo-xuanze-shipi-guizhe-fenceng-ceyue",
+  "name": "diandongche-suo-xuanze-shipi-guizhe-fenceng-ceyue",
+  "description": "电动车锁选择适宜规则分层策略：锁具位置/锁柱固定/钥匙备份，只锁车把不锁地红线",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/diandongche-suo-xuanze-shipi-guizhe-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P24x"
+ },
+ {
+  "slug": "diandongche-chekeung-zaiwu-shixin-guizhe-jiangju",
+  "name": "diandongche-chekeung-zaiwu-shixin-guizhe-jiangju",
+  "description": "电动车车筐载物守信规则讲究：限重/易滑物品/遮挡车牌，超重压头红线",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/diandongche-chekeung-zaiwu-shixin-guizhe-jiangju/SKILL.md",
+  "source_batch": "biz-P24x"
  }
 ]
