@@ -277208,5 +277208,59 @@
   "tier": "quality",
   "path": "health/manxing-shenzang-yinshi/SKILL.md",
   "source_batch": "biz-P21i"
+ },
+ {
+  "slug": "jiazhao-manfen-xuexi",
+  "name": "驾照满分学习",
+  "description": "驾照满分学习：学习流程/考试科目，买分卖分红线",
+  "category": "car",
+  "tier": "quality",
+  "path": "car/jiazhao-manfen-xuexi/SKILL.md",
+  "source_batch": "biz-P21j"
+ },
+ {
+  "slug": "che-liang-baofei-liucheng-zhu",
+  "name": "车辆报废流程",
+  "description": "车辆报废流程：报废回收证明/指标保留，私自卖废铁红线",
+  "category": "car",
+  "tier": "quality",
+  "path": "car/che-liang-baofei-liucheng-zhu/SKILL.md",
+  "source_batch": "biz-P21j"
+ },
+ {
+  "slug": "etc-banli-yu-yuedu",
+  "name": "ETC办理与扣费",
+  "description": "ETC办理与扣费：渠道/扣费异常申诉，借卡套现红线",
+  "category": "car",
+  "tier": "quality",
+  "path": "car/etc-banli-yu-yuedu/SKILL.md",
+  "source_batch": "biz-P21j"
+ },
+ {
+  "slug": "xianxing-zhengce-chaqu",
+  "name": "限行政策查询",
+  "description": "限行政策查询：尾号轮换/外地车规则，闯限行红线",
+  "category": "car",
+  "tier": "quality",
+  "path": "car/xianxing-zhengce-chaqu/SKILL.md",
+  "source_batch": "biz-P21j"
+ },
+ {
+  "slug": "tingchejiaofei-jiufen-chuzhi",
+  "name": "停车缴费纠纷",
+  "description": "停车缴费纠纷：逃费追缴/计费异常，恶意逃费红线",
+  "category": "car",
+  "tier": "quality",
+  "path": "car/tingchejiaofei-jiufen-chuzhi/SKILL.md",
+  "source_batch": "biz-P21j"
+ },
+ {
+  "slug": "che-churang-shouxi",
+  "name": "车辆出租手续",
+  "description": "车辆出租手续：租赁备案/保险，私借非营运红线",
+  "category": "car",
+  "tier": "quality",
+  "path": "car/che-churang-shouxi/SKILL.md",
+  "source_batch": "biz-P21j"
  }
 ]
