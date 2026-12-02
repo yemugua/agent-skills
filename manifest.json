@@ -275712,5 +275712,59 @@
   "description": "手机系统降级的SHSH签名限制、升级前全量备份方法，强行降级变砖红线",
   "path": "tech/xitong-jiangji-beifen/SKILL.md",
   "source_batch": "biz-P20g"
+ },
+ {
+  "slug": "youeryuan-zeiyuan-shicha",
+  "tier": "quality",
+  "category": "parenting",
+  "name": "幼儿园择园实探",
+  "description": "幼儿园择园实地探园方法：师生比核验、资质查验与接送半径评估，冲名气忽略接送半径的红线",
+  "path": "parenting/youeryuan-zeiyuan-shicha/SKILL.md",
+  "source_batch": "biz-P20h"
+ },
+ {
+  "slug": "youshengxiao-cailiao-qingdan",
+  "tier": "quality",
+  "category": "parenting",
+  "name": "幼升小材料清单",
+  "description": "幼升小报名材料清单：房产、社保、居住证等证件核对与办理时限，材料造假的红线",
+  "path": "parenting/youshengxiao-cailiao-qingdan/SKILL.md",
+  "source_batch": "biz-P20h"
+ },
+ {
+  "slug": "xiaoxue-baoming-wangshang",
+  "tier": "quality",
+  "category": "parenting",
+  "name": "小学网上报名流程",
+  "description": "小学网上报名全流程：报名时间轴、志愿填报策略与统筹风险，错过报名被统筹的红线",
+  "path": "parenting/xiaoxue-baoming-wangshang/SKILL.md",
+  "source_batch": "biz-P20h"
+ },
+ {
+  "slug": "xiaofu-canzhang-shengqian",
+  "tier": "quality",
+  "category": "parenting",
+  "name": "校服订购与尺寸",
+  "description": "校服订购套数预算、尺码预留与退换规则，强制捆绑消费的红线",
+  "path": "parenting/xiaofu-canzhang-shengqian/SKILL.md",
+  "source_batch": "biz-P20h"
+ },
+ {
+  "slug": "jiazhangqun-goutong-fencun",
+  "tier": "quality",
+  "category": "parenting",
+  "name": "家长群沟通分寸",
+  "description": "家长群发言时机、私聊边界与求助话术，群内公开争执的红线",
+  "path": "parenting/jiazhangqun-goutong-fencun/SKILL.md",
+  "source_batch": "biz-P20h"
+ },
+ {
+  "slug": "xuexi-xiguang-yangcheng",
+  "tier": "quality",
+  "category": "parenting",
+  "name": "学习习惯养成",
+  "description": "小学生学习习惯养成：作业前置、番茄钟与错题本，代写作业的红线",
+  "path": "parenting/xuexi-xiguang-yangcheng/SKILL.md",
+  "source_batch": "biz-P20h"
  }
 ]
