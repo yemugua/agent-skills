@@ -276090,5 +276090,59 @@
   "category": "home",
   "path": "home/shaokao-huiwai-quan/SKILL.md",
   "source_batch": "biz-P20n"
+ },
+ {
+  "slug": "gerenyanglao-zhanghu-huisuan",
+  "tier": "quality",
+  "category": "finance",
+  "name": "个人养老金账户：开户/抵税算例与长期锁定红线",
+  "description": "个人养老金账户：开户/抵税算例与长期锁定红线",
+  "path": "finance/gerenyanglao-zhanghu-huisuan/SKILL.md",
+  "source_batch": "biz-P20o"
+ },
+ {
+  "slug": "yanglao-licai-jiugou",
+  "tier": "quality",
+  "category": "finance",
+  "name": "养老理财选购：净值型产品/风险等级与保本话术红线",
+  "description": "养老理财选购：净值型产品/风险等级与保本话术红线",
+  "path": "finance/yanglao-licai-jiugou/SKILL.md",
+  "source_batch": "biz-P20o"
+ },
+ {
+  "slug": "shangye-yanglaoxian-duibi",
+  "tier": "quality",
+  "category": "finance",
+  "name": "商业养老保险：年金险/增额寿对比与演示利率红线",
+  "description": "商业养老保险：年金险/增额寿对比与演示利率红线",
+  "path": "finance/shangye-yanglaoxian-duibi/SKILL.md",
+  "source_batch": "biz-P20o"
+ },
+ {
+  "slug": "tuixiu-jin-jisuan-fangfa",
+  "tier": "quality",
+  "category": "finance",
+  "name": "退休金估算：缴费年限/替代率与一次性补缴陷阱红线",
+  "description": "退休金估算：缴费年限/替代率与一次性补缴陷阱红线",
+  "path": "finance/tuixiu-jin-jisuan-fangfa/SKILL.md",
+  "source_batch": "biz-P20o"
+ },
+ {
+  "slug": "qiyenianjin-lingqu-celue",
+  "tier": "quality",
+  "category": "finance",
+  "name": "企业年金领取策略：按月/一次性与离职归属红线",
+  "description": "企业年金领取策略：按月/一次性与离职归属红线",
+  "path": "finance/qiyenianjin-lingqu-celue/SKILL.md",
+  "source_batch": "biz-P20o"
+ },
+ {
+  "slug": "yanglao-shequ-shijian",
+  "tier": "quality",
+  "category": "finance",
+  "name": "养老社区实地考察：床位费/护理等级与预订金红线",
+  "description": "养老社区实地考察：床位费/护理等级与预订金红线",
+  "path": "finance/yanglao-shequ-shijian/SKILL.md",
+  "source_batch": "biz-P20o"
  }
 ]
