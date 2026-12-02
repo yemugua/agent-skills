@@ -278738,5 +278738,59 @@
   "description": "冬季自驾安全策略：防滑链油液与车速",
   "path": "travel/dongji-zijia-anquan-ceyue/SKILL.md",
   "source_batch": "biz-P22k"
+ },
+ {
+  "slug": "beicai-qingxu-tiaozheng-jiezou",
+  "name": "被裁情绪调整节奏：24小时冷静期/倾诉对象，冲动签协议红线",
+  "tier": "quality",
+  "category": "career",
+  "description": "被裁情绪调整节奏：24小时冷静期/倾诉对象，冲动签协议红线",
+  "path": "career/beicai-qingxu-tiaozheng-jiezou/SKILL.md",
+  "source_batch": "biz-P22l"
+ },
+ {
+  "slug": "kongchuangqi-huashu-yingdui",
+  "name": "空窗期话术应对：面试解释/时间线包装，编造假经历红线",
+  "tier": "quality",
+  "category": "career",
+  "description": "空窗期话术应对：面试解释/时间线包装，编造假经历红线",
+  "path": "career/kongchuangqi-huashu-yingdui/SKILL.md",
+  "source_batch": "biz-P22l"
+ },
+ {
+  "slug": "chongxin-chufa-xingdong-celue",
+  "name": "重新出发行动策略：技能盘点/目标拆解，无计划海投红线",
+  "tier": "quality",
+  "category": "career",
+  "description": "重新出发行动策略：技能盘点/目标拆解，无计划海投红线",
+  "path": "career/chongxin-chufa-xingdong-celue/SKILL.md",
+  "source_batch": "biz-P22l"
+ },
+ {
+  "slug": "jianli-kongchuang-paihuai-fangfa",
+  "name": "简历空窗排怀方法：时间线处理/项目补充，整段删除履历红线",
+  "tier": "quality",
+  "category": "career",
+  "description": "简历空窗排怀方法：时间线处理/项目补充，整段删除履历红线",
+  "path": "career/jianli-kongchuang-paihuai-fangfa/SKILL.md",
+  "source_batch": "biz-P22l"
+ },
+ {
+  "slug": "shiye-zhuanxing-jineng-cubei",
+  "name": "失业转行技能储备：转行成本/学习路径，报天价转行班红线",
+  "tier": "quality",
+  "category": "career",
+  "description": "失业转行技能储备：转行成本/学习路径，报天价转行班红线",
+  "path": "career/shiye-zhuanxing-jineng-cubei/SKILL.md",
+  "source_batch": "biz-P22l"
+ },
+ {
+  "slug": "shiye-riqua-chengben-pengsuan",
+  "name": "失业日常成本盘点：存款 runway/开支压缩，裸辞不盘点红线",
+  "tier": "quality",
+  "category": "career",
+  "description": "失业日常成本盘点：存款 runway/开支压缩，裸辞不盘点红线",
+  "path": "career/shiye-riqua-chengben-pengsuan/SKILL.md",
+  "source_batch": "biz-P22l"
  }
 ]
