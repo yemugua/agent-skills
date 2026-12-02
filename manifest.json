@@ -275496,5 +275496,59 @@
   "description": "国际拼邮费用分摊与时效对比，含私人代收红线",
   "path": "travel/tuanyun-jiupin-shengqian/SKILL.md",
   "source_batch": "biz-P20c"
+ },
+ {
+  "slug": "lizhi-shebao-duanjiao",
+  "tier": "quality",
+  "category": "finance",
+  "name": "离职社保断缴影响",
+  "description": "医保等待期、购房资格清零时间表与断缴处理，含找代缴红线",
+  "path": "finance/lizhi-shebao-duanjiao/SKILL.md",
+  "source_batch": "biz-P20d"
+ },
+ {
+  "slug": "shebao-luhu-bujiao",
+  "tier": "quality",
+  "category": "finance",
+  "name": "社保漏缴补缴",
+  "description": "单位漏缴的责任划分、个人垫付追偿与私下补缴红线",
+  "path": "finance/shebao-luhu-bujiao/SKILL.md",
+  "source_batch": "biz-P20d"
+ },
+ {
+  "slug": "linghuo-jiuye-dangci2",
+  "tier": "quality",
+  "category": "finance",
+  "name": "灵活就业参保档位",
+  "description": "60%-300%基数档位算例与选档策略，含挂靠代缴红线",
+  "path": "finance/linghuo-jiuye-dangci2/SKILL.md",
+  "source_batch": "biz-P20d"
+ },
+ {
+  "slug": "shiyejin-yiaojin-qiian",
+  "tier": "quality",
+  "category": "finance",
+  "name": "失业金与医保衔接",
+  "description": "领取失业金期间医保待遇接续与申领流程，含瞒报就业红线",
+  "path": "finance/shiyejin-yiaojin-qiian/SKILL.md",
+  "source_batch": "biz-P20d"
+ },
+ {
+  "slug": "nanfang-peichan-jia",
+  "tier": "quality",
+  "category": "finance",
+  "name": "男方陪产假",
+  "description": "各省陪产假天数、津贴申领与被克扣维权",
+  "path": "finance/nanfang-peichan-jia/SKILL.md",
+  "source_batch": "biz-P20d"
+ },
+ {
+  "slug": "gongjijin-buzhu-tiqu",
+  "tier": "quality",
+  "category": "finance",
+  "name": "公积金补充提取",
+  "description": "大病、低保等特殊情形提取流程与虚假材料红线",
+  "path": "finance/gongjijin-buzhu-tiqu/SKILL.md",
+  "source_batch": "biz-P20d"
  }
 ]
