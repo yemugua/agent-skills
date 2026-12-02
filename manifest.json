@@ -279482,5 +279482,59 @@
   "category": "finance",
   "path": "finance/jianshenfang-paolu-tixing-jihe/SKILL.md",
   "source_batch": "biz-P22y"
+ },
+ {
+  "slug": "diankaobei-xuangou-bijia-hesuan",
+  "name": "diankaobei-xuangou-bijia-hesuan",
+  "description": "电烤箱选购比价核算：容量/温控/热风循环，摆设式超薄款红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/diankaobei-xuangou-bijia-hesuan/SKILL.md",
+  "source_batch": "biz-P22z"
+ },
+ {
+  "slug": "kongqizhaguo-xuangou-rongliang-duibi",
+  "name": "kongqizhaguo-xuangou-rongliang-duibi",
+  "description": "空气炸锅选购容量对比：容量/功率/清洗难度，大容量闲置红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/kongqizhaguo-xuangou-rongliang-duibi/SKILL.md",
+  "source_batch": "biz-P22z"
+ },
+ {
+  "slug": "anmoyi-shiyong-jinzhu-renqun",
+  "name": "anmoyi-shiyong-jinzhu-renqun",
+  "description": "按摩椅使用禁忌人群：骨质疏松/孕妇/心脏起搏器，当治疗仪器红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/anmoyi-shiyong-jinzhu-renqun/SKILL.md",
+  "source_batch": "biz-P22z"
+ },
+ {
+  "slug": "tixudao-shiyong-weihu-guizhe",
+  "name": "tixudao-shiyong-weihu-guizhe",
+  "description": "剃须刀使用维护规则：刀头更换/清洁润滑，共用他人剃须刀红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/tixudao-shiyong-weihu-guizhe/SKILL.md",
+  "source_batch": "biz-P22z"
+ },
+ {
+  "slug": "paopao-shuiji-shiyong-anquan",
+  "name": "paopao-shuiji-shiyong-anquan",
+  "description": "泡泡水机使用安全：水质/电压/儿童误触，自制电池改装红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/paopao-shuiji-shiyong-anquan/SKILL.md",
+  "source_batch": "biz-P22z"
+ },
+ {
+  "slug": "re-mao-chuiling-duibi-xuanze",
+  "name": "re-mao-chuiling-duibi-xuanze",
+  "description": "热帽吹冷对选择：护发温差/定适造型，高温直吹发根红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/re-mao-chuiling-duibi-xuanze/SKILL.md",
+  "source_batch": "biz-P22z"
  }
 ]
