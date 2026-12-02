@@ -274093,5 +274093,65 @@
   "version": "2.0.0",
   "source_batch": "biz-P19d",
   "path": "finance/gongjijin-lilv-cuiku/SKILL.md"
+ },
+ {
+  "slug": "ertong-chuanglian-fangzhu",
+  "category": "parenting",
+  "name": "儿童坠床与窗户防护",
+  "description": "护栏高度/锁扣安装/悬窗红线与房间布置清单。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19e",
+  "path": "parenting/ertong-chuanglian-fangzhu/SKILL.md"
+ },
+ {
+  "slug": "ertong-nishui-jiuhu",
+  "category": "parenting",
+  "name": "儿童溺水急救与预防",
+  "description": "岸上救援优先/心肺复苏要点，倒挂控水红线与看护规则。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19e",
+  "path": "parenting/ertong-nishui-jiuhu/SKILL.md"
+ },
+ {
+  "slug": "ertong-chudian-duanodian",
+  "category": "parenting",
+  "name": "儿童触电应急处理",
+  "description": "断电顺序/湿手红线，插座防护罩选择与现场处置。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19e",
+  "path": "parenting/ertong-chudian-duanodian/SKILL.md"
+ },
+ {
+  "slug": "ertong-jiashang-dumen",
+  "category": "parenting",
+  "name": "儿童夹伤与关门防护",
+  "description": "门挡/防夹手设计与手指挤压伤的正确处理。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19e",
+  "path": "parenting/ertong-jiashang-dumen/SKILL.md"
+ },
+ {
+  "slug": "ertong-yigu-jiuzhen",
+  "category": "parenting",
+  "name": "儿童骨折扭伤处理",
+  "description": "冰敷固定/不揉不转，外敷偏方红线与就医判断。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19e",
+  "path": "parenting/ertong-yigu-jiuzhen/SKILL.md"
+ },
+ {
+  "slug": "ertong-duyao-jiliang",
+  "category": "parenting",
+  "name": "儿童退烧药与剂量",
+  "description": "体重换算/滴管用法，成人药减半红线与用药记录。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19e",
+  "path": "parenting/ertong-duyao-jiliang/SKILL.md"
  }
 ]
