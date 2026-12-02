@@ -276668,5 +276668,59 @@
   "tier": "quality",
   "path": "safety/ai-huansheng-zhapian/SKILL.md",
   "source_batch": "biz-P20y"
+ },
+ {
+  "slug": "fuqi-zhaiwu-gongtong-ren",
+  "category": "legal",
+  "name": "夫妻共同债务认定",
+  "description": "夫妻共同债务认定：共债共签/日常家事三步判断，一方背债另一方连带红线。",
+  "tier": "quality",
+  "path": "legal/fuqi-zhaiwu-gongtong-ren/SKILL.md",
+  "source_batch": "biz-P20z"
+ },
+ {
+  "slug": "lihun-caichan-yincang",
+  "category": "legal",
+  "name": "离婚财产隐藏追查",
+  "description": "离婚财产隐藏追查：银行流水/公积金/调查令路径，转移财产少分红线。",
+  "tier": "quality",
+  "path": "legal/lihun-caichan-yincang/SKILL.md",
+  "source_batch": "biz-P20z"
+ },
+ {
+  "slug": "fuyangfei-biaozhun-tiaozheng",
+  "category": "legal",
+  "name": "抚养费标准调整",
+  "description": "抚养费标准调整：收入比例20%-30%/物价上涨诉请增减，以探视要挟红线。",
+  "tier": "quality",
+  "path": "legal/fuyangfei-biaozhun-tiaozheng/SKILL.md",
+  "source_batch": "biz-P20z"
+ },
+ {
+  "slug": "hunjian-peichang-juzheng",
+  "category": "legal",
+  "name": "婚内损害赔偿证据",
+  "description": "婚内损害赔偿证据：过错取证清单/1年时效，偷拍违法取证红线。",
+  "tier": "quality",
+  "path": "legal/hunjian-peichang-juzheng/SKILL.md",
+  "source_batch": "biz-P20z"
+ },
+ {
+  "slug": "caichan-guohu-yingji",
+  "category": "legal",
+  "name": "紧急财产保全",
+  "description": "紧急财产保全：诉前保全48小时/诉责险保费0.1%-0.3%，拖延被转移红线。",
+  "tier": "quality",
+  "path": "legal/caichan-guohu-yingji/SKILL.md",
+  "source_batch": "biz-P20z"
+ },
+ {
+  "slug": "falv-zixun-qudao-bijia",
+  "category": "legal",
+  "name": "法律咨询渠道比价",
+  "description": "法律咨询渠道比价：法援免费/律师费区间表，黑律师红线。",
+  "tier": "quality",
+  "path": "legal/falv-zixun-qudao-bijia/SKILL.md",
+  "source_batch": "biz-P20z"
  }
 ]
