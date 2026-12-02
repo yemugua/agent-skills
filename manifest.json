@@ -274573,5 +274573,65 @@
   "version": "2.0.0",
   "source_batch": "biz-P19l",
   "path": "finance/linshijiujiu-shenqing/SKILL.md"
+ },
+ {
+  "slug": "daee-quxian-yuyue",
+  "category": "finance",
+  "name": "大额取现预约",
+  "description": "5万元以上取现预约流程与身份核实，拆分取现红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19m",
+  "path": "finance/daee-quxian-yuyue/SKILL.md"
+ },
+ {
+  "slug": "cunzhe-xiaohu-qingli",
+  "category": "finance",
+  "name": "睡眠卡与久悬账户清理",
+  "description": "睡眠卡久悬账户清理流程，年费扣收与影响开新卡，闲置卡被盗用红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19m",
+  "path": "finance/cunzhe-xiaohu-qingli/SKILL.md"
+ },
+ {
+  "slug": "cunzhe-liushui-dayin",
+  "category": "finance",
+  "name": "存折流水打印与用途",
+  "description": "工资流水/签证流水的格式要求，流水造假红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19m",
+  "path": "finance/cunzhe-liushui-dayin/SKILL.md"
+ },
+ {
+  "slug": "liudong-xianjin-cunchu",
+  "category": "finance",
+  "name": "现金存取安全",
+  "description": "网点/ATM存现限额与大额存入被询问应对，洗钱风险红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19m",
+  "path": "finance/liudong-xianjin-cunchu/SKILL.md"
+ },
+ {
+  "slug": "yinhan-guahu-duihuan",
+  "category": "finance",
+  "name": "残币兑换与假币处理",
+  "description": "残币兑换标准与假币收缴异议，故意使用假币红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19m",
+  "path": "finance/yinhan-guahu-duihuan/SKILL.md"
+ },
+ {
+  "slug": "cunkuan-baoxian-50wan",
+  "category": "finance",
+  "name": "存款保险50万",
+  "description": "哪些银行受保与分散存放算例，理财不在保红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19m",
+  "path": "finance/cunkuan-baoxian-50wan/SKILL.md"
  }
 ]
