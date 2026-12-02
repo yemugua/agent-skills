@@ -277802,5 +277802,65 @@
   "path": "parenting/xuexi-jihua-shijianbiao/SKILL.md",
   "source_batch": "biz-P21t",
   "version": "2.0.0"
+ },
+ {
+  "slug": "yangrongshan-shouna-xijie",
+  "name": "羊绒衫收纳细节：折叠防虫与换季处理",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/yangrongshan-shouna-xijie/SKILL.md",
+  "description": "羊绒衫是蛋白质纤维，收纳方式直接决定来年还能不能穿。核心原则：洗干净再收、折叠不悬挂、防虫不密封死。",
+  "source_batch": "biz-P21u",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhenpixie-baoyang-jioacheng",
+  "name": "真皮鞋保养教程：上油防水与轮换穿",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/zhenpixie-baoyang-jioacheng/SKILL.md",
+  "description": "真皮鞋的寿命差距可达3倍，差距全在保养频率。核心三件事：上油滋润、防水保护、轮换穿让鞋休息。",
+  "source_batch": "biz-P21u",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yurongfu-shouna-yaqis",
+  "name": "羽绒服收纳要点：透气袋与压缩禁忌",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/yurongfu-shouna-yaqis/SKILL.md",
+  "description": "羽绒服的保暖力来自羽绒的蓬松度（充绒后的回弹空间），收纳不当会永久降低蓬松度。核心原则：洗净干燥、透气存放、拒绝真空压缩。",
+  "source_batch": "biz-P21u",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yinshi-shipin-qingxi",
+  "name": "银饰品清洗：牙膏洗银水与密封防氧化",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/yinshi-shipin-qingxi/SKILL.md",
+  "description": "银子变黑是硫化反应（Ag+硫化物→硫化银），清洗核心是去氧化+隔绝空气。家用三招：牙膏擦、洗银水浸、密封存。",
+  "source_batch": "biz-P21u",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "pixie-jiufang-chushui",
+  "name": "皮鞋返潮处理：报纸吸湿鞋撑与除湿",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/pixie-jiufang-chushui/SKILL.md",
+  "description": "南方回南天/梅雨季，皮鞋受潮轻则发霉起白霜，重则皮底水解脱胶。处理核心：吸湿、定型、慢干、防霉。",
+  "source_batch": "biz-P21u",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "sijuan-taozhuang-shouxi",
+  "name": "真丝套装手洗：中性洗涤剂水温与阴干",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/sijuan-taozhuang-shouxi/SKILL.md",
+  "description": "真丝是动物蛋白纤维，\"娇气\"其实是怕三样：碱、高温、机械力。掌握手洗三要素，真丝在家洗完全没问题，比干洗省钱且更温和。",
+  "source_batch": "biz-P21u",
+  "version": "2.0.0"
  }
 ]
