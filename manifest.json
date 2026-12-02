@@ -281462,5 +281462,59 @@
   "category": "parenting",
   "path": "parenting/ertong-wanju-nianling-shipipei-shixin-guizhe/SKILL.md",
   "source_batch": "biz-P24j"
+ },
+ {
+  "slug": "huxing-diushi-buban-liucheng-shijianbiao-guizhe",
+  "name": "护照丢失补办流程时间表规则",
+  "tier": "quality",
+  "category": "travel",
+  "description": "境外领事馆报案/临时证件/回国补办全流程时间表，不报案直接补办红线",
+  "path": "travel/huxing-diushi-buban-liucheng-shijianbiao-guizhe/SKILL.md",
+  "source_batch": "biz-P24k"
+ },
+ {
+  "slug": "huxing-youxiaoqi-jiancha-chufa-ceyue",
+  "name": "护照有效期检查出发策略",
+  "tier": "quality",
+  "category": "travel",
+  "description": "六个月规则/换发时机公式/签证页余量判断，有效期不足半年出境红线",
+  "path": "travel/huxing-youxiaoqi-jiancha-chufa-ceyue/SKILL.md",
+  "source_batch": "biz-P24k"
+ },
+ {
+  "slug": "jingwai-baoan-quzheng-liucheng-guizhe-fenceng",
+  "name": "境外报案取证流程规则分层",
+  "tier": "quality",
+  "category": "travel",
+  "description": "当地报警/翻译协助/证明留存三层清单，财物被盗忍气吞声红线",
+  "path": "travel/jingwai-baoan-quzheng-liucheng-guizhe-fenceng/SKILL.md",
+  "source_batch": "biz-P24k"
+ },
+ {
+  "slug": "huobi-duihuan-shijian-diandian-hesuan-ceyue",
+  "name": "货币兑换时点点评核算策略",
+  "tier": "quality",
+  "category": "travel",
+  "description": "机场汇率差/银行预约/当地ATM成本核算表，机场全额兑换红线",
+  "path": "travel/huobi-duihuan-shijian-diandian-hesuan-ceyue/SKILL.md",
+  "source_batch": "biz-P24k"
+ },
+ {
+  "slug": "shuaka-shouxufei-guizhe-biijia-jiangju",
+  "name": "刷卡手续费规则比价讲究",
+  "tier": "quality",
+  "category": "travel",
+  "description": "全币种卡/DCC拒选/比价表与拒选话术，商家主动选人民币入账红线",
+  "path": "travel/shuaka-shouxufei-guizhe-biijia-jiangju/SKILL.md",
+  "source_batch": "biz-P24k"
+ },
+ {
+  "slug": "shichatiaozheng-shuimian-shijianbiao-shixin-guizhe",
+  "name": "时差调整睡眠时间表守信规则",
+  "tier": "quality",
+  "category": "travel",
+  "description": "出发前渐进/落地看光/咖啡禁忌时刻表，落地就睡红线",
+  "path": "travel/shichatiaozheng-shuimian-shijianbiao-shixin-guizhe/SKILL.md",
+  "source_batch": "biz-P24k"
  }
 ]
