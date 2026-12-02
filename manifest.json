@@ -281300,5 +281300,59 @@
   "description": "大促时间攻略蓄力方法结局",
   "path": "finance/dacu-shijian-gonglve-xujiac-fangfa-jieju/SKILL.md",
   "source_batch": "biz-P24g"
+ },
+ {
+  "slug": "kangyuan-zice-liucheng-shixin-guizhe",
+  "tier": "quality",
+  "category": "health",
+  "name": "抗原自测流程守信规则",
+  "description": "抗原自测流程守信规则",
+  "path": "health/kangyuan-zice-liucheng-shixin-guizhe/SKILL.md",
+  "source_batch": "biz-P24h"
+ },
+ {
+  "slug": "zaoyun-shizhi-shiyong-shijianbiao-ceyue",
+  "tier": "quality",
+  "category": "health",
+  "name": "早孕试纸使用时间表策略",
+  "description": "早孕试纸使用时间表策略",
+  "path": "health/zaoyun-shizhi-shiyong-shijianbiao-ceyue/SKILL.md",
+  "source_batch": "biz-P24h"
+ },
+ {
+  "slug": "xueyang-yi-shiyong-duibi-fangfa-guizhe",
+  "tier": "quality",
+  "category": "health",
+  "name": "血氧仪使用对比方法规则",
+  "description": "血氧仪使用对比方法规则",
+  "path": "health/xueyang-yi-shiyong-duibi-fangfa-guizhe/SKILL.md",
+  "source_batch": "biz-P24h"
+ },
+ {
+  "slug": "jia-yong-xuetangyi-shizhi-baocun-guizhe-fenceng",
+  "tier": "quality",
+  "category": "health",
+  "name": "家用血糖仪试纸保存规则分层",
+  "description": "家用血糖仪试纸保存规则分层",
+  "path": "health/jia-yong-xuetangyi-shizhi-baocun-guizhe-fenceng/SKILL.md",
+  "source_batch": "biz-P24h"
+ },
+ {
+  "slug": "jiace-jia-yinxing-fu-ce-shijian-jiangju",
+  "tier": "quality",
+  "category": "health",
+  "name": "检测假阴性复测时间讲究",
+  "description": "检测假阴性复测时间讲究",
+  "path": "health/jiace-jia-yinxing-fu-ce-shijian-jiangju/SKILL.md",
+  "source_batch": "biz-P24h"
+ },
+ {
+  "slug": "yinxue-shizhi-jia-yong-pandu-ceyue-guizhe",
+  "tier": "quality",
+  "category": "health",
+  "name": "隐血试纸家用判断策略规则",
+  "description": "隐血试纸家用判断策略规则",
+  "path": "health/yinxue-shizhi-jia-yong-pandu-ceyue-guizhe/SKILL.md",
+  "source_batch": "biz-P24h"
  }
 ]
