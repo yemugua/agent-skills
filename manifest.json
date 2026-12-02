@@ -233997,10 +233997,12 @@
  },
  {
   "slug": "linju-zaoyin-quzheng",
-  "category": "home/community",
-  "name": "邻里噪音投诉取证",
-  "description": "邻里噪音投诉取证：步骤与维权。实操指南。",
-  "source_batch": "batch466"
+  "tier": "quality",
+  "category": "home",
+  "name": "邻居噪音取证投诉",
+  "description": "邻居噪音取证与投诉路径：分贝仪/物业/12345，含私闯取证红线",
+  "path": "home/linju-zaoyin-quzheng/SKILL.md",
+  "source_batch": "biz-P20b"
  },
  {
   "slug": "jiaxiao-tuifei",
@@ -275395,5 +275397,50 @@
   "description": "破伤风/流感/HPV等成人补种年龄窗与算例，含接种禁忌红线",
   "path": "health/yimiao-chengren-buqian/SKILL.md",
   "source_batch": "biz-P20a"
+ },
+ {
+  "slug": "shuifei-dianfei-duijhang",
+  "tier": "quality",
+  "category": "home",
+  "name": "水电费账单对账",
+  "description": "水电费账单对账：阶梯电价/水价分段验算与抄表差错复核，含垫付替缴红线",
+  "path": "home/shuifei-dianfei-duijhang/SKILL.md",
+  "source_batch": "biz-P20b"
+ },
+ {
+  "slug": "ranqi-fei-yong-jiaona",
+  "tier": "quality",
+  "category": "home",
+  "name": "燃气费缴纳与安检",
+  "description": "燃气费缴纳与入户安检：阶梯气价验算与安检预约，含私改管道红线",
+  "path": "home/ranqi-fei-yong-jiaona/SKILL.md",
+  "source_batch": "biz-P20b"
+ },
+ {
+  "slug": "gongnuan-baoting-shijii",
+  "tier": "quality",
+  "category": "home",
+  "name": "供暖报停与费用",
+  "description": "供暖报停时限与基础热费算例，含私关阀门红线",
+  "path": "home/gongnuan-baoting-shijii/SKILL.md",
+  "source_batch": "biz-P20b"
+ },
+ {
+  "slug": "tingchezheng-shenling-huanbu",
+  "tier": "quality",
+  "category": "home",
+  "name": "小区停车证申领",
+  "description": "小区停车证申领：产权/租位材料清单与费用算例，含占位纠纷红线",
+  "path": "home/tingchezheng-shenling-huanbu/SKILL.md",
+  "source_batch": "biz-P20b"
+ },
+ {
+  "slug": "zhuangxiu-raomin-shijian",
+  "tier": "quality",
+  "category": "home",
+  "name": "装修扰民时段",
+  "description": "装修扰民法定时段表与物业备案流程，含夜间施工红线",
+  "path": "home/zhuangxiu-raomin-shijian/SKILL.md",
+  "source_batch": "biz-P20b"
  }
 ]
