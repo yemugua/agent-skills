@@ -281516,5 +281516,59 @@
   "description": "出发前渐进/落地看光/咖啡禁忌时刻表，落地就睡红线",
   "path": "travel/shichatiaozheng-shuimian-shijianbiao-shixin-guizhe/SKILL.md",
   "source_batch": "biz-P24k"
+ },
+ {
+  "slug": "beiwanglu-fenlei-biaoqian-guizhe-ceyue",
+  "name": "手机备忘录分类标签规则策略",
+  "tier": "quality",
+  "category": "tech",
+  "description": "层级分类/置顶提醒/定期归档方法，随手记不整理红线",
+  "path": "tech/beiwanglu-fenlei-biaoqian-guizhe-ceyue/SKILL.md",
+  "source_batch": "biz-P24l"
+ },
+ {
+  "slug": "naozhong-duochong-shezhi-shijianbiao-guizhe",
+  "name": "闹钟多重设置时间表规则",
+  "tier": "quality",
+  "category": "tech",
+  "description": "主闹钟/间隔贪睡/重要日双保险设置方法，关闹钟继续睡红线",
+  "path": "tech/naozhong-duochong-shezhi-shijianbiao-guizhe/SKILL.md",
+  "source_batch": "biz-P24l"
+ },
+ {
+  "slug": "richeng-guanli-tixing-shixin-fenji-guizhe",
+  "name": "日程管理提醒守信分层规则",
+  "tier": "quality",
+  "category": "tech",
+  "description": "提前量/重复日程/日程与待办分离方法，全靠记性红线",
+  "path": "tech/richeng-guanli-tixing-shixin-fenji-guizhe/SKILL.md",
+  "source_batch": "biz-P24l"
+ },
+ {
+  "slug": "shouji-wuru-moshen-shiyong-shijian-jiangju",
+  "name": "手机勿扰模式使用时间讲究",
+  "tier": "quality",
+  "category": "tech",
+  "description": "夜间时段/白名单/自动开启设置方法，重要来电全屏蔽红线",
+  "path": "tech/shouji-wuru-moshen-shiyong-shijian-jiangju/SKILL.md",
+  "source_batch": "biz-P24l"
+ },
+ {
+  "slug": "shouji-shengdian-shezhi-shijianbiao-ceyue-guizhe",
+  "name": "手机省电设置时间表策略规则",
+  "tier": "quality",
+  "category": "tech",
+  "description": "亮度/后台刷新/低电量模式时机方法，边充边玩边省电红线",
+  "path": "tech/shouji-shengdian-shezhi-shijianbiao-ceyue-guizhe/SKILL.md",
+  "source_batch": "biz-P24l"
+ },
+ {
+  "slug": "shouji-beifen-liangzhong-fangfa-duibi-guizhe",
+  "name": "手机备份两种方法对比规则",
+  "tier": "quality",
+  "category": "tech",
+  "description": "云端自动/电脑定期/照片单独备份对比，只靠云不验证红线",
+  "path": "tech/shouji-beifen-liangzhong-fangfa-duibi-guizhe/SKILL.md",
+  "source_batch": "biz-P24l"
  }
 ]
