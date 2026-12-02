@@ -280562,5 +280562,59 @@
   "category": "home",
   "path": "home/xizao-tongfeng-shijian-ceyue/SKILL.md",
   "source_batch": "biz-P23s"
+ },
+ {
+  "slug": "zhibojian-chongdong-xiadan-lengjing-qiguizhe",
+  "name": "zhibojian-chongdong-xiadan-lengjing-qiguizhe",
+  "description": "直播间冲动下单冷静期规则：倒计时购物车/比价30分钟/退货成本，主播倒数直接拍红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/zhibojian-chongdong-xiadan-lengjing-qiguizhe/SKILL.md",
+  "source_batch": "biz-P23t"
+ },
+ {
+  "slug": "yushou-weikuan-wangji-fu-houguo",
+  "name": "yushou-weikuan-wangji-fu-houguo",
+  "description": "预售尾款忘记付后果：定金不退/补拍差价/尾款期提醒，尾款期不看短信红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/yushou-weikuan-wangji-fu-houguo/SKILL.md",
+  "source_batch": "biz-P23t"
+ },
+ {
+  "slug": "dingjin-butui-guizhe-tiaokuan",
+  "name": "dingjin-butui-guizhe-tiaokuan",
+  "description": "定金不退规则条款：定金vs订金/付前读规则/协商退法，付定金不看条款红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/dingjin-butui-guizhe-tiaokuan/SKILL.md",
+  "source_batch": "biz-P23t"
+ },
+ {
+  "slug": "pinduo-canjia-hanzhu-fangshi-tijoshi",
+  "name": "pinduo-canjia-hanzhu-fangshi-tijoshi",
+  "description": "拼单砍价参与方式提示：助力进度真实性/时间成本/退出止损，疯狂转发好友圈红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/pinduo-canjia-hanzhu-fangshi-tijoshi/SKILL.md",
+  "source_batch": "biz-P23t"
+ },
+ {
+  "slug": "pindan-tuikuan-fenpai-guizhe",
+  "name": "pindan-tuikuan-fenpai-guizhe",
+  "description": "拼单退款分派规则：发起人/各自退款/运费分摊，一人退款全单散红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/pindan-tuikuan-fenpai-guizhe/SKILL.md",
+  "source_batch": "biz-P23t"
+ },
+ {
+  "slug": "haoyou-zhuli-bianjie-guizhe-ceyue",
+  "name": "haoyou-zhuli-bianjie-guizhe-ceyue",
+  "description": "好友助力边界规则策略：欠人情成本/频次控制/反向回礼，天天让人助力红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/haoyou-zhuli-bianjie-guizhe-ceyue/SKILL.md",
+  "source_batch": "biz-P23t"
  }
 ]
