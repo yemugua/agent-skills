@@ -277262,5 +277262,59 @@
   "tier": "quality",
   "path": "car/che-churang-shouxi/SKILL.md",
   "source_batch": "biz-P21j"
+ },
+ {
+  "slug": "dayinji-mocang-hesuan",
+  "tier": "quality",
+  "category": "tech",
+  "name": "打印机墨仓核算：打印成本/耗材周期与原装溢价红线",
+  "description": "打印机墨仓核算：打印成本/耗材周期与原装溢价红线。含可执行步骤、精确算例与话术模板，规避常见陷阱。",
+  "path": "tech/dayinji-mocang-hesuan/SKILL.md",
+  "source_batch": "biz-P21k"
+ },
+ {
+  "slug": "wangsu-ceshi-jiuji",
+  "tier": "quality",
+  "category": "tech",
+  "name": "网速测试与排障：测速节点选择/光猫重启与私改光纤红线",
+  "description": "网速测试与排障：测速节点选择/光猫重启与私改光纤红线。含可执行步骤、精确算例与话术模板，规避常见陷阱。",
+  "path": "tech/wangsu-ceshi-jiuji/SKILL.md",
+  "source_batch": "biz-P21k"
+ },
+ {
+  "slug": "shipin-menling-yinsi",
+  "tier": "quality",
+  "category": "tech",
+  "name": "视频门铃隐私：拍摄范围与邻居同意红线",
+  "description": "视频门铃隐私：拍摄范围与邻居同意红线。含可执行步骤、精确算例与话术模板，规避常见陷阱。",
+  "path": "tech/shipin-menling-yinsi/SKILL.md",
+  "source_batch": "biz-P21k"
+ },
+ {
+  "slug": "zhinengmenso-mifang",
+  "tier": "quality",
+  "category": "tech",
+  "name": "智能门锁密码管理：临时密码/应急钥匙与指纹失效红线",
+  "description": "智能门锁密码管理：临时密码/应急钥匙与指纹失效红线。含可执行步骤、精确算例与话术模板，规避常见陷阱。",
+  "path": "tech/zhinengmenso-mifang/SKILL.md",
+  "source_batch": "biz-P21k"
+ },
+ {
+  "slug": "dianshi-xuangou-canshu",
+  "tier": "quality",
+  "category": "tech",
+  "name": "电视参数解读：背光分区/刷新率宣传拆解与假4K红线",
+  "description": "电视参数解读：背光分区/刷新率宣传拆解与假4K红线。含可执行步骤、精确算例与话术模板，规避常见陷阱。",
+  "path": "tech/dianshi-xuangou-canshu/SKILL.md",
+  "source_batch": "biz-P21k"
+ },
+ {
+  "slug": "shengxian-jiadian-yinhsi",
+  "tier": "quality",
+  "category": "tech",
+  "name": "智能家电隐私：麦克风/数据上传管理与语音误唤醒红线",
+  "description": "智能家电隐私：麦克风/数据上传管理与语音误唤醒红线。含可执行步骤、精确算例与话术模板，规避常见陷阱。",
+  "path": "tech/shengxian-jiadian-yinhsi/SKILL.md",
+  "source_batch": "biz-P21k"
  }
 ]
