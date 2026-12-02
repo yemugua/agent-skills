@@ -280292,5 +280292,59 @@
   "path": "health/yundong-huju-xuanze-shiuyong-guizhe/SKILL.md",
   "source_batch": "biz-P23n",
   "description": "运动护具选择使用规则：护膝/护腕/护腰的适应症、佩戴时机与等级选择，规避全程戴护具当依赖的红线。"
+ },
+ {
+  "slug": "bingxiang-mifengtiao-laoohua-jiancha",
+  "name": "冰箱密封条老化检查",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/bingxiang-mifengtiao-laoohua-jiancha/SKILL.md",
+  "source_batch": "biz-P23o",
+  "description": "冰箱密封条老化检查：A4纸夹测、变形判断与更换标准、日常清洁方式，避免门关不严继续硬用的红线。"
+ },
+ {
+  "slug": "bingxiang-duandian-chulili-shunxu",
+  "name": "冰箱断电处理顺序",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/bingxiang-duandian-chulili-shunxu/SKILL.md",
+  "source_batch": "biz-P23o",
+  "description": "冰箱断电处理顺序：提前清空、门留缝、来电静置，规避来电立即满载开机伤压缩机的红线。"
+ },
+ {
+  "slug": "bingxiang-shiwu-cunchang-xianhou-guizhe",
+  "name": "冰箱食物存长先后规则",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/bingxiang-shiwu-cunchang-xianhou-guizhe/SKILL.md",
+  "source_batch": "biz-P23o",
+  "description": "冰箱食物存放先后规则：生熟分层、先进先出、包装标注日期，规避生熟同层交叉污染的红线。"
+ },
+ {
+  "slug": "bingxiang-lengdong-shipin-jihsuan",
+  "name": "冰箱冷冻食品核算",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/bingxiang-lengdong-shipin-jihsuan/SKILL.md",
+  "source_batch": "biz-P23o",
+  "description": "冰箱冷冻食品核算：按餐分装、保质期标注与解冻方式选择，规避反复冻融损品质与安全的红线。"
+ },
+ {
+  "slug": "bingxiang-lengcang-liyong-lv-duibi",
+  "name": "冰箱冷藏利用率对比",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/bingxiang-lengcang-liyong-lv-duibi/SKILL.md",
+  "source_batch": "biz-P23o",
+  "description": "冰箱冷藏利用率对比：七分满原则、分区摆放与周期清点，规避塞满不留缝隙致冷循环失效的红线。"
+ },
+ {
+  "slug": "bingxiang-yiwai-tingji-shipin-jiuji",
+  "name": "冰箱意外停机食物救济",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/bingxiang-yiwai-tingji-shipin-jiuji/SKILL.md",
+  "source_batch": "biz-P23o",
+  "description": "冰箱意外停机食物救济：关门保温时长、哪些先吃与异味判断标准，规避闻着没味就吃的红线。"
  }
 ]
