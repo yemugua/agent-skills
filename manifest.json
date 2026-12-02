@@ -274213,5 +274213,65 @@
   "version": "2.0.0",
   "source_batch": "biz-P19f",
   "path": "safety/wanggou-zhanghao-dunbaohu/SKILL.md"
+ },
+ {
+  "slug": "juzhuzheng-banli-jindu",
+  "category": "legal",
+  "name": "居住证办理与积分",
+  "description": "居住证申领条件、续签时间线与积分落户加分实操。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19g",
+  "path": "legal/juzhuzheng-banli-jindu/SKILL.md"
+ },
+ {
+  "slug": "hukou-qianyi-shijian",
+  "category": "legal",
+  "name": "户口迁移全流程",
+  "description": "准迁证/迁移证/落户三步流程与材料清单，防黑中介。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19g",
+  "path": "legal/hukou-qianyi-shijian/SKILL.md"
+ },
+ {
+  "slug": "shenfenzheng-guashi-buban",
+  "category": "legal",
+  "name": "身份证挂失与异地补办",
+  "description": "异地补办流程、临时身份证申领与冒用风险防范。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19g",
+  "path": "legal/shenfenzheng-guashi-buban/SKILL.md"
+ },
+ {
+  "slug": "huzhao-xufuian-yuji",
+  "category": "legal",
+  "name": "护照有效期与续签",
+  "description": "护照换发时机、提前多久办理与签证页用尽处理。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19g",
+  "path": "legal/huzhao-xufuian-yuji/SKILL.md"
+ },
+ {
+  "slug": "yinerka-yiwang-buzhu",
+  "category": "health",
+  "name": "一老一小医保",
+  "description": "新生儿/儿童/老人参保时间线、报销比例与断缴等待期。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19g",
+  "path": "health/yinerka-yiwang-buzhu/SKILL.md"
+ },
+ {
+  "slug": "weisheng-jiankang-dangan",
+  "category": "health",
+  "name": "家庭健康档案与体检",
+  "description": "社区卫生中心建档流程、各年龄段体检项目表与免费筛查清单。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19g",
+  "path": "health/weisheng-jiankang-dangan/SKILL.md"
  }
 ]
