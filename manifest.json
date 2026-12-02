@@ -274153,5 +274153,65 @@
   "version": "2.0.0",
   "source_batch": "biz-P19e",
   "path": "parenting/ertong-duyao-jiliang/SKILL.md"
+ },
+ {
+  "slug": "wanggou-pingjia-fanxian-tao",
+  "category": "safety",
+  "name": "评价返现与好评卡套路",
+  "description": "识别好评返现卡/好评才退款套路，守住差评权与个人信息红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19f",
+  "path": "safety/wanggou-pingjia-fanxian-tao/SKILL.md"
+ },
+ {
+  "slug": "wanggou-kefu-huashu-jiaohao",
+  "category": "safety",
+  "name": "客服扯皮升级话术",
+  "description": "只退不修/踢皮球的分级升级话术与平台介入时机证据清单。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19f",
+  "path": "safety/wanggou-kefu-huashu-jiaohao/SKILL.md"
+ },
+ {
+  "slug": "wanggou-kefu-yali-cuxiao",
+  "category": "safety",
+  "name": "限时逼单与虚假库存",
+  "description": "倒计时/仅剩几件话术拆解，冷静期与比价法防冲动消费。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19f",
+  "path": "safety/wanggou-kefu-yali-cuxiao/SKILL.md"
+ },
+ {
+  "slug": "wanggou-huopin-daozhuang",
+  "category": "safety",
+  "name": "到货与开箱验货定责",
+  "description": "外包装签收红线、开箱视频拍摄规范与破损定责路径。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19f",
+  "path": "safety/wanggou-huopin-daozhuang/SKILL.md"
+ },
+ {
+  "slug": "wanggou-youpin-tihu",
+  "category": "safety",
+  "name": "预售与期货商品应对",
+  "description": "发货超时赔付算例、砍单主张话术与下单前必查条款。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19f",
+  "path": "safety/wanggou-youpin-tihu/SKILL.md"
+ },
+ {
+  "slug": "wanggou-zhanghao-dunbaohu",
+  "category": "safety",
+  "name": "购物账号安全防护",
+  "description": "验证码/异地登录防护，识别代下单跑单风险红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19f",
+  "path": "safety/wanggou-zhanghao-dunbaohu/SKILL.md"
  }
 ]
