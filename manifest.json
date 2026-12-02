@@ -274975,5 +274975,59 @@
   "description": "持牌三步核验/登记编码验真/飞单识别，非持牌平台红线",
   "path": "finance/licaipingtai-zhenggui-xuanze/SKILL.md",
   "source_batch": "biz-P19s"
+ },
+ {
+  "slug": "laodong-hetong-daoqi-buxu",
+  "tier": "quality",
+  "category": "career",
+  "name": "合同到期不续签补偿：N补偿与拒签情形",
+  "description": "单位不续签/降条件拒签付N、维持条件拒签无补偿的对照表与算例",
+  "path": "career/laodong-hetong-daoqi-buxu/SKILL.md",
+  "source_batch": "biz-P19t"
+ },
+ {
+  "slug": "gongshang-renshi-shixian",
+  "tier": "quality",
+  "category": "career",
+  "name": "工伤认定时限：30天单位申报与1年个人申请",
+  "description": "申报时限表/超期自救路径/费用承担算例，1年时效红线",
+  "path": "career/gongshang-renshi-shixian/SKILL.md",
+  "source_batch": "biz-P19t"
+ },
+ {
+  "slug": "shiyongqi-zhuanzheng-guize",
+  "tier": "quality",
+  "category": "career",
+  "name": "试用期转正考核：不合格辞退证据链与延长红线",
+  "description": "录用条件三要件/法定上限表/违法辞退2N算例，延长试用期红线",
+  "path": "career/shiyongqi-zhuanzheng-guize/SKILL.md",
+  "source_batch": "biz-P19t"
+ },
+ {
+  "slug": "jianzhi-ruyue-fanxian",
+  "tier": "quality",
+  "category": "career",
+  "name": "入职背调与简历瑕疵：学历经历被拆穿的应对",
+  "description": "风险分级表/学信网自查/被拆穿话术，伪造学历证明红线",
+  "path": "career/jianzhi-ruyue-fanxian/SKILL.md",
+  "source_batch": "biz-P19t"
+ },
+ {
+  "slug": "gongzi-tiaozheng-xieyi",
+  "tier": "quality",
+  "category": "career",
+  "name": "工资结构调整协议：拆分套路与单方降薪红线",
+  "description": "基本工资+绩效拆分套路对照/签字必争四条/被迫解除N算例",
+  "path": "career/gongzi-tiaozheng-xieyi/SKILL.md",
+  "source_batch": "biz-P19t"
+ },
+ {
+  "slug": "lizhi-jiaojie-fengxian",
+  "tier": "quality",
+  "category": "career",
+  "name": "离职交接与文档：邮箱客户资源归属与拒签红线",
+  "description": "交接清单/交接单陷阱/客户资源归属规则/扣工资索赔算例",
+  "path": "career/lizhi-jiaojie-fengxian/SKILL.md",
+  "source_batch": "biz-P19t"
  }
 ]
