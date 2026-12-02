@@ -273913,5 +273913,65 @@
   "version": "2.0.0",
   "source_batch": "biz-P19a",
   "path": "wedding/hunli-tuoyan-yingji/SKILL.md"
+ },
+ {
+  "slug": "fangdai-lpr-zhuanhuan",
+  "category": "finance",
+  "name": "LPR转换选择决策",
+  "description": "房贷固定利率转LPR浮动的选择：算例对比、重定价日怎么选、转换一次机会与中介代办红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19b",
+  "path": "finance/fangdai-lpr-zhuanhuan/SKILL.md"
+ },
+ {
+  "slug": "fangdai-duangong-chuzhi",
+  "category": "finance",
+  "name": "断供后果与处置应对",
+  "description": "房贷断供的逾期催收、征信与法拍流程全解，附与银行协商展期/延期还款的实用话术。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19b",
+  "path": "finance/fangdai-duangong-chuzhi/SKILL.md"
+ },
+ {
+  "slug": "fangzi-zengyu-guohu",
+  "category": "finance",
+  "name": "房产赠与过户实操",
+  "description": "直系亲属房产赠与：免个税契税条件、赠与vs买卖税费对比算例、赠与房再卖的20%个税红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19b",
+  "path": "finance/fangzi-zengyu-guohu/SKILL.md"
+ },
+ {
+  "slug": "gongjijin-dai-kuan-e-du",
+  "category": "finance",
+  "name": "公积金贷款额度测算",
+  "description": "公积金贷款额度测算公式：缴存基数/年限/房价成数四线取低，附组合贷精确算例与提额方法。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19b",
+  "path": "finance/gongjijin-dai-kuan-e-du/SKILL.md"
+ },
+ {
+  "slug": "fangdai-huankuan-fangshi",
+  "category": "finance",
+  "name": "房贷还款方式选择",
+  "description": "等额本息vs等额本金总利息对比算例，哪种适合提前还款，提前还款违约金与时机红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19b",
+  "path": "finance/fangdai-huankuan-fangshi/SKILL.md"
+ },
+ {
+  "slug": "daikuan-xinzheng-lilv",
+  "category": "finance",
+  "name": "房贷利率调整查询",
+  "description": "降息后房贷月供何时变、怎么查：重定价日生效规则、银行APP查询路径、月供变化核对算例。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19b",
+  "path": "finance/daikuan-xinzheng-lilv/SKILL.md"
  }
 ]
