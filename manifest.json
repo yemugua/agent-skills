@@ -279374,5 +279374,59 @@
   "category": "health",
   "path": "health/dian-dong-yashua-shiyong-fangshi-cuowu/SKILL.md",
   "source_batch": "biz-P22w"
+ },
+ {
+  "slug": "yuershikaixiao-yusuan-fenceng",
+  "name": "yuershikaixiao-yusuan-fenceng",
+  "description": "育儿开销预算分层：奶粉尿布/教育大项/意外预留三层账户，报班攀比红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/yuershikaixiao-yusuan-fenceng/SKILL.md",
+  "source_batch": "biz-P22x"
+ },
+ {
+  "slug": "jiating-shouzhi-yujingxian-dingli",
+  "name": "jiating-shouzhi-yujingxian-dingli",
+  "description": "家庭收支预警线定立：储蓄率/大项资金池双指标，月光无底仓红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/jiating-shouzhi-yujingxian-dingli/SKILL.md",
+  "source_batch": "biz-P22x"
+ },
+ {
+  "slug": "shengyu-chengben-hesuan-types",
+  "name": "shengyu-chengben-hesuan-types",
+  "description": "生育成本核算类型：产检/分娩/月嫂/第一年四笔账，盲目追求高端产科红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/shengyu-chengben-hesuan-types/SKILL.md",
+  "source_batch": "biz-P22x"
+ },
+ {
+  "slug": "ertong-jiaoyu-jijin-dingji-celue",
+  "name": "ertong-jiaoyu-jijin-dingji-celue",
+  "description": "儿童教育基金定存策略：起点早/定投纪律/到期匹配，追涨杀跌红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/ertong-jiaoyu-jijin-dingji-celue/SKILL.md",
+  "source_batch": "biz-P22x"
+ },
+ {
+  "slug": "jiaren-yiliao-zhengjian-yubei-types",
+  "name": "jiaren-yiliao-zhengjian-yubei-types",
+  "description": "家人医疗证件预备类型：病历归档/保险单扫描/急救卡，用时找不到红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/jiaren-yiliao-zhengjian-yubei-types/SKILL.md",
+  "source_batch": "biz-P22x"
+ },
+ {
+  "slug": "fangzi-huanxiao-shengji-panduan",
+  "name": "fangzi-huanxiao-shengji-panduan",
+  "description": "房子换小升级判断：置换成本/学区迁移核算，冲动跟风换房红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/fangzi-huanxiao-shengji-panduan/SKILL.md",
+  "source_batch": "biz-P22x"
  }
 ]
