@@ -280076,5 +280076,59 @@
   "description": "信用卡临时额度提升风险：超限费/还款一次结清/影响提额，把临时额当固定额红线",
   "path": "finance/xinyongka-linshig-e-tisheng-fengxian/SKILL.md",
   "source_batch": "biz-P23j"
+ },
+ {
+  "slug": "shouji-fangshui-dengji-jihsuan",
+  "tier": "quality",
+  "category": "tech",
+  "name": "shouji-fangshui-dengji-jihsuan",
+  "description": "手机防水等级核算：IP67/IP68含义/泡水后处理，进水后立即开机测试红线",
+  "path": "tech/shouji-fangshui-dengji-jihsuan/SKILL.md",
+  "source_batch": "biz-P23k"
+ },
+ {
+  "slug": "shouji-jinhui-qingli-shunxu",
+  "tier": "quality",
+  "category": "tech",
+  "name": "shouji-jinhui-qingli-shunxu",
+  "description": "手机进灰清理顺序：听筒/充电口/镜头，用针猛捅充电口红线",
+  "path": "tech/shouji-jinhui-qingli-shunxu/SKILL.md",
+  "source_batch": "biz-P23k"
+ },
+ {
+  "slug": "ershou-shouji-yianduan-liucheng-guizhe",
+  "tier": "quality",
+  "category": "tech",
+  "name": "二手手机验机流程规则",
+  "description": "二手手机验机段流程规则：序列号查询/屏幕检测/进水标，只看外观直接付款红线",
+  "path": "tech/ershou-shouji-yianduan-liucheng-guizhe/SKILL.md",
+  "source_batch": "biz-P23k"
+ },
+ {
+  "slug": "shouji-dianchi-jiankang-panduan-fangshi",
+  "tier": "quality",
+  "category": "tech",
+  "name": "shouji-dianchi-jiankang-panduan-fangshi",
+  "description": "手机电池健康判断方式：循环次数/掉电速度/鼓包检查，软件校准修复红线",
+  "path": "tech/shouji-dianchi-jiankang-panduan-fangshi/SKILL.md",
+  "source_batch": "biz-P23k"
+ },
+ {
+  "slug": "pingmu-suilie-baoxiu-jiuge-fenji",
+  "tier": "quality",
+  "category": "tech",
+  "name": "屏幕碎裂维修分级",
+  "description": "屏幕碎裂保修解锁分级：官方售后/第三方/自修，碎屏继续硬按红线",
+  "path": "tech/pingmu-suilie-baoxiu-jiuge-fenji/SKILL.md",
+  "source_batch": "biz-P23k"
+ },
+ {
+  "slug": "shouji-shuju-beifen-zhouqi-pengwo",
+  "tier": "quality",
+  "category": "tech",
+  "name": "shouji-shuju-beifen-zhouqi-pengwo",
+  "description": "手机数据备份周期把握：云端/电脑/换机迁移，只存一处红线",
+  "path": "tech/shouji-shuju-beifen-zhouqi-pengwo/SKILL.md",
+  "source_batch": "biz-P23k"
  }
 ]
