@@ -281084,5 +281084,59 @@
   "category": "parenting",
   "path": "parenting/ertong-fenfangshui-jieduans-ceyue-guizhe/SKILL.md",
   "source_batch": "biz-P24c"
+ },
+ {
+  "slug": "fandan-chuli-liucheng-shijianbiao-guizhe",
+  "category": "car",
+  "name": "罚单处理流程时间表规则",
+  "description": "罚单处理流程时间表规则：15日缴费窗口、滞纳金计算、线上处理渠道一览，拖到年检才处理的红线。",
+  "tier": "quality",
+  "path": "car/fandan-chuli-liucheng-shijianbiao-guizhe/SKILL.md",
+  "source_batch": "biz-P24d"
+ },
+ {
+  "slug": "gaosu-fanwan-xingche-jiangju-ceyue",
+  "category": "car",
+  "name": "高速返程行车讲究策略",
+  "description": "高速返程行车讲究策略：错峰出发、疲劳驾驶预警信号、服务区休整节奏，连续开4小时不休息的红线。",
+  "tier": "quality",
+  "path": "car/gaosu-fanwan-xingche-jiangju-ceyue/SKILL.md",
+  "source_batch": "biz-P24d"
+ },
+ {
+  "slug": "zuche-haiche-youliang-jihsuan-guizhe",
+  "category": "car",
+  "name": "租车还车油量核算规则",
+  "description": "租车还车油量核算规则：取还油量一致原则、加油小票留存、超里程费计算，空油还车被高额收费的红线。",
+  "tier": "quality",
+  "path": "car/zuche-haiche-youliang-jihsuan-guizhe/SKILL.md",
+  "source_batch": "biz-P24d"
+ },
+ {
+  "slug": "jichang-tingche-yuding-duibi-ceyue",
+  "category": "car",
+  "name": "机场停车预订对比策略",
+  "description": "机场停车预订对比策略：官方停车场vs第三方、接驳时长核算、提前预订价格对比，到现场付全价的红线。",
+  "tier": "quality",
+  "path": "car/jichang-tingche-yuding-duibi-ceyue/SKILL.md",
+  "source_batch": "biz-P24d"
+ },
+ {
+  "slug": "cheliang-tuobao-shigu-liucheng-guizhe",
+  "category": "car",
+  "name": "车辆拖车事故流程规则",
+  "description": "车辆拖车事故流程规则：保险报案顺序、拖车费界定、现场拍照清单，私了不留证据的红线。",
+  "tier": "quality",
+  "path": "car/cheliang-tuobao-shigu-liucheng-guizhe/SKILL.md",
+  "source_batch": "biz-P24d"
+ },
+ {
+  "slug": "cheliang-zhengjian-daiyongqi-jieju-fenceng",
+  "category": "car",
+  "name": "车辆证件到期结局分层",
+  "description": "车辆证件到期结局分层：行驶证/驾驶证/交强险各自到期后果与处理办法，证件过期还开车上路的红线。",
+  "tier": "quality",
+  "path": "car/cheliang-zhengjian-daiyongqi-jieju-fenceng/SKILL.md",
+  "source_batch": "biz-P24d"
  }
 ]
