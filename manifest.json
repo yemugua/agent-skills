@@ -279914,5 +279914,59 @@
   "description": "贵重电子屏木防震装框：泡沫/木架/朝向标记，裸屏运输红线",
   "path": "home/guijia-dianzi-pingmug-fangzhuang/SKILL.md",
   "source_batch": "biz-P23g"
+ },
+ {
+  "slug": "qinqi-jieqian-dangqian-jihsuan",
+  "tier": "quality",
+  "category": "finance",
+  "name": "亲戚借钱当钱核算",
+  "description": "亲戚借钱当钱核算：借据/金额上限/还款期限，碍于面子不打借条红线",
+  "path": "finance/qinqi-jieqian-dangqian-jihsuan/SKILL.md",
+  "source_batch": "biz-P23h"
+ },
+ {
+  "slug": "pengyou-huzhu-bianjie-guizhe",
+  "tier": "quality",
+  "category": "finance",
+  "name": "朋友互助边界规则",
+  "description": "朋友互助边界规则：能力范围/现金帮忙/随份子，替人担保红线",
+  "path": "finance/pengyou-huzhu-bianjie-guizhe/SKILL.md",
+  "source_batch": "biz-P23h"
+ },
+ {
+  "slug": "qian-renqing-huili-shiji-pengwo",
+  "tier": "quality",
+  "category": "finance",
+  "name": "欠人情回礼时机把握",
+  "description": "欠人情回礼时机把握：对等回礼/及时兑现，一直拖欠人情红线",
+  "path": "finance/qian-renqing-huili-shiji-pengwo/SKILL.md",
+  "source_batch": "biz-P23h"
+ },
+ {
+  "slug": "fenziqian-jizhang-shengji-types",
+  "tier": "quality",
+  "category": "finance",
+  "name": "份子钱记账升级类型",
+  "description": "份子钱记账升级类型：礼金簿/回收率/未来预算，记账记成攀比红线",
+  "path": "finance/fenziqian-jizhang-shengji-types/SKILL.md",
+  "source_batch": "biz-P23h"
+ },
+ {
+  "slug": "bainian-liyie-shixin-ceyue",
+  "tier": "quality",
+  "category": "finance",
+  "name": "拜年礼节守信策略",
+  "description": "拜年礼节守信策略：拜访顺序/伴手礼/停留时长，空手上门红线",
+  "path": "finance/bainian-liyie-shixin-ceyue/SKILL.md",
+  "source_batch": "biz-P23h"
+ },
+ {
+  "slug": "zouqinqi-dabao-huili-guizhe",
+  "tier": "quality",
+  "category": "finance",
+  "name": "走亲戚打包回礼规则",
+  "description": "走亲戚打包回礼规则：回礼对等/临别赠予，嫌回礼轻伤和气红线",
+  "path": "finance/zouqinqi-dabao-huili-guizhe/SKILL.md",
+  "source_batch": "biz-P23h"
  }
 ]
