@@ -278912,5 +278912,59 @@
   "version": "2.0.0",
   "source_batch": "biz-P22n",
   "date": "2026-12-03"
+ },
+ {
+  "slug": "chongwu-shangmen-weiyang-duibi",
+  "name": "chongwu-shangmen-weiyang-duibi",
+  "description": "宠物上门喂养对比：上门喂养vs寄养/钥匙交管，陌生人单独进家红线",
+  "tier": "quality",
+  "category": "pet",
+  "path": "pet/chongwu-shangmen-weiyang-duibi/SKILL.md",
+  "source_batch": "biz-P22o"
+ },
+ {
+  "slug": "chongwu-jiyang-bijia-kaocha",
+  "name": "chongwu-jiyang-bijia-kaocha",
+  "description": "宠物寄养比价考察：环境/疫苗要求/监控，低价无资质红线",
+  "tier": "quality",
+  "category": "pet",
+  "path": "pet/chongwu-jiyang-bijia-kaocha/SKILL.md",
+  "source_batch": "biz-P22o"
+ },
+ {
+  "slug": "chongwu-tufa-zoushi-shouxi",
+  "name": "chongwu-tufa-zoushi-shouxi",
+  "description": "宠物突发走失手绪：黄金72小时/搜索半径，盲目全城张贴红线",
+  "tier": "quality",
+  "category": "pet",
+  "path": "pet/chongwu-tufa-zoushi-shouxi/SKILL.md",
+  "source_batch": "biz-P22o"
+ },
+ {
+  "slug": "xunchong-qishi-fabu-jigiao",
+  "name": "xunchong-qishi-fabu-jigiao",
+  "description": "寻宠启事发布技巧：照片/悬赏/渠道，遭遇敲诈红线",
+  "tier": "quality",
+  "category": "pet",
+  "path": "pet/xunchong-qishi-fabu-jigiao/SKILL.md",
+  "source_batch": "biz-P22o"
+ },
+ {
+  "slug": "chongwu-liishi-xinli-shuqu",
+  "name": "chongwu-liishi-xinli-shuqu",
+  "description": "宠物离世心理疏导：哀伤阶段/儿童解释，冷处理否定情绪红线",
+  "tier": "quality",
+  "category": "pet",
+  "path": "pet/chongwu-liishi-xinli-shuqu/SKILL.md",
+  "source_batch": "biz-P22o"
+ },
+ {
+  "slug": "xin-yangchong-jueding-pinggu",
+  "name": "xin-yangchong-jueding-pinggu",
+  "description": "新养宠决定评估：时间/经济/家人共识，冲动接养红线",
+  "tier": "quality",
+  "category": "pet",
+  "path": "pet/xin-yangchong-jueding-pinggu/SKILL.md",
+  "source_batch": "biz-P22o"
  }
 ]
