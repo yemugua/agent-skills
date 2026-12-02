@@ -279536,5 +279536,59 @@
   "category": "home",
   "path": "home/re-mao-chuiling-duibi-xuanze/SKILL.md",
   "source_batch": "biz-P22z"
+ },
+ {
+  "slug": "laoyou-chongfeng-juhui-jiezhou",
+  "name": "老友重逢聚会节奏",
+  "description": "地点/话题/边界感把握，逼问隐私红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/laoyou-chongfeng-juhui-jiezhou/SKILL.md",
+  "source_batch": "biz-P23a"
+ },
+ {
+  "slug": "jiazu-jucan-zuocian-jieju",
+  "name": "家族聚餐座次讲究",
+  "description": "主位/长幼/排座避忌，硬压长辈座次红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/jiazu-jucan-zuocian-jieju/SKILL.md",
+  "source_batch": "biz-P23a"
+ },
+ {
+  "slug": "jieri-wenhou-fasong-shiji",
+  "name": "节日问候发送时机",
+  "description": "群发个性化/回复礼仪，复制粘贴群发红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/jieri-wenhou-fasong-shiji/SKILL.md",
+  "source_batch": "biz-P23a"
+ },
+ {
+  "slug": "ganxie-zhixie-liwu-huili",
+  "name": "感谢致谢礼物回礼",
+  "description": "轻重要当/时机，过重回礼变负担红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/ganxie-zhixie-liwu-huili/SKILL.md",
+  "source_batch": "biz-P23a"
+ },
+ {
+  "slug": "linli-hemmu-xiangchu-fangshi",
+  "name": "邻里和睦相处方式",
+  "description": "噪音/公共区域/守望互助，占公共空间红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/linli-hemmu-xiangchu-fangshi/SKILL.md",
+  "source_batch": "biz-P23a"
+ },
+ {
+  "slug": "qingke-chifan-yusuan-jianxiang",
+  "name": "请客吃饭预算减项",
+  "description": "点菜量/酒水/买单姿态，死抢买单伤感情红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/qingke-chifan-yusuan-jianxiang/SKILL.md",
+  "source_batch": "biz-P23a"
  }
 ]
