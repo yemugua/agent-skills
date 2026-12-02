@@ -274273,5 +274273,65 @@
   "version": "2.0.0",
   "source_batch": "biz-P19g",
   "path": "health/weisheng-jiankang-dangan/SKILL.md"
+ },
+ {
+  "slug": "jiazhao-koufen-chuli",
+  "category": "legal",
+  "name": "驾照记分与消分",
+  "description": "记分周期重置规则、满分学习考试流程与学法减分操作，识别买分卖分法律红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19h",
+  "path": "legal/jiazhao-koufen-chuli/SKILL.md"
+ },
+ {
+  "slug": "jiazhao-yidi-huanzheng",
+  "category": "legal",
+  "name": "异地驾照换证与转入",
+  "description": "期满换证、异地办理与驾驶证转入的体检证明要求、线上办理步骤，逾期注销风险红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19h",
+  "path": "legal/jiazhao-yidi-huanzheng/SKILL.md"
+ },
+ {
+  "slug": "jiazhao-diaoxiao-shenqing",
+  "category": "legal",
+  "name": "驾照审验与降级",
+  "description": "A/B 照记分周期审验规则、超龄与身体条件降级流程，审验逾期与降级不符红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19h",
+  "path": "legal/jiazhao-diaoxiao-shenqing/SKILL.md"
+ },
+ {
+  "slug": "zhengwu-yuyue-shijian",
+  "category": "legal",
+  "name": "政务大厅预约技巧",
+  "description": "政务大厅错峰时段选择、材料预审方法与\"跑空趟\"防避清单，一次办成少跑腿。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19h",
+  "path": "legal/zhengwu-yuyue-shijian/SKILL.md"
+ },
+ {
+  "slug": "zhengjian-buqi-banli",
+  "category": "legal",
+  "name": "证明材料容缺受理",
+  "description": "政务服务告知承诺制与容缺受理的适用范围、线上申报步骤，虚假承诺失信惩戒红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19h",
+  "path": "legal/zhengjian-buqi-banli/SKILL.md"
+ },
+ {
+  "slug": "zhengwu-app-shiling",
+  "category": "legal",
+  "name": "政务APP使用",
+  "description": "国家政务服务平台与交管12123等政务APP的电子证照亮证、亲属代办授权设置，冒用身份红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19h",
+  "path": "legal/zhengwu-app-shiling/SKILL.md"
  }
 ]
