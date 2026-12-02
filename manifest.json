@@ -279806,5 +279806,59 @@
   "description": "驾照实习期内部规则：实习标志/扣分规则，实习期上高速无陪同红线",
   "path": "car/jiazhao-shiyongqi-neibui-guizhe/SKILL.md",
   "source_batch": "biz-P23e"
+ },
+ {
+  "slug": "hunli-jingjiu-shunxu-jihsuan",
+  "tier": "quality",
+  "category": "wedding",
+  "name": "hunli-jingjiu-shunxu-jihsuan",
+  "description": "婚礼敬酒顺序核算：桌次/长辈/同事顺序排定，逐桌猛劝酒红线",
+  "path": "wedding/hunli-jingjiu-shunxu-jihsuan/SKILL.md",
+  "source_batch": "biz-P23f"
+ },
+ {
+  "slug": "hunli-huanjie-xianqu-liancheng",
+  "tier": "quality",
+  "category": "wedding",
+  "name": "hunli-huanjie-xianqu-liancheng",
+  "description": "婚礼环节衔接练成：开场/交换/敬酒动线排练，环节冷场红线",
+  "path": "wedding/hunli-huanjie-xianqu-liancheng/SKILL.md",
+  "source_batch": "biz-P23f"
+ },
+ {
+  "slug": "hunli-caipai-zouwei-jiezhou",
+  "tier": "quality",
+  "category": "wedding",
+  "name": "hunli-caipai-zouwei-jiezhou",
+  "description": "婚礼彩排走位节奏：入场/转身/退场位置，当天现学红线",
+  "path": "wedding/hunli-caipai-zouwei-jiezhou/SKILL.md",
+  "source_batch": "biz-P23f"
+ },
+ {
+  "slug": "hunli-yingji-yuan-celue-fenceng",
+  "tier": "quality",
+  "category": "wedding",
+  "name": "hunli-yingji-yuan-celue-fenceng",
+  "description": "婚礼应急员策略分层：责任分工/备用物品，无人牵头红线",
+  "path": "wedding/hunli-yingji-yuan-celue-fenceng/SKILL.md",
+  "source_batch": "biz-P23f"
+ },
+ {
+  "slug": "hunli-yaoqinghan-fasong-shiji",
+  "tier": "quality",
+  "category": "wedding",
+  "name": "hunli-yaoqinghan-fasong-shiji",
+  "description": "婚礼邀请函发送时机：名单/电子vs纸质/回收统计，漏发重要宾客红线",
+  "path": "wedding/hunli-yaoqinghan-fasong-shiji/SKILL.md",
+  "source_batch": "biz-P23f"
+ },
+ {
+  "slug": "hunli-cichang-buzhi-yusuan-duibi",
+  "tier": "quality",
+  "category": "wedding",
+  "name": "hunli-cichang-buzhi-yusuan-duibi",
+  "description": "婚礼次场布置预算对比：次场vs主场/简化配置，为面子铺张红线",
+  "path": "wedding/hunli-cichang-buzhi-yusuan-duibi/SKILL.md",
+  "source_batch": "biz-P23f"
  }
 ]
