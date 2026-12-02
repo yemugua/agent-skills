@@ -274033,5 +274033,65 @@
   "version": "2.0.0",
   "source_batch": "biz-P19c",
   "path": "car/ershouche-baoxian-guohu/SKILL.md"
+ },
+ {
+  "slug": "linghuo-jiuye-gongjijin",
+  "category": "finance",
+  "name": "灵活就业公积金",
+  "description": "灵活就业人员公积金开户/缴存比例/贷款条件全流程，附月缴存算例与代缴挂靠红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19d",
+  "path": "finance/linghuo-jiuye-gongjijin/SKILL.md"
+ },
+ {
+  "slug": "gongjijin-fengcun-xinqu",
+  "category": "finance",
+  "name": "公积金封存与新单位启封",
+  "description": "公积金封存与新单位启封全流程：离职断缴影响清单、账户转移算例与办理话术。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19d",
+  "path": "finance/gongjijin-fengcun-xinqu/SKILL.md"
+ },
+ {
+  "slug": "gongjijin-zufang-tiqu-celue",
+  "category": "finance",
+  "name": "公积金租房提取策略",
+  "description": "公积金租房提取策略：额度/频次/线上办理步骤，月提2400算例与材料造假红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19d",
+  "path": "finance/gongjijin-zufang-tiqu-celue/SKILL.md"
+ },
+ {
+  "slug": "gongjijin-daihuang-zhuangyi",
+  "category": "finance",
+  "name": "公积金漏缴追补",
+  "description": "公积金账户异常处理：余额对不上/单位漏缴的核查步骤、投诉路径与补缴追讨算例。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19d",
+  "path": "finance/gongjijin-daihuang-zhuangyi/SKILL.md"
+ },
+ {
+  "slug": "gongjijin-jiaoyu-tiqu",
+  "category": "finance",
+  "name": "公积金教育等情形提取",
+  "description": "子女教育等其他情形公积金提取：适用范围、装修提取限制与违规套取红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19d",
+  "path": "finance/gongjijin-jiaoyu-tiqu/SKILL.md"
+ },
+ {
+  "slug": "gongjijin-lilv-cuiku",
+  "category": "finance",
+  "name": "公积金结息对账",
+  "description": "公积金结息与对账：每年6月30日结息规则、利率算例与账户注销检查清单。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19d",
+  "path": "finance/gongjijin-lilv-cuiku/SKILL.md"
  }
 ]
