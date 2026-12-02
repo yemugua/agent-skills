@@ -280022,5 +280022,59 @@
   "category": "pet",
   "path": "pet/chongwu-laohua-qianzhao-guizhe/SKILL.md",
   "source_batch": "biz-P23i"
+ },
+ {
+  "slug": "xinyongka-tixian-shouxufei-guizhe",
+  "tier": "quality",
+  "category": "finance",
+  "name": "xinyongka-tixian-shouxufei-guizhe",
+  "description": "信用卡提现手续费规则：透支利息按日计/无免息期，把提现当刷卡免息红线",
+  "path": "finance/xinyongka-tixian-shouxufei-guizhe/SKILL.md",
+  "source_batch": "biz-P23j"
+ },
+ {
+  "slug": "yueqi-lixig-jisuan-fangfa-tixi",
+  "tier": "quality",
+  "category": "finance",
+  "name": "yueqi-lixig-jisuan-fangfa-tixi",
+  "description": "逾期利息计算方法体系：违约金/日息万分之五/复利，只还最低额当无息红线",
+  "path": "finance/yueqi-lixig-jisuan-fangfa-tixi/SKILL.md",
+  "source_batch": "biz-P23j"
+ },
+ {
+  "slug": "zhengxin-yueqi-huifu-shijianbiao",
+  "tier": "quality",
+  "category": "finance",
+  "name": "zhengxin-yueqi-huifu-shijianbiao",
+  "description": "征信逾期恢复时间表：结清后5年/异议申诉/呆账处理，相信花钱洗白红线",
+  "path": "finance/zhengxin-yueqi-huifu-shijianbiao/SKILL.md",
+  "source_batch": "biz-P23j"
+ },
+ {
+  "slug": "huabei-fenqi-zhenshililv-duibi",
+  "tier": "quality",
+  "category": "finance",
+  "name": "huabei-fenqi-zhenshililv-duibi",
+  "description": "花呗分期真实利率对比：名义费率换算IRR/提前还款规则，把手续费当利率红线",
+  "path": "finance/huabei-fenqi-zhenshililv-duibi/SKILL.md",
+  "source_batch": "biz-P23j"
+ },
+ {
+  "slug": "zhaoshang-bank-yueqi-kuanrong-celue",
+  "tier": "quality",
+  "category": "finance",
+  "name": "zhaoshang-bank-yueqi-kuanrong-celue",
+  "description": "银行逾期宽容策略：容时容差/主动沟通/停息挂账申请，失联等催收上门红线",
+  "path": "finance/zhaoshang-bank-yueqi-kuanrong-celue/SKILL.md",
+  "source_batch": "biz-P23j"
+ },
+ {
+  "slug": "xinyongka-linshig-e-tisheng-fengxian",
+  "tier": "quality",
+  "category": "finance",
+  "name": "xinyongka-linshig-e-tisheng-fengxian",
+  "description": "信用卡临时额度提升风险：超限费/还款一次结清/影响提额，把临时额当固定额红线",
+  "path": "finance/xinyongka-linshig-e-tisheng-fengxian/SKILL.md",
+  "source_batch": "biz-P23j"
  }
 ]
