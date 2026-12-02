@@ -279074,5 +279074,59 @@
   "category": "legal",
   "path": "legal/weihun-caichan-gongtong-gouzhi-juen/SKILL.md",
   "source_batch": "biz-P22q"
+ },
+ {
+  "slug": "ershou-shu-jiaoyi-bijia",
+  "name": "二手书交易比价",
+  "description": "多平台二手书比价与成色分级核算，含盗版翻印书红线。",
+  "tier": "quality",
+  "category": "startup",
+  "path": "startup/ershou-shu-jiaoyi-bijia/SKILL.md",
+  "source_batch": "biz-P22r"
+ },
+ {
+  "slug": "muqing-yongpin-ershou-chaobiao",
+  "name": "母婴用品二手超标",
+  "description": "母婴二手用品安全标准核验与超标筛查，含三无奶瓶红线。",
+  "tier": "quality",
+  "category": "startup",
+  "path": "startup/muqing-yongpin-ershou-chaobiao/SKILL.md",
+  "source_batch": "biz-P22r"
+ },
+ {
+  "slug": "huishou-hangqing-dingjia-guizhe",
+  "name": "回收行情定价规则",
+  "description": "旧物回收行情定价与成色扣减规则核算，含只信单一报价红线。",
+  "tier": "quality",
+  "category": "startup",
+  "path": "startup/huishou-hangqing-dingjia-guizhe/SKILL.md",
+  "source_batch": "biz-P22r"
+ },
+ {
+  "slug": "yanhuo-jianshi-liucheng-jihsuan",
+  "name": "验货质检流程核算",
+  "description": "平台验货宝质检流程与争议举证核算，含脱离平台私聊交易红线。",
+  "tier": "quality",
+  "category": "startup",
+  "path": "startup/yanhuo-jianshi-liucheng-jihsuan/SKILL.md",
+  "source_batch": "biz-P22r"
+ },
+ {
+  "slug": "xianyu-jiufan-juzheng-liucheng",
+  "name": "闲鱼纠纷举证流程",
+  "description": "闲鱼交易纠纷举证流程与凭证整理，含先点击确认收货红线。",
+  "tier": "quality",
+  "category": "startup",
+  "path": "startup/xianyu-jiufan-juzheng-liucheng/SKILL.md",
+  "source_batch": "biz-P22r"
+ },
+ {
+  "slug": "ershou-zixingche-yushuan-dingjia",
+  "name": "二手自行车预算定价",
+  "description": "二手自行车检查点核验与预算定价，含黑车来源不明红线。",
+  "tier": "quality",
+  "category": "startup",
+  "path": "startup/ershou-zixingche-yushuan-dingjia/SKILL.md",
+  "source_batch": "biz-P22r"
  }
 ]
