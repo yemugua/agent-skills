@@ -280508,5 +280508,59 @@
   "description": "离职交接文档类型：工作清单/账号密码移交/权限回收，只口头交接红线",
   "path": "career/lizhi-jiaojie-wenjian-types/SKILL.md",
   "source_batch": "biz-P23r"
+ },
+ {
+  "slug": "linyu-shuiya-paicha-fenji",
+  "name": "linyu-shuiya-paicha-fenji",
+  "description": "淋浴水压排查分级：花洒堵/角阀/增压泵三级排查，盲目换花洒红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/linyu-shuiya-paicha-fenji/SKILL.md",
+  "source_batch": "biz-P23s"
+ },
+ {
+  "slug": "reshuiqi-fangbaofa-jiancha-shijianbiao",
+  "name": "reshuiqi-fangbaofa-jiancha-shijianbiao",
+  "description": "热水器防气阀检查时间表：月测泄压柄/滴水判断/年检换件，拧死泄压阀红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/reshuiqi-fangbaofa-jiancha-shijianbiao/SKILL.md",
+  "source_batch": "biz-P23s"
+ },
+ {
+  "slug": "reshuiqi-xizao-shunxu-duandian-guizhe",
+  "name": "reshuiqi-xizao-shunxu-duandian-guizhe",
+  "description": "热水器洗澡顺序断电规则：烧断洗关顺序/温控设置/洗后关闭，边加热边洗红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/reshuiqi-xizao-shunxu-duandian-guizhe/SKILL.md",
+  "source_batch": "biz-P23s"
+ },
+ {
+  "slug": "ranqi-reshuiqi-paiyan-anquan-shixin",
+  "name": "ranqi-reshuiqi-paiyan-anquan-shixin",
+  "description": "燃气热水器排烟安全守信：烟管通室外/定期检漏/通风时长，装在浴室内红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/ranqi-reshuiqi-paiyan-anquan-shixin/SKILL.md",
+  "source_batch": "biz-P23s"
+ },
+ {
+  "slug": "chushui-shi-jiare-shijian-jihsuan",
+  "name": "chushui-shi-jiare-shijian-jihsuan",
+  "description": "储水式加热时间核算：公式速查表/预加热时段/谷电错峰，现用现加热红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/chushui-shi-jiare-shijian-jihsuan/SKILL.md",
+  "source_batch": "biz-P23s"
+ },
+ {
+  "slug": "xizao-tongfeng-shijian-ceyue",
+  "name": "xizao-tongfeng-shijian-ceyue",
+  "description": "洗澡通风时间策略：开窗缝隙/排风扇时长/冬夏平衡，密闭浴房久洗红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/xizao-tongfeng-shijian-ceyue/SKILL.md",
+  "source_batch": "biz-P23s"
  }
 ]
