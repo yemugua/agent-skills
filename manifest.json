@@ -279278,5 +279278,53 @@
   "category": "travel",
   "path": "travel/tuiqian-fei-yuding-guizhe-tiushi/SKILL.md",
   "source_batch": "biz-P22u"
+ },
+ {
+  "slug": "koutou-huibao-jiegou-jihsuan",
+  "name": "口头汇报结构核算：结论先行/金字塔表达，铺垫太长红线。",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/koutou-huibao-jiegou-jihsuan/SKILL.md",
+  "source_batch": "biz-P22v"
+ },
+ {
+  "slug": "shuju-chengxian-kaocha",
+  "name": "数据呈现考察：图表选择/单位标注/口径说明，只报数字不报结论红线。",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/shuju-chengxian-kaocha/SKILL.md",
+  "source_batch": "biz-P22v"
+ },
+ {
+  "slug": "ppt-huibao-liancheng-jiezhou",
+  "name": "PPT汇报练成节奏：逐页要点/演练计时/超时删内容，堆文字念稿红线。",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/ppt-huibao-liancheng-jiezhou/SKILL.md",
+  "source_batch": "biz-P22v"
+ },
+ {
+  "slug": "kaihui-fayan-shiji-pengwo",
+  "name": "开会发言时机把握：先听后说/僵持给方案/点名应对，会上一言不发红线。",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/kaihui-fayan-shiji-pengwo/SKILL.md",
+  "source_batch": "biz-P22v"
+ },
+ {
+  "slug": "huiyi-bakong-shijian-fenpei",
+  "name": "会议把控时间分配：议程先行/议题限时/行动项收口，无议程开长会红线。",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/huiyi-bakong-shijian-fenpei/SKILL.md",
+  "source_batch": "biz-P22v"
+ },
+ {
+  "slug": "gongzuo-jiaojie-wendang-biaozhun",
+  "name": "工作交接文档标准：权限移交/联系人口径/验收测试，交接无文档红线。",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/gongzuo-jiaojie-wendang-biaozhun/SKILL.md",
+  "source_batch": "biz-P22v"
  }
 ]
