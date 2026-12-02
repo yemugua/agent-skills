@@ -279230,5 +279230,53 @@
   "category": "education",
   "path": "education/kaoshi-yongpin-qingdan-hesuan/SKILL.md",
   "source_batch": "biz-P22t"
+ },
+ {
+  "slug": "gaotie-shangwuzuo-xuanzou-shiji",
+  "name": "高铁商务座选座时机：性价比判断、长途超值选座策略，警惕头价格虚高抢购。",
+  "tier": "quality",
+  "category": "travel",
+  "path": "travel/gaotie-shangwuzuo-xuanzou-shiji/SKILL.md",
+  "source_batch": "biz-P22u"
+ },
+ {
+  "slug": "xuesheng-piao-renzheng-shiyong-guizhe",
+  "name": "学生票认证与使用规则：优惠区间、核验次数、资质条件，禁止借用他人证件购票。",
+  "tier": "quality",
+  "category": "travel",
+  "path": "travel/xuesheng-piao-renzheng-shiyong-guizhe/SKILL.md",
+  "source_batch": "biz-P22u"
+ },
+ {
+  "slug": "gaotie-canyin-zixuan-duibi",
+  "name": "高铁餐饮自选对比：自带、餐车、外卖配送三种方式成本与便利度对比，警惕陌生代购。",
+  "tier": "quality",
+  "category": "travel",
+  "path": "travel/gaotie-canyin-zixuan-duibi/SKILL.md",
+  "source_batch": "biz-P22u"
+ },
+ {
+  "slug": "zhantai-houche-anquan-guizhe",
+  "name": "站台候车安全规则：黄线内候车、行李摆放规范，禁止抢上抢下。",
+  "tier": "quality",
+  "category": "travel",
+  "path": "travel/zhantai-houche-anquan-guizhe/SKILL.md",
+  "source_batch": "biz-P22u"
+ },
+ {
+  "slug": "chengche-shishi-guizhe-daiji",
+  "name": "乘车实时规则与待机：充电座位使用、大件行李放置、静音车厢礼仪，禁止外放音乐。",
+  "tier": "quality",
+  "category": "travel",
+  "path": "travel/chengche-shishi-guizhe-daiji/SKILL.md",
+  "source_batch": "biz-P22u"
+ },
+ {
+  "slug": "tuiqian-fei-yuding-guizhe-tiushi",
+  "name": "退签费用与预订规则提示：改签窗口、退票阶梯费率，避免临近改签亏手续费。",
+  "tier": "quality",
+  "category": "travel",
+  "path": "travel/tuiqian-fei-yuding-guizhe-tiushi/SKILL.md",
+  "source_batch": "biz-P22u"
  }
 ]
