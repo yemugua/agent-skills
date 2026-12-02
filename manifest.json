@@ -275083,5 +275083,59 @@
   "description": "四步排查表/锅炉水压0.8bar红线/清洗调试费用算例",
   "path": "home/dinuan-bure-paicha/SKILL.md",
   "source_batch": "biz-P19u"
+ },
+ {
+  "slug": "maifang-liucheng-shijian",
+  "tier": "quality",
+  "category": "finance",
+  "name": "卖房全流程时间线：挂牌/带看/网签/交房",
+  "description": "从挂牌到交房的完整时间线：挂牌定价与委托、带看安排、网签流程、贷款解押、交房与水电过户，附每环节时效表、税费算例、中介话术模板与跳单/阴阳合同红线。",
+  "path": "finance/maifang-liucheng-shijian/SKILL.md",
+  "source_batch": "biz-P19v"
+ },
+ {
+  "slug": "fangyuan-heyan-chengxin",
+  "tier": "quality",
+  "category": "finance",
+  "name": "房源核验与产权调查：查册/查封抵押",
+  "description": "买房前必做的产权尽调：不动产查册、查封抵押核验、房龄与学区核实、共有人与租赁权确认，附查册步骤、风险自查清单与\"产权不清晰不下定金\"红线。",
+  "path": "finance/fangyuan-heyan-chengxin/SKILL.md",
+  "source_batch": "biz-P19v"
+ },
+ {
+  "slug": "zhongjiefei-shuilu-duibi",
+  "tier": "quality",
+  "category": "finance",
+  "name": "中介费渠道比价：独家vs多家费差算例",
+  "description": "中介费到底该给多少：独家委托vs多家挂牌费差对比、链家/我爱我家/小中介费率区间、谈判话术、低佣引流APP套路拆解，附50万/300万两档房价费差算例。",
+  "path": "finance/zhongjiefei-shuilu-duibi/SKILL.md",
+  "source_batch": "biz-P19v"
+ },
+ {
+  "slug": "shoufang-duan-zhouqi",
+  "tier": "quality",
+  "category": "finance",
+  "name": "首套二套认定与首付：认房认贷规则算例",
+  "description": "首付比例怎么定：认房又认贷的判定逻辑、首套/二套首付差异、公积金与商贷组合、离婚腾房套数的认定口径，附100万房价两档首付算例与\"假离婚规避\"红线。",
+  "path": "finance/shoufang-duan-zhouqi/SKILL.md",
+  "source_batch": "biz-P19v"
+ },
+ {
+  "slug": "xiangou-jiaoyi-zige",
+  "tier": "quality",
+  "category": "finance",
+  "name": "限购与交易资格：社保年限/人才政策",
+  "description": "判断自己有没有购房资格：限购城市社保/个税年限要求、人才引进购房通道、外地户籍规则、借名买房的法律后果，附资格自查清单与合规路径。",
+  "path": "finance/xiangou-jiaoyi-zige/SKILL.md",
+  "source_batch": "biz-P19v"
+ },
+ {
+  "slug": "daikuan-shenpi-liucheng",
+  "tier": "quality",
+  "category": "finance",
+  "name": "贷款审批与面签：流水要求/批贷时间线",
+  "description": "商贷审批全流程：面签材料清单、银行流水怎么算合格、收入证明与负债比、批贷/放款时间线、拒贷原因排查，附月供收入比算例与拒贷转全款决策红线。",
+  "path": "finance/daikuan-shenpi-liucheng/SKILL.md",
+  "source_batch": "biz-P19v"
  }
 ]
