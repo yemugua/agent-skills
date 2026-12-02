@@ -278630,5 +278630,59 @@
   "category": "tech",
   "path": "tech/ershou-shouji-shuju-chedi-qingchu/SKILL.md",
   "source_batch": "biz-P22i"
+ },
+ {
+  "slug": "chanjian-liucheng-jianka-shiji",
+  "name": "产检流程建卡时机",
+  "description": "产检流程建卡时机：建档材料清单/社区转卡流程，错过建卡高峰红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/chanjian-liucheng-jianka-shiji/SKILL.md",
+  "source_batch": "biz-P22j"
+ },
+ {
+  "slug": "shunnchan-pofuc-chanqian-juece",
+  "name": "顺产剖腹产产前决策",
+  "description": "顺产剖腹产产前决策：指征评估/医生沟通话术，无指征强要求剖红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/shunnchan-pofuc-chanqian-juece/SKILL.md",
+  "source_batch": "biz-P22j"
+ },
+ {
+  "slug": "cuinai-xiaji-panduan",
+  "name": "催奶下级判断",
+  "description": "催奶下级判断：亲吖频率/追奶方法，盲目催乳师暴力按摩红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/cuinai-xiaji-panduan/SKILL.md",
+  "source_batch": "biz-P22j"
+ },
+ {
+  "slug": "chanjian-jiancha-shijianbiao-xiaolu",
+  "name": "产检检查时间表小路",
+  "description": "产检检查时间表小路：NT/四维/糖耐节点，漏检大项目红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/chanjian-jiancha-shijianbiao-xiaolu/SKILL.md",
+  "source_batch": "biz-P22j"
+ },
+ {
+  "slug": "shengyu-baoxian-baoxiao-liucheng",
+  "name": "生育保险报销流程",
+  "description": "生育保险报销流程：报销材料/时限/异地生育，出院后拖延报销红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/shengyu-baoxian-baoxiao-liucheng/SKILL.md",
+  "source_batch": "biz-P22j"
+ },
+ {
+  "slug": "baozaoqi-daiyushiji",
+  "name": "待产期入院时机",
+  "description": "待产期入院时机：见红破水规律宫缩判别，羊水破后打车红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/baozaoqi-daiyushiji/SKILL.md",
+  "source_batch": "biz-P22j"
  }
 ]
