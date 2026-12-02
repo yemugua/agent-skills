@@ -277046,5 +277046,59 @@
   "tier": "quality",
   "path": "finance/cunku-lilv-duibi-jianglin/SKILL.md",
   "source_batch": "biz-P21f"
+ },
+ {
+  "slug": "nongcun-yibao-cankao",
+  "name": "农村医保缴费与报销参考",
+  "description": "农村医保（城乡居民医保）缴费与报销：门诊住院报销比例、异地就医备案，断缴等待期红线",
+  "category": "legal",
+  "tier": "quality",
+  "path": "legal/nongcun-yibao-cankao/SKILL.md",
+  "source_batch": "biz-P21g"
+ },
+ {
+  "slug": "zhaijidi-zhuanran-tiaojian",
+  "name": "宅基地转让条件",
+  "description": "宅基地转让条件：本村集体经济组织成员资格、审批流程，卖给城镇居民合同无效红线",
+  "category": "legal",
+  "tier": "quality",
+  "path": "legal/zhaijidi-zhuanran-tiaojian/SKILL.md",
+  "source_batch": "biz-P21g"
+ },
+ {
+  "slug": "nongyongche-baoxiang-shiyi",
+  "name": "农用车保险与年检指南",
+  "description": "农用车保险与年检：交强险保费与年检周期、免检政策，无证驾驶保险拒赔红线",
+  "category": "legal",
+  "tier": "quality",
+  "path": "legal/nongyongche-baoxiang-shiyi/SKILL.md",
+  "source_batch": "biz-P21g"
+ },
+ {
+  "slug": "cuntuan-fenhong-gongli",
+  "name": "村集体分红公示核对",
+  "description": "村集体分红公示：股份量化规则、成员大会记录核对，私下截留挪用红线",
+  "category": "legal",
+  "tier": "quality",
+  "path": "legal/cuntuan-fenhong-gongli/SKILL.md",
+  "source_batch": "biz-P21g"
+ },
+ {
+  "slug": "zhengdi-anzhi-queren",
+  "name": "征地安置确认",
+  "description": "征地安置确认：货币安置与社保安置的选择对比、补偿核算，轻信口头承诺红线",
+  "category": "legal",
+  "tier": "quality",
+  "path": "legal/zhengdi-anzhi-queren/SKILL.md",
+  "source_batch": "biz-P21g"
+ },
+ {
+  "slug": "linmut-caifazheng-shenqing",
+  "name": "林木采伐证申请",
+  "description": "林木采伐证申请：采伐限额、申请材料与审批流程，无证采伐刑责红线",
+  "category": "legal",
+  "tier": "quality",
+  "path": "legal/linmut-caifazheng-shenqing/SKILL.md",
+  "source_batch": "biz-P21g"
  }
 ]
