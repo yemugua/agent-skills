@@ -278360,5 +278360,59 @@
   "description": "大功率分路插线板级联与串插红线。",
   "path": "safety/kafeiting-dianlu-chazuo-anquan/SKILL.md",
   "source_batch": "biz-P22d"
+ },
+ {
+  "slug": "ertong-ganmao-yongyao-jihsuan",
+  "name": "儿童感冒用药核算",
+  "description": "儿童感冒用药核算：儿童剂量按体重核算与专用制剂选择，成人药减半喂红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/ertong-ganmao-yongyao-jihsuan/SKILL.md",
+  "source_batch": "biz-P22e"
+ },
+ {
+  "slug": "ertong-zhike-jinji-panduan",
+  "name": "儿童止咳紧急判断",
+  "description": "儿童止咳紧急判断：咳嗽类型速判与就医指征，盲目镇咳掩盖病情红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/ertong-zhike-jinji-panduan/SKILL.md",
+  "source_batch": "biz-P22e"
+ },
+ {
+  "slug": "ertong-buy-yeyong-fahui",
+  "name": "儿童补液药发挥",
+  "description": "儿童补液药发挥：口服补液盐标准冲调与少量多次喂服，果汁代替补液盐红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/ertong-buy-yeyong-fahui/SKILL.md",
+  "source_batch": "biz-P22e"
+ },
+ {
+  "slug": "ertong-waishang-chuli-guizhe",
+  "name": "儿童外伤处理规则",
+  "description": "儿童外伤处理规则：擦伤冲洗消毒包扎与破伤风判断，土法敷伤口红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/ertong-waishang-chuli-guizhe/SKILL.md",
+  "source_batch": "biz-P22e"
+ },
+ {
+  "slug": "ertong-toukepeng-guancha-shijianbiao",
+  "name": "儿童头磕碰观察时间表",
+  "description": "儿童头磕碰观察时间表：24小时分级观察与就医信号，磕碰后立即抱睡红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/ertong-toukepeng-guancha-shijianbiao/SKILL.md",
+  "source_batch": "biz-P22e"
+ },
+ {
+  "slug": "ertong-tangshang-chuli-jiaczheng",
+  "name": "儿童烫伤处理矫正",
+  "description": "儿童烫伤处理矫正：冲脱泡盖送五步与常见错误矫正，涂牙膏酱油红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/ertong-tangshang-chuli-jiaczheng/SKILL.md",
+  "source_batch": "biz-P22e"
  }
 ]
