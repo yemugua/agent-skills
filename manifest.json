@@ -281840,5 +281840,59 @@
   "description": "婴儿呛奶处理顺序急救规则（精品）",
   "path": "health/yingter-qiangnai-chuli-shunxu-jiujii-guizhe/SKILL.md",
   "source_batch": "biz-P24q"
+ },
+ {
+  "slug": "biye-dabian-liucheng-shijianbiao-guizhe-fenceng",
+  "name": "毕业答辩流程时间表规则分层",
+  "description": "毕业答辩流程时间表规则分层",
+  "category": "education",
+  "tier": "quality",
+  "path": "education/biye-dabian-liucheng-shijianbiao-guizhe-fenceng/SKILL.md",
+  "source_batch": "biz-P24r"
+ },
+ {
+  "slug": "lunwen-wancheng-dabian-hou-xiugai-liucheng-guizhe",
+  "name": "论文答辩后修改流程规则",
+  "description": "论文答辩后修改流程规则",
+  "category": "education",
+  "tier": "quality",
+  "path": "education/lunwen-wancheng-dabian-hou-xiugai-liucheng-guizhe/SKILL.md",
+  "source_batch": "biz-P24r"
+ },
+ {
+  "slug": "yanjiusheng-fushi-yijiu-guizhe-ceyue-jiangju",
+  "name": "研究生复试一语规则策略讲究",
+  "description": "研究生复试一语规则策略讲究",
+  "category": "education",
+  "tier": "quality",
+  "path": "education/yanjiusheng-fushi-yijiu-guizhe-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P24r"
+ },
+ {
+  "slug": "lunwen-dachong-jianyanshi-liucheng-shixin-guizhe",
+  "name": "论文大盲审验收时流程守信规则",
+  "description": "论文大盲审验收时流程守信规则",
+  "category": "education",
+  "tier": "quality",
+  "path": "education/lunwen-dachong-jianyanshi-liucheng-shixin-guizhe/SKILL.md",
+  "source_batch": "biz-P24r"
+ },
+ {
+  "slug": "kaiti-luoji-chanshu-yudabian-guizhe-fenceng",
+  "name": "开题逻辑阐述预答辩规则分层",
+  "description": "开题逻辑阐述预答辩规则分层",
+  "category": "education",
+  "tier": "quality",
+  "path": "education/kaiti-luoji-chanshu-yudabian-guizhe-fenceng/SKILL.md",
+  "source_batch": "biz-P24r"
+ },
+ {
+  "slug": "lunwen-dabian-fuzhu-cailiao-shijianbiao-ceyue",
+  "name": "论文答辩辅助材料时间表策略",
+  "description": "论文答辩辅助材料时间表策略",
+  "category": "education",
+  "tier": "quality",
+  "path": "education/lunwen-dabian-fuzhu-cailiao-shijianbiao-ceyue/SKILL.md",
+  "source_batch": "biz-P24r"
  }
 ]
