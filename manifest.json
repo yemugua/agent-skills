@@ -273853,5 +273853,65 @@
   "version": "2.0.0",
   "source_batch": "biz-P18z",
   "path": "education/kaoyan-ercizhan-beikao/SKILL.md"
+ },
+ {
+  "slug": "hunli-zuowei-paizuo",
+  "category": "wedding",
+  "name": "婚礼座位安排与排座原则",
+  "description": "婚礼座位安排：主家/领导/长辈分区原则、敬酒动线与仇家不同桌红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19a",
+  "path": "wedding/hunli-zuowei-paizuo/SKILL.md"
+ },
+ {
+  "slug": "hunli-hongbao-zhangbu",
+  "category": "wedding",
+  "name": "婚礼红包账簿管理",
+  "description": "婚礼红包账簿：专人记账、礼金回礼对照、账目出错追责与对账模板。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19a",
+  "path": "wedding/hunli-hongbao-zhangbu/SKILL.md"
+ },
+ {
+  "slug": "hunli-huimen-liucheng",
+  "category": "wedding",
+  "name": "回门礼与回门流程",
+  "description": "回门礼与流程：带什么礼、谁作陪、忌单数红线与话术模板。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19a",
+  "path": "wedding/hunli-huimen-liucheng/SKILL.md"
+ },
+ {
+  "slug": "hunli-daxieyan-qufen",
+  "category": "wedding",
+  "name": "答谢宴与正席区别",
+  "description": "答谢宴vs正席：请谁、不穿婚纱、不收礼金红线与流程安排。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19a",
+  "path": "wedding/hunli-daxieyan-qufen/SKILL.md"
+ },
+ {
+  "slug": "hunli-caipai-yusuan",
+  "category": "wedding",
+  "name": "婚礼彩排时间线",
+  "description": "婚礼彩排：几点到场、谁讲话、流程单细化与走位要点。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19a",
+  "path": "wedding/hunli-caipai-yusuan/SKILL.md"
+ },
+ {
+  "slug": "hunli-tuoyan-yingji",
+  "category": "wedding",
+  "name": "婚礼当天延误应急",
+  "description": "婚礼当天延误应急：堵车/改时间通知话术、酒店超时费红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19a",
+  "path": "wedding/hunli-tuoyan-yingji/SKILL.md"
  }
 ]
