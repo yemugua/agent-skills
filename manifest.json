@@ -279020,5 +279020,59 @@
   "category": "home",
   "path": "home/weiaoliao-dapei-jichu/SKILL.md",
   "source_batch": "biz-P22p"
+ },
+ {
+  "slug": "xiangqing-duixiang-heyan-fangfan",
+  "name": "xiangqing-duixiang-heyan-fangfan",
+  "description": "相亲对象核验防范：婚姻状况、负债与失信核验方法，防止轻信人设蒙受损失",
+  "tier": "quality",
+  "category": "legal",
+  "path": "legal/xiangqing-duixiang-heyan-fangfan/SKILL.md",
+  "source_batch": "biz-P22q"
+ },
+ {
+  "slug": "liana-zhuanzhang-jiufan-chuli",
+  "name": "liana-zhuanzhang-jiufan-chuli",
+  "description": "恋爱转账纠纷处理：借款与赠与的司法认定标准、证据保留与追回路径",
+  "tier": "quality",
+  "category": "legal",
+  "path": "legal/liana-zhuanzhang-jiufan-chuli/SKILL.md",
+  "source_batch": "biz-P22q"
+ },
+ {
+  "slug": "qinglv-tongju-fengxian-shijie",
+  "name": "qinglv-tongju-fengxian-shijie",
+  "description": "情侣同居风险须知：财产混同、退租责任与同居协议要点",
+  "tier": "quality",
+  "category": "legal",
+  "path": "legal/qinglv-tongju-fengxian-shijie/SKILL.md",
+  "source_batch": "biz-P22q"
+ },
+ {
+  "slug": "fenshou-caichan-fengui-guizhe",
+  "name": "fenshou-caichan-fengui-guizhe",
+  "description": "分手财产分割规则：共同购置认定、彩礼返还条件与分割操作清单",
+  "tier": "quality",
+  "category": "legal",
+  "path": "legal/fenshou-caichan-fengui-guizhe/SKILL.md",
+  "source_batch": "biz-P22q"
+ },
+ {
+  "slug": "qinggan-zhapian-shibie-tiushi",
+  "name": "qinggan-zhapian-shibie-tiushi",
+  "description": "情感诈骗识别提示：杀猪盘阶段特征、借钱信号识别与应急止损步骤",
+  "tier": "quality",
+  "category": "legal",
+  "path": "legal/qinggan-zhapian-shibie-tiushi/SKILL.md",
+  "source_batch": "biz-P22q"
+ },
+ {
+  "slug": "weihun-caichan-gongtong-gouzhi-juen",
+  "name": "weihun-caichan-gongtong-gouzhi-juen",
+  "description": "婚前共同购置纠缠：房车登记定性、出资凭证固定与共同购房协议要点",
+  "tier": "quality",
+  "category": "legal",
+  "path": "legal/weihun-caichan-gongtong-gouzhi-juen/SKILL.md",
+  "source_batch": "biz-P22q"
  }
 ]
