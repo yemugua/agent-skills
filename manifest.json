@@ -280778,5 +280778,59 @@
   "description": "装修返华讲究保留把握：隐蔽工程照片/水电路图/材料小票，竣工不索要图纸红线",
   "path": "home/guzhang-fanhua-jiangju-baoliu-pengwo/SKILL.md",
   "source_batch": "biz-P23w"
+ },
+ {
+  "slug": "gongzuo-zhoubao-xiefa-jiegou-guizhe",
+  "tier": "quality",
+  "category": "career",
+  "name": "gongzuo-zhoubao-xiefa-jiegou-guizhe",
+  "description": "工作周报写法结构规则：数据先行/问题后附/下周计划，只写流水账红线",
+  "path": "career/gongzuo-zhoubao-xiefa-jiegou-guizhe/SKILL.md",
+  "source_batch": "biz-P23x"
+ },
+ {
+  "slug": "renwu-chaijie-guizhe-shijianbiao",
+  "tier": "quality",
+  "category": "career",
+  "name": "renwu-chaijie-guizhe-shijianbiao",
+  "description": "任务拆解规则时间表：目标倒推/里程碑/日清单，大任务直接开干红线",
+  "path": "career/renwu-chaijie-guizhe-shijianbiao/SKILL.md",
+  "source_batch": "biz-P23x"
+ },
+ {
+  "slug": "qingjia-shenqing-liucheng-shixin-guizhe",
+  "tier": "quality",
+  "category": "career",
+  "name": "qingjia-shenqing-liucheng-shixin-guizhe",
+  "description": "请假申请流程守信规则：提前报备/工作交接/审批留痕，先斩后奏红线",
+  "path": "career/qingjia-shenqing-liucheng-shixin-guizhe/SKILL.md",
+  "source_batch": "biz-P23x"
+ },
+ {
+  "slug": "jiaban-diaoxiu-shenqing-fangfa-jieju",
+  "tier": "quality",
+  "category": "career",
+  "name": "jiaban-diaoxiu-shenqing-fangfa-jieju",
+  "description": "加班调休申请方法结局：调休单/时效期/离职清零风险，加班不记账红线",
+  "path": "career/jiaban-diaoxiu-shenqing-fangfa-jieju/SKILL.md",
+  "source_batch": "biz-P23x"
+ },
+ {
+  "slug": "gongwen-xiezuos-shixin-jiegou-fenceng",
+  "tier": "quality",
+  "category": "career",
+  "name": "gongwen-xiezuos-shixin-jiegou-fenceng",
+  "description": "公文协作守信结构分层：抄送规则/回复时效/附件命名，全部回复红线",
+  "path": "career/gongwen-xiezuos-shixin-jiegou-fenceng/SKILL.md",
+  "source_batch": "biz-P23x"
+ },
+ {
+  "slug": "kuakbrmen-xiezuo-bianjie-guizhe-ceyue",
+  "tier": "quality",
+  "category": "career",
+  "name": "kuakbrmen-xiezuo-bianjie-guizhe-ceyue",
+  "description": "跨部门协作边界规则策略：需求书面化/职责划分/升级机制，口头答应活红线",
+  "path": "career/kuakbrmen-xiezuo-bianjie-guizhe-ceyue/SKILL.md",
+  "source_batch": "biz-P23x"
  }
 ]
