@@ -278414,5 +278414,59 @@
   "category": "parenting",
   "path": "parenting/ertong-tangshang-chuli-jiaczheng/SKILL.md",
   "source_batch": "biz-P22e"
+ },
+ {
+  "slug": "maifang-guapai-shijian-celue",
+  "category": "finance",
+  "name": "卖房挂牌时间策略",
+  "description": "卖房挂牌时间策略：旺季淡季选择与挂牌周期预期管理，高价抬挂久拖红线",
+  "tier": "quality",
+  "path": "finance/maifang-guapai-shijian-celue/SKILL.md",
+  "source_batch": "biz-P22f"
+ },
+ {
+  "slug": "fangwu-paizhao-guapai-jigiao",
+  "category": "finance",
+  "name": "房屋照片挂牌技巧",
+  "description": "房屋照片挂牌技巧：采光/整理/镜头角度实拍要点，过度修图引发纠纷红线",
+  "tier": "quality",
+  "path": "finance/fangwu-paizhao-guapai-jigiao/SKILL.md",
+  "source_batch": "biz-P22f"
+ },
+ {
+  "slug": "maifang-dingjia-duibi-fangfa",
+  "category": "finance",
+  "name": "卖房定价对比方法",
+  "description": "卖房定价对比方法：同小区成交价与中介估值差异核算，听中介高报吃差价红线",
+  "tier": "quality",
+  "path": "finance/maifang-dingjia-duibi-fangfa/SKILL.md",
+  "source_batch": "biz-P22f"
+ },
+ {
+  "slug": "maifang-tanpan-rangjia-jiezou",
+  "category": "finance",
+  "name": "卖房谈判让价节奏",
+  "description": "卖房谈判让价节奏：预留空间与条款交换策略，口头承诺不落合同红线",
+  "tier": "quality",
+  "path": "finance/maifang-tanpan-rangjia-jiezou/SKILL.md",
+  "source_batch": "biz-P22f"
+ },
+ {
+  "slug": "guohu-dangri-liucheng-types",
+  "category": "finance",
+  "name": "过户当日流程类型",
+  "description": "过户当日流程类型：材料清单与资金监管节点，房款不当日交割红线",
+  "tier": "quality",
+  "path": "finance/guohu-dangri-liucheng-types/SKILL.md",
+  "source_batch": "biz-P22f"
+ },
+ {
+  "slug": "wangqian-chexiao-fengxian-tixing",
+  "category": "finance",
+  "name": "网签撤销风险提醒",
+  "description": "网签撤销风险提醒：网签法律效力与解除条件，先付尾款后撤网签红线",
+  "tier": "quality",
+  "path": "finance/wangqian-chexiao-fengxian-tixing/SKILL.md",
+  "source_batch": "biz-P22f"
  }
 ]
