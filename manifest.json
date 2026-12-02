@@ -278306,5 +278306,59 @@
   "description": "宠物体重档案按月称重记录，对照理想体重区间和体况评分BCS曲线，成年猫月波动>5%或犬>10%即复查，不凭肉眼判断肥胖。",
   "path": "pet/chongwu-tizhong-jilu-dangse/SKILL.md",
   "source_batch": "biz-P22c"
+ },
+ {
+  "slug": "yangtai-fanghu-panduan",
+  "tier": "quality",
+  "category": "safety",
+  "name": "阳台防护判断",
+  "description": "护栏高度防坠网标准与拆护栏晾衣红线。",
+  "path": "safety/yangtai-fanghu-panduan/SKILL.md",
+  "source_batch": "biz-P22d"
+ },
+ {
+  "slug": "fangtangshang-tongyou-shijian",
+  "tier": "quality",
+  "category": "safety",
+  "name": "防烫伤童龄时间",
+  "description": "热水温度热饮摆放与抱孩子端热汤红线。",
+  "path": "safety/fangtangshang-tongyou-shijian/SKILL.md",
+  "source_batch": "biz-P22d"
+ },
+ {
+  "slug": "jiaren-shuimian-tongqi-chuanggan",
+  "tier": "quality",
+  "category": "safety",
+  "name": "家人睡眠通风窗缝",
+  "description": "睡前通风煤烟预警与全密闭燃气取暖红线。",
+  "path": "safety/jiaren-shuimian-tongqi-chuanggan/SKILL.md",
+  "source_batch": "biz-P22d"
+ },
+ {
+  "slug": "xiaohua-shuijiang-jiancha",
+  "tier": "quality",
+  "category": "safety",
+  "name": "消化水浇检查",
+  "description": "电热毯使用年限折叠收纳与带水操作插座红线。",
+  "path": "safety/xiaohua-shuijiang-jiancha/SKILL.md",
+  "source_batch": "biz-P22d"
+ },
+ {
+  "slug": "meiqi-kaiguan-jinji-panbie",
+  "tier": "quality",
+  "category": "safety",
+  "name": "煤气开关紧急判别",
+  "description": "闻味关阀开窗顺序与开灯查漏红线。",
+  "path": "safety/meiqi-kaiguan-jinji-panbie/SKILL.md",
+  "source_batch": "biz-P22d"
+ },
+ {
+  "slug": "kafeiting-dianlu-chazuo-anquan",
+  "tier": "quality",
+  "category": "safety",
+  "name": "客厅电路插座安全",
+  "description": "大功率分路插线板级联与串插红线。",
+  "path": "safety/kafeiting-dianlu-chazuo-anquan/SKILL.md",
+  "source_batch": "biz-P22d"
  }
 ]
