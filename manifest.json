@@ -278252,5 +278252,59 @@
   "description": "家庭账户授权分三级管理：查看/支付/管理各归其位，杜绝共享支付密码。",
   "path": "home/jiaren-zhanghu-shouquan-types/SKILL.md",
   "source_batch": "biz-P22b"
+ },
+ {
+  "slug": "maozhuashang-chuli-liucheng",
+  "tier": "quality",
+  "category": "pet",
+  "name": "猫抓伤处理流程",
+  "description": "猫抓伤按「冲洗15分钟→消毒→暴露分级」处置：一级暴露清洗即可，二级破皮出血必须打狂犬疫苗，三级深咬伤加免疫球蛋白，绝不轻视伤口侥幸硬扛。",
+  "path": "pet/maozhuashang-chuli-liucheng/SKILL.md",
+  "source_batch": "biz-P22c"
+ },
+ {
+  "slug": "gouyaoshang-yimiao-shijianbiao",
+  "tier": "quality",
+  "category": "pet",
+  "name": "狗咬伤疫苗时间表",
+  "description": "狗咬伤狂犬疫苗五针法按 0/3/7/14/28 天各一针执行，三级暴露当日在伤口周围注射免疫球蛋白，接种全程不可拖延中断。",
+  "path": "pet/gouyaoshang-yimiao-shijianbiao/SKILL.md",
+  "source_batch": "biz-P22c"
+ },
+ {
+  "slug": "chongwu-quchongyaoliang-hesuan",
+  "tier": "quality",
+  "category": "pet",
+  "name": "宠物驱虫药量核算",
+  "description": "宠物驱虫药按体重档核算剂量：如福来恩猫>4kg/犬10-20kg各有对应规格，体内外同驱药（如超可信）按体重分4档，严禁用人药减量喂宠。",
+  "path": "pet/chongwu-quchongyaoliang-hesuan/SKILL.md",
+  "source_batch": "biz-P22c"
+ },
+ {
+  "slug": "chongwu-yimiao-nianjian-types",
+  "tier": "quality",
+  "category": "pet",
+  "name": "宠物疫苗年检类型",
+  "description": "宠物疫苗按类型定周期：猫三联首年3针+狂犬1针、犬四联首年3针+狂犬1针，之后每年加强一针联苗+狂犬，过期须补种、不可随意提前叠加。",
+  "path": "pet/chongwu-yimiao-nianjian-types/SKILL.md",
+  "source_batch": "biz-P22c"
+ },
+ {
+  "slug": "chongwu-yongyao-jinji-panduan",
+  "tier": "quality",
+  "category": "pet",
+  "name": "宠物用药紧急判断",
+  "description": "宠物中毒/误食按「催吐禁忌判断→证据留存→2小时内送医」处置：老鼠药、木糖醇、洋葱中毒立即送医，严禁自行灌肥皂水催吐。",
+  "path": "pet/chongwu-yongyao-jinji-panduan/SKILL.md",
+  "source_batch": "biz-P22c"
+ },
+ {
+  "slug": "chongwu-tizhong-jilu-dangse",
+  "tier": "quality",
+  "category": "pet",
+  "name": "宠物体重记录档案",
+  "description": "宠物体重档案按月称重记录，对照理想体重区间和体况评分BCS曲线，成年猫月波动>5%或犬>10%即复查，不凭肉眼判断肥胖。",
+  "path": "pet/chongwu-tizhong-jilu-dangse/SKILL.md",
+  "source_batch": "biz-P22c"
  }
 ]
