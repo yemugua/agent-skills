@@ -278966,5 +278966,59 @@
   "category": "pet",
   "path": "pet/xin-yangchong-jueding-pinggu/SKILL.md",
   "source_batch": "biz-P22o"
+ },
+ {
+  "slug": "yuzhicai-tiaoxuan-kaocha",
+  "name": "预制菜挑选考察",
+  "description": "预制菜挑选考察：配料表/复热方式/存储把关，三无预制菜红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/yuzhicai-tiaoxuan-kaocha/SKILL.md",
+  "source_batch": "biz-P22p"
+ },
+ {
+  "slug": "zaocan-kuaishou-dapei",
+  "name": "早餐快手搭配",
+  "description": "早餐快手搭配：三分钟主食/蛋白质补充，空腹只喝咖啡红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/zaocan-kuaishou-dapei/SKILL.md",
+  "source_batch": "biz-P22p"
+ },
+ {
+  "slug": "yirenshi-danguo-caipu",
+  "name": "一人食电锅菜谱",
+  "description": "一人食电锅菜谱：份量/营养均衡，长期外卖凑合红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/yirenshi-danguo-caipu/SKILL.md",
+  "source_batch": "biz-P22p"
+ },
+ {
+  "slug": "shengcai-gaizao-shijianbiao",
+  "name": "剩菜改造时间表",
+  "description": "剩菜改造时间表：冷藏时限/改造菜式，隔夜绿叶菜反复加热红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/shengcai-gaizao-shijianbiao/SKILL.md",
+  "source_batch": "biz-P22p"
+ },
+ {
+  "slug": "sudong-shipin-xuanguo-jisuan",
+  "name": "速冻食品选购核算",
+  "description": "速冻食品选购核算：克重/钠含量/单份成本，只看促销价红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/sudong-shipin-xuanguo-jisuan/SKILL.md",
+  "source_batch": "biz-P22p"
+ },
+ {
+  "slug": "weiaoliao-dapei-jichu",
+  "name": "味料搭配基础",
+  "description": "味料搭配基础：咸鲜/糖醋/香辣万能公式，多种重口味叠加红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/weiaoliao-dapei-jichu/SKILL.md",
+  "source_batch": "biz-P22p"
  }
 ]
