@@ -276357,5 +276357,59 @@
   "tier": "quality",
   "path": "legal/xiaofei-jiufan-tousu-qudao/SKILL.md",
   "source_batch": "biz-P20s"
+ },
+ {
+  "slug": "shouji-paizhao-gougu",
+  "name": "shouji-paizhao-gougu",
+  "description": "手机拍照构图：三分线/夜景模式，数码变焦红线",
+  "tier": "quality",
+  "category": "tech",
+  "path": "tech/shouji-paizhao-gougu/SKILL.md",
+  "source_batch": "biz-P20t"
+ },
+ {
+  "slug": "redian-gongxiang-liuulang",
+  "name": "redian-gongxiang-liuulang",
+  "description": "热点共享流量：限额设置/蹭网风险，无限量套餐误解红线",
+  "tier": "quality",
+  "category": "tech",
+  "path": "tech/redian-gongxiang-liuulang/SKILL.md",
+  "source_batch": "biz-P20t"
+ },
+ {
+  "slug": "yingyong-quanxian-guanbi",
+  "name": "yingyong-quanxian-guanbi",
+  "description": "应用权限管理：定位/相册/通讯录，默认全开红线",
+  "tier": "quality",
+  "category": "tech",
+  "path": "tech/yingyong-quanxian-guanbi/SKILL.md",
+  "source_batch": "biz-P20t"
+ },
+ {
+  "slug": "shouji-fangdiu-shezhi",
+  "name": "shouji-fangdiu-shezhi",
+  "description": "手机防丢设置：查找设备/锁屏密码，捡到手机返红红线",
+  "tier": "quality",
+  "category": "tech",
+  "path": "tech/shouji-fangdiu-shezhi/SKILL.md",
+  "source_batch": "biz-P20t"
+ },
+ {
+  "slug": "nfc-menjin-moni",
+  "name": "nfc-menjin-moni",
+  "description": "NFC门禁模拟：加密卡限制，破解他人卡红线",
+  "tier": "quality",
+  "category": "tech",
+  "path": "tech/nfc-menjin-moni/SKILL.md",
+  "source_batch": "biz-P20t"
+ },
+ {
+  "slug": "shouji-pingmu-shiyong",
+  "name": "shouji-pingmu-shiyong",
+  "description": "屏幕使用时间管理：专注模式/未成年人保护，卸载监控软件红线",
+  "tier": "quality",
+  "category": "tech",
+  "path": "tech/shouji-pingmu-shiyong/SKILL.md",
+  "source_batch": "biz-P20t"
  }
 ]
