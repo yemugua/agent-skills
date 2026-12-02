@@ -280400,5 +280400,59 @@
   "tier": "quality",
   "category": "home",
   "source_batch": "biz-P23p"
+ },
+ {
+  "slug": "kongtiao-loushui-paicha-shunxu",
+  "name": "kongtiao-loushui-paicha-shunxu",
+  "description": "空调漏水排查顺序：排水管堵塞/滤网脏堵/安装坡度自查流程与报修话术，直接换整机加钱红线",
+  "path": "home/kongtiao-loushui-paicha-shunxu/SKILL.md",
+  "tier": "quality",
+  "category": "home",
+  "source_batch": "biz-P23q"
+ },
+ {
+  "slug": "kongtiao-shengdian-wendu-ceyue",
+  "name": "kongtiao-shengdian-wendu-ceyue",
+  "description": "空调省电温度策略：26度基准/睡眠模式/配合风扇与短时外出调温，一开一关更费电红线",
+  "path": "home/kongtiao-shengdian-wendu-ceyue/SKILL.md",
+  "tier": "quality",
+  "category": "home",
+  "source_batch": "biz-P23q"
+ },
+ {
+  "slug": "kongtiao-shendu-qingxi-zhouqi",
+  "name": "kongtiao-shendu-qingxi-zhouqi",
+  "description": "空调深度清洁周期：蒸发器散热片每年清洗时机/自洗与请人分工/价格对比，只洗滤网当深度清洁红线",
+  "path": "home/kongtiao-shendu-qingxi-zhouqi/SKILL.md",
+  "tier": "quality",
+  "category": "home",
+  "source_batch": "biz-P23q"
+ },
+ {
+  "slug": "kongtiao-waiji-huanshu-chulili",
+  "name": "kongtiao-waiji-huanshu-chulili",
+  "description": "空调外机化霜处理：制热暂停属正常/清理外机遮挡/故障判断标准，化霜时手动关机红线",
+  "path": "home/kongtiao-waiji-huanshu-chulili/SKILL.md",
+  "tier": "quality",
+  "category": "home",
+  "source_batch": "biz-P23q"
+ },
+ {
+  "slug": "kongtiao-zhire-pengwo-shijianbiao",
+  "name": "kongtiao-zhire-pengwo-shijianbiao",
+  "description": "空调制热把握时间表：开机预热时长/电辅热使用时机/温差设置电费算例，辅热整夜常开不关红线",
+  "path": "home/kongtiao-zhire-pengwo-shijianbiao/SKILL.md",
+  "tier": "quality",
+  "category": "home",
+  "source_batch": "biz-P23q"
+ },
+ {
+  "slug": "kongtiao-tianjia-rongliang-duibi-guizhe",
+  "name": "kongtiao-tianjia-rongliang-duibi-guizhe",
+  "description": "空调添加容量对比规则：氟量压力判断/清洗剂用量/维修报价三方对比，加氟当万能修复红线",
+  "path": "home/kongtiao-tianjia-rongliang-duibi-guizhe/SKILL.md",
+  "tier": "quality",
+  "category": "home",
+  "source_batch": "biz-P23q"
  }
 ]
