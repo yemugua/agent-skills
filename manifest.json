@@ -275604,5 +275604,59 @@
   "description": "免签/落地签/电子签停留天数与入境材料清单、逾期停留红线",
   "path": "travel/mianqian-guojia-shenqing/SKILL.md",
   "source_batch": "biz-P20e"
+ },
+ {
+  "slug": "xiyiji-anzhuang-jifei",
+  "tier": "quality",
+  "category": "home",
+  "name": "洗衣机安装收费",
+  "description": "洗衣机安装上门费/打孔费/配件费拆解与逐项谈判，天价配件红线",
+  "path": "home/xiyiji-anzhuang-jifei/SKILL.md",
+  "source_batch": "biz-P20f"
+ },
+ {
+  "slug": "ranqireshuiqi-anfei-duibi",
+  "tier": "quality",
+  "category": "home",
+  "name": "燃气热水器安装费",
+  "description": "燃气热水器安装/移机排管与改造价差对比，私接燃气红线",
+  "path": "home/ranqireshuiqi-anfei-duibi/SKILL.md",
+  "source_batch": "biz-P20f"
+ },
+ {
+  "slug": "quuwu-dingzhi-jiazhuan",
+  "tier": "quality",
+  "category": "home",
+  "name": "全屋定制加价项",
+  "description": "全屋定制投影/展开计价与五金板材加价清单，增项超比例红线",
+  "path": "home/quuwu-dingzhi-jiazhuan/SKILL.md",
+  "source_batch": "biz-P20f"
+ },
+ {
+  "slug": "jiaju-zhuangpei-shangmen",
+  "tier": "quality",
+  "category": "home",
+  "name": "家具组装上门",
+  "description": "家具组装渠道比价/师傅核验/工具自备清单，伪品牌安装红线",
+  "path": "home/jiaju-zhuangpei-shangmen/SKILL.md",
+  "source_batch": "biz-P20f"
+ },
+ {
+  "slug": "dengju-shuidian-gaizao",
+  "tier": "quality",
+  "category": "home",
+  "name": "灯具换新电路改造",
+  "description": "换灯与开关零火线/单火方案/点位计价，带电操作红线",
+  "path": "home/dengju-shuidian-gaizao/SKILL.md",
+  "source_batch": "biz-P20f"
+ },
+ {
+  "slug": "chufang-jiayong-paizhou",
+  "tier": "quality",
+  "category": "home",
+  "name": "厨房油烟排风",
+  "description": "厨房油烟接公共烟道与止逆阀安装验收，直排外墙红线",
+  "path": "home/chufang-jiayong-paizhou/SKILL.md",
+  "source_batch": "biz-P20f"
  }
 ]
