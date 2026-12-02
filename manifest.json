@@ -280832,5 +280832,59 @@
   "description": "跨部门协作边界规则策略：需求书面化/职责划分/升级机制，口头答应活红线",
   "path": "career/kuakbrmen-xiezuo-bianjie-guizhe-ceyue/SKILL.md",
   "source_batch": "biz-P23x"
+ },
+ {
+  "slug": "laoren-bugai-shijianbiao-shixin",
+  "tier": "quality",
+  "category": "health",
+  "name": "老人补钙时间表守信",
+  "description": "钙剂什么时候吃吸收最好、维生素D怎么搭配、骨密度多久查一次，都说清楚，并守住\"大把补钙当万能\"的红线。",
+  "path": "health/laoren-bugai-shijianbiao-shixin/SKILL.md",
+  "source_batch": "biz-P23y"
+ },
+ {
+  "slug": "laoren-diedao-yufang-huanjing-gaizao",
+  "tier": "quality",
+  "category": "health",
+  "name": "老人跌倒预防环境改造",
+  "description": "家里最容易摔倒的五个点位及改造花费说清楚，并守住\"怕麻烦不改环境\"的红线。",
+  "path": "health/laoren-diedao-yufang-huanjing-gaizao/SKILL.md",
+  "source_batch": "biz-P23y"
+ },
+ {
+  "slug": "laoren-shili-tingli-shaicha-shijianbiao",
+  "tier": "quality",
+  "category": "health",
+  "name": "老人视力听力筛查时间表",
+  "description": "白内障信号识别、助听器验配时机、年检频率一次说清，并守住\"听不清就吼\"的红线。",
+  "path": "health/laoren-shili-tingli-shaicha-shijianbiao/SKILL.md",
+  "source_batch": "biz-P23y"
+ },
+ {
+  "slug": "laoren-yongyao-shijian-fenceng-guizhe",
+  "tier": "quality",
+  "category": "health",
+  "name": "老人用药时间分层规则",
+  "description": "饭前饭后药怎么分、漏服了怎么办、多种药怎么错开，讲清楚，并守住\"自行加减药量\"的红线。",
+  "path": "health/laoren-yongyao-shijian-fenceng-guizhe/SKILL.md",
+  "source_batch": "biz-P23y"
+ },
+ {
+  "slug": "laoren-tijian-xiangmu-qingdan-hesuan",
+  "tier": "quality",
+  "category": "health",
+  "name": "老人体检项目清单核算",
+  "description": "必查项清单、套餐避坑、报告怎么解读，一次算清，并守住\"只查常规套餐\"的红线。",
+  "path": "health/laoren-tijian-xiangmu-qingdan-hesuan/SKILL.md",
+  "source_batch": "biz-P23y"
+ },
+ {
+  "slug": "laoren-yangyang-can-shijian-jiangju",
+  "tier": "quality",
+  "category": "health",
+  "name": "老人营养餐时间讲究",
+  "description": "蛋白摄入怎么分配、少食多餐怎么安排、吞咽安全怎么做，讲明白，并守住\"只喝粥当营养\"的红线。",
+  "path": "health/laoren-yangyang-can-shijian-jiangju/SKILL.md",
+  "source_batch": "biz-P23y"
  }
 ]
