@@ -276776,5 +276776,59 @@
   "tier": "quality",
   "path": "startup/tangshi-daobao-shouqu/SKILL.md",
   "source_batch": "biz-P21a"
+ },
+ {
+  "slug": "ershoushu-baijia-suanzhang",
+  "name": "ershoushu-baijia-suanzhang",
+  "description": "二手书摆摊算账：称重收/按本卖价差",
+  "category": "startup",
+  "tier": "quality",
+  "path": "startup/ershoushu-baijia-suanzhang/SKILL.md",
+  "source_batch": "biz-P21b"
+ },
+ {
+  "slug": "jiuyi-huishou-shangmen",
+  "name": "jiuyi-huishou-shangmen",
+  "description": "旧衣回收上门：称重水分/环保骗局",
+  "category": "startup",
+  "tier": "quality",
+  "path": "startup/jiuyi-huishou-shangmen/SKILL.md",
+  "source_batch": "biz-P21b"
+ },
+ {
+  "slug": "xianzhi-bianxian-dingshi",
+  "name": "xianzhi-bianxian-dingshi",
+  "description": "闲置变现定价：原价折旧曲线算例",
+  "category": "startup",
+  "tier": "quality",
+  "path": "startup/xianzhi-bianxian-dingshi/SKILL.md",
+  "source_batch": "biz-P21b"
+ },
+ {
+  "slug": "ershou-jiadian-huishou-bijia",
+  "name": "ershou-jiadian-huishou-bijia",
+  "description": "二手家电回收比价：拆解价/翻新价",
+  "category": "startup",
+  "tier": "quality",
+  "path": "startup/ershou-jiadian-huishou-bijia/SKILL.md",
+  "source_batch": "biz-P21b"
+ },
+ {
+  "slug": "jiywei-shangjia-shouce",
+  "name": "jiywei-shangjia-shouce",
+  "description": "寄卖上架手册：佣金比例/保底价",
+  "category": "startup",
+  "tier": "quality",
+  "path": "startup/jiywei-shangjia-shouce/SKILL.md",
+  "source_batch": "biz-P21b"
+ },
+ {
+  "slug": "xianyu-shouhou-kefu-huashu",
+  "name": "xianyu-shouhou-kefu-huashu",
+  "description": "二手售后话术：到手刀应对/退款流程",
+  "category": "startup",
+  "tier": "quality",
+  "path": "startup/xianyu-shouhou-kefu-huashu/SKILL.md",
+  "source_batch": "biz-P21b"
  }
 ]
