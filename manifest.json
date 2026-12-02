@@ -278522,5 +278522,59 @@
   "tier": "quality",
   "path": "education/daoshi-taoci-youjian-jiezhou/SKILL.md",
   "source_batch": "biz-P22g"
+ },
+ {
+  "slug": "weijing-jiancha-zhunbei-shiji",
+  "tier": "quality",
+  "category": "health",
+  "name": "胃镜检查准备时机：禁食禁水/麻醉评估",
+  "description": "按检查日倒推的胃镜准备时间表与麻醉评估5件事，防白跑与麻醉意外",
+  "path": "health/weijing-jiancha-zhunbei-shiji/SKILL.md",
+  "source_batch": "biz-P22h"
+ },
+ {
+  "slug": "wutong-weijing-jiage-duibi",
+  "tier": "quality",
+  "category": "health",
+  "name": "无痛胃镜价格对比：普通vs无痛/医保报销",
+  "description": "拆解普通vs无痛胃镜价格构成与医保报销范围，识别低价黑机构",
+  "path": "health/wutong-weijing-jiage-duibi/SKILL.md",
+  "source_batch": "biz-P22h"
+ },
+ {
+  "slug": "changjing-shiji-changdu-panduan",
+  "tier": "quality",
+  "category": "health",
+  "name": "肠镜适宜长度判断：肠道准备/息肉处理",
+  "description": "肠镜筛查时机信号与肠道准备达标标准，避免准备不彻底重做",
+  "path": "health/changjing-shiji-changdu-panduan/SKILL.md",
+  "source_batch": "biz-P22h"
+ },
+ {
+  "slug": "gangchang-jibing-jiuzhen-shiji",
+  "tier": "quality",
+  "category": "health",
+  "name": "肛肠疾病就诊时机：便血/肿块/疼痛分级",
+  "description": "便血肿块疼痛三级就诊分级表，识别当天就医危险信号",
+  "path": "health/gangchang-jibing-jiuzhen-shiji/SKILL.md",
+  "source_batch": "biz-P22h"
+ },
+ {
+  "slug": "zhichuang-yingdui-fenji",
+  "tier": "quality",
+  "category": "health",
+  "name": "痔疮应对分级：饮食/坐浴/手术指征",
+  "description": "痔疮四度分级对应护理与手术指征，坐浴配方与费用对比",
+  "path": "health/zhichuang-yingdui-fenji/SKILL.md",
+  "source_batch": "biz-P22h"
+ },
+ {
+  "slug": "weiyao-fuyong-shijianbiao",
+  "tier": "quality",
+  "category": "health",
+  "name": "胃药服用时间表：饭前饭后/抑酸剂分类",
+  "description": "抑酸剂/黏膜保护剂/促动力药饭前饭后规则与联用错误自查",
+  "path": "health/weiyao-fuyong-shijianbiao/SKILL.md",
+  "source_batch": "biz-P22h"
  }
 ]
