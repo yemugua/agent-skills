@@ -275341,5 +275341,59 @@
   "description": "换羽期营养补充与环境安静管理，含剪羽伤害红线",
   "path": "pet/niaolei-huanyu-zhaogu/SKILL.md",
   "source_batch": "biz-P19z"
+ },
+ {
+  "slug": "xiguan-jie-baoyang",
+  "tier": "quality",
+  "category": "health",
+  "name": "膝关节保养",
+  "description": "爬楼护膝姿势与体重管理，含过度屈膝红线",
+  "path": "health/xiguan-jie-baoyang/SKILL.md",
+  "source_batch": "biz-P20a"
+ },
+ {
+  "slug": "gumidu-shi-cai-yusuan",
+  "tier": "quality",
+  "category": "health",
+  "name": "骨密度食补预算",
+  "description": "奶制品豆制品钙量算例与月度预算，含盲目大剂量补钙红线",
+  "path": "health/gumidu-shi-cai-yusuan/SKILL.md",
+  "source_batch": "biz-P20a"
+ },
+ {
+  "slug": "tijian-yichang-fuzhen",
+  "tier": "quality",
+  "category": "health",
+  "name": "体检异常项复诊",
+  "description": "哪些指标需复查与时间窗，含忽视异常红线",
+  "path": "health/tijian-yichang-fuzhen/SKILL.md",
+  "source_batch": "biz-P20a"
+ },
+ {
+  "slug": "xueya-celiang-guifan",
+  "tier": "quality",
+  "category": "health",
+  "name": "家庭血压测量规范",
+  "description": "袖带选择与早晚测量流程，含单次读数下药红线",
+  "path": "health/xueya-celiang-guifan/SKILL.md",
+  "source_batch": "biz-P20a"
+ },
+ {
+  "slug": "xuetang-zijian-rijii",
+  "tier": "quality",
+  "category": "health",
+  "name": "血糖自检日历",
+  "description": "空腹餐后测量时机排程与记录模板，含试纸过期红线",
+  "path": "health/xuetang-zijian-rijii/SKILL.md",
+  "source_batch": "biz-P20a"
+ },
+ {
+  "slug": "yimiao-chengren-buqian",
+  "tier": "quality",
+  "category": "health",
+  "name": "成人疫苗补种",
+  "description": "破伤风/流感/HPV等成人补种年龄窗与算例，含接种禁忌红线",
+  "path": "health/yimiao-chengren-buqian/SKILL.md",
+  "source_batch": "biz-P20a"
  }
 ]
