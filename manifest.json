@@ -280670,5 +280670,59 @@
   "description": "电动车停放安全策略：远离楼道/防盗锁选择/充电位置，含楼道充电过夜红线",
   "path": "car/diandongche-tingfang-anquan-celue/SKILL.md",
   "source_batch": "biz-P23u"
+ },
+ {
+  "slug": "wifi-kadun-paicha-shunxu-jihsuan",
+  "tier": "quality",
+  "category": "tech",
+  "name": "wifi-kadun-paicha-shunxu-jihsuan",
+  "description": "WiFi卡顿排查顺序核算：测速定位/重启路由/信道干扰，直接投诉运营商红线",
+  "path": "tech/wifi-kadun-paicha-shunxu-jihsuan/SKILL.md",
+  "source_batch": "biz-P23v"
+ },
+ {
+  "slug": "dianshi-hezi-xuangou-biijia-guizhe",
+  "tier": "quality",
+  "category": "tech",
+  "name": "dianshi-hezi-xuangou-biijia-guizhe",
+  "description": "电视盒子选购比价规则：内容生态/解码能力/广告时长，只看价格买杂牌红线",
+  "path": "tech/dianshi-hezi-xuangou-biijia-guizhe/SKILL.md",
+  "source_batch": "biz-P23v"
+ },
+ {
+  "slug": "zhineng-yyx-peidui-shiyong-guizhe",
+  "tier": "quality",
+  "category": "tech",
+  "name": "zhineng-yyx-peidui-shiyong-guizhe",
+  "description": "智能音箱配对使用规则：唤醒词/隐私麦克风/设备分组，长期不开麦克风红线",
+  "path": "tech/zhineng-yyx-peidui-shiyong-guizhe/SKILL.md",
+  "source_batch": "biz-P23v"
+ },
+ {
+  "slug": "dayinji-wuxian-lianjie-guizhe-jieju",
+  "tier": "quality",
+  "category": "tech",
+  "name": "dayinji-wuxian-lianjie-guizhe-jieju",
+  "description": "打印机无线连接规则结局：同一局域网/驱动安装/IP固定，反复重装驱动红线",
+  "path": "tech/dayinji-wuxian-lianjie-guizhe-jieju/SKILL.md",
+  "source_batch": "biz-P23v"
+ },
+ {
+  "slug": "kongtiao-wifi-zhineng-kongzhi-pengwo",
+  "tier": "quality",
+  "category": "tech",
+  "name": "kongtiao-wifi-zhineng-kongzhi-pengwo",
+  "description": "空调WiFi智能控制把握：远程开关/耗电确认/断网回退，出门忘关空调红线",
+  "path": "tech/kongtiao-wifi-zhineng-kongzhi-pengwo/SKILL.md",
+  "source_batch": "biz-P23v"
+ },
+ {
+  "slug": "jiating-wangluo-mima-guanli-guizhe",
+  "tier": "quality",
+  "category": "tech",
+  "name": "jiating-wangluo-mima-guanli-guizhe",
+  "description": "家庭网络密码管理规则：默认密码必改/访客网络/定期更换，用默认admin红线",
+  "path": "tech/jiating-wangluo-mima-guanli-guizhe/SKILL.md",
+  "source_batch": "biz-P23v"
  }
 ]
