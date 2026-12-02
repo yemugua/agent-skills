@@ -282326,5 +282326,59 @@
   "description": "生日蜡烛使用安全规则分层策略：儿童距离/明火看护/吹灭方式，蜡烛引燃装饰红线",
   "path": "home/shengri-lazhu-shiyong-anquan-guizhe-fenceng-ceyue/SKILL.md",
   "source_batch": "biz-P24z"
+ },
+ {
+  "slug": "yiyuan-keshi-xuanze-jiaocha-duibi-guizhe-fenceng",
+  "name": "医院科室选择交叉对比规则分层",
+  "description": "症状对应/挂错号转诊/多科室纠结，头疼医头挂错科红线",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/yiyuan-keshi-xuanze-jiaocha-duibi-guizhe-fenceng/SKILL.md",
+  "source_batch": "biz-P25a"
+ },
+ {
+  "slug": "menzhen-bingli-baocun-yongtu-guizhe-jiangju-ceyue",
+  "name": "门诊病历保存用途规则讲究策略",
+  "description": "复诊参考/报销凭证/检查结果互认，看完随手丢红线",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/menzhen-bingli-baocun-yongtu-guizhe-jiangju-ceyue/SKILL.md",
+  "source_batch": "biz-P25a"
+ },
+ {
+  "slug": "jiuzhen-suoshen-cailiao-qingdan-shixin-guizhe-fenceng",
+  "name": "就诊所需材料清单守信规则分层",
+  "description": "身份证医保卡/既往报告/用药记录，白跑一趟红线",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/jiuzhen-suoshen-cailiao-qingdan-shixin-guizhe-fenceng/SKILL.md",
+  "source_batch": "biz-P25a"
+ },
+ {
+  "slug": "zhuyuan-shouxu-liucheng-shijianbiao-guizhe-ceyue",
+  "name": "住院手续流程时间表规则策略",
+  "description": "押金/物品清单/出院结算，入院手续拖到下午红线",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/zhuyuan-shouxu-liucheng-shijianbiao-guizhe-ceyue/SKILL.md",
+  "source_batch": "biz-P25a"
+ },
+ {
+  "slug": "yibao-baoxiao-chuyuan-liucheng-jiangju-shixin-guizhe",
+  "name": "医保报销出院流程讲究守信规则",
+  "description": "实时结算/自费项目确认/发票留存，出院不核对清单红线",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/yibao-baoxiao-chuyuan-liucheng-jiangju-shixin-guizhe/SKILL.md",
+  "source_batch": "biz-P25a"
+ },
+ {
+  "slug": "yiyuan-peihu-shijian-jiangju-guizhe-ceyue-fenceng",
+  "name": "医院陪护时间讲究规则策略分层",
+  "description": "轮班制/陪护证/夜间看护，一人硬撑红线",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/yiyuan-peihu-shijian-jiangju-guizhe-ceyue-fenceng/SKILL.md",
+  "source_batch": "biz-P25a"
  }
 ]
