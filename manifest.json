@@ -277370,5 +277370,59 @@
   "description": "工伤认定申请：48小时规则/举证，私了放弃认定红线。含可执行步骤、精确算例与话术模板，规避常见陷阱。",
   "path": "finance/gongshang-baoxian-shending-jiuge/SKILL.md",
   "source_batch": "biz-P21l"
+ },
+ {
+  "slug": "duorou-jiaoshui-pinlv",
+  "tier": "quality",
+  "category": "home",
+  "name": "多肉浇水频率",
+  "description": "多肉浇水频率：按季节与配土定浇水节奏，干透浇透，盆底积水烂根红线。",
+  "path": "home/duorou-jiaoshui-pinlv/SKILL.md",
+  "source_batch": "biz-P21m"
+ },
+ {
+  "slug": "shengshihua-tuopi-yanghu",
+  "tier": "quality",
+  "category": "home",
+  "name": "生石花蜕皮养护",
+  "description": "生石花蜕皮期断水养护与脱皮处理要点，手撕老皮红线。",
+  "path": "home/shengshihua-tuopi-yanghu/SKILL.md",
+  "source_batch": "biz-P21m"
+ },
+ {
+  "slug": "shiii-huanye-chuzhi",
+  "tier": "quality",
+  "category": "home",
+  "name": "绿萝黄叶处置",
+  "description": "绿萝黄叶诊断：水多烂根与缺光两种主因的区分处置，乱施肥红线。",
+  "path": "home/shiii-huanye-chuzhi/SKILL.md",
+  "source_batch": "biz-P21m"
+ },
+ {
+  "slug": "shiipei-genzhang-jiangjie",
+  "tier": "quality",
+  "category": "home",
+  "name": "水培根系讲解",
+  "description": "水培植物根系养护：换水频率与营养液浓度讲解，水位过高红线。",
+  "path": "home/shiipei-genzhang-jiangjie/SKILL.md",
+  "source_batch": "biz-P21m"
+ },
+ {
+  "slug": "yanghu-kongqi-fengdu",
+  "tier": "quality",
+  "category": "home",
+  "name": "兰花通风与植料",
+  "description": "兰花通风与植料配比：水苔/树皮方案与深栽烂心红线。",
+  "path": "home/yanghu-kongqi-fengdu/SKILL.md",
+  "source_batch": "biz-P21m"
+ },
+ {
+  "slug": "duorou-tu-dan-peizhi",
+  "tier": "quality",
+  "category": "home",
+  "name": "多肉配土成本",
+  "description": "多肉配土方案与成本核算：颗粒比例与铺面石选择，全园土闷根红线。",
+  "path": "home/duorou-tu-dan-peizhi/SKILL.md",
+  "source_batch": "biz-P21m"
  }
 ]
