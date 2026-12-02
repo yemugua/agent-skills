@@ -278468,5 +278468,59 @@
   "tier": "quality",
   "path": "finance/wangqian-chexiao-fengxian-tixing/SKILL.md",
   "source_batch": "biz-P22f"
+ },
+ {
+  "slug": "kaoyan-zaunkuanshuke-fuxi",
+  "category": "education",
+  "name": "考研专业课复习",
+  "description": "考研专业课复习：真题/大纲/笔记体系与三轮推进，买内部资料红线",
+  "tier": "quality",
+  "path": "education/kaoyan-zaunkuanshuke-fuxi/SKILL.md",
+  "source_batch": "biz-P22g"
+ },
+ {
+  "slug": "kaoyan-gonggongke-jiezhou",
+  "category": "education",
+  "name": "考研公共课节奏",
+  "description": "考研公共课节奏：政治英语启动时间/分数占比规划，只刷题不看解析红线",
+  "tier": "quality",
+  "path": "education/kaoyan-gonggongke-jiezhou/SKILL.md",
+  "source_batch": "biz-P22g"
+ },
+ {
+  "slug": "kaoyan-erzhan-celue",
+  "category": "education",
+  "name": "考研二战策略",
+  "description": "考研二战策略：失利复盘/档案托管/脱产成本测算，盲战换专业红线",
+  "tier": "quality",
+  "path": "education/kaoyan-erzhan-celue/SKILL.md",
+  "source_batch": "biz-P22g"
+ },
+ {
+  "slug": "kaoyan-zufang-shengxueji",
+  "category": "education",
+  "name": "考研租房与生活",
+  "description": "考研租房与生活：自习室/合租/作息隔离方案，环境干扰备考红线",
+  "tier": "quality",
+  "path": "education/kaoyan-zufang-shengxueji/SKILL.md",
+  "source_batch": "biz-P22g"
+ },
+ {
+  "slug": "fushi-lijie-shiyi",
+  "category": "education",
+  "name": "复试礼仪事宜",
+  "description": "复试礼仪事宜：着装/进门/退场全流程细节，过度包装翻车红线",
+  "tier": "quality",
+  "path": "education/fushi-lijie-shiyi/SKILL.md",
+  "source_batch": "biz-P22g"
+ },
+ {
+  "slug": "daoshi-taoci-youjian-jiezhou",
+  "category": "education",
+  "name": "导师套磁邮件节奏",
+  "description": "导师套磁邮件节奏：邮件结构/附件规范/跟进频率，群发模板痕迹红线",
+  "tier": "quality",
+  "path": "education/daoshi-taoci-youjian-jiezhou/SKILL.md",
+  "source_batch": "biz-P22g"
  }
 ]
