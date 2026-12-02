@@ -277532,5 +277532,59 @@
   "category": "health",
   "path": "health/jiaoluzheng-yundong-ganyu/SKILL.md",
   "source_batch": "biz-P21o"
+ },
+ {
+  "slug": "gougou-tiaoshi-juezhao",
+  "name": "狗狗挑食对策",
+  "description": "狗挑食/拒食狗粮的系统对策：定时定量喂食法、7天换粮过渡公式、零食配额表，及人食投喂红线与就医判断信号。",
+  "tier": "quality",
+  "category": "pet",
+  "path": "pet/gougou-tiaoshi-juezhao/SKILL.md",
+  "source_batch": "biz-P21p"
+ },
+ {
+  "slug": "mao-yingji-huanjing",
+  "name": "猫应激环境管理",
+  "description": "新猫适应期布置、费洛蒙使用方法、应激信号分级，及强行把猫从躲藏处抱出的红线。",
+  "tier": "quality",
+  "category": "pet",
+  "path": "pet/mao-yingji-huanjing/SKILL.md",
+  "source_batch": "biz-P21p"
+ },
+ {
+  "slug": "chongwu-jiufei-hesuan",
+  "name": "宠物绝育时机与费用核算",
+  "description": "猫狗绝育最佳时机的体重/月龄门槛、费用构成核算表，及发情期手术与过早绝育红线。",
+  "tier": "quality",
+  "category": "pet",
+  "path": "pet/chongwu-jiufei-hesuan/SKILL.md",
+  "source_batch": "biz-P21p"
+ },
+ {
+  "slug": "chongwu-biniyao-guanli",
+  "name": "宠物肥胖管理与减重计划",
+  "description": "犬猫体况评分(BCS)自测、减重热量计算公式与节奏表，及快速减重红线（猫脂肪肝风险）。",
+  "tier": "quality",
+  "category": "pet",
+  "path": "pet/chongwu-biniyao-guanli/SKILL.md",
+  "source_batch": "biz-P21p"
+ },
+ {
+  "slug": "chongwu-laonian-jianhu",
+  "name": "宠物老年监测与关节护理",
+  "description": "7岁起筛查项清单、居家关节护理方案、疼痛识别表，及忽视隐性疼痛红线。",
+  "tier": "quality",
+  "category": "pet",
+  "path": "pet/chongwu-laonian-jianhu/SKILL.md",
+  "source_batch": "biz-P21p"
+ },
+ {
+  "slug": "chongwu-huxi-jinji",
+  "name": "宠物呼吸急症识别",
+  "description": "犬猫张口呼吸/舌色发绀的急症分级、就医判断线，及\"观察等天亮\"红线。",
+  "tier": "quality",
+  "category": "pet",
+  "path": "pet/chongwu-huxi-jinji/SKILL.md",
+  "source_batch": "biz-P21p"
  }
 ]
