@@ -274921,5 +274921,59 @@
   "description": "贷款车过户与继承：未解押不能过户，继承解押路径",
   "path": "finance/chedai-jieqing-guohu/SKILL.md",
   "source_batch": "biz-P19r"
+ },
+ {
+  "tier": "quality",
+  "category": "finance",
+  "slug": "jijin-qingpan-chuzhi",
+  "name": "基金清盘处置：清盘条件与资金退回时间线",
+  "description": "清盘触发条件/过渡期赎回/清算期划款时间线，迷你基金红线",
+  "path": "finance/jijin-qingpan-chuzhi/SKILL.md",
+  "source_batch": "biz-P19s"
+ },
+ {
+  "tier": "quality",
+  "category": "finance",
+  "slug": "licaichanpin-fengxian-dengji",
+  "name": "理财风险等级对照：R1-R5适合人群",
+  "description": "R1-R5风险等级对照与适合人群，超风险购买红线",
+  "path": "finance/licaichanpin-fengxian-dengji/SKILL.md",
+  "source_batch": "biz-P19s"
+ },
+ {
+  "tier": "quality",
+  "category": "finance",
+  "slug": "da'e-cundan-xuanze",
+  "name": "大额存单vs定期：利率对比与起存门槛算例",
+  "description": "大额存单vs定期利率算例/可转让流动性，靠档计息取消影响",
+  "path": "finance/da'e-cundan-xuanze/SKILL.md",
+  "source_batch": "biz-P19s"
+ },
+ {
+  "tier": "quality",
+  "category": "finance",
+  "slug": "licaichanpin-danbao-shuohuang",
+  "name": "保本理财话术识别：净值型转型与飞单红线",
+  "description": "保本话术拆解/业绩基准≠承诺/反问模板，口头保本红线",
+  "path": "finance/licaichanpin-danbao-shuohuang/SKILL.md",
+  "source_batch": "biz-P19s"
+ },
+ {
+  "tier": "quality",
+  "category": "finance",
+  "slug": "jijin-shoufei-duibi",
+  "name": "基金费用拆解：管理费/托管费/申赎费算例",
+  "description": "四类费用拆解与A/C类持有期算例，C类短炒红线",
+  "path": "finance/jijin-shoufei-duibi/SKILL.md",
+  "source_batch": "biz-P19s"
+ },
+ {
+  "tier": "quality",
+  "category": "finance",
+  "slug": "licaipingtai-zhenggui-xuanze",
+  "name": "正规理财平台甄别：持牌查询与飞单识别",
+  "description": "持牌三步核验/登记编码验真/飞单识别，非持牌平台红线",
+  "path": "finance/licaipingtai-zhenggui-xuanze/SKILL.md",
+  "source_batch": "biz-P19s"
  }
 ]
