@@ -277586,5 +277586,59 @@
   "category": "pet",
   "path": "pet/chongwu-huxi-jinji/SKILL.md",
   "source_batch": "biz-P21p"
+ },
+ {
+  "slug": "shouji-paishe-houtian",
+  "name": "手机摄影后期调色与构图修正",
+  "description": "手机照片后期：场景调色参数表/裁剪构图模板/修图流程，过度磨皮红线",
+  "tier": "quality",
+  "category": "video",
+  "path": "video/shouji-paishe-houtian/SKILL.md",
+  "source_batch": "biz-P21q"
+ },
+ {
+  "slug": "peiyue-shiyong-banquan",
+  "name": "配乐版权与免费商用曲库使用",
+  "description": "视频配乐：授权判定三步/免费商用曲库清单/索赔算例，热门BGM直接用红线",
+  "tier": "quality",
+  "category": "video",
+  "path": "video/peiyue-shiyong-banquan/SKILL.md",
+  "source_batch": "biz-P21q"
+ },
+ {
+  "slug": "duan-video-zhangfen-guizhe",
+  "name": "短视频涨粉节奏与发布策略",
+  "description": "短视频涨粉：黄金3秒模板/发布时段数据/数据自检，互粉刷量红线",
+  "tier": "quality",
+  "category": "video",
+  "path": "video/duan-video-zhangfen-guizhe/SKILL.md",
+  "source_batch": "biz-P21q"
+ },
+ {
+  "slug": "zhibo-liuliang-toubai",
+  "name": "直播投流ROI计算与投放决策",
+  "description": "直播投流：保本ROI算例/小额测试流程/放大条件，虚假承诺带货红线",
+  "tier": "quality",
+  "category": "video",
+  "path": "video/zhibo-liuliang-toubai/SKILL.md",
+  "source_batch": "biz-P21q"
+ },
+ {
+  "slug": "sucai-banquan-rumen",
+  "name": "素材版权入门与二创边界",
+  "description": "素材版权：合理引用判定/来源安全度表/申诉模板，搬运洗稿红线",
+  "tier": "quality",
+  "category": "video",
+  "path": "video/sucai-banquan-rumen/SKILL.md",
+  "source_batch": "biz-P21q"
+ },
+ {
+  "slug": "shipin-daochu-canshu",
+  "name": "视频导出参数与平台二次压缩对策",
+  "description": "视频导出：各平台码率分辨率表/压缩坑/导出清单，720p上传红线",
+  "tier": "quality",
+  "category": "video",
+  "path": "video/shipin-daochu-canshu/SKILL.md",
+  "source_batch": "biz-P21q"
  }
 ]
