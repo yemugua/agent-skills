@@ -275550,5 +275550,59 @@
   "description": "大病、低保等特殊情形提取流程与虚假材料红线",
   "path": "finance/gongjijin-buzhu-tiqu/SKILL.md",
   "source_batch": "biz-P20d"
+ },
+ {
+  "slug": "ledu-yuanqu-taopiao",
+  "tier": "quality",
+  "category": "travel",
+  "name": "乐园门票套票",
+  "description": "乐园两园一日/多日/年卡怎么算价，代购假票与黄牛加价红线",
+  "path": "travel/ledu-yuanqu-taopiao/SKILL.md",
+  "source_batch": "biz-P20e"
+ },
+ {
+  "slug": "jingqu-liupiao-tuibian",
+  "tier": "quality",
+  "category": "travel",
+  "name": "景区门票退票改签",
+  "description": "景区门票退票改签规则、连票与分开买对比、第三方代理退改红线",
+  "path": "travel/jingqu-liupiao-tuibian/SKILL.md",
+  "source_batch": "biz-P20e"
+ },
+ {
+  "slug": "lvyou-baoxian-xuanbao",
+  "tier": "quality",
+  "category": "travel",
+  "name": "旅游保险挑选",
+  "description": "旅游险医疗/延误/财物责任怎么选，免赔额与既往症误区",
+  "path": "travel/lvyou-baoxian-xuanbao/SKILL.md",
+  "source_batch": "biz-P20e"
+ },
+ {
+  "slug": "gaofan-yufang-yongyao",
+  "tier": "quality",
+  "category": "travel",
+  "name": "高原反应预防",
+  "description": "高反预防用药时机、阶梯适应与硬扛上山的危险红线",
+  "path": "travel/gaofan-yufang-yongyao/SKILL.md",
+  "source_batch": "biz-P20e"
+ },
+ {
+  "slug": "youlun-cangwei-xuanze",
+  "tier": "quality",
+  "category": "travel",
+  "name": "邮轮舱位选择",
+  "description": "邮轮内舱/海景/阳台舱价差逻辑、码头税费与低价套路",
+  "path": "travel/youlun-cangwei-xuanze/SKILL.md",
+  "source_batch": "biz-P20e"
+ },
+ {
+  "slug": "mianqian-guojia-shenqing",
+  "tier": "quality",
+  "category": "travel",
+  "name": "免签落地签申请",
+  "description": "免签/落地签/电子签停留天数与入境材料清单、逾期停留红线",
+  "path": "travel/mianqian-guojia-shenqing/SKILL.md",
+  "source_batch": "biz-P20e"
  }
 ]
