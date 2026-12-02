@@ -276144,5 +276144,59 @@
   "description": "养老社区实地考察：床位费/护理等级与预订金红线",
   "path": "finance/yanglao-shequ-shijian/SKILL.md",
   "source_batch": "biz-P20o"
+ },
+ {
+  "slug": "paobuji-shiyong-guizhe",
+  "tier": "quality",
+  "category": "health",
+  "name": "跑步机使用规范：坡度速度递进、扶手依赖与急停磁扣红线",
+  "description": "跑步机使用规范：坡度速度递进、扶手依赖与急停磁扣红线",
+  "path": "health/paobuji-shiyong-guizhe/SKILL.md",
+  "source_batch": "biz-P20p"
+ },
+ {
+  "slug": "yundong-cishang-refu",
+  "tier": "quality",
+  "category": "health",
+  "name": "运动损伤冷热敷：48小时分界与扭伤即热敷红线",
+  "description": "运动损伤冷热敷：48小时分界与扭伤即热敷红线",
+  "path": "health/yundong-cishang-refu/SKILL.md",
+  "source_batch": "biz-P20p"
+ },
+ {
+  "slug": "jianshen-xinshou-xunlianji",
+  "tier": "quality",
+  "category": "health",
+  "name": "健身新手训练计划：三分化与天天练同部位红线",
+  "description": "健身新手训练计划：三分化与天天练同部位红线",
+  "path": "health/jianshen-xinshou-xunlianji/SKILL.md",
+  "source_batch": "biz-P20p"
+ },
+ {
+  "slug": "danbafen-shiyong-jiliang",
+  "tier": "quality",
+  "category": "health",
+  "name": "蛋白粉剂量时机：按体重算例与肾功能异常者红线",
+  "description": "蛋白粉剂量时机：按体重算例与肾功能异常者红线",
+  "path": "health/danbafen-shiyong-jiliang/SKILL.md",
+  "source_batch": "biz-P20p"
+ },
+ {
+  "slug": "jianshenfang-tuika-lengjing",
+  "tier": "quality",
+  "category": "health",
+  "name": "健身房冷静期退卡：7天冷静期与口头退卡承诺红线",
+  "description": "健身房冷静期退卡：7天冷静期与口头退卡承诺红线",
+  "path": "health/jianshenfang-tuika-lengjing/SKILL.md",
+  "source_batch": "biz-P20p"
+ },
+ {
+  "slug": "sijiaoke-tuibao-liuzheng",
+  "tier": "quality",
+  "category": "health",
+  "name": "私教课退费留证：课时记录与转让费红线",
+  "description": "私教课退费留证：课时记录与转让费红线",
+  "path": "health/sijiaoke-tuibao-liuzheng/SKILL.md",
+  "source_batch": "biz-P20p"
  }
 ]
