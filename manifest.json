@@ -117811,27 +117811,21 @@
  },
  {
   "slug": "guofangjiaoyu-neirong-tianbao",
-  "category": [
-   "education-enrollment"
-  ],
+  "category": "education-enrollment",
   "name": "国防教育（内容）",
   "description": "国防教育（内容）政策与流程指南",
   "source_batch": "batch233"
  },
  {
   "slug": "guofangjiaoyu-huodong-tianbao",
-  "category": [
-   "education-enrollment"
-  ],
+  "category": "education-enrollment",
   "name": "国防教育（活动）",
   "description": "国防教育（活动）政策与流程指南",
   "source_batch": "batch233"
  },
  {
   "slug": "guofangjiaoyu-yiyi-tianbao",
-  "category": [
-   "education-enrollment"
-  ],
+  "category": "education-enrollment",
   "name": "国防教育（意义）",
   "description": "国防教育（意义）政策与流程指南",
   "source_batch": "batch233"
