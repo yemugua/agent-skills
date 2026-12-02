@@ -277862,5 +277862,65 @@
   "description": "真丝是动物蛋白纤维，\"娇气\"其实是怕三样：碱、高温、机械力。掌握手洗三要素，真丝在家洗完全没问题，比干洗省钱且更温和。",
   "source_batch": "biz-P21u",
   "version": "2.0.0"
+ },
+ {
+  "slug": "paobu-dengji-rumen",
+  "name": "跑步等级入门：慢跑配速与心率区间",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/paobu-dengji-rumen/SKILL.md",
+  "description": "跑步等级是把自己的配速放进统一标尺，明确该跑多慢、跑多久。入门最大坑是一上来冲刺：心率爆表、次日腿废、直接弃跑。",
+  "source_batch": "biz-P21v",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "paozi-jiaczheng-jiaczheng",
+  "name": "跑姿矫正：步频与落地方式",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/paozi-jiaczheng-jiaczheng/SKILL.md",
+  "description": "跑姿核心变量是步频（170-180步/分）和落地贴近重心正下方；大跨步后跟重击是膝盖小腿疼痛头号来源。",
+  "source_batch": "biz-P21v",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yundong-yinshui-jiezou",
+  "name": "运动饮水节奏：前中后补水与电解质",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/yundong-yinshui-jiezou/SKILL.md",
+  "description": "补水看节奏不看总量：前2-3小时分次喝足、中每15-20分钟100-150毫升、后按体重差补水加电解质，一次猛灌伤胃又稀释血钠。",
+  "source_batch": "biz-P21v",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "qiulei-yundong-shouzhi",
+  "name": "球类运动手指防护：戳伤冰敷与处理",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/qiulei-yundong-shouzhi/SKILL.md",
+  "description": "戳伤第一步永远是冰敷制动；硬掰复位、揉搓热敷会加重肿胀甚至掩盖骨折。",
+  "source_batch": "biz-P21v",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "lantqiu-rumen-reushen",
+  "name": "篮球入门热身：动态拉伸与脚踝激活",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/lantqiu-rumen-reushen/SKILL.md",
+  "description": "变向跳跃急停密集，10分钟动态拉伸+脚踝激活热身可压掉大半崴脚风险，直接对抗是新手受伤第一诱因。",
+  "source_batch": "biz-P21v",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yumaoqiu-shouwan-huli",
+  "name": "羽毛球手腕养护：挥拍姿势与护具",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/yumaoqiu-shouwan-huli/SKILL.md",
+  "description": "手腕疼多因发力顺序错：手腕甩拍代替小臂内旋。忍痛加练会把肌腱炎拖成慢性腱鞘炎。",
+  "source_batch": "biz-P21v",
+  "version": "2.0.0"
  }
 ]
