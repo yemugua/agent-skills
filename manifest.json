@@ -274513,5 +274513,65 @@
   "version": "2.0.0",
   "source_batch": "biz-P19k",
   "path": "legal/shengqian-guohu-shijian/SKILL.md"
+ },
+ {
+  "slug": "wengang-butie-shenqing",
+  "category": "finance",
+  "name": "稳岗返还补贴申领",
+  "description": "企业稳岗返还：条件/比例与算例，骗补红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19l",
+  "path": "finance/wengang-butie-shenqing/SKILL.md"
+ },
+ {
+  "slug": "zhiye-jineng-butie-bijiao",
+  "category": "finance",
+  "name": "技能提升vs职业培训补贴",
+  "description": "两补差异/叠加规则，重复申领红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19l",
+  "path": "finance/zhiye-jineng-butie-bijiao/SKILL.md"
+ },
+ {
+  "slug": "chuangye-dai-kuan-tie",
+  "category": "finance",
+  "name": "创业担保贷款贴息",
+  "description": "额度/利率/免担保条件，虚假材料红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19l",
+  "path": "finance/chuangye-dai-kuan-tie/SKILL.md"
+ },
+ {
+  "slug": "shiyi-jin-biaozhun-ceh",
+  "category": "finance",
+  "name": "失业金标准与停发情形",
+  "description": "重新就业/退休停发，隐瞒就业骗保红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19l",
+  "path": "finance/shiyi-jin-biaozhun-ceh/SKILL.md"
+ },
+ {
+  "slug": "dibao-shenqing-ceh",
+  "category": "finance",
+  "name": "低保申请策略",
+  "description": "收入核算/财产限额，隐瞒财产红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19l",
+  "path": "finance/dibao-shenqing-ceh/SKILL.md"
+ },
+ {
+  "slug": "linshijiujiu-shenqing",
+  "category": "finance",
+  "name": "临时救助申领",
+  "description": "急难型/支出型差异，重复申领红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19l",
+  "path": "finance/linshijiujiu-shenqing/SKILL.md"
  }
 ]
