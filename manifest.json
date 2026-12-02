@@ -275874,5 +275874,59 @@
   "description": "连续与累计工龄认定、年假天数折算公式、重签合同工龄清零防范",
   "path": "career/gongling-shijian-yongtu/SKILL.md",
   "source_batch": "biz-P20j"
+ },
+ {
+  "slug": "xianxia-yijia-shouhuo",
+  "tier": "quality",
+  "category": "side-hustle",
+  "name": "线下验货收货",
+  "description": "摆摊进货线下验货收货要点，含尾货陷阱红线。",
+  "path": "side-hustle/xianxia-yijia-shouhuo/SKILL.md",
+  "source_batch": "biz-P20k"
+ },
+ {
+  "slug": "chutan-zhuangbei-qingdan",
+  "tier": "quality",
+  "category": "side-hustle",
+  "name": "出摊装备清单",
+  "description": "出摊装备清单：折叠桌/照明/收款码/秤的采购与打包，含占道经营红线。",
+  "path": "side-hustle/chutan-zhuangbei-qingdan/SKILL.md",
+  "source_batch": "biz-P20k"
+ },
+ {
+  "slug": "shoutan-shijian-paihang",
+  "tier": "quality",
+  "category": "side-hustle",
+  "name": "收摊时间与客流",
+  "description": "收摊时间选择与客流黄金时段/收尾折扣，含滞销压货红线。",
+  "path": "side-hustle/shoutan-shijian-paihang/SKILL.md",
+  "source_batch": "biz-P20k"
+ },
+ {
+  "slug": "tianqi-beitan-yuan",
+  "tier": "quality",
+  "category": "side-hustle",
+  "name": "天气备摊预案",
+  "description": "天气备摊预案：雨天止损与装备防雨，含硬撑出摊红线。",
+  "path": "side-hustle/tianqi-beitan-yuan/SKILL.md",
+  "source_batch": "biz-P20k"
+ },
+ {
+  "slug": "tanwei-dingjia-celue",
+  "tier": "quality",
+  "category": "side-hustle",
+  "name": "摊位定价策略",
+  "description": "摊位定价：成本加成与试价区间，含亏本引流红线。",
+  "path": "side-hustle/tanwei-dingjia-celue/SKILL.md",
+  "source_batch": "biz-P20k"
+ },
+ {
+  "slug": "baitan-shouyi-jizhang",
+  "tier": "quality",
+  "category": "side-hustle",
+  "name": "摆摊收入记账",
+  "description": "摆摊收入记账：流水与利润分开记，含现金混用红线。",
+  "path": "side-hustle/baitan-shouyi-jizhang/SKILL.md",
+  "source_batch": "biz-P20k"
  }
 ]
