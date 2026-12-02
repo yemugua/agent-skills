@@ -277922,5 +277922,65 @@
   "description": "手腕疼多因发力顺序错：手腕甩拍代替小臂内旋。忍痛加练会把肌腱炎拖成慢性腱鞘炎。",
   "source_batch": "biz-P21v",
   "version": "2.0.0"
+ },
+ {
+  "slug": "huafei-taocan-jiangdang-hesuan",
+  "name": "话费套餐降档核算",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/huafei-taocan-jiangdang-hesuan/SKILL.md",
+  "description": "月账单用量审计后对比保号套餐与低价档，算清降档能省多少，避免盲目换套餐踩坑。",
+  "source_batch": "biz-P21w",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "kuandai-shengji-biyaoxing",
+  "name": "宽带升级必要性",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/kuandai-shengji-biyaoxing/SKILL.md",
+  "description": "用带宽/上行/多设备实测数据判断是否真需要升级宽带，拒绝营业厅捆绑推销。",
+  "source_batch": "biz-P21w",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dianshi-huiyuan-ziidong-xufei",
+  "name": "电视会员自动续费",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/dianshi-huiyuan-ziidong-xufei/SKILL.md",
+  "description": "盘点视频会员续费清单并逐个解绑扣费渠道，防止忘记解绑连续扣款。",
+  "source_batch": "biz-P21w",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shouji-taocan-huanji-shiji",
+  "name": "手机套餐换机时机",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/shouji-taocan-huanji-shiji/SKILL.md",
+  "description": "按合约期与违约金计算确定换机/换套餐时点，避免提前解约罚款吃掉优惠。",
+  "source_batch": "biz-P21w",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "wangpan-huiyuan-dijia-celue",
+  "name": "网盘会员低价策略",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/wangpan-huiyuan-dijia-celue/SKILL.md",
+  "description": "活动期囤年卡+多平台分流降低网盘会员支出，远离第三方代充风险。",
+  "source_batch": "biz-P21w",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yinyue-huiyuan-pubuche",
+  "name": "音乐会员拼车合租",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/yinyue-huiyuan-pubuche/SKILL.md",
+  "description": "家庭组/官方拼车降低音乐会员成本，识别共享账号封号风险。",
+  "source_batch": "biz-P21w",
+  "version": "2.0.0"
  }
 ]
