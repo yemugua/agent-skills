@@ -280454,5 +280454,59 @@
   "tier": "quality",
   "category": "home",
   "source_batch": "biz-P23q"
+ },
+ {
+  "slug": "mianshi-fupan-jilu-shijianbiao",
+  "tier": "quality",
+  "category": "career",
+  "name": "面试复盘记录时间表",
+  "description": "面试复盘记录时间表：当天记录/问题归类/话术更新，面完不复盘红线",
+  "path": "career/mianshi-fupan-jilu-shijianbiao/SKILL.md",
+  "source_batch": "biz-P23r"
+ },
+ {
+  "slug": "jianli-toudi-genjin-jihsuan",
+  "tier": "quality",
+  "category": "career",
+  "name": "简历投递跟进核算",
+  "description": "简历投递跟进核算：投递记录/跟进节奏/回复率统计，海投不记录红线",
+  "path": "career/jianli-toudi-genjin-jihsuan/SKILL.md",
+  "source_batch": "biz-P23r"
+ },
+ {
+  "slug": "neitui-qingluo-shixin-liucheng-guizhe",
+  "tier": "quality",
+  "category": "career",
+  "name": "内推请托守信流程规则",
+  "description": "内推请托守信流程规则：关系铺垫/进展同步/感谢回馈，拿了内推就失联红线",
+  "path": "career/neitui-qingluo-shixin-liucheng-guizhe/SKILL.md",
+  "source_batch": "biz-P23r"
+ },
+ {
+  "slug": "beidiao-huanjie-peihe-celue",
+  "tier": "quality",
+  "category": "career",
+  "name": "背调环节配合策略",
+  "description": "背调环节配合策略：提前打招呼/离职原因一致/联系人筛选，背调说谎红线",
+  "path": "career/beidiao-huanjie-peihe-celue/SKILL.md",
+  "source_batch": "biz-P23r"
+ },
+ {
+  "slug": "ruzhi-shiyongqi-mubiao-pengwo-fangfa",
+  "tier": "quality",
+  "category": "career",
+  "name": "入职试用期目标把握方法",
+  "description": "入职试用期目标把握方法：30/60/90节点/导师沟通/留痕，闷头干活不汇报红线",
+  "path": "career/ruzhi-shiyongqi-mubiao-pengwo-fangfa/SKILL.md",
+  "source_batch": "biz-P23r"
+ },
+ {
+  "slug": "lizhi-jiaojie-wenjian-types",
+  "tier": "quality",
+  "category": "career",
+  "name": "离职交接文档类型",
+  "description": "离职交接文档类型：工作清单/账号密码移交/权限回收，只口头交接红线",
+  "path": "career/lizhi-jiaojie-wenjian-types/SKILL.md",
+  "source_batch": "biz-P23r"
  }
 ]
