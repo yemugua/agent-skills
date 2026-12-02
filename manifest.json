@@ -275287,5 +275287,59 @@
   "description": "髂胫束/股四头肌强化+10%加量红线",
   "path": "health/paozu-xijie-jiaofu/SKILL.md",
   "source_batch": "biz-P19y"
+ },
+ {
+  "slug": "mucchan-chanhou-huli",
+  "tier": "quality",
+  "category": "pet",
+  "name": "母猫产后护理",
+  "description": "母猫产后奶水检查/保温/应激管理，含母猫吃崽应激红线",
+  "path": "pet/mucchan-chanhou-huli/SKILL.md",
+  "source_batch": "biz-P19z"
+ },
+ {
+  "slug": "youmao-anquan-yangyu",
+  "tier": "quality",
+  "category": "pet",
+  "name": "幼猫安全养育",
+  "description": "2-6月幼猫奶糕转粮/驱虫日历，含牛奶喂食红线",
+  "path": "pet/youmao-anquan-yangyu/SKILL.md",
+  "source_batch": "biz-P19z"
+ },
+ {
+  "slug": "guigang-zaojing-yusuan",
+  "tier": "quality",
+  "category": "pet",
+  "name": "龟缸造景预算",
+  "description": "龟缸晒台/过滤选型与预算算例，含深水溺龟红线",
+  "path": "pet/guigang-zaojing-yusuan/SKILL.md",
+  "source_batch": "biz-P19z"
+ },
+ {
+  "slug": "yugang-shuizhi-pebi",
+  "tier": "quality",
+  "category": "pet",
+  "name": "鱼缸水质培菌",
+  "description": "开缸硝化系统建立流程，含频繁换水红线",
+  "path": "pet/yugang-shuizhi-pebi/SKILL.md",
+  "source_batch": "biz-P19z"
+ },
+ {
+  "slug": "cangshu-yongpin-qingdan",
+  "tier": "quality",
+  "category": "pet",
+  "name": "仓鼠用品清单",
+  "description": "笼子尺寸/垫料/跑轮选购清单，含合笼红线",
+  "path": "pet/cangshu-yongpin-qingdan/SKILL.md",
+  "source_batch": "biz-P19z"
+ },
+ {
+  "slug": "niaolei-huanyu-zhaogu",
+  "tier": "quality",
+  "category": "pet",
+  "name": "鸟类换羽期照顾",
+  "description": "换羽期营养补充与环境安静管理，含剪羽伤害红线",
+  "path": "pet/niaolei-huanyu-zhaogu/SKILL.md",
+  "source_batch": "biz-P19z"
  }
 ]
