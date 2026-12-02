@@ -281246,5 +281246,59 @@
   "category": "car",
   "path": "car/chedui-shiyong-nianxian-huanjie-jiangju/SKILL.md",
   "source_batch": "biz-P24f"
+ },
+ {
+  "slug": "dacu-shijian-taocan-zengpin-biijia-guizhe",
+  "tier": "quality",
+  "category": "finance",
+  "name": "大促时段套餐赠品比价规则",
+  "description": "大促时段套餐赠品比价规则",
+  "path": "finance/dacu-shijian-taocan-zengpin-biijia-guizhe/SKILL.md",
+  "source_batch": "biz-P24g"
+ },
+ {
+  "slug": "gouwuche-yanhou-biijia-shijian-ceyue",
+  "tier": "quality",
+  "category": "finance",
+  "name": "购物车延后比价时间策略",
+  "description": "购物车延后比价时间策略",
+  "path": "finance/gouwuche-yanhou-biijia-shijian-ceyue/SKILL.md",
+  "source_batch": "biz-P24g"
+ },
+ {
+  "slug": "lishi-jiage-chaxun-xianjie-panduan-fangfa-tixi",
+  "tier": "quality",
+  "category": "finance",
+  "name": "历史价格查询界限判断方法体系",
+  "description": "历史价格查询界限判断方法体系",
+  "path": "finance/lishi-jiage-chaxun-xianjie-panduan-fangfa-tixi/SKILL.md",
+  "source_batch": "biz-P24g"
+ },
+ {
+  "slug": "xujia-zhekou-shibie-juen-baoji-guizhe",
+  "tier": "quality",
+  "category": "finance",
+  "name": "虚假折扣识别举报保价规则",
+  "description": "虚假折扣识别举报保价规则",
+  "path": "finance/xujia-zhekou-shibie-juen-baoji-guizhe/SKILL.md",
+  "source_batch": "biz-P24g"
+ },
+ {
+  "slug": "manjian-suanfa-chaijie-shijian-ceyue-guizhe",
+  "tier": "quality",
+  "category": "finance",
+  "name": "满减算法拆解时间策略规则",
+  "description": "满减算法拆解时间策略规则",
+  "path": "finance/manjian-suanfa-chaijie-shijian-ceyue-guizhe/SKILL.md",
+  "source_batch": "biz-P24g"
+ },
+ {
+  "slug": "dacu-shijian-gonglve-xujiac-fangfa-jieju",
+  "tier": "quality",
+  "category": "finance",
+  "name": "大促时间攻略蓄力方法结局",
+  "description": "大促时间攻略蓄力方法结局",
+  "path": "finance/dacu-shijian-gonglve-xujiac-fangfa-jieju/SKILL.md",
+  "source_batch": "biz-P24g"
  }
 ]
