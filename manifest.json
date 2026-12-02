@@ -275928,5 +275928,59 @@
   "description": "摆摊收入记账：流水与利润分开记，含现金混用红线。",
   "path": "side-hustle/baitan-shouyi-jizhang/SKILL.md",
   "source_batch": "biz-P20k"
+ },
+ {
+  "slug": "mianpeie-baoxian-jiisuan",
+  "tier": "quality",
+  "category": "finance",
+  "name": "保险免赔额算例",
+  "description": "保险免赔额怎么算：绝对免赔与相对免赔对比，用百万医疗险1万元免赔额算例算清自付金额，含免赔条款忽略红线。",
+  "path": "finance/mianpeie-baoxian-jiisuan/SKILL.md",
+  "source_batch": "biz-P20l"
+ },
+ {
+  "slug": "zhongjixian-shiyi-renqun",
+  "tier": "quality",
+  "category": "finance",
+  "name": "重疾险适用人群",
+  "description": "重疾险适合谁买：用保额与保费杠杆算例对比不同年龄段投入产出，含带病投保红线。",
+  "path": "finance/zhongjixian-shiyi-renqun/SKILL.md",
+  "source_batch": "biz-P20l"
+ },
+ {
+  "slug": "che-xian-chuxian-dianhua",
+  "tier": "quality",
+  "category": "finance",
+  "name": "车险出险报险顺序",
+  "description": "车险出险后正确报险顺序：拍照取证、报警、定损的先后动作清单，含私了后报险红线。",
+  "path": "finance/che-xian-chuxian-dianhua/SKILL.md",
+  "source_batch": "biz-P20l"
+ },
+ {
+  "slug": "yiwai-xian-goumai-changjing",
+  "tier": "quality",
+  "category": "finance",
+  "name": "意外险按场景买",
+  "description": "意外险按场景选购：综合意外/运动意外/出行意外对比与保费算例，含职业类别瞒报红线。",
+  "path": "finance/yiwai-xian-goumai-changjing/SKILL.md",
+  "source_batch": "biz-P20l"
+ },
+ {
+  "slug": "tuibao-youyuqi-kuaisun",
+  "tier": "quality",
+  "category": "finance",
+  "name": "退保犹豫期损失",
+  "description": "退保犹豫期与现金价值：用现金价值表算例算清退保损失金额，含全额退保骗局红线。",
+  "path": "finance/tuibao-youyuqi-kuaisun/SKILL.md",
+  "source_batch": "biz-P20l"
+ },
+ {
+  "slug": "baodan-dianzi-guaili",
+  "tier": "quality",
+  "category": "finance",
+  "name": "电子保单管理",
+  "description": "电子保单归档管理：邮箱+云盘双备份清单与查证方法，含保单过期失保红线。",
+  "path": "finance/baodan-dianzi-guaili/SKILL.md",
+  "source_batch": "biz-P20l"
  }
 ]
