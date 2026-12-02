@@ -282110,5 +282110,59 @@
   "category": "home",
   "path": "home/quzhibi-shiyong-shiying-mianliao-guizhe-jiangju-ceyue/SKILL.md",
   "source_batch": "biz-P24v"
+ },
+ {
+  "slug": "ertong-kouzhao-xuanze-guizhe-shiying-shijianbiao-fenceng",
+  "name": "ertong-kouzhao-xuanze-guizhe-shiying-shijianbiao-fenceng",
+  "description": "儿童口罩选择适宜时间表规则分层：尺寸/佩戴时长/更换频率，成人口罩给幼儿红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/ertong-kouzhao-xuanze-guizhe-shiying-shijianbiao-fenceng/SKILL.md",
+  "source_batch": "biz-P24w"
+ },
+ {
+  "slug": "ertong-yachi-wougou-fengbi-shiji-guizhe-ceyue",
+  "name": "ertong-yachi-wougou-fengbi-shiji-guizhe-ceyue",
+  "description": "儿童牙齿窝沟封闭时机规则策略：六龄齿/乳磨牙/复查周期，长蛀牙才想起红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/ertong-yachi-wougou-fengbi-shiji-guizhe-ceyue/SKILL.md",
+  "source_batch": "biz-P24w"
+ },
+ {
+  "slug": "ertong-bugai-panduan-yishi-duibi-guizhe-jiangju",
+  "name": "ertong-bugai-panduan-yishi-duibi-guizhe-jiangju",
+  "description": "儿童补钙判断医师对比规则讲究：饮食评估/骨密度/维生素D，盲目补钙剂红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/ertong-bugai-panduan-yishi-duibi-guizhe-jiangju/SKILL.md",
+  "source_batch": "biz-P24w"
+ },
+ {
+  "slug": "ertong-fangshai-shuang-xuanze-shiyong-guizhe-fenceng-ceyue",
+  "name": "ertong-fangshai-shuang-xuanze-shiyong-guizhe-fenceng-ceyue",
+  "description": "儿童防晒霜选择使用规则分层策略：物理防晒/SPF值/补涂时机，成人防晒给儿童红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/ertong-fangshai-shuang-xuanze-shiyong-guizhe-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P24w"
+ },
+ {
+  "slug": "ertong-quwen-ye-shiyong-shijianbiao-shixin-guizhe",
+  "name": "ertong-quwen-ye-shiyong-shijianbiao-shixin-guizhe",
+  "description": "儿童驱蚊液使用时间表守信规则：浓度年龄/衣物喷洒/清洗时限，含避蚊胺超龄红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/ertong-quwen-ye-shiyong-shijianbiao-shixin-guizhe/SKILL.md",
+  "source_batch": "biz-P24w"
+ },
+ {
+  "slug": "ertong-youyong-zhuangbei-shijian-ceyue-jiangju-guizhe",
+  "name": "ertong-youyong-zhuangbei-shijian-ceyue-jiangju-guizhe",
+  "description": "儿童游泳装备时间策略讲究规则：泳镜/浮力装备/泳后清洁，充气圈当救生装备红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/ertong-youyong-zhuangbei-shijian-ceyue-jiangju-guizhe/SKILL.md",
+  "source_batch": "biz-P24w"
  }
 ]
