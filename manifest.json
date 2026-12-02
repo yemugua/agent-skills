@@ -275766,5 +275766,59 @@
   "description": "小学生学习习惯养成：作业前置、番茄钟与错题本，代写作业的红线",
   "path": "parenting/xuexi-xiguang-yangcheng/SKILL.md",
   "source_batch": "biz-P20h"
+ },
+ {
+  "slug": "daiikan-fangyuan-kaoyan",
+  "tier": "quality",
+  "category": "home",
+  "name": "中介带看防坑",
+  "description": "识别假房源与低价引流，看房核验清单与费用红线",
+  "path": "home/daiikan-fangyuan-kaoyan/SKILL.md",
+  "source_batch": "biz-P20i"
+ },
+ {
+  "slug": "zhuanzu-tuizu-shouxi",
+  "tier": "quality",
+  "category": "home",
+  "name": "转租退租手续",
+  "description": "转租退租书面确认、水电结清与押金退还流程红线",
+  "path": "home/zhuanzu-tuizu-shouxi/SKILL.md",
+  "source_batch": "biz-P20i"
+ },
+ {
+  "slug": "dianfei-shuifei-fentan",
+  "tier": "quality",
+  "category": "home",
+  "name": "合租水电网费分摊",
+  "description": "合租水电网费按人头/用量分摊算法与代垫追讨边界",
+  "path": "home/dianfei-shuifei-fentan/SKILL.md",
+  "source_batch": "biz-P20i"
+ },
+ {
+  "slug": "zufang-neiwei-weixiu",
+  "tier": "quality",
+  "category": "home",
+  "name": "租屋维修责任划分",
+  "description": "自然损耗与人为损坏维修责任划分与自费大修红线",
+  "path": "home/zufang-neiwei-weixiu/SKILL.md",
+  "source_batch": "biz-P20i"
+ },
+ {
+  "slug": "fangke-dengi-shoufangfang",
+  "tier": "quality",
+  "category": "home",
+  "name": "房东直租防二房东",
+  "description": "产权证委托书核验识别二房东与现金押金红线",
+  "path": "home/fangke-dengi-shoufangfang/SKILL.md",
+  "source_batch": "biz-P20i"
+ },
+ {
+  "slug": "zufang-zhouqi-xugzu",
+  "tier": "quality",
+  "category": "home",
+  "name": "租期续签涨租谈判",
+  "description": "续签涨幅谈判、提前通知期与闪涨赶人应对",
+  "path": "home/zufang-zhouqi-xugzu/SKILL.md",
+  "source_batch": "biz-P20i"
  }
 ]
