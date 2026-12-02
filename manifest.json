@@ -280616,5 +280616,59 @@
   "category": "finance",
   "path": "finance/haoyou-zhuli-bianjie-guizhe-ceyue/SKILL.md",
   "source_batch": "biz-P23t"
+ },
+ {
+  "slug": "diandongche-yutian-qixing-shixin-guizhe",
+  "tier": "quality",
+  "category": "car",
+  "name": "diandongche-yutian-qixing-shixin-guizhe",
+  "description": "电动车雨天骑行守信规则：减速控制/刹车距离/避免积水，含雨天猛捏刹车红线",
+  "path": "car/diandongche-yutian-qixing-shixin-guizhe/SKILL.md",
+  "source_batch": "biz-P23u"
+ },
+ {
+  "slug": "diandongche-dianchi-shouming-yanzhang-fangfa",
+  "tier": "quality",
+  "category": "car",
+  "name": "diandongche-dianchi-shouming-yanzhang-fangfa",
+  "description": "电动车电池寿命延长方法：充放电习惯/冬季保暖/亏电存放，含天天快充红线",
+  "path": "car/diandongche-dianchi-shouming-yanzhang-fangfa/SKILL.md",
+  "source_batch": "biz-P23u"
+ },
+ {
+  "slug": "diandongche-nianjian-liucheng-shiji",
+  "tier": "quality",
+  "category": "car",
+  "name": "diandongche-nianjian-liucheng-shiji",
+  "description": "电动车年检流程时机：牌照/超标车过渡期/材料清单，含过期不检被扣红线",
+  "path": "car/diandongche-nianjian-liucheng-shiji/SKILL.md",
+  "source_batch": "biz-P23u"
+ },
+ {
+  "slug": "diandongche-zairen-guizhe-fenceng",
+  "tier": "quality",
+  "category": "car",
+  "name": "diandongche-zairen-guizhe-fenceng",
+  "description": "电动车载人规则分层：成人/儿童/法规差异，含违规载人被罚红线",
+  "path": "car/diandongche-zairen-guizhe-fenceng/SKILL.md",
+  "source_batch": "biz-P23u"
+ },
+ {
+  "slug": "chongdianzhuang-paichu-guzhang-shunxu",
+  "tier": "quality",
+  "category": "car",
+  "name": "chongdianzhuang-paichu-guzhang-shunxu",
+  "description": "充电桩排除故障顺序：接触不良/卡片余额/报错代码，含硬拔充电枪红线",
+  "path": "car/chongdianzhuang-paichu-guzhang-shunxu/SKILL.md",
+  "source_batch": "biz-P23u"
+ },
+ {
+  "slug": "diandongche-tingfang-anquan-celue",
+  "tier": "quality",
+  "category": "car",
+  "name": "diandongche-tingfang-anquan-celue",
+  "description": "电动车停放安全策略：远离楼道/防盗锁选择/充电位置，含楼道充电过夜红线",
+  "path": "car/diandongche-tingfang-anquan-celue/SKILL.md",
+  "source_batch": "biz-P23u"
  }
 ]
