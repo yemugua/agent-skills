@@ -281894,5 +281894,59 @@
   "tier": "quality",
   "path": "education/lunwen-dabian-fuzhu-cailiao-shijianbiao-ceyue/SKILL.md",
   "source_batch": "biz-P24r"
+ },
+ {
+  "slug": "yurongfu-goumai-chongrong-jihsuan-duibi-guizhe",
+  "name": "羽绒服购买充绒核算对比规则",
+  "description": "羽绒服购买充绒核算对比规则：充绒量/蓬松度/含绒量区别，只看牌子不看参数红线",
+  "category": "home",
+  "tier": "quality",
+  "path": "home/yurongfu-goumai-chongrong-jihsuan-duibi-guizhe/SKILL.md",
+  "source_batch": "biz-P24s"
+ },
+ {
+  "slug": "yurongfu-zhenjia-shibie-guizhe-jiangju-ceyue",
+  "name": "羽绒服真假识别规则讲究策略",
+  "description": "羽绒服真假识别规则讲究策略：吊牌标准/按压回弹/钻绒检查，便宜到离谱红线",
+  "category": "home",
+  "tier": "quality",
+  "path": "home/yurongfu-zhenjia-shibie-guizhe-jiangju-ceyue/SKILL.md",
+  "source_batch": "biz-P24s"
+ },
+ {
+  "slug": "chongfengyi-yingruan-shiying-panduan-fenceng-guizhe",
+  "name": "冲锋衣硬软适应判断分层规则",
+  "description": "冲锋衣硬软适应判断分层规则：硬壳防暴雨/软壳透气/抓绒内胆，夏天硬壳捂汗红线",
+  "category": "home",
+  "tier": "quality",
+  "path": "home/chongfengyi-yingruan-shiying-panduan-fenceng-guizhe/SKILL.md",
+  "source_batch": "biz-P24s"
+ },
+ {
+  "slug": "yurongfu-shouna-yaqi-cunchang-shijianbiao-guizhe",
+  "name": "羽绒服收纳压气存放时间表规则",
+  "description": "羽绒服收纳压气存放时间表规则：悬挂为主/压缩袋禁忌/防潮剂，压缩长期存放红线",
+  "category": "home",
+  "tier": "quality",
+  "path": "home/yurongfu-shouna-yaqi-cunchang-shijianbiao-guizhe/SKILL.md",
+  "source_batch": "biz-P24s"
+ },
+ {
+  "slug": "chongfengyi-xi-dian-fangfa-jiangju-shixin-guizhe",
+  "name": "冲锋衣洗点方法讲究守新规则",
+  "description": "冲锋衣洗点方法讲究守新规则：中性洗剂/防水涂层/机洗禁忌，普通洗衣粉洗坏涂层红线",
+  "category": "home",
+  "tier": "quality",
+  "path": "home/chongfengyi-xi-dian-fangfa-jiangju-shixin-guizhe/SKILL.md",
+  "source_batch": "biz-P24s"
+ },
+ {
+  "slug": "zhuarong-yifu-qiqiu-shouli-fangfa-guizhe-ceyue",
+  "name": "抓绒衣服起球处理方法规则策略",
+  "description": "抓绒衣服起球处理方法规则策略：修剪器/减少摩擦/洗涤翻面，用手撕扯红线",
+  "category": "home",
+  "tier": "quality",
+  "path": "home/zhuarong-yifu-qiqiu-shouli-fangfa-guizhe-ceyue/SKILL.md",
+  "source_batch": "biz-P24s"
  }
 ]
