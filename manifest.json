@@ -274813,5 +274813,53 @@
   "version": "2.0.0",
   "source_batch": "biz-P19p",
   "path": "health/buya-hou-yanghu/SKILL.md"
+ },
+ {
+  "tier": "quality",
+  "category": "side-hustle",
+  "name": "qishou-baoxian-yuweiquan",
+  "description": "骑手保险与事故维权：三者险/意外险理赔，冲单闯红灯红线",
+  "path": "side-hustle/qishou-baoxian-yuweiquan/SKILL.md",
+  "source_batch": "biz-P19q"
+ },
+ {
+  "tier": "quality",
+  "category": "side-hustle",
+  "name": "wangyueche-hegui-hongxian2",
+  "description": "网约车合规与抽成：双证办理/抽成比例算例，无证运营处罚红线",
+  "path": "side-hustle/wangyueche-hegui-hongxian2/SKILL.md",
+  "source_batch": "biz-P19q"
+ },
+ {
+  "tier": "quality",
+  "category": "side-hustle",
+  "name": "hulala-siji-jiedan",
+  "description": "同城货运接单：货拉拉/滴滴货运比价，搬运费谈价红线",
+  "path": "side-hustle/hulala-siji-jiedan/SKILL.md",
+  "source_batch": "biz-P19q"
+ },
+ {
+  "tier": "quality",
+  "category": "side-hustle",
+  "name": "siji-jiankang-zheng",
+  "description": "司机健康证与体检：从业资格体检项目，带病运营红线",
+  "path": "side-hustle/siji-jiankang-zheng/SKILL.md",
+  "source_batch": "biz-P19q"
+ },
+ {
+  "tier": "quality",
+  "category": "side-hustle",
+  "name": "daijia-yunjing-shenhe",
+  "description": "代驾与货运司机审核：驾龄/犯罪记录门槛，挂靠黑中介红线",
+  "path": "side-hustle/daijia-yunjing-shenhe/SKILL.md",
+  "source_batch": "biz-P19q"
+ },
+ {
+  "tier": "quality",
+  "category": "side-hustle",
+  "name": "cheliang-guakao-fengxian",
+  "description": "车辆挂靠风险：挂靠费/保险理赔，个体vs挂靠算例",
+  "path": "side-hustle/cheliang-guakao-fengxian/SKILL.md",
+  "source_batch": "biz-P19q"
  }
 ]
