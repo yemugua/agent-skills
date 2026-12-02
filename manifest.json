@@ -278198,5 +278198,59 @@
   "description": "后备箱按重下轻上分层收纳并固定，严禁堆放易燃易爆品。",
   "path": "car/houbeixiang-shouna-guizhe/SKILL.md",
   "source_batch": "biz-P22a"
+ },
+ {
+  "slug": "laoren-zhinengji-jiaoxue",
+  "tier": "quality",
+  "category": "home",
+  "name": "老人智能机教学",
+  "description": "教老人用好智能手机：字体放大、常用APP上桌面、防误触设置，一次教学长期受用。",
+  "path": "home/laoren-zhinengji-jiaoxue/SKILL.md",
+  "source_batch": "biz-P22b"
+ },
+ {
+  "slug": "laoren-jiaofei-daiban-types",
+  "tier": "quality",
+  "category": "home",
+  "name": "老人缴费代办",
+  "description": "子女远程代缴水电燃气/电视费的操作清单与提醒节奏，别再让老人跑营业厅。",
+  "path": "home/laoren-jiaofei-daiban-types/SKILL.md",
+  "source_batch": "biz-P22b"
+ },
+ {
+  "slug": "laoren-guahao-daiban",
+  "tier": "quality",
+  "category": "home",
+  "name": "老人挂号代办",
+  "description": "帮老人挂号：公众号代约优先级、现场窗口兜底策略，识别号贩子加价。",
+  "path": "home/laoren-guahao-daiban/SKILL.md",
+  "source_batch": "biz-P22b"
+ },
+ {
+  "slug": "zhangdan-daiban-shouquan-fangfan",
+  "tier": "quality",
+  "category": "home",
+  "name": "账单代办授权防范",
+  "description": "子女代管账单前的授权设置：亲情卡限额、代扣开关排查，防止无限额代扣。",
+  "path": "home/zhangdan-daiban-shouquan-fangfan/SKILL.md",
+  "source_batch": "biz-P22b"
+ },
+ {
+  "slug": "laoren-fangzha-tixing-shezhi",
+  "tier": "quality",
+  "category": "home",
+  "name": "老人防诈提醒设置",
+  "description": "给老人手机装上防诈闸门：转账延时到账、亲情账户提醒、来电预警逐项设置。",
+  "path": "home/laoren-fangzha-tixing-shezhi/SKILL.md",
+  "source_batch": "biz-P22b"
+ },
+ {
+  "slug": "jiaren-zhanghu-shouquan-types",
+  "tier": "quality",
+  "category": "home",
+  "name": "家人账户授权分级",
+  "description": "家庭账户授权分三级管理：查看/支付/管理各归其位，杜绝共享支付密码。",
+  "path": "home/jiaren-zhanghu-shouquan-types/SKILL.md",
+  "source_batch": "biz-P22b"
  }
 ]
