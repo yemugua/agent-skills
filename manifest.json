@@ -281624,5 +281624,59 @@
   "category": "home",
   "path": "home/youwug-daoju-qingxi-anquan-liucheng-jiangju/SKILL.md",
   "source_batch": "biz-P24m"
+ },
+ {
+  "slug": "baoxian-jiaknggaozhish-guizhe-shixin-ceyue",
+  "name": "保险健康告知规则守信策略",
+  "description": "保险健康告知规则守信策略：如实告知/既往病史/智能核保，隐瞒病史理赔被拒红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/baoxian-jiaknggaozhish-guizhe-shixin-ceyue/SKILL.md",
+  "source_batch": "biz-P24n"
+ },
+ {
+  "slug": "dengdaiqi-nei-jiuji-shijianbiao-guizhe-fenceng",
+  "name": "等待期内就医时间表规则分层",
+  "description": "等待期内就医时间表规则分层：等待期定义/医疗险与重疾险差异/复诊影响，等待期体检出病隐瞒红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/dengdaiqi-nei-jiuji-shijianbiao-guizhe-fenceng/SKILL.md",
+  "source_batch": "biz-P24n"
+ },
+ {
+  "slug": "baodan-xufei-koukuan-shijian-jiangju-guizhe",
+  "name": "保单续费扣款时间讲究规则",
+  "description": "保单续费扣款时间讲究规则：宽限期60天/自动扣款余额/失效复效，忘缴导致保单失效红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/baodan-xufei-koukuan-shijian-jiangju-guizhe/SKILL.md",
+  "source_batch": "biz-P24n"
+ },
+ {
+  "slug": "baoxian-mianpeie-duibi-jihsuan-fangfa-guizhe",
+  "name": "保险免赔额对比核算方法规则",
+  "description": "保险免赔额对比核算方法规则：百万医疗1万免赔/门诊险0免赔/费率差异，只看保费不看免赔红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/baoxian-mianpeie-duibi-jihsuan-fangfa-guizhe/SKILL.md",
+  "source_batch": "biz-P24n"
+ },
+ {
+  "slug": "lipei-cailiao-zhunbei-shijianbiao-shixin-ceyue",
+  "name": "理赔材料准备时间表守信策略",
+  "description": "理赔材料准备时间表守信策略：出院小结/发票原件/病历复印，资料丢失补办难红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/lipei-cailiao-zhunbei-shijianbiao-shixin-ceyue/SKILL.md",
+  "source_batch": "biz-P24n"
+ },
+ {
+  "slug": "baodan-nian-du-jianshi-shijian-ceyue-jiangju",
+  "name": "保单年度检视时间策略讲究",
+  "description": "保单年度检视时间策略讲究：每年生日检视/保额缺口/受益人更新，买完不管红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/baodan-nian-du-jianshi-shijian-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P24n"
  }
 ]
