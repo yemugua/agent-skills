@@ -276573,5 +276573,53 @@
   "source_batch": "biz-P20w",
   "path": "car/xuedi-jiashi-taolian/SKILL.md",
   "description": "雪地驾驶技巧：雪地胎/缓刹缓油/坡道通过，含急刹急转红线"
+ },
+ {
+  "slug": "chongwu-zuoche-anquan",
+  "name": "宠物坐车安全：航空箱固定/晕车应对，散养车内红线",
+  "category": "pet",
+  "tier": "quality",
+  "path": "pet/chongwu-zuoche-anquan/SKILL.md",
+  "source_batch": "biz-P20x"
+ },
+ {
+  "slug": "xiechong-chuxing-gongyuan",
+  "name": "携宠进公园与餐厅：携宠入内规定，犬只不牵绳红线",
+  "category": "pet",
+  "tier": "quality",
+  "path": "pet/xiechong-chuxing-gongyuan/SKILL.md",
+  "source_batch": "biz-P20x"
+ },
+ {
+  "slug": "chongwu-lvguan-xuanze",
+  "name": "宠物旅馆选择：资质/监控/保险，口头寄养约定红线",
+  "category": "pet",
+  "tier": "quality",
+  "path": "pet/chongwu-lvguan-xuanze/SKILL.md",
+  "source_batch": "biz-P20x"
+ },
+ {
+  "slug": "chongwu-juiyang-xieyi",
+  "name": "宠物寄养协议：饮食/医疗授权条款，紧急联系缺失红线",
+  "category": "pet",
+  "tier": "quality",
+  "path": "pet/chongwu-juiyang-xieyi/SKILL.md",
+  "source_batch": "biz-P20x"
+ },
+ {
+  "slug": "chongwu-shiyao-jinji",
+  "name": "宠物误食急救：催吐禁忌/送医时机，民间偏方红线",
+  "category": "pet",
+  "tier": "quality",
+  "path": "pet/chongwu-shiyao-jinji/SKILL.md",
+  "source_batch": "biz-P20x"
+ },
+ {
+  "slug": "chongwu-quchong-shijianbiao",
+  "name": "犬猫驱虫日历：体内外周期/体重剂量，超量用药红线",
+  "category": "pet",
+  "tier": "quality",
+  "path": "pet/chongwu-quchong-shijianbiao/SKILL.md",
+  "source_batch": "biz-P20x"
  }
 ]
