@@ -276036,5 +276036,59 @@
   "category": "safety",
   "path": "safety/kuaidi-yin-si-fangfan/SKILL.md",
   "source_batch": "biz-P20m"
+ },
+ {
+  "slug": "huoguo-zhanliao-dapei",
+  "name": "火锅蘸料调配",
+  "description": "麻酱/油碟配比与澥法，生蛋蘸料沙门氏菌红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/huoguo-zhanliao-dapei/SKILL.md",
+  "source_batch": "biz-P20n"
+ },
+ {
+  "slug": "jiating-hongbei-kaoxiang",
+  "name": "家庭烘焙烤箱",
+  "description": "温度校准与模具选择，生食不熟风险红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/jiating-hongbei-kaoxiang/SKILL.md",
+  "source_batch": "biz-P20n"
+ },
+ {
+  "slug": "dianfanbao-liaoli-shipu",
+  "name": "电饭煲料理食谱",
+  "description": "焖饭蛋糕时间配比，干烧空锅火灾红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/dianfanbao-liaoli-shipu/SKILL.md",
+  "source_batch": "biz-P20n"
+ },
+ {
+  "slug": "paozi-yancai-zizhi",
+  "name": "腌菜泡菜自制",
+  "description": "盐量比与发酵天数，亚硝酸盐峰值期红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/paozi-yancai-zizhi/SKILL.md",
+  "source_batch": "biz-P20n"
+ },
+ {
+  "slug": "zizhi-luwei-baoxian",
+  "name": "自制卤味保存",
+  "description": "老卤养护与冷藏期限，隔夜常温红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/zizhi-luwei-baoxian/SKILL.md",
+  "source_batch": "biz-P20n"
+ },
+ {
+  "slug": "shaokao-huiwai-quan",
+  "name": "家庭烧烤安全",
+  "description": "炭火选址与灭火准备，室内烧烤一氧化碳红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/shaokao-huiwai-quan/SKILL.md",
+  "source_batch": "biz-P20n"
  }
 ]
