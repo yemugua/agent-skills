@@ -279752,5 +279752,59 @@
   "path": "education/jiaoshi-zigezheng-bekao-jiezhou/SKILL.md",
   "source_batch": "biz-P23d",
   "tier": "quality"
+ },
+ {
+  "slug": "jiazhao-kaoshi-liucheng-daiji",
+  "tier": "quality",
+  "category": "car",
+  "name": "jiazhao-kaoshi-liucheng-daiji",
+  "description": "驾照考试流程带机：四科节点与预约技巧，考场作弊红线",
+  "path": "car/jiazhao-kaoshi-liucheng-daiji/SKILL.md",
+  "source_batch": "biz-P23e"
+ },
+ {
+  "slug": "jiaxiao-baoming-bijia-kaocha",
+  "tier": "quality",
+  "category": "car",
+  "name": "jiaxiao-baoming-bijia-kaocha",
+  "description": "驾校报名比价考察：资质/教练口碑/隐性收费，低价全包加价红线",
+  "path": "car/jiaxiao-baoming-bijia-kaocha/SKILL.md",
+  "source_batch": "biz-P23e"
+ },
+ {
+  "slug": "jiazhao-guake-buke-celue",
+  "tier": "quality",
+  "category": "car",
+  "name": "jiazhao-guake-buke-celue",
+  "description": "驾考挂科补考策略：次数限制/间隔期/心态，重金买过红线",
+  "path": "car/jiazhao-guake-buke-celue/SKILL.md",
+  "source_batch": "biz-P23e"
+ },
+ {
+  "slug": "xueche-feiyong-yusuan-fenceng",
+  "tier": "quality",
+  "category": "car",
+  "name": "xueche-feiyong-yusuan-fenceng",
+  "description": "学车费用预算分层：报名费/补考费/模拟费，中途加项红线",
+  "path": "car/xueche-feiyong-yusuan-fenceng/SKILL.md",
+  "source_batch": "biz-P23e"
+ },
+ {
+  "slug": "xinshou-shanglu-peilian-shiji",
+  "tier": "quality",
+  "category": "car",
+  "name": "xinshou-shanglu-peilian-shiji",
+  "description": "新手上路陪练时机：陪练选择/练车路线，无陪练直接上路红线",
+  "path": "car/xinshou-shanglu-peilian-shiji/SKILL.md",
+  "source_batch": "biz-P23e"
+ },
+ {
+  "slug": "jiazhao-shiyongqi-neibui-guizhe",
+  "tier": "quality",
+  "category": "car",
+  "name": "jiazhao-shiyongqi-neibui-guizhe",
+  "description": "驾照实习期内部规则：实习标志/扣分规则，实习期上高速无陪同红线",
+  "path": "car/jiazhao-shiyongqi-neibui-guizhe/SKILL.md",
+  "source_batch": "biz-P23e"
  }
 ]
