@@ -277154,5 +277154,59 @@
   "tier": "quality",
   "path": "home/jiazheng-hetong-bixie/SKILL.md",
   "source_batch": "biz-P21h"
+ },
+ {
+  "slug": "tijian-taocan-zixuan-jiajian",
+  "name": "体检套餐自选加减",
+  "description": "体检套餐自选加减：必选项目保留/营销溢价项目剔除方法，豪华套餐溢价红线",
+  "category": "health",
+  "tier": "quality",
+  "path": "health/tijian-taocan-zixuan-jiajian/SKILL.md",
+  "source_batch": "biz-P21i"
+ },
+ {
+  "slug": "hpv-shicha-jiange",
+  "name": "HPV筛查间隔",
+  "description": "HPV筛查间隔：TCT联合HPV检测/年龄对应频次，过度筛查红线",
+  "category": "health",
+  "tier": "quality",
+  "path": "health/hpv-shicha-jiange/SKILL.md",
+  "source_batch": "biz-P21i"
+ },
+ {
+  "slug": "ruxian-ziwo-jiancha-shijian",
+  "name": "乳腺自检时机",
+  "description": "乳腺自检时机：月经结束后一周触诊/正确手法，自检替代筛查红线",
+  "category": "health",
+  "tier": "quality",
+  "path": "health/ruxian-ziwo-jiancha-shijian/SKILL.md",
+  "source_batch": "biz-P21i"
+ },
+ {
+  "slug": "weichangjing-shiyi-renqun",
+  "name": "胃肠镜适用人群",
+  "description": "胃肠镜适用人群：40岁起点/高危人群提前与无痛选择，恐惧拖延红线",
+  "category": "health",
+  "tier": "quality",
+  "path": "health/weichangjing-shiyi-renqun/SKILL.md",
+  "source_batch": "biz-P21i"
+ },
+ {
+  "slug": "gubuy-yundong-kangfu",
+  "name": "骨密度运动康复",
+  "description": "骨密度运动康复：负重运动/平衡训练处方，剧烈跳跃红线",
+  "category": "health",
+  "tier": "quality",
+  "path": "health/gubuy-yundong-kangfu/SKILL.md",
+  "source_batch": "biz-P21i"
+ },
+ {
+  "slug": "manxing-shenzang-yinshi",
+  "name": "慢性肾病饮食",
+  "description": "慢性肾病饮食：蛋白限量计算/低磷低钾清单，乱吃补品红线",
+  "category": "health",
+  "tier": "quality",
+  "path": "health/manxing-shenzang-yinshi/SKILL.md",
+  "source_batch": "biz-P21i"
  }
 ]
