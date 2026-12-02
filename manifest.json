@@ -281570,5 +281570,59 @@
   "description": "云端自动/电脑定期/照片单独备份对比，只靠云不验证红线",
   "path": "tech/shouji-beifen-liangzhong-fangfa-duibi-guizhe/SKILL.md",
   "source_batch": "biz-P24l"
+ },
+ {
+  "slug": "chufang-xiashuidao-youwu-yufang-shijianbiao-guizhe",
+  "name": "厨房下水道油污预防时间表规则",
+  "description": "厨房下水道油污预防时间表规则：可执行步骤、算例与红线清单",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/chufang-xiashuidao-youwu-yufang-shijianbiao-guizhe/SKILL.md",
+  "source_batch": "biz-P24m"
+ },
+ {
+  "slug": "chufang-daoju-baoyang-mo-daoshi-shixin-guizhe",
+  "name": "厨房刀具保养磨刀石守信规则",
+  "description": "厨房刀具保养磨刀石守信规则：可执行步骤、算例与红线清单",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/chufang-daoju-baoyang-mo-daoshi-shixin-guizhe/SKILL.md",
+  "source_batch": "biz-P24m"
+ },
+ {
+  "slug": "zhenban-xiaodu-caizhi-fenli-jiangju-ceyue",
+  "name": "砧板消毒材质分层讲究策略",
+  "description": "砧板消毒材质分层讲究策略：可执行步骤、算例与红线清单",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/zhenban-xiaodu-caizhi-fenli-jiangju-ceyue/SKILL.md",
+  "source_batch": "biz-P24m"
+ },
+ {
+  "slug": "chufang-mabu-fenqu-weisheng-guizhe-fenceng",
+  "name": "厨房抹布分区卫生规则分层",
+  "description": "厨房抹布分区卫生规则分层：可执行步骤、算例与红线清单",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/chufang-mabu-fenqu-weisheng-guizhe-fenceng/SKILL.md",
+  "source_batch": "biz-P24m"
+ },
+ {
+  "slug": "chufang-laji-fenlei-shixin-liucheng-guizhe",
+  "name": "厨房垃圾分类守信流程规则",
+  "description": "厨房垃圾分类守信流程规则：可执行步骤、算例与红线清单",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/chufang-laji-fenlei-shixin-liucheng-guizhe/SKILL.md",
+  "source_batch": "biz-P24m"
+ },
+ {
+  "slug": "youwug-daoju-qingxi-anquan-liucheng-jiangju",
+  "name": "油污灶具清洁安全流程讲究",
+  "description": "油污灶具清洁安全流程讲究：可执行步骤、算例与红线清单",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/youwug-daoju-qingxi-anquan-liucheng-jiangju/SKILL.md",
+  "source_batch": "biz-P24m"
  }
 ]
