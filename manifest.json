@@ -277316,5 +277316,59 @@
   "description": "智能家电隐私：麦克风/数据上传管理与语音误唤醒红线。含可执行步骤、精确算例与话术模板，规避常见陷阱。",
   "path": "tech/shengxian-jiadian-yinhsi/SKILL.md",
   "source_batch": "biz-P21k"
+ },
+ {
+  "slug": "jianzhi-baoshui-luujing",
+  "tier": "quality",
+  "category": "finance",
+  "name": "兼职报税：劳务报酬预扣/汇算，代开假发票红线",
+  "description": "兼职报税：劳务报酬预扣/汇算，代开假发票红线。含可执行步骤、精确算例与话术模板，规避常见陷阱。",
+  "path": "finance/jianzhi-baoshui-luujing/SKILL.md",
+  "source_batch": "biz-P21l"
+ },
+ {
+  "slug": "gaofei-nashui-jisuan",
+  "tier": "quality",
+  "category": "finance",
+  "name": "稿费纳税：酬金所得/优惠算例，漏报追缴红线",
+  "description": "稿费纳税：酬金所得/优惠算例，漏报追缴红线。含可执行步骤、精确算例与话术模板，规避常见陷阱。",
+  "path": "finance/gaofei-nashui-jisuan/SKILL.md",
+  "source_batch": "biz-P21l"
+ },
+ {
+  "slug": "ziyouzhiye-baoshu-shenbao",
+  "tier": "quality",
+  "category": "finance",
+  "name": "自由职业报税：经营所得/劳务分类，隐匿收入红线",
+  "description": "自由职业报税：经营所得/劳务分类，隐匿收入红线。含可执行步骤、精确算例与话术模板，规避常见陷阱。",
+  "path": "finance/ziyouzhiye-baoshu-shenbao/SKILL.md",
+  "source_batch": "biz-P21l"
+ },
+ {
+  "slug": "dabing-yibao-ercl-baoxiao",
+  "tier": "quality",
+  "category": "finance",
+  "name": "大额二次报销：起付线/封顶线算例，发票遗失红线",
+  "description": "大额二次报销：起付线/封顶线算例，发票遗失红线。含可执行步骤、精确算例与话术模板，规避常见陷阱。",
+  "path": "finance/dabing-yibao-ercl-baoxiao/SKILL.md",
+  "source_batch": "biz-P21l"
+ },
+ {
+  "slug": "yibao-yidong-yudi-shiyong",
+  "tier": "quality",
+  "category": "finance",
+  "name": "异地就医备案：直接结算/垫付报销，未备案降比红线",
+  "description": "异地就医备案：直接结算/垫付报销，未备案降比红线。含可执行步骤、精确算例与话术模板，规避常见陷阱。",
+  "path": "finance/yibao-yidong-yudi-shiyong/SKILL.md",
+  "source_batch": "biz-P21l"
+ },
+ {
+  "slug": "gongshang-baoxian-shending-jiuge",
+  "tier": "quality",
+  "category": "finance",
+  "name": "工伤认定申请：48小时规则/举证，私了放弃认定红线",
+  "description": "工伤认定申请：48小时规则/举证，私了放弃认定红线。含可执行步骤、精确算例与话术模板，规避常见陷阱。",
+  "path": "finance/gongshang-baoxian-shending-jiuge/SKILL.md",
+  "source_batch": "biz-P21l"
  }
 ]
