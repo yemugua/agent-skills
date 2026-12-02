@@ -275442,5 +275442,59 @@
   "description": "装修扰民法定时段表与物业备案流程，含夜间施工红线",
   "path": "home/zhuangxiu-raomin-shijian/SKILL.md",
   "source_batch": "biz-P20b"
+ },
+ {
+  "slug": "cainiao-guoguo-jijian",
+  "tier": "quality",
+  "category": "travel",
+  "name": "菜鸟裹裹寄件比价",
+  "description": "菜鸟裹裹上门/自寄比价与省钱寄法，含贵重不保价红线",
+  "path": "travel/cainiao-guoguo-jijian/SKILL.md",
+  "source_batch": "biz-P20c"
+ },
+ {
+  "slug": "kuaidi-baojia-eliyuan",
+  "tier": "quality",
+  "category": "travel",
+  "name": "快递保价额度",
+  "description": "快递保价费率与理赔上限测算，含口头保价红线",
+  "path": "travel/kuaidi-baojia-eliyuan/SKILL.md",
+  "source_batch": "biz-P20c"
+ },
+ {
+  "slug": "jiguan-haiwai-jixuan",
+  "tier": "quality",
+  "category": "travel",
+  "name": "海外集运渠道",
+  "description": "海外集运体积重计费与合并箱省钱，含仿牌清关红线",
+  "path": "travel/jiguan-haiwai-jixuan/SKILL.md",
+  "source_batch": "biz-P20c"
+ },
+ {
+  "slug": "haitao-zhuanhuo-baoshui",
+  "tier": "quality",
+  "category": "travel",
+  "name": "海淘转运避税",
+  "description": "海淘行邮税申报策略与含税渠道选择，含低报被查红线",
+  "path": "travel/haitao-zhuanhuo-baoshui/SKILL.md",
+  "source_batch": "biz-P20c"
+ },
+ {
+  "slug": "haiguan-koujian-chuli",
+  "tier": "quality",
+  "category": "travel",
+  "name": "海关扣件处理",
+  "description": "海关扣件补税申诉全流程，含弃件风险红线",
+  "path": "travel/haiguan-koujian-chuli/SKILL.md",
+  "source_batch": "biz-P20c"
+ },
+ {
+  "slug": "tuanyun-jiupin-shengqian",
+  "tier": "quality",
+  "category": "travel",
+  "name": "国际拼邮省钱",
+  "description": "国际拼邮费用分摊与时效对比，含私人代收红线",
+  "path": "travel/tuanyun-jiupin-shengqian/SKILL.md",
+  "source_batch": "biz-P20c"
  }
 ]
