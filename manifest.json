@@ -274393,5 +274393,65 @@
   "version": "2.0.0",
   "source_batch": "biz-P19i",
   "path": "side-hustle/daijia-guzhang-shangmen/SKILL.md"
+ },
+ {
+  "slug": "dianti-weixiu-jijin",
+  "category": "legal",
+  "name": "电梯维修基金申请",
+  "description": "电梯维修基金申请：业主表决比例/使用流程，物业挪用红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19j",
+  "path": "legal/dianti-weixiu-jijin/SKILL.md"
+ },
+ {
+  "slug": "yanggou-raolin-tousu",
+  "category": "legal",
+  "name": "养犬扰邻投诉",
+  "description": "养犬扰邻投诉：犬证/限养区/伤人责任，禁养犬种红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19j",
+  "path": "legal/yanggou-raolin-tousu/SKILL.md"
+ },
+ {
+  "slug": "xiaoqu-gonggong-shouyi",
+  "category": "legal",
+  "name": "小区公共收益追讨",
+  "description": "小区公共收益追讨：广告位/停车费归属算账，物业侵占追讨。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19j",
+  "path": "legal/xiaoqu-gonggong-shouyi/SKILL.md"
+ },
+ {
+  "slug": "yezhu-weiyuanhui-chengli",
+  "category": "legal",
+  "name": "业委会成立与换届",
+  "description": "业委会成立与换届：发起比例/备案流程，物业阻挠应对。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19j",
+  "path": "legal/yezhu-weiyuanhui-chengli/SKILL.md"
+ },
+ {
+  "slug": "wuye-hetong-xufeiang",
+  "category": "legal",
+  "name": "物业服务合同到期",
+  "description": "物业服务合同到期：续聘/解聘/招标，物业断服红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19j",
+  "path": "legal/wuye-hetong-xufeiang/SKILL.md"
+ },
+ {
+  "slug": "zhuangxiu-baozhengjin-tui",
+  "category": "legal",
+  "name": "装修押金与物业管控",
+  "description": "装修押金与物业管控：押金退还时限/违规扣款，乱收费红线。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P19j",
+  "path": "legal/zhuangxiu-baozhengjin-tui/SKILL.md"
  }
 ]
