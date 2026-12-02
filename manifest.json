@@ -276722,5 +276722,59 @@
   "tier": "quality",
   "path": "legal/falv-zixun-qudao-bijia/SKILL.md",
   "source_batch": "biz-P20z"
+ },
+ {
+  "slug": "huoguodian-kaidian-chengben",
+  "category": "startup",
+  "name": "火锅店开店成本测算",
+  "description": "火锅店开店成本测算：锅底毛利/翻台率算例，旺季转让费红线。",
+  "tier": "quality",
+  "path": "startup/huoguodian-kaidian-chengben/SKILL.md",
+  "source_batch": "biz-P21a"
+ },
+ {
+  "slug": "zizhucan-liucu-shukong",
+  "category": "startup",
+  "name": "自助餐成本控制",
+  "description": "自助餐成本控制：损耗率/补菜节奏算例，食材过期红线。",
+  "tier": "quality",
+  "path": "startup/zizhucan-liucu-shukong/SKILL.md",
+  "source_batch": "biz-P21a"
+ },
+ {
+  "slug": "wanghongdian-paidui-yunying",
+  "category": "startup",
+  "name": "网红店排队运营",
+  "description": "网红店排队运营：取号机制/过号策略算例，雇人排队红线。",
+  "tier": "quality",
+  "path": "startup/wanghongdian-paidui-yunying/SKILL.md",
+  "source_batch": "biz-P21a"
+ },
+ {
+  "slug": "waimai-choudan-huodong",
+  "category": "startup",
+  "name": "外卖满减活动设计",
+  "description": "外卖满减设计：凑单/客单价提升算例，虚高原价红线。",
+  "tier": "quality",
+  "path": "startup/waimai-choudan-huodong/SKILL.md",
+  "source_batch": "biz-P21a"
+ },
+ {
+  "slug": "canting-youhuijuan-hegui",
+  "category": "startup",
+  "name": "餐饮优惠券合规",
+  "description": "餐饮优惠券合规：使用规则/有效期写法，门槛模糊红线。",
+  "tier": "quality",
+  "path": "startup/canting-youhuijuan-hegui/SKILL.md",
+  "source_batch": "biz-P21a"
+ },
+ {
+  "slug": "tangshi-daobao-shouqu",
+  "category": "startup",
+  "name": "堂食打包收费告知",
+  "description": "堂食打包收费：餐位费/打包费告知方式与算例，未告知收费红线。",
+  "tier": "quality",
+  "path": "startup/tangshi-daobao-shouqu/SKILL.md",
+  "source_batch": "biz-P21a"
  }
 ]
