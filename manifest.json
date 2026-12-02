@@ -279128,5 +279128,59 @@
   "category": "startup",
   "path": "startup/ershou-zixingche-yushuan-dingjia/SKILL.md",
   "source_batch": "biz-P22r"
+ },
+ {
+  "slug": "qingwei-cashang-niushang-chuli",
+  "name": "轻微擦伤扭伤处理",
+  "description": "擦伤冲洗消毒与扭伤RICE原则的居家处置规范，含红药水紫药水红线。",
+  "tier": "quality",
+  "category": "safety",
+  "path": "safety/qingwei-cashang-niushang-chuli/SKILL.md",
+  "source_batch": "biz-P22s"
+ },
+ {
+  "slug": "yanjing-jinyiwu-chuli-guizhe",
+  "name": "眼睛进异物处理规则",
+  "description": "眼睛进异物时眨眼冲水的正确处置与就医时机，含镊子夹深层异物红线。",
+  "tier": "quality",
+  "category": "safety",
+  "path": "safety/yanjing-jinyiwu-chuli-guizhe/SKILL.md",
+  "source_batch": "biz-P22s"
+ },
+ {
+  "slug": "dongshang-chuli-jinji-panduan",
+  "name": "冻伤紧急判断",
+  "description": "冻伤分度判断与复温手法及就医指征，含雪搓或火烤红线。",
+  "tier": "quality",
+  "category": "safety",
+  "path": "safety/dongshang-chuli-jinji-panduan/SKILL.md",
+  "source_batch": "biz-P22s"
+ },
+ {
+  "slug": "yishang-huaxie-panduan",
+  "name": "噎食滑跌判断",
+  "description": "噎食呛咳力度评估与腹部冲击操作要点，含倒挂控水红线。",
+  "tier": "quality",
+  "category": "safety",
+  "path": "safety/yishang-huaxie-panduan/SKILL.md",
+  "source_batch": "biz-P22s"
+ },
+ {
+  "slug": "diejiao-pengzhuang-hou-guancha",
+  "name": "跌跤碰撞后观察",
+  "description": "跌跤碰撞后头颈损伤信号的观察要点与观察时长，含立即扶起活动颈部红线。",
+  "tier": "quality",
+  "category": "safety",
+  "path": "safety/diejiao-pengzhuang-hou-guancha/SKILL.md",
+  "source_batch": "biz-P22s"
+ },
+ {
+  "slug": "yishao-tangshang-cushil-shijianbiao",
+  "name": "一烧烫伤处置时间表",
+  "description": "烧烫伤冲水时长与衣物处置的时间表，含涂香油牙膏红线。",
+  "tier": "quality",
+  "category": "safety",
+  "path": "safety/yishao-tangshang-cushil-shijianbiao/SKILL.md",
+  "source_batch": "biz-P22s"
  }
 ]
