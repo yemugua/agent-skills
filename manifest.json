@@ -278144,5 +278144,59 @@
   "description": "过度依赖数据焦虑",
   "path": "health/shuimian-jilu-shouji-yisuo/SKILL.md",
   "source_batch": "biz-P21z"
+ },
+ {
+  "slug": "xinchche-mohe-shijianbiao",
+  "name": "新车磨合时间表：转速/速度/首保节点",
+  "tier": "quality",
+  "category": "car",
+  "description": "新车磨合期按里程分三段控制转速与车速，禁止地板油拉高转红线。",
+  "path": "car/xinchche-mohe-shijianbiao/SKILL.md",
+  "source_batch": "biz-P22a"
+ },
+ {
+  "slug": "shigu-paizhao-liucheng",
+  "name": "事故拍照流程：全景/碰撞点/车牌证据",
+  "tier": "quality",
+  "category": "car",
+  "description": "事故现场按全景-碰撞点-车牌-环境四步拍照留证，私了不留证是红线。",
+  "path": "car/shigu-paizhao-liucheng/SKILL.md",
+  "source_batch": "biz-P22a"
+ },
+ {
+  "slug": "nuoche-ma-fangdong-yisii",
+  "name": "挪车码防骑隐私：虚拟号/店铺遮挡",
+  "tier": "quality",
+  "category": "car",
+  "description": "挪车码用虚拟号中转防信息泄露，店铺遮挡真实手机号，裸留真实号码是红线。",
+  "path": "car/nuoche-ma-fangdong-yisii/SKILL.md",
+  "source_batch": "biz-P22a"
+ },
+ {
+  "slug": "che-nei-chongdian-anquan",
+  "name": "车内充电安全：功率匹配/熄火用电",
+  "tier": "quality",
+  "category": "car",
+  "description": "车内充电按点烟器/USB功率匹配设备，熄火前断电，长接劣质线是红线。",
+  "path": "car/che-nei-chongdian-anquan/SKILL.md",
+  "source_batch": "biz-P22a"
+ },
+ {
+  "slug": "cheliang-changqi-tongzhi-jiacche",
+  "name": "车辆长期停放检查：电瓶/胎压/油液",
+  "tier": "quality",
+  "category": "car",
+  "description": "车辆长期停放前做电瓶/胎压/油液/位置四项处理，长期停放完全断电是红线。",
+  "path": "car/cheliang-changqi-tongzhi-jiacche/SKILL.md",
+  "source_batch": "biz-P22a"
+ },
+ {
+  "slug": "houbeixiang-shouna-guizhe",
+  "name": "后备箱收纳规则：重物固定/易燃品",
+  "tier": "quality",
+  "category": "car",
+  "description": "后备箱按重下轻上分层收纳并固定，严禁堆放易燃易爆品。",
+  "path": "car/houbeixiang-shouna-guizhe/SKILL.md",
+  "source_batch": "biz-P22a"
  }
 ]
