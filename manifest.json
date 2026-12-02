@@ -276519,5 +276519,59 @@
   "description": "加湿器水质选择：要点、算例与红线。",
   "path": "home/jiashigi-shuizhi-fangfan/SKILL.md",
   "source_batch": "biz-P20v"
+ },
+ {
+  "slug": "nuoche-dianhua-liuzi",
+  "name": "nuoche-dianhua-liuzi",
+  "tier": "quality",
+  "category": "car",
+  "source_batch": "biz-P20w",
+  "path": "car/nuoche-dianhua-liuzi/SKILL.md",
+  "description": "挪车电话留置：临时停车/号码保护/12123一键挪车，含堵他人车位红线"
+ },
+ {
+  "slug": "tingche-guaceng-chuli",
+  "name": "tingche-guaceng-chuli",
+  "tier": "quality",
+  "category": "car",
+  "source_batch": "biz-P20w",
+  "path": "car/tingche-guaceng-chuli/SKILL.md",
+  "description": "停车刮蹭处理：拍照取证/报险时限/私了算账，含肇事逃逸责任红线"
+ },
+ {
+  "slug": "wutian-jiashi-dengguang",
+  "name": "wutian-jiashi-dengguang",
+  "tier": "quality",
+  "category": "car",
+  "source_batch": "biz-P20w",
+  "path": "car/wutian-jiashi-dengguang/SKILL.md",
+  "description": "雾天驾驶灯光与车距：雾灯双闪/能见度车速对照，含远光灯红线"
+ },
+ {
+  "slug": "yejian-jiashi-shixian",
+  "name": "yejian-jiashi-shixian",
+  "tier": "quality",
+  "category": "car",
+  "source_batch": "biz-P20w",
+  "path": "car/yejian-jiashi-shixian/SKILL.md",
+  "description": "夜间驾驶视线管理：远近光切换/3秒跟车法则，含跟车过近红线"
+ },
+ {
+  "slug": "changtu-jiashi-pilao",
+  "name": "changtu-jiashi-pilao",
+  "tier": "quality",
+  "category": "car",
+  "source_batch": "biz-P20w",
+  "path": "car/changtu-jiashi-pilao/SKILL.md",
+  "description": "长途疲劳驾驶：4小时规则/服务区节点规划/困意分级，含硬撑赶路红线"
+ },
+ {
+  "slug": "xuedi-jiashi-taolian",
+  "name": "xuedi-jiashi-taolian",
+  "tier": "quality",
+  "category": "car",
+  "source_batch": "biz-P20w",
+  "path": "car/xuedi-jiashi-taolian/SKILL.md",
+  "description": "雪地驾驶技巧：雪地胎/缓刹缓油/坡道通过，含急刹急转红线"
  }
 ]
