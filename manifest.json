@@ -276411,5 +276411,59 @@
   "category": "tech",
   "path": "tech/shouji-pingmu-shiyong/SKILL.md",
   "source_batch": "biz-P20t"
+ },
+ {
+  "slug": "tiaoshao-tizhong-jihua",
+  "name": "跳绳减重计划",
+  "description": "跳绳减重计划：按体重与体能定个数与间歇，附算例与红线。",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/tiaoshao-tizhong-jihua/SKILL.md",
+  "source_batch": "biz-P20u"
+ },
+ {
+  "slug": "youyong-zhuangbei-jiancha",
+  "name": "游泳装备检查",
+  "description": "游泳装备检查清单：泳镜防雾/浮具选择/下水前逐项核验，附红线。",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/youyong-zhuangbei-jiancha/SKILL.md",
+  "source_batch": "biz-P20u"
+ },
+ {
+  "slug": "lusheng-caoqian-huodong",
+  "name": "拉伸与热身活动",
+  "description": "拉伸与热身误区：静态拉伸的正确时机与流程，弹震式拉筋红线。",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/lusheng-caoqian-huodong/SKILL.md",
+  "source_batch": "biz-P20u"
+ },
+ {
+  "slug": "yujia-chubu-zishi",
+  "name": "瑜伽入门体式",
+  "description": "瑜伽入门体式：山式/猫牛/下犬等基础体式与呼吸配合，强行后弯红线。",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/yujia-chubu-zishi/SKILL.md",
+  "source_batch": "biz-P20u"
+ },
+ {
+  "slug": "jianfei-kaluli-kuaisun",
+  "name": "减重热量缺口快速估算",
+  "description": "减重热量缺口算例：TDEE 估算与缺口设定，极端节食红线。",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/jianfei-kaluli-kuaisun/SKILL.md",
+  "source_batch": "biz-P20u"
+ },
+ {
+  "slug": "xueye-xunhuan-jiufu",
+  "name": "血液循环恢复操",
+  "description": "久坐血液循环恢复：每小时起身动作序列，跷二郎腿久坐红线。",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/xueye-xunhuan-jiufu/SKILL.md",
+  "source_batch": "biz-P20u"
  }
 ]
