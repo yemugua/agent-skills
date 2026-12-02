@@ -276303,5 +276303,59 @@
   "tier": "quality",
   "path": "car/youliang-jingao-shiyong/SKILL.md",
   "source_batch": "biz-P20r"
+ },
+ {
+  "slug": "baishi-liucheng-dianhua",
+  "name": "白事办理流程：医院/殡仪馆衔接",
+  "description": "医院开具死亡证明、殡仪馆预约接运与火化衔接流程，逝者财物处置纠纷红线。",
+  "category": "legal",
+  "tier": "quality",
+  "path": "legal/baishi-liucheng-dianhua/SKILL.md",
+  "source_batch": "biz-P20s"
+ },
+ {
+  "slug": "baishi-suili-hangqing",
+  "name": "白事随礼与答谢：份子记账/回礼",
+  "description": "白事份子钱记账、答谢宴与回礼标准，收礼不记账引发纠纷红线。",
+  "category": "legal",
+  "tier": "quality",
+  "path": "legal/baishi-suili-hangqing/SKILL.md",
+  "source_batch": "biz-P20s"
+ },
+ {
+  "slug": "yiyi-yizhu-jianzheng",
+  "name": "遗嘱见证流程：自书/代书/公证效力",
+  "description": "自书/代书/公证遗嘱效力对比与见证操作流程，代书人与继承人有利害关系致遗嘱无效红线。",
+  "category": "legal",
+  "tier": "quality",
+  "path": "legal/yiyi-yizhu-jianzheng/SKILL.md",
+  "source_batch": "biz-P20s"
+ },
+ {
+  "slug": "yichan-jicheng-guohu",
+  "name": "遗产继承过户：公证/不动产登记",
+  "description": "继承公证与不动产登记过户流程及税费，先分产后过户引发权属纠纷红线。",
+  "category": "legal",
+  "tier": "quality",
+  "path": "legal/yichan-jicheng-guohu/SKILL.md",
+  "source_batch": "biz-P20s"
+ },
+ {
+  "slug": "yiliao-jiufei-fenrun",
+  "name": "医疗纠纷处理：病历封存/鉴定申请",
+  "description": "病历封存、医疗损害鉴定申请与协商诉讼路径，私了放弃鉴定丧失赔偿依据红线。",
+  "category": "legal",
+  "tier": "quality",
+  "path": "legal/yiliao-jiufei-fenrun/SKILL.md",
+  "source_batch": "biz-P20s"
+ },
+ {
+  "slug": "xiaofei-jiufan-tousu-qudao",
+  "name": "消费纠纷投诉渠道：12315/平台介入时限",
+  "description": "12315投诉、平台介入与诉讼时效时限，超期失权红线。",
+  "category": "legal",
+  "tier": "quality",
+  "path": "legal/xiaofei-jiufan-tousu-qudao/SKILL.md",
+  "source_batch": "biz-P20s"
  }
 ]
