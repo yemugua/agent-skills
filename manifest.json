@@ -281786,5 +281786,59 @@
   "category": "home",
   "path": "home/chufang-shizhipin-cunchang-qixian-jihsuan-guizhe/SKILL.md",
   "source_batch": "biz-P24p"
+ },
+ {
+  "slug": "yingter-kunao-paicha-shunxu-guizhe-fenceng",
+  "tier": "quality",
+  "category": "health",
+  "name": "婴儿哭闹排查顺序规则分层",
+  "description": "婴儿哭闹排查顺序规则分层（精品）",
+  "path": "health/yingter-kunao-paicha-shunxu-guizhe-fenceng/SKILL.md",
+  "source_batch": "biz-P24q"
+ },
+ {
+  "slug": "yingter-changjiaotong-shibie-shijianbiao-ceyue",
+  "tier": "quality",
+  "category": "health",
+  "name": "婴儿肠绞痛识别时间表策略",
+  "description": "婴儿肠绞痛识别时间表策略（精品）",
+  "path": "health/yingter-changjiaotong-shibie-shijianbiao-ceyue/SKILL.md",
+  "source_batch": "biz-P24q"
+ },
+ {
+  "slug": "yingter-dabian-guancha-changjian-yichang-jiangju-guizhe",
+  "tier": "quality",
+  "category": "health",
+  "name": "婴儿大便观察常见异常讲究规则",
+  "description": "婴儿大便观察常见异常讲究规则（精品）",
+  "path": "health/yingter-dabian-guancha-changjian-yichang-jiangju-guizhe/SKILL.md",
+  "source_batch": "biz-P24q"
+ },
+ {
+  "slug": "yingter-xunmen-huli-jinzhi-shixin-guizhe",
+  "tier": "quality",
+  "category": "health",
+  "name": "婴儿囟门护理禁忌守信规则",
+  "description": "婴儿囟门护理禁忌守信规则（精品）",
+  "path": "health/yingter-xunmen-huli-jinzhi-shixin-guizhe/SKILL.md",
+  "source_batch": "biz-P24q"
+ },
+ {
+  "slug": "yingter-qidai-huli-shixin-liucheng-guizhe-ceyue",
+  "tier": "quality",
+  "category": "health",
+  "name": "婴儿脐带护理守信流程规则策略",
+  "description": "婴儿脐带护理守信流程规则策略（精品）",
+  "path": "health/yingter-qidai-huli-shixin-liucheng-guizhe-ceyue/SKILL.md",
+  "source_batch": "biz-P24q"
+ },
+ {
+  "slug": "yingter-qiangnai-chuli-shunxu-jiujii-guizhe",
+  "tier": "quality",
+  "category": "health",
+  "name": "婴儿呛奶处理顺序急救规则",
+  "description": "婴儿呛奶处理顺序急救规则（精品）",
+  "path": "health/yingter-qiangnai-chuli-shunxu-jiujii-guizhe/SKILL.md",
+  "source_batch": "biz-P24q"
  }
 ]
