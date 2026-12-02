@@ -277982,5 +277982,59 @@
   "description": "家庭组/官方拼车降低音乐会员成本，识别共享账号封号风险。",
   "source_batch": "biz-P21w",
   "version": "2.0.0"
+ },
+ {
+  "slug": "shiji-tanwei-shenqing",
+  "name": "市集摊位申请：主办方资质核验与摊位费算例",
+  "tier": "quality",
+  "category": "side-hustle",
+  "description": "市集摊位申请：主办方资质核验与摊位费算例",
+  "path": "side-hustle/shiji-tanwei-shenqing/SKILL.md",
+  "source_batch": "biz-P21x"
+ },
+ {
+  "slug": "xianshou-shudan-xuanpin",
+  "name": "二手书摊选品：品类定价与成色分级",
+  "tier": "quality",
+  "category": "side-hustle",
+  "description": "二手书摊选品：品类定价与成色分级",
+  "path": "side-hustle/xianshou-shudan-xuanpin/SKILL.md",
+  "source_batch": "biz-P21x"
+ },
+ {
+  "slug": "kabfei-tan-chengben-hesuan",
+  "name": "咖啡摊成本核算：单杯成本与定价毛利",
+  "tier": "quality",
+  "category": "side-hustle",
+  "description": "咖啡摊成本核算：单杯成本与定价毛利",
+  "path": "side-hustle/kabfei-tan-chengben-hesuan/SKILL.md",
+  "source_batch": "biz-P21x"
+ },
+ {
+  "slug": "xiaochi-tan-dingjia-weixing",
+  "name": "小吃摊定价微调：尾数定价与组合套餐",
+  "tier": "quality",
+  "category": "side-hustle",
+  "description": "小吃摊定价微调：尾数定价与组合套餐",
+  "path": "side-hustle/xiaochi-tan-dingjia-weixing/SKILL.md",
+  "source_batch": "biz-P21x"
+ },
+ {
+  "slug": "shoutan-fupan-jilu",
+  "name": "收摊复盘记录：销量客流天气记录表",
+  "tier": "quality",
+  "category": "side-hustle",
+  "description": "收摊复盘记录：销量客流天气记录表",
+  "path": "side-hustle/shoutan-fupan-jilu/SKILL.md",
+  "source_batch": "biz-P21x"
+ },
+ {
+  "slug": "tanwei-zhuangshi-yinliu",
+  "name": "摊位装饰引流：灯光招牌陈列技巧",
+  "tier": "quality",
+  "category": "side-hustle",
+  "description": "摊位装饰引流：灯光招牌陈列技巧",
+  "path": "side-hustle/tanwei-zhuangshi-yinliu/SKILL.md",
+  "source_batch": "biz-P21x"
  }
 ]
