@@ -279326,5 +279326,53 @@
   "category": "career",
   "path": "career/gongzuo-jiaojie-wendang-biaozhun/SKILL.md",
   "source_batch": "biz-P22v"
+ },
+ {
+  "slug": "jiaya-weihu-qingxi-guizhe",
+  "name": "假牙维护清洁规则：浸泡/刷洗/夜间存放全流程，热水烫变形红线。",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/jiaya-weihu-qingxi-guizhe/SKILL.md",
+  "source_batch": "biz-P22w"
+ },
+ {
+  "slug": "kouchu-chuli-yuanyin-paicha",
+  "name": "口臭处理与原因排查：牙周/舌苔/胃部三步自查，只靠漱口水掩盖红线。",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/kouchu-chuli-yuanyin-paicha/SKILL.md",
+  "source_batch": "biz-P22w"
+ },
+ {
+  "slug": "yagao-xuanze-gongxiao-duibi",
+  "name": "牙膏选择功效对比：含氟/抗敏/美白/牙周类怎么选，迷信贵价功效红线。",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/yagao-xuanze-gongxiao-duibi/SKILL.md",
+  "source_batch": "biz-P22w"
+ },
+ {
+  "slug": "lengguang-meibai-shiying-renqun",
+  "name": "冷光美白适宜人群与风险：适应症/敏感反应/维持期，频繁漂白损伤牙釉质红线。",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/lengguang-meibai-shiying-renqun/SKILL.md",
+  "source_batch": "biz-P22w"
+ },
+ {
+  "slug": "yayin-antou-chuli-fangshi",
+  "name": "牙龈按痛处理方式：消炎/洁牙/就医信号，自行挑破脓包红线。",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/yayin-antou-chuli-fangshi/SKILL.md",
+  "source_batch": "biz-P22w"
+ },
+ {
+  "slug": "dian-dong-yashua-shiyong-fangshi-cuowu",
+  "name": "电动牙刷使用方式纠错：压力感应/刷头更换/清洁模式，用力横刷红线。",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/dian-dong-yashua-shiyong-fangshi-cuowu/SKILL.md",
+  "source_batch": "biz-P22w"
  }
 ]
