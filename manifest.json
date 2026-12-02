@@ -265755,15 +265755,6 @@
   "version": "2.0.0"
  },
  {
-  "slug": "fushi-tianjia-shunxu",
-  "category": "health",
-  "name": "辅食添加顺序与过敏排查",
-  "description": "辅食添加顺序与过敏排查：6-12月龄添加表、新食物观察法、米粉选购买账。",
-  "source_batch": "biz-P13f",
-  "tier": "quality",
-  "version": "2.0.0"
- },
- {
   "slug": "zhuannai-hunhe-weiya",
   "category": "finance",
   "name": "转奶与混合喂养成本账",
@@ -276198,5 +276189,65 @@
   "description": "私教课退费留证：课时记录与转让费红线",
   "path": "health/sijiaoke-tuibao-liuzheng/SKILL.md",
   "source_batch": "biz-P20p"
+ },
+ {
+  "slug": "fushi-tianjia-shunxu",
+  "name": "fushi-tianjia-shunxu",
+  "description": "辅食添加顺序：6月龄铁米粉/过敏观察，盐糖提前加红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/fushi-tianjia-shunxu/SKILL.md",
+  "source_batch": "biz-P20q",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ruoshi-xunlian-jinchen",
+  "name": "ruoshi-xunlian-jinchen",
+  "description": "弱视训练进程：分龄遮盖时长/复查节点，放弃治疗红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/ruoshi-xunlian-jinchen/SKILL.md",
+  "source_batch": "biz-P20q",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "wugou-fengbi-shihe-nianling",
+  "name": "wugou-fengbi-shihe-nianling",
+  "description": "窝沟封闭年龄：6龄牙时机/费用，涂氟替代误区",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/wugou-fengbi-shihe-nianling/SKILL.md",
+  "source_batch": "biz-P20q",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ertong-pingban-shiyong",
+  "name": "ertong-pingban-shiyong",
+  "description": "儿童屏幕时间：20-20-20法则，睡前刷屏红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/ertong-pingban-shiyong/SKILL.md",
+  "source_batch": "biz-P20q",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "erke-fashao-chuli-jiein",
+  "name": "erke-fashao-chuli-jiein",
+  "description": "儿童发烧处理：物理降温/退烧药时机，捂汗退烧红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/erke-fashao-chuli-jiein/SKILL.md",
+  "source_batch": "biz-P20q",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ertong-shuishian-guilty",
+  "name": "ertong-shuishian-guilty",
+  "description": "儿童睡眠时长：分龄时长表，晚睡补觉误区",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/ertong-shuishian-guilty/SKILL.md",
+  "source_batch": "biz-P20q",
+  "version": "2.0.0"
  }
 ]
