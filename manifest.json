@@ -278090,5 +278090,59 @@
   "description": "乘机行李清单：液体限制与充电宝规定",
   "path": "travel/xingli-qingdan-feiji/SKILL.md",
   "source_batch": "biz-P21y"
+ },
+ {
+  "slug": "wushui-xiguan-pengzhuang",
+  "name": "午睡习惯碰撞：时长/时段/趴睡危害",
+  "tier": "quality",
+  "category": "health",
+  "description": "趴桌午睡压迫眼球",
+  "path": "health/wushui-xiguan-pengzhuang/SKILL.md",
+  "source_batch": "biz-P21z"
+ },
+ {
+  "slug": "shao-nian-shuimian-shijianbiao",
+  "name": "青少年睡眠时间表：学段时长与作息稳定",
+  "tier": "quality",
+  "category": "health",
+  "description": "熬夜补觉报复性反弹",
+  "path": "health/shao-nian-shuimian-shijianbiao/SKILL.md",
+  "source_batch": "biz-P21z"
+ },
+ {
+  "slug": "daoban-shuimian-tiaozheng",
+  "name": "倒班睡眠调整：光照与小睡策略",
+  "tier": "quality",
+  "category": "health",
+  "description": "靠咖啡硬扛",
+  "path": "health/daoban-shuimian-tiaozheng/SKILL.md",
+  "source_batch": "biz-P21z"
+ },
+ {
+  "slug": "shuimian-huanjing-wendu-shidu",
+  "name": "睡眠环境温湿度：卧室温度与被芯厚度",
+  "tier": "quality",
+  "category": "health",
+  "description": "整夜开电热毯",
+  "path": "health/shuimian-huanjing-wendu-shidu/SKILL.md",
+  "source_batch": "biz-P21z"
+ },
+ {
+  "slug": "zhuqing-shuimian-dazhan",
+  "name": "鼾症睡眠大症排查：STOP-BANG自测",
+  "tier": "quality",
+  "category": "health",
+  "description": "自行网购呼吸机",
+  "path": "health/zhuqing-shuimian-dazhan/SKILL.md",
+  "source_batch": "biz-P21z"
+ },
+ {
+  "slug": "shuimian-jilu-shouji-yisuo",
+  "name": "睡眠记录手机译所：手环数据解读",
+  "tier": "quality",
+  "category": "health",
+  "description": "过度依赖数据焦虑",
+  "path": "health/shuimian-jilu-shouji-yisuo/SKILL.md",
+  "source_batch": "biz-P21z"
  }
 ]
