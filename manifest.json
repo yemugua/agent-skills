@@ -281732,5 +281732,59 @@
   "category": "career",
   "path": "career/dangancunfang-tuoshan-shixin-guizhe-ceyue/SKILL.md",
   "source_batch": "biz-P24o"
+ },
+ {
+  "slug": "mifeng-guan-cunliang-shiyong-guizhe-fenceng",
+  "name": "密封罐存粮使用规则分层",
+  "description": "密封罐存粮使用规则分层：干燥剂/日期标签/透光避光，受潮结块继续存红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/mifeng-guan-cunliang-shiyong-guizhe-fenceng/SKILL.md",
+  "source_batch": "biz-P24p"
+ },
+ {
+  "slug": "tiaoliaoliao-shouna-fenqu-guizhe-jiangju-ceyue",
+  "name": "调味料收纳分区规则讲究策略",
+  "description": "调味料收纳分区规则讲究策略：常用位/重物下置/开封日期，瓶瓶罐罐堆灶台红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/tiaoliaoliao-shouna-fenqu-guizhe-jiangju-ceyue/SKILL.md",
+  "source_batch": "biz-P24p"
+ },
+ {
+  "slug": "baoxianhe-shiyong-jiaodie-shijianbiao-guizhe",
+  "name": "保鲜盒使用交代时间表规则",
+  "description": "保鲜盒使用交代时间表规则：生熟分色/冷冻留缝/定期除味，热食直接密封红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/baoxianhe-shiyong-jiaodie-shijianbiao-guizhe/SKILL.md",
+  "source_batch": "biz-P24p"
+ },
+ {
+  "slug": "lishuijia-baifang-weiizhi-shixin-ceyue-guizhe",
+  "name": "沥水架摆放位置守信策略规则",
+  "description": "沥水架摆放位置守信策略规则：通风/接水盘/周期消毒，泡水不沥红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/lishuijia-baifang-weiizhi-shixin-ceyue-guizhe/SKILL.md",
+  "source_batch": "biz-P24p"
+ },
+ {
+  "slug": "suliaodai-shouna-zhediao-guizhe-jiangju",
+  "name": "塑料袋收纳折叠规则讲究",
+  "description": "塑料袋收纳折叠规则讲究：分类留用/体积控制/回收复用，随手乱塞红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/suliaodai-shouna-zhediao-guizhe-jiangju/SKILL.md",
+  "source_batch": "biz-P24p"
+ },
+ {
+  "slug": "chufang-shizhipin-cunchang-qixian-jihsuan-guizhe",
+  "name": "厨房纸巾品存长限期核算规则",
+  "description": "厨房纸巾品存长限期核算规则：避水存放/单张抽取/保质期，湿手取纸污染红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/chufang-shizhipin-cunchang-qixian-jihsuan-guizhe/SKILL.md",
+  "source_batch": "biz-P24p"
  }
 ]
