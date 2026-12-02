@@ -276884,5 +276884,59 @@
   "tier": "quality",
   "path": "finance/wangyueche-youhuijuan-dieijia/SKILL.md",
   "source_batch": "biz-P21c"
+ },
+ {
+  "slug": "gongxiang-danche-jifei",
+  "name": "gongxiang-danche-jifei",
+  "description": "共享单车计费争议：还车确认/定位漂移，久停不还车红线",
+  "category": "safety",
+  "tier": "quality",
+  "path": "safety/gongxiang-danche-jifei/SKILL.md",
+  "source_batch": "biz-P21d"
+ },
+ {
+  "slug": "chongdianbao-guihai-dianhua",
+  "name": "chongdianbao-guihai-dianhua",
+  "description": "充电宝归还：柜机满仓处理/客服工单，乱丢引发天价账单红线",
+  "category": "safety",
+  "tier": "quality",
+  "path": "safety/chongdianbao-guihai-dianhua/SKILL.md",
+  "source_batch": "biz-P21d"
+ },
+ {
+  "slug": "gongxiangqiche-yajin-kuaisun",
+  "name": "gongxiangqiche-yajin-kuaisun",
+  "description": "共享汽车押金：违章扣款/保险免赔，事故瞒报红线",
+  "category": "safety",
+  "tier": "quality",
+  "path": "safety/gongxiangqiche-yajin-kuaisun/SKILL.md",
+  "source_batch": "biz-P21d"
+ },
+ {
+  "slug": "nuoche-erma-privacy",
+  "name": "nuoche-erma-privacy",
+  "description": "挪车二维码隐私：虚拟号码绑定，真实手机号暴露红线",
+  "category": "safety",
+  "tier": "quality",
+  "path": "safety/nuoche-erma-privacy/SKILL.md",
+  "source_batch": "biz-P21d"
+ },
+ {
+  "slug": "dianti-kunren-zijiu",
+  "name": "dianti-kunren-zijiu",
+  "description": "电梯困人自救：警铃/物业电话，掰门爬出红线",
+  "category": "safety",
+  "tier": "quality",
+  "path": "safety/dianti-kunren-zijiu/SKILL.md",
+  "source_batch": "biz-P21d"
+ },
+ {
+  "slug": "dianneti-zhadao-yufang",
+  "name": "dianneti-zhadao-yufang",
+  "description": "电动车充电安全：充电时长/楼道禁停，入户充电红线",
+  "category": "safety",
+  "tier": "quality",
+  "path": "safety/dianneti-zhadao-yufang/SKILL.md",
+  "source_batch": "biz-P21d"
  }
 ]
