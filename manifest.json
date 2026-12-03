@@ -284228,5 +284228,53 @@
   "category": "home",
   "path": "home/wushui-shijian-shiyong-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
   "source_batch": "biz-P26i"
+ },
+ {
+  "slug": "chezai-xiangshui-xuanze-anquan-guizhe-fenceng-ceyue-jiangju-shixin",
+  "category": "car",
+  "name": "车载香水选择安全规则分层策略讲究",
+  "description": "车载香水选择安全规则分层策略讲究：液体挥发、出风口夹式、夏季暴晒风险与玻璃瓶爆裂红线。",
+  "tier": "quality",
+  "source_batch": "biz-P26j"
+ },
+ {
+  "slug": "chezai-jiaodian-caizhi-duibi-guizhe-shixin-jiangju-fenceng-ceyue",
+  "category": "car",
+  "name": "车载脚垫材质对比规则守信讲究分层",
+  "description": "车载脚垫材质对比规则守信讲究分层：TPE丝圈、全包围卡扣、防水防滑要点与卡油门踏板红线。",
+  "tier": "quality",
+  "source_batch": "biz-P26j"
+ },
+ {
+  "slug": "yingji-sanjiajia-shiyong-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "category": "car",
+  "name": "应急三角架使用规则讲究分层守信讲究",
+  "description": "应急三角架使用规则讲究分层守信：150米距离、夜间反光、双闪配合，故障只开双闪不摆架红线。",
+  "tier": "quality",
+  "source_batch": "biz-P26j"
+ },
+ {
+  "slug": "chedai-jiuji-bao-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "category": "car",
+  "name": "车载急救包规则守信讲究分层",
+  "description": "车载急救包规则守信讲究分层：物品清单、效期检查、取用位置，出事故才想起没急救包红线。",
+  "tier": "quality",
+  "source_batch": "biz-P26j"
+ },
+ {
+  "slug": "ertongan-quanyi-zuoyi-guizhe-fenceng-ceyue-jiangju",
+  "category": "car",
+  "name": "儿童安全座椅使用规则分层策略讲究",
+  "description": "儿童安全座椅使用规则分层策略讲究：安装方向、安全带松紧、年龄换段，抱娃坐副驾红线。",
+  "tier": "quality",
+  "source_batch": "biz-P26j"
+ },
+ {
+  "slug": "ranqu-che-nei-xiuyan-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "category": "car",
+  "name": "燃油车内吸烟规则守信讲究分层",
+  "description": "燃油车内吸烟规则守信讲究分层：油气挥发、烟头处置、乘客提醒，车内吸烟点火红线。",
+  "tier": "quality",
+  "source_batch": "biz-P26j"
  }
 ]
