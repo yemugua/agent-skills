@@ -283886,5 +283886,59 @@
   "category": "health",
   "path": "health/kebaoyao-cunfang-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
   "source_batch": "biz-P26c"
+ },
+ {
+  "slug": "jianshen-banka-taolu-bikeng-duibi-guizhe-fenceng-ceyue-jiangju",
+  "name": "健身办卡套路避坑对比规则分层策略",
+  "description": "健身办卡套路避坑对比规则分层策略：低价引流/升级推销/合同条款，一次性预付大额年卡红线",
+  "tier": "quality",
+  "category": "consumer",
+  "path": "consumer/jianshen-banka-taolu-bikeng-duibi-guizhe-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26d"
+ },
+ {
+  "slug": "meirongyuan-jiage-taolu-bikeng-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "美容院价格套路避坑规则守信讲究分层",
+  "description": "美容院价格套路避坑规则守信讲究分层：体验价陷阱/效果承诺/退卡条款，充值贷美容红线",
+  "tier": "quality",
+  "category": "consumer",
+  "path": "consumer/meirongyuan-jiage-taolu-bikeng-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P26d"
+ },
+ {
+  "slug": "lifadian-tuika-tiaojian-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "理发店退卡条件规则讲究分层守信",
+  "description": "理发店退卡条件规则讲究分层守信：折扣卡余额/转让渠道/投诉渠道，理发师离职卡就作废红线",
+  "tier": "quality",
+  "category": "consumer",
+  "path": "consumer/lifadian-tuika-tiaojian-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26d"
+ },
+ {
+  "slug": "xicheka-zhuanrang-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "洗车卡转让规则守信讲究分层",
+  "description": "洗车卡转让规则守信讲究分层：合同转让条款/余额确认/店家确认，私下转卡店家不认红线",
+  "tier": "quality",
+  "category": "consumer",
+  "path": "consumer/xicheka-zhuanrang-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26d"
+ },
+ {
+  "slug": "peixun-tuifei-weiquan-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "培训退费维权规则分层策略讲究守信",
+  "description": "培训退费维权规则分层策略讲究守信：合同证据/分期贷解除/投诉渠道，等机构跑路再维权红线",
+  "tier": "quality",
+  "category": "consumer",
+  "path": "consumer/peixun-tuifei-weiquan-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P26d"
+ },
+ {
+  "slug": "youjiao-shouke-zizhi-yanzheng-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "游泳教练资质验证规则守信讲究分层",
+  "description": "游泳教练资质验证规则守信讲究分层：教练证照/救生员配置/场馆安全，无救生员的野泳池红线",
+  "tier": "quality",
+  "category": "consumer",
+  "path": "consumer/youjiao-shouke-zizhi-yanzheng-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P26d"
  }
 ]
