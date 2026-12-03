@@ -284930,5 +284930,59 @@
   "description": "健康档案规则守信分层讲究——体检完报告就扔红线",
   "path": "health/jiankang-dangna-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
   "source_batch": "biz-P26v"
+ },
+ {
+  "slug": "huapen-huantu-shijian-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "花盆换土时间规则守信讲究分层策略讲究",
+  "description": "花盆换土时间规则分层：春季换盆/脱盆修根/新土配比，避开大夏天换土晒死根红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/huapen-huantu-shijian-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26w"
+ },
+ {
+  "slug": "duorou-guanshui-cuoshi-fangfa-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "多肉浇水方法规则讲究分层守信策略讲究",
+  "description": "多肉浇水方法分层守信：干透浇透/忌叶心积水/通风配光，避开天天喷水烂根红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/duorou-guanshui-cuoshi-fangfa-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26w"
+ },
+ {
+  "slug": "huafei-xuanze-guizhe-jiangju-fenceng-ceyue-jiangju-shixin",
+  "name": "花肥选择规则分层策略讲究守信讲究守信",
+  "description": "花肥选择规则分层策略讲究：观叶氮肥/花期磷钾/薄肥勤施，避开浓肥烧根红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/huafei-xuanze-guizhe-jiangju-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P26w"
+ },
+ {
+  "slug": "lvluo-huangye-chuzhi-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "绿萝黄叶处置规则守信讲究分层策略讲究",
+  "description": "绿萝黄叶处置规则分层：控水排查/光照调整/修剪烂根，避开黄了就猛浇水红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/lvluo-huangye-chuzhi-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26w"
+ },
+ {
+  "slug": "yueji-xiujian-shijian-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "月季修剪时间规则讲究分层策略讲究",
+  "description": "月季修剪时间规则分层：冬剪强剪/花后轻剪/工具消毒，避开乱剪把花苞剪没红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/yueji-xiujian-shijian-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26w"
+ },
+ {
+  "slug": "penzai-fanghan-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "盆栽防寒规则守信分层讲究",
+  "description": "盆栽防寒规则分层：入室时机/渐进入屋/忌暖气直吹，避开寒潮夜忘收阳台红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/penzai-fanghan-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26w"
  }
 ]
