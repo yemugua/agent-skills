@@ -283832,5 +283832,59 @@
   "category": "home",
   "path": "home/zuke-jiaoge-shuifei-jihsuan-guizhe-jiangju-fenceng-ceyue-shixin/SKILL.md",
   "source_batch": "biz-P26b"
+ },
+ {
+  "slug": "geshang-baoza-cuoshi-fangfa-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "割伤包扎措施方法规则分层策略讲究守信",
+  "description": "割伤包扎措施方法规则分层策略讲究：压迫止血/消毒顺序/就医红线，伤口撒面粉红线",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/geshang-baoza-cuoshi-fangfa-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P26c"
+ },
+ {
+  "slug": "niushang-bingfu-shijian-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "扭伤冰敷时间规则守信讲究分层",
+  "description": "扭伤冰敷时间规则守信讲究分层：48小时冰敷/加压包扎/热敷时机，崴脚马上揉搓红线",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/niushang-bingfu-shijian-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P26c"
+ },
+ {
+  "slug": "kunichong-dingyao-chuli-fangfa-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "昆虫叮咬处理方法规则讲究分层守信",
+  "description": "昆虫叮咬处理方法规则讲究分层守信：蜜蜂黄蜂区别/拔刺手法/过敏征兆，叮咬后挤压毒液红线",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/kunichong-dingyao-chuli-fangfa-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26c"
+ },
+ {
+  "slug": "shaoxia-tangshang-anquan-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "烧小烫伤安全规则守信讲究分层",
+  "description": "烧小烫伤安全规则守信讲究分层：冷水冲淋时长/水泡处置/衣物粘连，抹牙膏酱油红线",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/shaoxia-tangshang-anquan-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P26c"
+ },
+ {
+  "slug": "yiwu-ruyan-chuli-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "异物入眼处理规则分层策略讲究守信",
+  "description": "异物入眼处理规则分层策略讲究守信：眨眼冲水/棉签位置/就医时机，揉眼红线",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/yiwu-ruyan-chuli-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P26c"
+ },
+ {
+  "slug": "kebaoyao-cunfang-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "家庭常备药存放规则讲究分层守信",
+  "description": "家庭常备药存放规则讲究分层守信：阴凉避光/效期检查/儿童够不到，过期药舍不得扔红线",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/kebaoyao-cunfang-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26c"
  }
 ]
