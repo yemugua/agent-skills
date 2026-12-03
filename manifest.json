@@ -284762,5 +284762,59 @@
   "category": "car",
   "path": "car/lushang-zhangaiwu-chuzhi-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
   "source_batch": "biz-P26s"
+ },
+ {
+  "slug": "dianfei-jiaona-pinlv-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "dianfei-jiaona-pinlv-guizhe-fenceng-ceyue-jiangju-shixin",
+  "description": "电费缴纳频率规则分层策略讲究：峰谷电价/自动代扣余额/异常电费排查，欠费停电才去交红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/dianfei-jiaona-pinlv-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P26t"
+ },
+ {
+  "slug": "shuifei-jiaona-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "shuifei-jiaona-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "description": "水费缴纳规则守信讲究分层：抄表周期/阶梯水价/缴费凭证，不看账单重复缴红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/shuifei-jiaona-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26t"
+ },
+ {
+  "slug": "menjin-ka-diu-buban-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "menjin-ka-diu-buban-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "description": "门禁卡丢失补办规则讲究分层守信：挂失注销/补办费用/门禁授权，旧卡没注销被人捡走开门红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/menjin-ka-diu-buban-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26t"
+ },
+ {
+  "slug": "dianti-kunren-yingji-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "dianti-kunren-yingji-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "description": "电梯困人应急规则守信讲究分层：报警按钮/等待救援/忌扒门，扒门自救坠井红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/dianti-kunren-yingji-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26t"
+ },
+ {
+  "slug": "dianche-chongdian-guizhe-jihsuan-guizhe-fenceng-ceyue-jiangju",
+  "name": "dianche-chongdian-guizhe-jihsuan-guizhe-fenceng-ceyue-jiangju",
+  "description": "电车充电规则核算规则分层策略讲究：楼道禁充/定时插座/充电桩选择，电动车推进楼里充电红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/dianche-chongdian-guizhe-jihsuan-guizhe-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26t"
+ },
+ {
+  "slug": "ranqi-jiaofei-shijian-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "ranqi-jiaofei-shijian-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "description": "燃气缴费时间规则讲究分层守信：预充值余额/安检预约/欠费停气，做饭才发现没气红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/ranqi-jiaofei-shijian-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26t"
  }
 ]
