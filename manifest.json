@@ -284876,5 +284876,59 @@
   "path": "home/yifang-cunchou-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
   "source_batch": "biz-P26u",
   "version": "2.0.0"
+ },
+ {
+  "slug": "tijian-jinshi-shijian-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "tijian-jinshi-shijian-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "tier": "quality",
+  "category": "health",
+  "description": "体检禁食时间规则守信讲究分层——偷吃早餐白跑一趟红线",
+  "path": "health/tijian-jinshi-shijian-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26v"
+ },
+ {
+  "slug": "yahe-fenlei-shouina-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "yahe-fenlei-shouina-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "tier": "quality",
+  "category": "health",
+  "description": "药盒分类收纳规则讲究分层守信——混装吃错药红线",
+  "path": "health/yahe-fenlei-shouina-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26v"
+ },
+ {
+  "slug": "tijian-yichang-fucha-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "tijian-yichang-fucha-guizhe-fenceng-ceyue-jiangju-shixin",
+  "tier": "quality",
+  "category": "health",
+  "description": "体检异常复查规则分层策略讲究——拿到异常报告不当回事红线",
+  "path": "health/tijian-yichang-fucha-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P26v"
+ },
+ {
+  "slug": "yaopin-taihu-shijian-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "yaopin-taihu-shijian-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "tier": "quality",
+  "category": "health",
+  "description": "药盒分装提醒规则守信讲究分层——昨天忘吃今天双倍补红线",
+  "path": "health/yaopin-taihu-shijian-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26v"
+ },
+ {
+  "slug": "xueya-zice-taidu-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "xueya-zice-taidu-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "tier": "quality",
+  "category": "health",
+  "description": "血压自测姿势规则讲究分层守信——刚爬完楼就量红线",
+  "path": "health/xueya-zice-taidu-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26v"
+ },
+ {
+  "slug": "jiankang-dangna-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "jiankang-dangna-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "tier": "quality",
+  "category": "health",
+  "description": "健康档案规则守信分层讲究——体检完报告就扔红线",
+  "path": "health/jiankang-dangna-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26v"
  }
 ]
