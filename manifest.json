@@ -283562,5 +283562,59 @@
   "category": "sports",
   "path": "sports/yundong-houshou-jinshi-guizhe-jiangju-fenceng-ceyue-shixin/SKILL.md",
   "source_batch": "biz-P25w"
+ },
+ {
+  "slug": "luying-zhangpeng-dajian-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "luying-zhangpeng-dajian-guizhe-shixin-jiangju-fenceng-ceyue",
+  "description": "露营帐篷搭建规则守信讲究分层：选址排水/风绳地钉/收纳干燥，低洼地扎营夜雨被淹红线",
+  "tier": "quality",
+  "category": "outdoor",
+  "path": "outdoor/luying-zhangpeng-dajian-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P25x"
+ },
+ {
+  "slug": "huxai-shenghuo-anquan-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "huxai-shenghuo-anquan-guizhe-fenceng-ceyue-jiangju-shixin",
+  "description": "户外生火安全规则分层策略讲究守信：生火区选择/灭火水源/离场熄灭，离营不灭火引发山火红线",
+  "tier": "quality",
+  "category": "outdoor",
+  "path": "outdoor/huxai-shenghuo-anquan-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P25x"
+ },
+ {
+  "slug": "tubu-jiushui-celue-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "tubu-jiushui-celue-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "description": "徒步救水策略规则讲究分层策略：水量规划/补水点标记/净水手段，水喝完才找水源红线",
+  "tier": "quality",
+  "category": "outdoor",
+  "path": "outdoor/tubu-jiushui-celue-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P25x"
+ },
+ {
+  "slug": "fangshaomao-xuanze-shiyong-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "fangshaomao-xuanze-shiyong-guizhe-shixin-jiangju-fenceng-ceyue",
+  "description": "防晒帽选择使用规则守信讲究分层：帽檐宽度/透气孔/防风绳，空顶帽忘涂脖子红线",
+  "tier": "quality",
+  "category": "outdoor",
+  "path": "outdoor/fangshaomao-xuanze-shiyong-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P25x"
+ },
+ {
+  "slug": "tubu-xiuxi-shijianbiao-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "tubu-xiuxi-shijianbiao-guizhe-fenceng-ceyue-jiangju-shixin",
+  "description": "徒步休息时间表规则分层策略讲究守信：配速节奏/休息时长/午餐选点，一口气赶路抽筋红线",
+  "tier": "quality",
+  "category": "outdoor",
+  "path": "outdoor/tubu-xiuxi-shijianbiao-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P25x"
+ },
+ {
+  "slug": "huxai-qiujiu-xinsheng-celue-guizhe-shixin-jiangju-fenceng",
+  "name": "huxai-qiujiu-xinsheng-celue-guizhe-shixin-jiangju-fenceng",
+  "description": "户外求救新声策略规则守信讲究分层：手机没电预案/求救哨三短/原地等待原则，乱走消耗体力红线",
+  "tier": "quality",
+  "category": "outdoor",
+  "path": "outdoor/huxai-qiujiu-xinsheng-celue-guizhe-shixin-jiangju-fenceng/SKILL.md",
+  "source_batch": "biz-P25x"
  }
 ]
