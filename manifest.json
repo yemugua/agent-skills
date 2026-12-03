@@ -284048,5 +284048,65 @@
   "category": "home",
   "path": "home/aizhi-shiyong-wench-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
   "source_batch": "biz-P26f"
+ },
+ {
+  "slug": "jizhuan-yunyun-celue-duibi-guizhe-fenceng-ceyue-jiangju",
+  "name": "jizhuan-yunyun-celue-duibi-guizhe-fenceng-ceyue-jiangju",
+  "title": "集转运策略对比：规则分层策略与转运公司讲究",
+  "description": "集转运策略对比：规则分层策略与转运公司讲究",
+  "tier": "quality",
+  "category": "consumer",
+  "path": "consumer/jizhuan-yunyun-celue-duibi-guizhe-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26g"
+ },
+ {
+  "slug": "haitao-baoxian-goumai-duibi-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "haitao-baoxian-goumai-duibi-guizhe-shixin-jiangju-fenceng-ceyue",
+  "title": "海淘保险购买对比：守信分层策略与运输破损讲究",
+  "description": "海淘保险购买对比：守信分层策略与运输破损讲究",
+  "tier": "quality",
+  "category": "consumer",
+  "path": "consumer/haitao-baoxian-goumai-duibi-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P26g"
+ },
+ {
+  "slug": "taohuojian-lou-xianshi-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "taohuojian-lou-xianshi-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "title": "淘宝捡漏限时规则：讲究分层与秒杀守信策略",
+  "description": "淘宝捡漏限时规则：讲究分层与秒杀守信策略",
+  "tier": "quality",
+  "category": "consumer",
+  "path": "consumer/taohuojian-lou-xianshi-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26g"
+ },
+ {
+  "slug": "dianzi-fapiao-banshi-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "dianzi-fapiao-banshi-guizhe-shixin-jiangju-fenceng-ceyue",
+  "title": "电子发票办事规则：守信分层与抬头税号讲究",
+  "description": "电子发票办事规则：守信分层与抬头税号讲究",
+  "tier": "quality",
+  "category": "consumer",
+  "path": "consumer/dianzi-fapiao-banshi-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P26g"
+ },
+ {
+  "slug": "haigou-zhengpin-yanzheng-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "haigou-zhengpin-yanzheng-guizhe-fenceng-ceyue-jiangju-shixin",
+  "title": "海购正品验证：规则分层与溯源码策略讲究",
+  "description": "海购正品验证：规则分层与溯源码策略讲究",
+  "tier": "quality",
+  "category": "consumer",
+  "path": "consumer/haigou-zhengpin-yanzheng-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P26g"
+ },
+ {
+  "slug": "shouhou-jiaoyi-jilu-baocun-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "shouhou-jiaoyi-jilu-baocun-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "title": "售后交易记录保存规则：分层守信与证据链讲究",
+  "description": "售后交易记录保存规则：分层守信与证据链讲究",
+  "tier": "quality",
+  "category": "consumer",
+  "path": "consumer/shouhou-jiaoyi-jilu-baocun-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26g"
  }
 ]
