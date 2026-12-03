@@ -284384,5 +284384,59 @@
   "category": "home",
   "path": "home/diankaobei-shiyong-fangtang-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
   "source_batch": "biz-P26l"
+ },
+ {
+  "slug": "guoqi-qiuzhi-baokao-celue-duibi-guizhe-fenceng-ceyue-jiangju",
+  "name": "国企求职报考策略对比规则分层策略讲究：校招社招/岗位匹配/简历投递，一份简历投所有岗红线",
+  "description": "国企求职报考策略对比规则分层策略讲究：校招社招/岗位匹配/简历投递，一份简历投所有岗红线",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/guoqi-qiuzhi-baokao-celue-duibi-guizhe-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26m"
+ },
+ {
+  "slug": "gongwuyuan-mianshi-jiegouhua-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "公务员面试结构化规则守信讲究分层：题型分类/答题框架/限时训练，背模板被听出红线",
+  "description": "公务员面试结构化规则守信讲究分层：题型分类/答题框架/限时训练，背模板被听出红线",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/gongwuyuan-mianshi-jiegouhua-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P26m"
+ },
+ {
+  "slug": "shenlun-xiezuo-shijian-fenpei-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "申论写作时间分配规则讲究分层守信：大作文留时/材料阅读/小题限时，作文没时间写红线",
+  "description": "申论写作时间分配规则讲究分层守信：大作文留时/材料阅读/小题限时，作文没时间写红线",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/shenlun-xiezuo-shijian-fenpei-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26m"
+ },
+ {
+  "slug": "xingce-tixing-shijian-celue-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "行测题型时间策略规则守信讲究分层：模块顺序/会先舍后/涂卡预留，一道题基半小时红线",
+  "description": "行测题型时间策略规则守信讲究分层：模块顺序/会先舍后/涂卡预留，一道题基半小时红线",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/xingce-tixing-shijian-celue-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26m"
+ },
+ {
+  "slug": "kaogang-zeze-duibi-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "考岗择择对比规则分层策略讲究：三不限竞争/基层条件/岗位备注，只看名字不看备注报名红线",
+  "description": "考岗择择对比规则分层策略讲究：三不限竞争/基层条件/岗位备注，只看名字不看备注报名红线",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/kaogang-zeze-duibi-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P26m"
+ },
+ {
+  "slug": "zhengshen-cailiao-zhunbei-qingdan-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "政审材料准备清单规则守信讲究分层：无犯罪证明/档案核对/亲属信息，档案里有歧义材料不提前处理红线",
+  "description": "政审材料准备清单规则守信讲究分层：无犯罪证明/档案核对/亲属信息，档案里有歧义材料不提前处理红线",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/zhengshen-cailiao-zhunbei-qingdan-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26m"
  }
 ]
