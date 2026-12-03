@@ -282812,5 +282812,59 @@
   "category": "pets",
   "path": "pets/chongwu-jiri-chuhang-celue-guizhe-ceyue-fenceng-jiangju/SKILL.md",
   "source_batch": "biz-P25i"
+ },
+ {
+  "slug": "hunli-zhuchi-huanchang-celue-guizhe-fenceng-ceyue-jiangju",
+  "name": "婚礼主持换场策略规则分层策略讲究",
+  "description": "婚礼主持换场策略规则分层策略讲究：流程卡/突发冷场救场/时长控制，主持人不提前对流程红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/hunli-zhuchi-huanchang-celue-guizhe-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P25j"
+ },
+ {
+  "slug": "mij-yue-xingcheng-celue-guizhe-ceyue-fenceng-shixin",
+  "name": "蜜月行程策略规则策略分层守信",
+  "description": "蜜月行程策略规则策略分层守信：季节目的地/签证预留/行程留白，刚办完婚礼连轴转红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/mij-yue-xingcheng-celue-guizhe-ceyue-fenceng-shixin/SKILL.md",
+  "source_batch": "biz-P25j"
+ },
+ {
+  "slug": "hunli-xianchang-jiuzhang-fangfa-guizhe-jiangju-shixin-fenceng",
+  "name": "婚礼现场救场方法规则讲究守信分层",
+  "description": "婚礼现场救场方法规则讲究守信分层：堵车预案/停电预案/致辞卡壳救场，没备用方案红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/hunli-xianchang-jiuzhang-fangfa-guizhe-jiangju-shixin-fenceng/SKILL.md",
+  "source_batch": "biz-P25j"
+ },
+ {
+  "slug": "hunli-sheying-jiaodian-duibi-guizhe-fenceng-ceyue-jiangju",
+  "name": "婚礼摄影焦点对比规则分层策略",
+  "description": "婚礼摄影焦点对比规则分层策略：跟拍机位/重点环节确认/成片交付周期，只拍仪式不拍亲友红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/hunli-sheying-jiaodian-duibi-guizhe-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P25j"
+ },
+ {
+  "slug": "jiehun-dengji-cailiao-jihsuan-guizhe-shixin-ceyue-fenceng",
+  "name": "结婚登记材料核算规则守信策略分层",
+  "description": "结婚登记材料核算规则守信策略分层：户口本身份证/照片要求/预约时段，材料不齐白跑红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/jiehun-dengji-cailiao-jihsuan-guizhe-shixin-ceyue-fenceng/SKILL.md",
+  "source_batch": "biz-P25j"
+ },
+ {
+  "slug": "hunli-cizhu-fenpei-guizhe-jiangju-fenceng-shixin",
+  "name": "婚礼致辞分配规则讲究分层守信",
+  "description": "婚礼致辞分配规则讲究分层守信：致辞顺序/时长分配/致谢对象，长辈致辞漏人红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/hunli-cizhu-fenpei-guizhe-jiangju-fenceng-shixin/SKILL.md",
+  "source_batch": "biz-P25j"
  }
 ]
