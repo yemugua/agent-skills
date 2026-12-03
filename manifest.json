@@ -284708,5 +284708,59 @@
   "category": "parenting",
   "path": "parenting/haizi-duzi-zaijia-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
   "source_batch": "biz-P26r"
+ },
+ {
+  "slug": "baoxian-xubao-shijian-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "baoxian-xubao-shijian-guizhe-shixin-jiangju-fenceng-ceyue",
+  "description": "保险续保时间规则守信讲究分层：脱保风险/比价渠道/优惠窗口，车险过期还上路红线",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/baoxian-xubao-shijian-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P26s"
+ },
+ {
+  "slug": "chuxian-baoan-shijian-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "chuxian-baoan-shijian-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "description": "出险报案时间规则讲究分层守信：48小时报案/现场保护/定损配合，私了后想走保险红线",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/chuxian-baoan-shijian-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26s"
+ },
+ {
+  "slug": "xiaoguacuo-siliao-panduan-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "xiaoguacuo-siliao-panduan-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "description": "小剐蹭私了判断规则守信讲究分层：责任判断/金额衡量/报险影响，对方口头承诺私了就走红线",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/xiaoguacuo-siliao-panduan-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26s"
+ },
+ {
+  "slug": "zuche-shigu-chuli-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "zuche-shigu-chuli-guizhe-fenceng-ceyue-jiangju-shixin",
+  "description": "租车事故处理规则分层策略讲究：租车合同条款/现场拍照/保险责任，租车出事不报公司红线",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/zuche-shigu-chuli-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P26s"
+ },
+ {
+  "slug": "nuoche-liuyan-shiyong-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "nuoche-liuyan-shiyong-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "description": "挪车留言使用规则讲究分层守信：临时停车/电话留牌/消防通道，堵住别人车不留电话红线",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/nuoche-liuyan-shiyong-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26s"
+ },
+ {
+  "slug": "lushang-zhangaiwu-chuzhi-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "lushang-zhangaiwu-chuzhi-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "description": "路上障碍物处置规则守信讲究分层：双闪提示/报交管/自行清理风险，高速上下去捡东西红线",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/lushang-zhangaiwu-chuzhi-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26s"
  }
 ]
