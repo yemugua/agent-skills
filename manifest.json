@@ -284600,5 +284600,59 @@
   "category": "sports",
   "path": "sports/zuozhi-taitai-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
   "source_batch": "biz-P26p"
+ },
+ {
+  "slug": "tiaoliao-baifang-shunxu-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "tiaoliao-baifang-shunxu-guizhe-fenceng-ceyue-jiangju-shixin",
+  "description": "调料摆放顺序规则分层策略讲究：炉灶附近避放/开封效期/转台收纳",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/tiaoliao-baifang-shunxu-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P26q"
+ },
+ {
+  "slug": "shupai-jiazheng-liucheng-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "shupai-jiazheng-liucheng-guizhe-shixin-jiangju-fenceng-ceyue",
+  "description": "深度家政流程规则守信讲究分层：先扔后收/分区推进/验收标准",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/shupai-jiazheng-liucheng-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P26q"
+ },
+ {
+  "slug": "dianshi-cixian-chaji-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "dianshi-cixian-chaji-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "description": "电视插线插排规则讲究分层守信：功率超载/线材老化/走线防护",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/dianshi-cixian-chaji-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26q"
+ },
+ {
+  "slug": "gouwu-xiaopiao-cunliu-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "gouwu-xiaopiao-cunliu-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "description": "购物小票留存规则守信讲究分层：小票拍照/保修卡归档/报销时效",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/gouwu-xiaopiao-cunliu-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26q"
+ },
+ {
+  "slug": "lvzhi-jiaoshui-jianjian-guizhe-fenceng-ceyue-jiangju",
+  "name": "lvzhi-jiaoshui-jianjian-guizhe-fenceng-ceyue-jiangju",
+  "description": "绿植浇水规则分层策略讲究：见干见湿/托盘积水/季节频率",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/lvzhi-jiaoshui-jianjian-guizhe-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26q"
+ },
+ {
+  "slug": "chongwu-yongpin-xiaodu-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "chongwu-yongpin-xiaodu-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "description": "宠物用品消毒规则守信讲究分层：餐具分开/消毒剂选择/猫狗隔离",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/chongwu-yongpin-xiaodu-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26q"
  }
 ]
