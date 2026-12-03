@@ -284492,5 +284492,59 @@
   "category": "pets",
   "path": "pets/chongwu-linian-banshou-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
   "source_batch": "biz-P26n"
+ },
+ {
+  "slug": "kofen-zhouqi-chazhong-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "kofen-zhouqi-chazhong-guizhe-fenceng-ceyue-jiangju-shixin",
+  "description": "扣分周期查中规则分层策略讲究：记分周期节点/清分条件/满分学习",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/kofen-zhouqi-chazhong-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P26o"
+ },
+ {
+  "slug": "dianzi-jiazhao-shiyong-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "dianzi-jiazhao-shiyong-guizhe-shixin-jiangju-fenceng-ceyue",
+  "description": "电子驾照使用规则守信讲究分层：申领条件/效力范围/纸质件备用",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/dianzi-jiazhao-shiyong-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P26o"
+ },
+ {
+  "slug": "weizhang-chaxun-pinlv-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "weizhang-chaxun-pinlv-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "description": "违章查询频率规则讲究分层守信：周期自查/借车后查/短信提醒",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/weizhang-chaxun-pinlv-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26o"
+ },
+ {
+  "slug": "jiaojing-xianchang-chufa-liucheng-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "jiaojing-xianchang-chufa-liucheng-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "description": "交警现场处罚流程规则守信讲究分层：陈述申辩/签字确认/15日缴款",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/jiaojing-xianchang-chufa-liucheng-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26o"
+ },
+ {
+  "slug": "daidai-shiyong-anquan-celue-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "daidai-shiyong-anquan-celue-guizhe-fenceng-ceyue-jiangju-shixin",
+  "description": "代代使用安全策略规则分层策略讲究：正规平台/核对车牌/行程分享",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/daidai-shiyong-anquan-celue-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P26o"
+ },
+ {
+  "slug": "weizhang-yijiao-shixian-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "weizhang-yijiao-shixian-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "description": "违章缴缴时限规则讲究分层守信：滞纳金规则/复核申诉/异地缴款",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/weizhang-yijiao-shixian-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26o"
  }
 ]
