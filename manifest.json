@@ -284816,5 +284816,65 @@
   "category": "home",
   "path": "home/ranqi-jiaofei-shijian-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
   "source_batch": "biz-P26t"
+ },
+ {
+  "slug": "shense-yifu-tuise-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "深色衣服褪色规则守信讲究分层：冷水反洗/翻面晾晒/固色浸泡，和浅色衣服混洗染色红线",
+  "description": "冷水反洗/翻面晾晒/固色浸泡，和浅色衣服混洗染色红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/shense-yifu-tuise-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26u",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "baixie-shuaxi-cuoshi-fangfa-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "白鞋刷洗方法规则讲究分层守信：先干刷/小苏打去黄/纸包晾干，拿漂白水直泡发黄红线",
+  "description": "先干刷/小苏打去黄/纸包晾干，拿漂白水直泡发黄红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/baixie-shuaxi-cuoshi-fangfa-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26u",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "niuzai-ku-xihuli-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "牛仔裤洗护规则分层策略讲究：少洗多晾/翻面冷水/忌机甩，新裤下水就机洗掉色红线",
+  "description": "少洗多晾/翻面冷水/忌机甩，新裤下水就机洗掉色红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/niuzai-ku-xihuli-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P26u",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yurongfu-xidi-liucheng-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "羽绒服洗护流程规则守信讲究分层：中性洗涤剂/局部擦洗/拍打蓬松，拧干暴晒结块红线",
+  "description": "中性洗涤剂/局部擦洗/拍打蓬松，拧干暴晒结块红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/yurongfu-xidi-liucheng-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26u",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "maoyi-suoshui-huifu-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "毛衣缩水恢复规则讲究分层守信：温水+护发素浸泡/定型拉伸/平铺晾干，热水一烫直接报废红线",
+  "description": "温水+护发素浸泡/定型拉伸/平铺晾干，热水一烫直接报废红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/maoyi-suoshui-huifu-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26u",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yifang-cunchou-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "衣橱除潮规则守信分层讲究：除湿袋悬挂/密封收纳/定期通风，阴雨天收进柜子闷霉红线",
+  "description": "除湿袋悬挂/密封收纳/定期通风，阴雨天收进柜子闷霉红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/yifang-cunchou-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26u",
+  "version": "2.0.0"
  }
 ]
