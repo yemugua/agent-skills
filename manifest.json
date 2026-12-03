@@ -285464,5 +285464,59 @@
   "description": "二手手机购买三层验机：验IMEI对得上门店、查电池循环次数、当面开机验机——线下交易不验货先打款是红线。",
   "path": "tech/ershou-shuma-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
   "source_batch": "biz-P27f"
+ },
+ {
+  "slug": "reshuiqi-qingxi-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "reshuiqi-qingxi-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "description": "热水器清洗规则守信讲究分层：镁棒更换/内胆排污/两年一深度洗，水越用越黄还硬扛红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/reshuiqi-qingxi-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P27g"
+ },
+ {
+  "slug": "chouyouyanji-qingxi-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "chouyouyanji-qingxi-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "description": "抽油烟机清洗规则讲究分层守信：滤网浸泡/忌自拆电机/去油剂选型，油网重到滴油才洗红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/chouyouyanji-qingxi-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P27g"
+ },
+ {
+  "slug": "reshuiqi-gandiao-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "reshuiqi-gandiao-guizhe-fenceng-ceyue-jiangju-shixin",
+  "description": "电热水器断电使用规则分层策略讲究：洗澡断电/温控设置/长期外出断电，通电边烧边洗红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/reshuiqi-gandiao-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P27g"
+ },
+ {
+  "slug": "matong-shujia-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "matong-shujia-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "description": "马桶疏通规则守信讲究分层：皮搋子用法/管道疏通剂/忌热水倒，乱捅把釉面捅裂红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/matong-shujia-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P27g"
+ },
+ {
+  "slug": "weibo-lu-shiyong-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "weibo-lu-shiyong-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "description": "微波炉使用规则讲究分层守信：忌金属容器/加热盖留缝/鸡蛋整颗禁热，密封盒加热爆开红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/weibo-lu-shiyong-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P27g"
+ },
+ {
+  "slug": "ranqi-baojing-chuzhi-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "ranqi-baojing-chuzhi-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "description": "燃气报警处置规则守信分层讲究：先关阀/开窗忌开电器灯/室外报修，闻到煤气味开排风扇打火红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/ranqi-baojing-chuzhi-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P27g"
  }
 ]
