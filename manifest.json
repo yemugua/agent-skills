@@ -282866,5 +282866,59 @@
   "category": "home",
   "path": "home/hunli-cizhu-fenpei-guizhe-jiangju-fenceng-shixin/SKILL.md",
   "source_batch": "biz-P25j"
+ },
+ {
+  "slug": "tingche-wei-fei-shenhe-duibi-guizhe-fenceng-ceyue-jiangju",
+  "name": "停车位费审核对比规则分层策略讲究",
+  "description": "停车位费审核对比规则分层策略讲究：产权车位月租/临停标准/涨价公示，物业单方涨价直接交红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/tingche-wei-fei-shenhe-duibi-guizhe-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P25k"
+ },
+ {
+  "slug": "gaoceng-xiaofang-zaixian-jiancha-guizhe-shixin-jiangju-fenceng",
+  "name": "高层消防在线检查规则守信讲究分层",
+  "description": "高层消防在线检查规则守信讲究分层：灭火器有效期/逃生通道/防火门，消防通道锁死红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/gaoceng-xiaofang-zaixian-jiancha-guizhe-shixin-jiangju-fenceng/SKILL.md",
+  "source_batch": "biz-P25k"
+ },
+ {
+  "slug": "ranqi-shiyong-anquan-jihsuan-guizhe-fenceng-ceyue-jiangju",
+  "name": "燃气使用安全核算规则分层策略讲究",
+  "description": "燃气使用安全核算规则分层策略讲究：软管更换周期/闻味处置/一氧化碳，燃气泄漏开灯检查红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/ranqi-shiyong-anquan-jihsuan-guizhe-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P25k"
+ },
+ {
+  "slug": "shuibiao-dianbiao-chaobiao-jihsuan-guizhe-shixin-ceyue-fenceng",
+  "name": "水表电表抄表核算规则守信策略分层",
+  "description": "水表电表抄表核算规则守信策略分层：自抄台账/异常波动排查/缴费周期，不看表直接缴费红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/shuibiao-dianbiao-chaobiao-jihsuan-guizhe-shixin-ceyue-fenceng/SKILL.md",
+  "source_batch": "biz-P25k"
+ },
+ {
+  "slug": "wuye-baoxiu-liucheng-shijianbiao-guizhe-jiangju-fenceng-shixin",
+  "name": "物业报修流程时间表规则讲究分层守信",
+  "description": "物业报修流程时间表规则讲究分层守信：报修渠道/时限承诺/催办留痕，口头报修没凭证红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/wuye-baoxiu-liucheng-shijianbiao-guizhe-jiangju-fenceng-shixin/SKILL.md",
+  "source_batch": "biz-P25k"
+ },
+ {
+  "slug": "qiangti-konggu-xiuli-pancha-guizhe-ceyue-jiangju-fenceng",
+  "name": "墙体空鼓修理排查规则策略讲究分层",
+  "description": "墙体空鼓修理排查规则策略讲究分层：空鼓锤检查/责任判定/修补验收，收房不验房红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/qiangti-konggu-xiuli-pancha-guizhe-ceyue-jiangju-fenceng/SKILL.md",
+  "source_batch": "biz-P25k"
  }
 ]
