@@ -283400,5 +283400,59 @@
   "description": "双重验证/锁屏密码/陌生链接三层账号安全规则，验证码绝不发给陌生人的红线",
   "path": "tech/shouji-zhanghao-anquan-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
   "source_batch": "biz-P25t"
+ },
+ {
+  "slug": "ertong-xuexizhuo-xuanze-shiying-guizhe-fenceng-ceyue-jiangju",
+  "name": "ertong-xuexizhuo-xuanze-shiying-guizhe-fenceng-ceyue-jiangju",
+  "description": "儿童学习桌选择适宜规则分层策略讲究：高度升降/桌面分区/材质环保，买超前身高用不上红线",
+  "tier": "quality",
+  "category": "education",
+  "path": "education/ertong-xuexizhuo-xuanze-shiying-guizhe-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P25u"
+ },
+ {
+  "slug": "yizi-zuozishi-tiaozheng-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "yizi-zuozishi-tiaozheng-guizhe-shixin-jiangju-fenceng-ceyue",
+  "description": "椅子坐姿调整规则守信讲究分层：坐深支撑/高度匹配/护腰靠背，驼背写字不管坐姿红线",
+  "tier": "quality",
+  "category": "education",
+  "path": "education/yizi-zuozishi-tiaozheng-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P25u"
+ },
+ {
+  "slug": "shubao-tiaoxuan-fenji-guizhe-jiangju-fenceng-ceyue-shixin",
+  "name": "shubao-tiaoxuan-fenji-guizhe-jiangju-fenceng-ceyue-shixin",
+  "description": "书包挑选分级规则讲究分层策略：背负系统/自重限制/反光条，小学背大包压弯腰红线",
+  "tier": "quality",
+  "category": "education",
+  "path": "education/shubao-tiaoxuan-fenji-guizhe-jiangju-fenceng-ceyue-shixin/SKILL.md",
+  "source_batch": "biz-P25u"
+ },
+ {
+  "slug": "biqi-xuanze-nianling-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "biqi-xuanze-nianling-guizhe-shixin-jiangju-fenceng-ceyue",
+  "description": "笔具选择年龄规则守信讲究分层：握笔胶套/铅笔型号/中性笔粗细，幼儿园用细杆钢笔红线",
+  "tier": "quality",
+  "category": "education",
+  "path": "education/biqi-xuanze-nianling-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P25u"
+ },
+ {
+  "slug": "bijiben-zhengli-fangfa-celue-guizhe-jiangju-fenceng-ceyue",
+  "name": "bijiben-zhengli-fangfa-celue-guizhe-jiangju-fenceng-ceyue",
+  "description": "笔记本整理方法策略规则讲究分层守信：分区索引/课堂重点/复习标记，抄板书不加工红线",
+  "tier": "quality",
+  "category": "education",
+  "path": "education/bijiben-zhengli-fangfa-celue-guizhe-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P25u"
+ },
+ {
+  "slug": "shuxie-zuoye-shijian-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "shuxie-zuoye-shijian-guizhe-fenceng-ceyue-jiangju-shixin",
+  "description": "书写作业时间规则分层策略讲究守信：番茄钟分段/先难后易/检查环节，边写边玩拖到半夜红线",
+  "tier": "quality",
+  "category": "education",
+  "path": "education/shuxie-zuoye-shijian-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P25u"
  }
 ]
