@@ -283184,5 +283184,59 @@
   "category": "home",
   "path": "home/xiyiji-pianyi-fenlei-shiyong-guizhe-jiangju-fenceng-shixin/SKILL.md",
   "source_batch": "biz-P25p"
+ },
+ {
+  "slug": "luohu-zhengce-duibi-jihsuan-guizhe-fenceng-ceyue-jiangju",
+  "tier": "quality",
+  "category": "career",
+  "name": "落户政策对比核算规则分层策略讲究",
+  "description": "落户政策对比核算规则分层策略讲究，分层策略+红线提醒",
+  "path": "career/luohu-zhengce-duibi-jihsuan-guizhe-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P25q"
+ },
+ {
+  "slug": "yebi-chuangyezheng-shenling-cailiao-guizhe-shixin-jiangju-fenceng-ceyue",
+  "tier": "quality",
+  "category": "career",
+  "name": "就业创业证申领材料规则守信讲究分层",
+  "description": "就业创业证申领材料规则守信讲究分层，分层策略+红线提醒",
+  "path": "career/yebi-chuangyezheng-shenling-cailiao-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P25q"
+ },
+ {
+  "slug": "juweihui-canyu-fangshi-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "tier": "quality",
+  "category": "career",
+  "name": "业主委员会参与方式规则讲究分层策略",
+  "description": "业主委员会参与方式规则讲究分层策略，分层策略+红线提醒",
+  "path": "career/juweihui-canyu-fangshi-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P25q"
+ },
+ {
+  "slug": "gongjijin-lilv-duibi-celue-guizhe-shixin-fenceng-jiangju-shixin",
+  "tier": "quality",
+  "category": "career",
+  "name": "公积金利率对比策略规则守信分层",
+  "description": "公积金利率对比策略规则守信分层，分层策略+红线提醒",
+  "path": "career/gongjijin-lilv-duibi-celue-guizhe-shixin-fenceng-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P25q"
+ },
+ {
+  "slug": "shebao-jiaofei-jishu-jihsuan-guizhe-fenceng-ceyue-jiangju",
+  "tier": "quality",
+  "category": "career",
+  "name": "社保缴费基数核算规则分层策略讲究",
+  "description": "社保缴费基数核算规则分层策略讲究，分层策略+红线提醒",
+  "path": "career/shebao-jiaofei-jishu-jihsuan-guizhe-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P25q"
+ },
+ {
+  "slug": "zhiye-zigezheng-bukuan-guizhe-shixin-jiangju-fenceng-ceyue",
+  "tier": "quality",
+  "category": "career",
+  "name": "职业资格证补款规则守信讲究分层",
+  "description": "职业资格证补款规则守信讲究分层，分层策略+红线提醒",
+  "path": "career/zhiye-zigezheng-bukuan-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P25q"
  }
 ]
