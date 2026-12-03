@@ -284168,5 +284168,65 @@
   "category": "home",
   "path": "home/jingjiu-dangjiu-fangfa-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
   "source_batch": "biz-P26h"
+ },
+ {
+  "slug": "zhentou-gaodu-shiying-celiang-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "zhentou-gaodu-shiying-celiang-guizhe-fenceng-ceyue-jiangju-shixin",
+  "title": "枕头高度适应测量规则：分层策略与讲究",
+  "description": "仰睡侧睡差异、材质软硬、定期更换的枕头高度分层测量方法，警惕枕头过高压颈椎",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/zhentou-gaodu-shiying-celiang-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P26i"
+ },
+ {
+  "slug": "beizi-cailiao-xuanze-duibi-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "beizi-cailiao-xuanze-duibi-guizhe-shixin-jiangju-fenceng-ceyue",
+  "title": "被子材料选择对比规则：分层守信与讲究",
+  "description": "蚕丝羽绒棉被对比、季节厚度、过敏体质选被的分层方法，捂汗盖厚被感冒红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/beizi-cailiao-xuanze-duibi-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P26i"
+ },
+ {
+  "slug": "chuangdian-ruanying-duibi-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "chuangdian-ruanying-duibi-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "title": "床垫软硬对比规则：讲究分层与守信",
+  "description": "腰椎支撑、体重要求、试用周期的床垫软硬分层选择方法，睡塌陷旧床垫伤腰红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/chuangdian-ruanying-duibi-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26i"
+ },
+ {
+  "slug": "shuiqian-shouji-shiyong-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "shuiqian-shouji-shiyong-guizhe-fenceng-ceyue-jiangju-shixin",
+  "title": "睡前手机使用规则：分层策略与守信讲究",
+  "description": "蓝光影响、定时模式、替代活动的睡前手机分层管理方法，躺着刷到凌晨红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/shuiqian-shouji-shiyong-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P26i"
+ },
+ {
+  "slug": "shimian-gaishan-fangfa-celue-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "shimian-gaishan-fangfa-celue-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "title": "失眠改善方法策略规则：分层守信与讲究",
+  "description": "固定起床时间、卧室环境、助眠习惯的失眠分层改善方法，靠酒精助眠红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/shimian-gaishan-fangfa-celue-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26i"
+ },
+ {
+  "slug": "wushui-shijian-shiyong-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "wushui-shijian-shiyong-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "title": "午睡时间使用规则：守信讲究与分层",
+  "description": "时长控制、饭后间隔、姿势选择的午睡分层规则，趴着睡压手臈红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/wushui-shijian-shiyong-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26i"
  }
 ]
