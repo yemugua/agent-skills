@@ -283130,5 +283130,59 @@
   "category": "career",
   "path": "career/mianshi-fupan-jilu-muban-guizhe-fenceng-ceyue-jiangju/SKILL.md",
   "source_batch": "biz-P25o"
+ },
+ {
+  "slug": "dianshuishui-huchu-gou-zhouqi-jihsuan-guizhe-fenceng-ceyue-jiangju",
+  "name": "电热水壶除垢周期核算规则分层策略讲究",
+  "description": "电热水壶除垢周期核算规则分层策略讲究的核心是用分层策略把日常维护变成可核算动作，讲究柠檬酸比例核算除垢/每次用后倒净残水/按烧水频率判断除垢周期三层缺一不可。",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/dianshuishui-huchu-gou-zhouqi-jihsuan-guizhe-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P25p"
+ },
+ {
+  "slug": "xichengqi-weihu-guoluo-qingjie-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "吸尘器维护滤网清洁规则守信讲究分层",
+  "description": "吸尘器维护滤网清洁规则守信讲究分层的核心是用分层策略把日常维护变成可核算动作，讲究滤网水洗后彻底晾干/集尘盒八分满前清理/按吸力下降换耗材三层缺一不可。",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/xichengqi-weihu-guoluo-qingjie-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P25p"
+ },
+ {
+  "slug": "kongqizhaguo-qingxi-buzhou-guizhe-fenceng-ceyue-jiangju",
+  "name": "空气炸锅清洁步骤规则分层策略讲究",
+  "description": "空气炸锅清洁步骤规则分层策略讲究的核心是用分层策略把日常维护变成可核算动作，讲究软布保护不粘涂层/断电后干擦加热管/热碱水浸泡炸篮滤网三层缺一不可。",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/kongqizhaguo-qingxi-buzhou-guizhe-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P25p"
+ },
+ {
+  "slug": "weibolu-suliao-rongqi-shiyong-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "微波炉塑料容器使用规则守信讲究分层",
+  "description": "微波炉塑料容器使用规则守信讲究分层的核心是用分层策略把日常维护变成可核算动作，讲究认准PP5三角标识/禁用PET/PS/发泡餐盒/加热分段的时长控制三层缺一不可。",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/weibolu-suliao-rongqi-shiyong-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P25p"
+ },
+ {
+  "slug": "jiadian-xiannao-xianquan-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "家电线缆线圈规则分层策略讲究守信",
+  "description": "家电线缆线圈规则分层策略讲究守信的核心是用分层策略把日常维护变成可核算动作，讲究按八字绕线法收纳/插排按额定功率核算/按年限发硬换线缆三层缺一不可。",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/jiadian-xiannao-xianquan-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P25p"
+ },
+ {
+  "slug": "xiyiji-pianyi-fenlei-shiyong-guizhe-jiangju-fenceng-shixin",
+  "name": "洗衣机洗衣液分类使用规则讲究分层守信",
+  "description": "洗衣机洗衣液分类使用规则讲究分层守信的核心是用分层策略把日常维护变成可核算动作，讲究先看手洗机洗标识/深浅色分开洗/按水位刻度控制用量三层缺一不可。",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/xiyiji-pianyi-fenlei-shiyong-guizhe-jiangju-fenceng-shixin/SKILL.md",
+  "source_batch": "biz-P25p"
  }
 ]
