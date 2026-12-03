@@ -282920,5 +282920,59 @@
   "category": "home",
   "path": "home/qiangti-konggu-xiuli-pancha-guizhe-ceyue-jiangju-fenceng/SKILL.md",
   "source_batch": "biz-P25k"
+ },
+ {
+  "slug": "gaotie-huanche-shijian-celue-guizhe-fenceng-ceyue-jiangju",
+  "name": "高铁换乘时间策略规则分层策略讲究",
+  "description": "高铁换乘时间策略规则分层策略讲究：同站换乘预留15分钟以上/出站再进站需重新安检预留30分钟/晚点衔接预案改签候补，换乘只留5分钟红线",
+  "tier": "quality",
+  "category": "travel",
+  "path": "travel/gaotie-huanche-shijian-celue-guizhe-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P25l"
+ },
+ {
+  "slug": "gaotie-wandian-chuli-fangfa-guizhe-shixin-jiangju-fenceng",
+  "name": "高铁晚点处理方法规则守信讲究分层",
+  "description": "高铁晚点处理方法规则守信讲究分层：改签免费政策开车前均可/晚点证明开具用于退票报销/接驳预案提前备选车次，晚点干等不改签红线",
+  "tier": "quality",
+  "category": "travel",
+  "path": "travel/gaotie-wandian-chuli-fangfa-guizhe-shixin-jiangju-fenceng/SKILL.md",
+  "source_batch": "biz-P25l"
+ },
+ {
+  "slug": "chedai-wupin-xiandai-jihsuan-guizhe-fenceng-ceyue-shixin",
+  "name": "车带物品限代核算规则分层策略守信",
+  "description": "车带物品限代核算规则分层策略守信：充电宝容量不超100Wh且随身不托运/刀具化妆品超限需托运或放弃/自热食品禁止上车，安检口被扣耽误车红线",
+  "tier": "quality",
+  "category": "travel",
+  "path": "travel/chedai-wupin-xiandai-jihsuan-guizhe-fenceng-ceyue-shixin/SKILL.md",
+  "source_batch": "biz-P25l"
+ },
+ {
+  "slug": "ertong-piao-mianfei-guizhe-jiangju-guizhe-shixin-fenceng-ceyue",
+  "name": "儿童票免费规则讲究规则守信分层策略",
+  "description": "儿童票免费规则讲究规则守信分层策略：身高年龄双标6岁以下免票需申报/免票儿童无独立坐席需抱坐/行李额随成人标准，超高儿童逃票红线",
+  "tier": "quality",
+  "category": "travel",
+  "path": "travel/ertong-piao-mianfei-guizhe-jiangju-guizhe-shixin-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P25l"
+ },
+ {
+  "slug": "wolpu-shijian-shuijiao-celue-guizhe-fenceng-jiangju-ceyue",
+  "name": "卧铺时间睡觉策略规则分层讲究",
+  "description": "卧铺时间睡觉策略规则分层讲究：上下铺选择下铺贵方便老人上铺便宜/熄灯时间22点后保持安静/贵重物品贴身保管，下铺外人乱坐红线",
+  "tier": "quality",
+  "category": "travel",
+  "path": "travel/wolpu-shijian-shuijiao-celue-guizhe-fenceng-jiangju-ceyue/SKILL.md",
+  "source_batch": "biz-P25l"
+ },
+ {
+  "slug": "chunyun-fanxiang-piao-celue-duibi-guizhe-shixin-fenceng-jiangju",
+  "name": "春运反向票策略对比规则守信分层",
+  "description": "春运反向票策略对比规则守信分层：反向票折扣低至半价/错峰时间提前5-7天避开高峰/临时加开列车关注12306公告，只盯正方向票红线",
+  "tier": "quality",
+  "category": "travel",
+  "path": "travel/chunyun-fanxiang-piao-celue-duibi-guizhe-shixin-fenceng-jiangju/SKILL.md",
+  "source_batch": "biz-P25l"
  }
 ]
