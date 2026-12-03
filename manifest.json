@@ -283778,5 +283778,59 @@
   "category": "car",
   "path": "car/boliishui-xuanze-shiyong-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
   "source_batch": "biz-P26a"
+ },
+ {
+  "slug": "chuanmen-songli-xuanze-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "串门送礼选择规则分层策略讲究守信",
+  "description": "串门送礼选择规则分层策略讲究守信：伴手礼价位/对方喜好/忌讳物品，空手串门提贵重礼让对方为难红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/chuanmen-songli-xuanze-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P26b"
+ },
+ {
+  "slug": "qingke-diancai-shuliang-jihsuan-guizhe-jiangju-fenceng-ceyue",
+  "name": "请客点菜数量核算规则讲究分层守信",
+  "description": "请客点菜数量核算规则讲究分层守信：人数配菜/口味征询/硬菜软菜，不问忌口直接点红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/qingke-diancai-shuliang-jihsuan-guizhe-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P26b"
+ },
+ {
+  "slug": "jingcha-liyi-shunxu-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "敬茶礼仪顺序规则守信讲究分层",
+  "description": "敬茶礼仪顺序规则守信讲究分层：长辈优先/茶水温度/双手奉茶，茶满欺客红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/jingcha-liyi-shunxu-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P26b"
+ },
+ {
+  "slug": "tuiyuan-yan-caidan-jihsuan-duibi-guizhe-fenceng-ceyue-jiangju",
+  "name": "团圆宴菜单核算对比规则分层策略讲究",
+  "description": "团圆宴菜单核算对比规则分层策略讲究：凉菜热菜比例/吉祥菜名/老人小孩适配，只点贵的不点对的红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/tuiyuan-yan-caidan-jihsuan-duibi-guizhe-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26b"
+ },
+ {
+  "slug": "zouqinqi-liwu-fenceng-guizhe-shixin-jiangju-ceyue",
+  "name": "走亲戚礼物分层规则守信讲究分层",
+  "description": "走亲戚礼物分层规则守信讲究分层：长辈平辈差异/地方特产/礼数话术，亲戚间攀比礼物价格红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/zouqinqi-liwu-fenceng-guizhe-shixin-jiangju-ceyue/SKILL.md",
+  "source_batch": "biz-P26b"
+ },
+ {
+  "slug": "zuke-jiaoge-shuifei-jihsuan-guizhe-jiangju-fenceng-ceyue-shixin",
+  "name": "租客交割水费核算规则讲究分层守信",
+  "description": "租客交割水费核算规则讲究分层守信：水电燃气读数/物业结清/押金退还，凭口头说没凭证红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/zuke-jiaoge-shuifei-jihsuan-guizhe-jiangju-fenceng-ceyue-shixin/SKILL.md",
+  "source_batch": "biz-P26b"
  }
 ]
