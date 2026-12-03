@@ -285410,5 +285410,59 @@
   "description": "分叉只能剪掉：8-12 周修一次梢、发膜厚涂、忌反复烫——分叉了靠护发素养回来是红线。",
   "path": "beauty/fashao-jiuji-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
   "source_batch": "biz-P27e"
+ },
+ {
+  "slug": "chongdianbao-feiji-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "tier": "quality",
+  "category": "tech",
+  "name": "充电宝飞机规则守信讲究分层：额定能量100Wh/必须随身/托运禁带",
+  "description": "托运禁带、随身限容：乘机带充电宝的三层规则，额定能量 100Wh 是分水岭——托运行李塞充电宝被安检拦下是红线。",
+  "path": "tech/chongdianbao-feiji-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P27f"
+ },
+ {
+  "slug": "shuma-baoyang-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "tier": "quality",
+  "category": "tech",
+  "name": "数码保养规则讲究分层守信：防尘防潮/电池健康度/忌边充边玩高温",
+  "description": "数码设备保养分层执行：防尘防潮管环境、电池健康度管寿命、忌边充边玩高温——笔记本常年捂被子里散热口堵死是红线。",
+  "path": "tech/shuma-baoyang-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P27f"
+ },
+ {
+  "slug": "shoujike-xuanze-guizhe-fenceng-ceyue-jiangju-shixin",
+  "tier": "quality",
+  "category": "tech",
+  "name": "手机壳选择规则分层策略讲究：防摔材质/散热开孔/磁吸兼容",
+  "description": "手机壳按材质、散热、磁吸三层选：TPU+气囊防摔、留散热开孔、磁吸线圈对位——壳太厚无线充电充不进是红线。",
+  "path": "tech/shoujike-xuanze-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P27f"
+ },
+ {
+  "slug": "shujuxian-shouon-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "tier": "quality",
+  "category": "tech",
+  "name": "数据线收拢规则守信讲究分层——主题改为数据线保养：拔线握插头/绕线不折弯/接口清洁",
+  "description": "数据线养护三层守信：拔线握插头、绕线大弧度不折弯、接口定期清洁——拽线拔插头把线芯拽断是红线。",
+  "path": "tech/shujuxian-shouon-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P27f"
+ },
+ {
+  "slug": "diannao-qingli-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "tier": "quality",
+  "category": "tech",
+  "name": "电脑清理规则讲究分层守信——主题改为电脑清灰：一年一清/压缩空气/硅脂更换",
+  "description": "电脑清灰按周期、工具、耗材分层：一年一清、压缩空气吹尘、两三年换硅脂——自己拆机弄坏封签丢保修是红线。",
+  "path": "tech/diannao-qingli-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P27f"
+ },
+ {
+  "slug": "ershou-shuma-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "tier": "quality",
+  "category": "tech",
+  "name": "二手数码规则守信分层讲究——主题改为二手手机购买：验IMEI/电池循环次数/当面验机",
+  "description": "二手手机购买三层验机：验IMEI对得上门店、查电池循环次数、当面开机验机——线下交易不验货先打款是红线。",
+  "path": "tech/ershou-shuma-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P27f"
  }
 ]
