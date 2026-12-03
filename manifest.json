@@ -283076,5 +283076,59 @@
   "category": "tech",
   "path": "tech/weixin-quan-fengmian-sheji-guizhe-jiangju-fenceng-ceyue/SKILL.md",
   "source_batch": "biz-P25n"
+ },
+ {
+  "slug": "mianshi-chidao-yingji-fangfa-guizhe-shixin-jiangju-fenceng",
+  "name": "面试迟到应急方法规则守信讲究分层",
+  "description": "面试迟到的应急核心是用分层处理方法在守信前提下控制损失，讲究提前报备/到场致歉/状态调整三步不走样。",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/mianshi-chidao-yingji-fangfa-guizhe-shixin-jiangju-fenceng/SKILL.md",
+  "source_batch": "biz-P25o"
+ },
+ {
+  "slug": "qunmian-fayan-shijian-celue-guizhe-fenceng-ceyue-jiangju",
+  "name": "群面发言时间策略规则分层策略讲究",
+  "description": "群面发言的时间策略核心是用分层出手规则控制发言节奏，讲究首次发言/补充抢位/总结收尾三个窗口各有打法。",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/qunmian-fayan-shijian-celue-guizhe-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P25o"
+ },
+ {
+  "slug": "mianshi-fanwen-jingxuan-guizhe-jiangju-fenceng-shixin-ceyue",
+  "name": "面试反问精选规则讲究分层守信",
+  "description": "面试反问的精选核心是用分层提问规则展示思考深度，讲究岗位成长/团队构成优先、避问薪资福利与可查信息。",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/mianshi-fanwen-jingxuan-guizhe-jiangju-fenceng-shixin-ceyue/SKILL.md",
+  "source_batch": "biz-P25o"
+ },
+ {
+  "slug": "zhichang-dazhaohou-liyi-guizhe-jiangju-fenceng-ceyue-shixin",
+  "name": "职场打招呼礼仪规则讲究分层策略",
+  "description": "职场打招呼的礼仪核心是用分层称呼规则匹配场景与关系距离，讲究称呼层级/电梯偶遇/新人破冰三场景各自分寸。",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/zhichang-dazhaohou-liyi-guizhe-jiangju-fenceng-ceyue-shixin/SKILL.md",
+  "source_batch": "biz-P25o"
+ },
+ {
+  "slug": "shipin-mianshi-shebei-ceyue-guizhe-shixin-jiangju-fenceng",
+  "name": "视频面试设备策略规则守信讲究分层",
+  "description": "视频面试的设备策略核心是用分层准备清单保证画面/声音/网络三要素稳定，讲究灯光机位/网络备份/背景整理提前一天完成。",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/shipin-mianshi-shebei-ceyue-guizhe-shixin-jiangju-fenceng/SKILL.md",
+  "source_batch": "biz-P25o"
+ },
+ {
+  "slug": "mianshi-fupan-jilu-muban-guizhe-fenceng-ceyue-jiangju",
+  "name": "面试复盘记录模板规则分层策略讲究",
+  "description": "面试复盘的记录核心是用分层模板把每场面试变成下一场的训练数据，讲究问题记录/回答自评/迭代下家三层缺一不可。",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/mianshi-fupan-jilu-muban-guizhe-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P25o"
  }
 ]
