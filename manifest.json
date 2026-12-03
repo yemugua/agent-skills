@@ -284276,5 +284276,59 @@
   "description": "燃油车内吸烟规则守信讲究分层：油气挥发、烟头处置、乘客提醒，车内吸烟点火红线。",
   "tier": "quality",
   "source_batch": "biz-P26j"
+ },
+ {
+  "slug": "zengji-jianzhi-shiyong-bili-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "增肌减脂适宜比例规则分层策略讲究：热量缺口盈余/蛋白质摄入/训练配合，节食到低血糖红线",
+  "description": "增肌减脂适宜比例规则分层策略讲究：热量缺口盈余/蛋白质摄入/训练配合，节食到低血糖红线",
+  "tier": "quality",
+  "category": "sports",
+  "path": "sports/zengji-jianzhi-shiyong-bili-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P26k"
+ },
+ {
+  "slug": "yintixiangshang-fuzhu-xunlian-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "引体向上辅助训练规则守信讲究分层：弹力带选择/离心下降/握力打底，荡身体凑数红线",
+  "description": "引体向上辅助训练规则守信讲究分层：弹力带选择/离心下降/握力打底，荡身体凑数红线",
+  "tier": "quality",
+  "category": "sports",
+  "path": "sports/yintixiangshang-fuzhu-xunlian-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P26k"
+ },
+ {
+  "slug": "pingbanzhicheng-bianshi-jieti-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "平板支撑变式解体规则讲究分层守信：标准姿势自查/时长进阶/塌腰纠正，塌腰硬撑伤腰红线",
+  "description": "平板支撑变式解体规则讲究分层守信：标准姿势自查/时长进阶/塌腰纠正，塌腰硬撑伤腰红线",
+  "tier": "quality",
+  "category": "sports",
+  "path": "sports/pingbanzhicheng-bianshi-jieti-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26k"
+ },
+ {
+  "slug": "shendun-xigai-guizhe-yufang-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "深蹲膝盖规则预防规则分层策略讲究：膝盖对脚尖/下蹲深度/热身激活，膝盖内扣深蹲红线",
+  "description": "深蹲膝盖规则预防规则分层策略讲究：膝盖对脚尖/下蹲深度/热身激活，膝盖内扣深蹲红线",
+  "tier": "quality",
+  "category": "sports",
+  "path": "sports/shendun-xigai-guizhe-yufang-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P26k"
+ },
+ {
+  "slug": "fuwocheng-jindian-shiyong-celue-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "俯卧撑进阶使用策略规则守信讲究分层：跪姿起步/宽窄距变化/核心收紧，塌肩做变形俯卧撑红线",
+  "description": "俯卧撑进阶使用策略规则守信讲究分层：跪姿起步/宽窄距变化/核心收紧，塌肩做变形俯卧撑红线",
+  "tier": "quality",
+  "category": "sports",
+  "path": "sports/fuwocheng-jindian-shiyong-celue-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P26k"
+ },
+ {
+  "slug": "jianshen-daka-xiguan-yangcheng-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "健身打卡习惯养成规则讲究分层守信：固定时段/频率适中/同伴监督，三天打鱼两天晒网红线",
+  "description": "健身打卡习惯养成规则讲究分层守信：固定时段/频率适中/同伴监督，三天打鱼两天晒网红线",
+  "tier": "quality",
+  "category": "sports",
+  "path": "sports/jianshen-daka-xiguan-yangcheng-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26k"
  }
 ]
