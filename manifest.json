@@ -285200,5 +285200,53 @@
   "category": "career",
   "path": "career/tixiao-shijiji-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
   "source_batch": "biz-P27a"
+ },
+ {
+  "slug": "xuzu-zhangzu-xieshang-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "category": "renting",
+  "name": "续租涨租协商规则守信讲究分层",
+  "description": "续租涨租协商规则守信讲究分层：提前谈租、市场比价、书面补充协议三层协商；口头答应涨价没落纸红线。",
+  "tier": "quality",
+  "source_batch": "biz-P27b"
+ },
+ {
+  "slug": "hezhu-maodun-tiaojie-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "category": "renting",
+  "name": "合租矛盾调解规则讲究分层守信",
+  "description": "合租矛盾调解规则讲究分层守信：公共区域分工/账单分摊/噪音时段分层立规；忍到爆发才提红线。",
+  "tier": "quality",
+  "source_batch": "biz-P27b"
+ },
+ {
+  "slug": "rufang-qian-yanjian-guizhe-fenceng-ceyue-jiangju-shixin",
+  "category": "renting",
+  "name": "租房入住验收规则分层策略讲究",
+  "description": "租房入住验收规则分层策略讲究：水电表读数拍照、家具清单、破损标注书面确认；退房说不清扣押金红线。",
+  "tier": "quality",
+  "source_batch": "biz-P27b"
+ },
+ {
+  "slug": "xuzu-tongzhi-shijian-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "category": "renting",
+  "name": "续租通知时间规则守信讲究分层",
+  "description": "续租通知时间规则守信讲究分层：合同提前期、不续租告知、自动续约条款；到期没说话自动续约多付钱红线。",
+  "tier": "quality",
+  "source_batch": "biz-P27b"
+ },
+ {
+  "slug": "erfang-zhuanzu-liucheng-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "category": "renting",
+  "name": "二手房转租流程规则讲究分层守信",
+  "description": "二手房转租流程规则讲究分层守信：房东书面同意、三方转租协议、押金交接；偷偷转租被赶红线。",
+  "tier": "quality",
+  "source_batch": "biz-P27b"
+ },
+ {
+  "slug": "zufang-tuizu-tongzhi-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "category": "renting",
+  "name": "租房退租通知规则守信分层讲究",
+  "description": "租房退租通知规则守信分层讲究：提前30天通知、恢复原状、水电气结清；说走就走押金全扣红线。",
+  "tier": "quality",
+  "source_batch": "biz-P27b"
  }
 ]
