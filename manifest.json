@@ -283670,5 +283670,59 @@
   "category": "home",
   "path": "home/fangwu-jiaoge-qingdan-shixin-guizhe-jiangju-fenceng-ceyue/SKILL.md",
   "source_batch": "biz-P25y"
+ },
+ {
+  "slug": "shufa-lianxi-zhitie-duibi-guizhe-fenceng-ceyue-jiangju",
+  "name": "书法练习字帖对比规则分层策略讲究",
+  "description": "书法练习字帖对比规则分层策略讲究：楷书入门/临帖方法/每日时长，跳过楷书直接写行书红线",
+  "tier": "quality",
+  "category": "education",
+  "path": "education/shufa-lianxi-zhitie-duibi-guizhe-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P25z"
+ },
+ {
+  "slug": "maobizi-bimo-xuanze-shiying-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "毛笔字笔墨选择适宜规则守信讲究分层",
+  "description": "毛笔字笔墨选择适宜规则守信讲究分层：狼毫羊毫/墨汁浓淡/纸张吸墨，用生宣初学洇纸红线",
+  "tier": "quality",
+  "category": "education",
+  "path": "education/maobizi-bimo-xuanze-shiying-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P25z"
+ },
+ {
+  "slug": "huihua-rumen-xianmi-guizhe-jiangju-fenceng-ceyue-shixin",
+  "name": "绘画入门线描规则讲究分层策略",
+  "description": "绘画入门线描规则讲究分层策略：排线练习/观察方法/构图意识，上来就画复杂人物红线",
+  "tier": "quality",
+  "category": "education",
+  "path": "education/huihua-rumen-xianmi-guizhe-jiangju-fenceng-ceyue-shixin/SKILL.md",
+  "source_batch": "biz-P25z"
+ },
+ {
+  "slug": "gangqin-peilian-shijian-ceyue-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "钢琴陪练时间策略规则守信讲究分层",
+  "description": "钢琴陪练时间策略规则守信讲究分层：分段练习/手型纠正/考级节奏，每天猛练三小时伤手指红线",
+  "tier": "quality",
+  "category": "education",
+  "path": "education/gangqin-peilian-shijian-ceyue-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P25z"
+ },
+ {
+  "slug": "yueqi-rumen-xuanze-nianling-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "乐器入门选择年龄规则分层策略讲究守信",
+  "description": "乐器入门选择年龄规则分层策略讲究守信：肺活量乐器/手部发育/兴趣优先，五岁强行学铜管红线",
+  "tier": "quality",
+  "category": "education",
+  "path": "education/yueqi-rumen-xuanze-nianling-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P25z"
+ },
+ {
+  "slug": "liupu-jisuo-fangfa-celue-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "乐谱记忆方法策略规则讲究分层守信",
+  "description": "乐谱记忆方法策略规则讲究分层守信：分段背谱/和声分析/肌肉记忆，从头到尾顺弹不分段红线",
+  "tier": "quality",
+  "category": "education",
+  "path": "education/liupu-jisuo-fangfa-celue-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P25z"
  }
 ]
