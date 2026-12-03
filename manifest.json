@@ -285248,5 +285248,59 @@
   "description": "租房退租通知规则守信分层讲究：提前30天通知、恢复原状、水电气结清；说走就走押金全扣红线。",
   "tier": "quality",
   "source_batch": "biz-P27b"
+ },
+ {
+  "slug": "shuaya-fangfa-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "tier": "quality",
+  "category": "health",
+  "name": "刷牙方法规则守信讲究分层：巴氏刷牙法/竖刷不要横刷/饭后半小时",
+  "description": "横着大力拉锯刷牙是最伤牙釉质的常见错误，巴氏刷牙法才是牙医共识标准。",
+  "path": "health/shuaya-fangfa-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P27c"
+ },
+ {
+  "slug": "yaxian-shiyong-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "tier": "quality",
+  "category": "health",
+  "name": "牙线使用规则讲究分层守信：每天一次/C形包绕牙面/轻滑勿压牙龈",
+  "description": "牙缝里的菌斑牙刷刷不到，牙线是每天一次的必需品，不是塞牙了才用的补救工具。",
+  "path": "health/yaxian-shiyong-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P27c"
+ },
+ {
+  "slug": "yayin-liuxue-chuzhi-guizhe-fenceng-ceyue-jiangju-shixin",
+  "tier": "quality",
+  "category": "health",
+  "name": "牙龈流血处置规则分层策略讲究：刷牙出血是信号/洗牙排查/忌止血粉",
+  "description": "刷牙出血不是『刷狠了』，而是牙龈炎的信号；出血就停刷牙反而让炎症越来越糟。",
+  "path": "health/yayin-liuxue-chuzhi-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P27c"
+ },
+ {
+  "slug": "koutang-yanheng-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "tier": "quality",
+  "category": "health",
+  "name": "口腔溃疡护理规则守信讲究分层：忌辛辣/西瓜霜喷剂/超两周就医",
+  "description": "口腔溃疡自愈一般7-10天，护理得当能明显缩短病程；超过两周不愈合的溃疡必须就医排查。",
+  "path": "health/koutang-yanheng-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P27c"
+ },
+ {
+  "slug": "zhichi-fa-yan-chuzhi-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "tier": "quality",
+  "category": "health",
+  "name": "智齿发炎处置规则讲究分层守信：消炎后再拔/冰敷忌热敷/智齿冠周炎",
+  "description": "智齿冠周炎发作期不能直接拔牙，先消炎是牙医共识流程；冰敷缓解肿胀，热敷会让炎症扩散。",
+  "path": "health/zhichi-fa-yan-chuzhi-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P27c"
+ },
+ {
+  "slug": "xiuya-daliang-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "tier": "quality",
+  "category": "health",
+  "name": "补牙后护理规则守信分层讲究：树脂固化时间/当天忌硬物/咬合不适复诊",
+  "description": "补牙不是一劳永逸的终点，当天护理和咬合复查决定这颗牙能撑几年。",
+  "path": "health/xiuya-daliang-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P27c"
  }
 ]
