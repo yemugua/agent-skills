@@ -282542,5 +282542,59 @@
   "category": "home",
   "path": "home/chunyun-xingli-qingdan-jihsuan-guizhe-ceyue-fenceng/SKILL.md",
   "source_batch": "biz-P25d"
+ },
+ {
+  "slug": "diandongche-shache-jiancha-zhouqi-guizhe-ceyue-fenceng",
+  "name": "diandongche-shache-jiancha-zhouqi-guizhe-ceyue-fenceng",
+  "description": "电动车刹车检查周期规则策略分层：把手行程/刹车片厚度/异响判断，刹车失灵才想起红线",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/diandongche-shache-jiancha-zhouqi-guizhe-ceyue-fenceng/SKILL.md",
+  "source_batch": "biz-P25e"
+ },
+ {
+  "slug": "diandongche-luntai-taiya-duibi-guizhe-shixin-jiangju",
+  "name": "diandongche-luntai-taiya-duibi-guizhe-shixin-jiangju",
+  "description": "电动车轮胎胎压对比规则守信讲究：胎压标准/磨损标记/补胎次数，胎压过低耗电爆胎红线",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/diandongche-luntai-taiya-duibi-guizhe-shixin-jiangju/SKILL.md",
+  "source_batch": "biz-P25e"
+ },
+ {
+  "slug": "diandongche-toukui-peidai-guizhe-shixin-jiangju-fenceng",
+  "name": "diandongche-toukui-peidai-guizhe-shixin-jiangju-fenceng",
+  "description": "电动车头盔佩戴规则守信讲究分层：扣带松紧/位置/镜片清洁，不扣带等于没戴红线",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/diandongche-toukui-peidai-guizhe-shixin-jiangju-fenceng/SKILL.md",
+  "source_batch": "biz-P25e"
+ },
+ {
+  "slug": "diandongche-dongji-xuhang-celue-guizhe-ceyue-jiangju",
+  "name": "diandongche-dongji-xuhang-celue-guizhe-ceyue-jiangju",
+  "description": "电动车冬季续航策略规则策略讲究：低温衰减/充电时机/缓启动，室外冻一晚红线",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/diandongche-dongji-xuhang-celue-guizhe-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P25e"
+ },
+ {
+  "slug": "diandongche-chengren-xianzhi-fenceng-guizhe-jiangju-ceyue",
+  "name": "diandongche-chengren-xianzhi-fenceng-guizhe-jiangju-ceyue",
+  "description": "电动车载人限制分层规则讲究策略：法规年龄/安全座椅/载物规定，后排站娃红线",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/diandongche-chengren-xianzhi-fenceng-guizhe-jiangju-ceyue/SKILL.md",
+  "source_batch": "biz-P25e"
+ },
+ {
+  "slug": "diandongche-xiansu-tiaozheng-guizhe-shixin-fenceng-ceyue",
+  "name": "diandongche-xiansu-tiaozheng-guizhe-shixin-fenceng-ceyue",
+  "description": "电动车限速调整规则守信分层策略：国标限速/解限风险/备案要求，私自解限上牌受影响红线",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/diandongche-xiansu-tiaozheng-guizhe-shixin-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P25e"
  }
 ]
