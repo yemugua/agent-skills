@@ -283994,5 +283994,59 @@
   "category": "finance",
   "path": "finance/yuka-huankuan-shunxu-guizhe-jiangju-fenceng-ceyue-shixin/SKILL.md",
   "source_batch": "biz-P26e"
+ },
+ {
+  "slug": "paojiaotong-shiyong-shijian-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "泡脚桶使用时间规则守信讲究分层",
+  "description": "泡脚桶使用时间规则守信讲究分层：水温时长/饭后间隔/禁忌人群，糖尿病足乱泡红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/paojiaotong-shiyong-shijian-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26f"
+ },
+ {
+  "slug": "zuyuyan-xuanze-shiying-duibi-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "足浴盐选择适宜对比规则分层策略讲究守信",
+  "description": "足浴盐选择适宜对比规则分层策略讲究守信：成分功效/皮肤敏感/频率控制，乱加药包过敏红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/zuyuyan-xuanze-shiying-duibi-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P26f"
+ },
+ {
+  "slug": "anmoyi-shiyong-jinji-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "按摩仪使用禁忌规则讲究分层守信",
+  "description": "按摩仪使用禁忌规则讲究分层守信：颈动脉区/孕妇老人/时长限制，颈椎病乱用按摩仪红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/anmoyi-shiyong-jinji-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26f"
+ },
+ {
+  "slug": "xuewei-anmo-shoufa-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "穴位按摩手法规则守信讲究分层",
+  "description": "穴位按摩手法规则守信讲究分层：力度酸胀感/频次/禁忌穴位，按出淤青还加力红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/xuewei-anmo-shoufa-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26f"
+ },
+ {
+  "slug": "yangsheng-tang-paozhi-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "养生茶泡制规则分层策略讲究守信",
+  "description": "养生茶泡制规则分层策略讲究守信：体质适配/药材搭配/饮用时段，长期喝同款养生茶红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/yangsheng-tang-paozhi-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P26f"
+ },
+ {
+  "slug": "aizhi-shiyong-wench-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "艾条使用温度规则守信讲究分层",
+  "description": "艾条使用温度规则守信讲究分层：距离皮肤/时长/烫伤处置，艾条贴肉烤出泡红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/aizhi-shiyong-wench-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P26f"
  }
 ]
