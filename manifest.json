@@ -283940,5 +283940,59 @@
   "category": "consumer",
   "path": "consumer/youjiao-shouke-zizhi-yanzheng-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
   "source_batch": "biz-P26d"
+ },
+ {
+  "slug": "quxian-lixl-jihsuan-duibi-guizhe-fenceng-ceyue-jiangju",
+  "name": "取现利息核算对比规则分层策略讲究",
+  "description": "取现利息核算对比规则分层策略讲究：日息万分五/免息期不适用，取现当周转圈红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/quxian-lixl-jihsuan-duibi-guizhe-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26e"
+ },
+ {
+  "slug": "wangdai-lilv-huansuan-duibi-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "网贷利率换算对比规则守信讲究分层",
+  "description": "网贷利率换算对比规则守信讲究分层：日利率年化/服务费变相利息，不懂年化就签红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/wangdai-lilv-huansuan-duibi-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P26e"
+ },
+ {
+  "slug": "fenzqi-shouxufei-huansuan-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "分期手续费换算规则讲究分层守信",
+  "description": "分期手续费换算规则讲究分层守信：名义利率真实利率/提前还款仍收费，以为分期不要钱红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/fenzqi-shouxufei-huansuan-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26e"
+ },
+ {
+  "slug": "xinyongka-nianfei-guizhe-mianchu-guizhe-shixin-fenceng-ceyue",
+  "name": "信用卡年费减免规则守信讲究分层",
+  "description": "信用卡年费减免规则守信讲究分层：刷免政策/刚性年费，休眠卡被扣年费逾期红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/xinyongka-nianfei-guizhe-mianchu-guizhe-shixin-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P26e"
+ },
+ {
+  "slug": "laodai-fanzhi-jujue-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "裸贷防范拒绝规则分层策略讲究守信",
+  "description": "裸贷防范拒绝规则分层策略讲究守信：拍身份证风险/正规渠道，拍私密照借钱红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/laodai-fanzhi-jujue-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P26e"
+ },
+ {
+  "slug": "yuka-huankuan-shunxu-guizhe-jiangju-fenceng-ceyue-shixin",
+  "name": "溢卡还款顺序规则讲究分层守信",
+  "description": "溢卡还款顺序规则讲究分层守信：先息后本/账单冲抵，乱还一通利息照涨红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/yuka-huankuan-shunxu-guizhe-jiangju-fenceng-ceyue-shixin/SKILL.md",
+  "source_batch": "biz-P26e"
  }
 ]
