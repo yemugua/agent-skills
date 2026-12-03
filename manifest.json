@@ -282974,5 +282974,53 @@
   "category": "travel",
   "path": "travel/chunyun-fanxiang-piao-celue-duibi-guizhe-shixin-fenceng-jiangju/SKILL.md",
   "source_batch": "biz-P25l"
+ },
+ {
+  "slug": "kaoyan-yingyu-zhenli-gonglue-guizhe-fenceng-ceyue-jiangju",
+  "category": "education",
+  "name": "考研英语真题攻略规则分层策略讲究",
+  "description": "考研英语真题使用攻略，按阅读精读、作文模板、单词循环分层执行，只刷题不订正视为无效学习。",
+  "source_batch": "biz-P25m",
+  "tier": "quality"
+ },
+ {
+  "slug": "kaoyan-shuxue-cuoti-gonglue-guizhe-shixin-jiangju-fenceng",
+  "category": "education",
+  "name": "考研数学错题攻略规则守信讲究分层",
+  "description": "考研数学错题处理攻略，按错题本方法、基础题优先、模拟限时分层，眼高手低只攻难题是失分主因。",
+  "source_batch": "biz-P25m",
+  "tier": "quality"
+ },
+ {
+  "slug": "kaoyan-chongci-shijianbiao-guizhe-fenceng-ceyue-jiangju-shixin",
+  "category": "education",
+  "name": "考研冲刺时间表规则分层策略讲究守信",
+  "description": "考研冲刺百日时间表，按阶段、政治背诵窗口与作息调整分层守信执行，通宵爆肝打破节奏为红线。",
+  "source_batch": "biz-P25m",
+  "tier": "quality"
+ },
+ {
+  "slug": "kaoyan-kaochang-liyi-guizhe-shixin-fenceng-jiangju-ceyue",
+  "category": "education",
+  "name": "考研考场礼仪规则守信分层讲究",
+  "description": "考研考场规则攻略，覆盖证件文具清单、入场时间与答题规范分层讲究，携带违禁品直接取消资格。",
+  "source_batch": "biz-P25m",
+  "tier": "quality"
+ },
+ {
+  "slug": "kaoyan-diaji-shijian-celue-guizhe-fenceng-ceyue-jiangju",
+  "category": "education",
+  "name": "考研调剂时间策略规则分层策略讲究",
+  "description": "考研调剂时间策略，按系统开放节点、意向采集与电话沟通分层讲究执行，等复试线出来再调剂必迟。",
+  "source_batch": "biz-P25m",
+  "tier": "quality"
+ },
+ {
+  "slug": "kaoyan-fushi-luqu-queren-guizhe-shixin-jiangju-shixin-fenceng",
+  "category": "education",
+  "name": "考研复试录取确认规则守信讲究分层",
+  "description": "考研复试与录取确认规则，按待录取确认时限、一志愿关系、学籍核对分层守信，错过确认时限即落空。",
+  "source_batch": "biz-P25m",
+  "tier": "quality"
  }
 ]
