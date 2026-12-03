@@ -285092,5 +285092,59 @@
   "category": "beauty",
   "path": "beauty/meijia-gongju-xiaodu-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
   "source_batch": "biz-P26y"
+ },
+ {
+  "slug": "xianyu-maijia-yanhuo-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "闲鱼买家验货规则守信讲究分层",
+  "description": "闲鱼买家验货规则守信讲究分层：当面验机/录开箱视频/拒收到付，签收才发现屏幕碎了红线",
+  "tier": "quality",
+  "category": "shopping",
+  "path": "shopping/xianyu-maijia-yanhuo-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26z"
+ },
+ {
+  "slug": "kuaidi-baojia-dian-e-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "快递保价额度规则讲究分层守信",
+  "description": "快递保价额度规则讲究分层守信：按实际价值申报/发票留存/理赔时效，贵重品不保价丢了只赔三倍运费红线",
+  "tier": "quality",
+  "category": "shopping",
+  "path": "shopping/kuaidi-baojia-dian-e-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26z"
+ },
+ {
+  "slug": "tuihuan-yunfei-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "退换货运费规则分层策略讲究",
+  "description": "退换货运费规则分层策略讲究：质量问题卖家出/七天无理由自担/运费险，自认为质量问题扯皮红线",
+  "tier": "quality",
+  "category": "shopping",
+  "path": "shopping/tuihuan-yunfei-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P26z"
+ },
+ {
+  "slug": "kuaidi-daijii-shouhuo-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "快递签收确认规则守信讲究分层",
+  "description": "快递签收确认规则守信讲究分层：开箱验货/拒签流程/时效保留，放门口被拿走说不清红线",
+  "tier": "quality",
+  "category": "shopping",
+  "path": "shopping/kuaidi-daijii-shouhuo-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26z"
+ },
+ {
+  "slug": "xianshang-zhuanzhang-pianju-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "线上转账骗局规则讲究分层守信",
+  "description": "线上转账骗局规则讲究分层守信：脱离平台收款/钓鱼链接/官方客服核实，加微信私下转账被拉黑红线",
+  "tier": "quality",
+  "category": "shopping",
+  "path": "shopping/xianshang-zhuanzhang-pianju-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26z"
+ },
+ {
+  "slug": "wuliu-genzong-yichang-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "物流跟踪异常规则守信分层讲究",
+  "description": "物流跟踪异常规则守信分层讲究：假揽收/派件超时/官方投诉渠道，物流卡住干等超时限红线",
+  "tier": "quality",
+  "category": "shopping",
+  "path": "shopping/wuliu-genzong-yichang-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26z"
  }
 ]
