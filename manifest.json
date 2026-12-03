@@ -283724,5 +283724,59 @@
   "category": "education",
   "path": "education/liupu-jisuo-fangfa-celue-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
   "source_batch": "biz-P25z"
+ },
+ {
+  "slug": "ershoucheliu-jiaoyi-celue-duibi-guizhe-fenceng-ceyue-jiangju",
+  "name": "二手车留交易策略对比规则分层策略讲究",
+  "description": "二手车留交易策略对比规则分层策略讲究：平台寄售/个人直售/价格心理线，过户没完成就给车红线",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/ershoucheliu-jiaoyi-celue-duibi-guizhe-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26a"
+ },
+ {
+  "slug": "xinchemohe-shiyou-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "新车磨合时速规则守信讲究分层",
+  "description": "新车磨合时速规则守信讲究分层：转速上限/急刹急加/载重限制，磨合期拉高速红线",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/xinchemohe-shiyou-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26a"
+ },
+ {
+  "slug": "shijia-hetong-yaocheng-guizhe-jiangju-fenceng-ceyue-shixin",
+  "name": "试驾合同要成规则讲究分层守信",
+  "description": "试驾合同要成规则讲究分层守信：驾照核验/保险责任/路线报备，无保险试驾出事自负红线",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/shijia-hetong-yaocheng-guizhe-jiangju-fenceng-ceyue-shixin/SKILL.md",
+  "source_batch": "biz-P26a"
+ },
+ {
+  "slug": "jiyou-xinghao-duibi-xuanze-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "机油型号对比选择规则分层策略讲究守信",
+  "description": "机油型号对比选择规则分层策略讲究守信：粘度标号/全合成矿物/更换周期，乱加不同标号机油红线",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/jiyou-xinghao-duibi-xuanze-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P26a"
+ },
+ {
+  "slug": "yuguaqi-genghuan-shiji-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "雨刮器更换时机规则守信讲究分层",
+  "description": "雨刮器更换时机规则守信讲究分层：胶条老化/异响跳动/冬季立起，干刮挡风玻璃红线",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/yuguaqi-genghuan-shiji-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P26a"
+ },
+ {
+  "slug": "boliishui-xuanze-shiyong-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "玻璃水选择使用规则分层策略讲究守信",
+  "description": "玻璃水选择使用规则分层策略讲究守信：防冻型号/季节切换/自制危险，冬天用普通水冻裂水壶红线",
+  "tier": "quality",
+  "category": "car",
+  "path": "car/boliishui-xuanze-shiyong-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P26a"
  }
 ]
