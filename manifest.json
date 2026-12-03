@@ -282488,5 +282488,59 @@
   "path": "home/baowenbei-qingxi-zhouqi-guizhe-ceyue-shixin/SKILL.md",
   "description": "保温杯清洗周期规则策略守信",
   "source_batch": "biz-P25c"
+ },
+ {
+  "slug": "hongbao-zhunbei-fenceng-jihsuan-guizhe-ceyue-jiangju",
+  "name": "hongbao-zhunbei-fenceng-jihsuan-guizhe-ceyue-jiangju",
+  "description": "红包准备分层核算规则策略讲究：长辈晚辈金额梯度/电子红包备注/新钞预约",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/hongbao-zhunbei-fenceng-jihsuan-guizhe-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P25d"
+ },
+ {
+  "slug": "zhaotang-cunguan-shijian-guizhe-shixin-ceyue",
+  "name": "zhaotang-cunguan-shijian-guizhe-shixin-ceyue",
+  "description": "灶糖存管时间规则守信策略：购买时机/防化保存/分享分寸",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/zhaotang-cunguan-shijian-guizhe-shixin-ceyue/SKILL.md",
+  "source_batch": "biz-P25d"
+ },
+ {
+  "slug": "hongbao-erji-huifu-liyi-guizhe-jiangju-fenceng",
+  "name": "hongbao-erji-huifu-liyi-guizhe-jiangju-fenceng",
+  "description": "红包二级回礼礼仪规则讲究分层：回礼时机/金额对等/长辈返还",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/hongbao-erji-huifu-liyi-guizhe-jiangju-fenceng/SKILL.md",
+  "source_batch": "biz-P25d"
+ },
+ {
+  "slug": "nianhuo-cunguan-fenceng-guizhe-ceyue-shixin",
+  "name": "nianhuo-cunguan-fenceng-guizhe-ceyue-shixin",
+  "description": "年货存管分层规则策略守信：干货零食分区/冷藏冷冻/保质期台账",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/nianhuo-cunguan-fenceng-guizhe-ceyue-shixin/SKILL.md",
+  "source_batch": "biz-P25d"
+ },
+ {
+  "slug": "chujie-bainian-shijianbiao-liyi-guizhe-jiangju-fenceng",
+  "name": "chujie-bainian-shijianbiao-liyi-guizhe-jiangju-fenceng",
+  "description": "初一到十五拜年时间表礼仪规则讲究分层：拜年顺序/进门礼仪/逗留时长",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/chujie-bainian-shijianbiao-liyi-guizhe-jiangju-fenceng/SKILL.md",
+  "source_batch": "biz-P25d"
+ },
+ {
+  "slug": "chunyun-xingli-qingdan-jihsuan-guizhe-ceyue-fenceng",
+  "name": "chunyun-xingli-qingdan-jihsuan-guizhe-ceyue-fenceng",
+  "description": "春运行李清单核算规则策略分层：证件随身/限重打包/换乘预留",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/chunyun-xingli-qingdan-jihsuan-guizhe-ceyue-fenceng/SKILL.md",
+  "source_batch": "biz-P25d"
  }
 ]
