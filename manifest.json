@@ -283022,5 +283022,59 @@
   "description": "考研复试与录取确认规则，按待录取确认时限、一志愿关系、学籍核对分层守信，错过确认时限即落空。",
   "source_batch": "biz-P25m",
   "tier": "quality"
+ },
+ {
+  "slug": "zhaopian-cunchu-beifen-celue-guizhe-fenceng-ceyue-jiangju",
+  "name": "照片存储备份策略规则分层策略讲究",
+  "description": "照片存储备份的核心是用分层策略让任何单点故障都毁不掉全部回忆，策略+讲究+分层+策越缺一不可。",
+  "tier": "quality",
+  "category": "tech",
+  "path": "tech/zhaopian-cunchu-beifen-celue-guizhe-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P25n"
+ },
+ {
+  "slug": "houqi-xiutu-shidu-duibi-guizhe-shixin-jiangju-fenceng",
+  "name": "后期修图适度对比规则守信讲究分层",
+  "description": "后期修图的核心是用适度对比策略守住真实感，守信于客户原貌分层调整，讲究克制而非炫技。",
+  "tier": "quality",
+  "category": "tech",
+  "path": "tech/houqi-xiutu-shidu-duibi-guizhe-shixin-jiangju-fenceng/SKILL.md",
+  "source_batch": "biz-P25n"
+ },
+ {
+  "slug": "sheying-jiqiao-zhaoshi-duibi-guizhe-fenceng-ceyue-jiangju",
+  "name": "摄影技巧招式对比规则分层策略",
+  "description": "摄影技巧的核心是用招式对比表分层掌握光线/构图/景深三大体系，策略先行讲究实操。",
+  "tier": "quality",
+  "category": "tech",
+  "path": "tech/sheying-jiqiao-zhaoshi-duibi-guizhe-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P25n"
+ },
+ {
+  "slug": "renxiang-zishi-yindao-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "人像姿势引导规则守信讲究分层",
+  "description": "人像姿势引导的核心是用守信的沟通话术分层引导站姿/表情/互动，讲究自然而非硬摆。",
+  "tier": "quality",
+  "category": "tech",
+  "path": "tech/renxiang-zishi-yindao-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P25n"
+ },
+ {
+  "slug": "sucai-wugui-shiyong-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "素材无规使用规则分层策略讲究守信",
+  "description": "素材使用的核心是用守信的授权核查分层确认商用许可与署名义务，讲究证据留存无规不用。",
+  "tier": "quality",
+  "category": "tech",
+  "path": "tech/sucai-wugui-shiyong-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P25n"
+ },
+ {
+  "slug": "weixin-quan-fengmian-sheji-guizhe-jiangju-fenceng-ceyue",
+  "name": "微信群封面设计规则讲究分层",
+  "description": "微信群封面的核心是用分层设计规则保证尺寸规范/文字可读/配色统一，讲究一次做对不返工。",
+  "tier": "quality",
+  "category": "tech",
+  "path": "tech/weixin-quan-fengmian-sheji-guizhe-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P25n"
  }
 ]
