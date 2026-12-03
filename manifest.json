@@ -282650,5 +282650,59 @@
   "category": "home",
   "path": "home/dianchuifeng-wendu-shiyong-guizhe-fenceng-jiangju-shixin/SKILL.md",
   "source_batch": "biz-P25f"
+ },
+ {
+  "slug": "yinhang-kfu-tiaojie-jiujiefangfa-guizhe-fenceng-ceyue",
+  "name": "yinhang-kfu-tiaojie-jiujiefangfa-guizhe-fenceng-ceyue",
+  "description": "银行客服调解解决方法规则分层策略：热线分级/工单跟入/监管部门投诉，跟客服吵架不解决问题",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/yinhang-kfu-tiaojie-jiujiefangfa-guizhe-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P25g"
+ },
+ {
+  "slug": "mima-zhongzhi-banshouxu-shijianbiao-guizhe-shixin-jiangju",
+  "name": "mima-zhongzhi-banshouxu-shijianbiao-guizhe-shixin-jiangju",
+  "description": "密码重置办手续时间表规则守信讲究：柜面重置/线上验证/预留手机，重置密码后不改绑定手机红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/mima-zhongzhi-banshouxu-shijianbiao-guizhe-shixin-jiangju/SKILL.md",
+  "source_batch": "biz-P25g"
+ },
+ {
+  "slug": "taizi-quxian-eedu-jiaocha-duibi-guizhe-fenceng-ceyue",
+  "name": "taizi-quxian-eedu-jiaocha-duibi-guizhe-fenceng-ceyue",
+  "description": "柜台取现额度交叉对比规则分层策略：预约金额/大额手续/身份核实，直接去柜台白跑红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/taizi-quxian-eedu-jiaocha-duibi-guizhe-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P25g"
+ },
+ {
+  "slug": "yinhang-nianfei-xiaojifei-duibi-guizhe-jiangju-fenceng",
+  "name": "yinhang-nianfei-xiaojifei-duibi-guizhe-jiangju-fenceng",
+  "description": "银行年费小额管理费对比规则讲究分层：小额管理费/短信费/减免条件，dormant卡悄悄扣费红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/yinhang-nianfei-xiaojifei-duibi-guizhe-jiangju-fenceng/SKILL.md",
+  "source_batch": "biz-P25g"
+ },
+ {
+  "slug": "cunkuan-lixl-lixisuan-fangfa-jiangju-guizhe-ceyue",
+  "name": "cunkuan-lixl-lixisuan-fangfa-jiangju-guizhe-ceyue",
+  "description": "存款利息利息算法讲究规则策略：单利复利/活期定期差异/结息日，以为活期也有高息红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/cunkuan-lixl-lixisuan-fangfa-jiangju-guizhe-ceyue/SKILL.md",
+  "source_batch": "biz-P25g"
+ },
+ {
+  "slug": "dange-cunduan-shiying-renqun-duibi-guizhe-fenceng-jiangju",
+  "name": "dange-cunduan-shiying-renqun-duibi-guizhe-fenceng-jiangju",
+  "description": "大额存单适宜人群对比规则分层讲究：起存门槛/转让机制/利率锁定，不懂规则提前支取损失利息红线",
+  "tier": "quality",
+  "category": "finance",
+  "path": "finance/dange-cunduan-shiying-renqun-duibi-guizhe-fenceng-jiangju/SKILL.md",
+  "source_batch": "biz-P25g"
  }
 ]
