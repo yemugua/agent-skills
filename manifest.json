@@ -284438,5 +284438,59 @@
   "category": "career",
   "path": "career/zhengshen-cailiao-zhunbei-qingdan-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
   "source_batch": "biz-P26m"
+ },
+ {
+  "slug": "chongwu-rituo-xuanze-bijiao-guizhe-fenceng-ceyue-jiangju",
+  "name": "chongwu-rituo-xuanze-bijiao-guizhe-fenceng-ceyue-jiangju",
+  "description": "宠物日托选择比较规则分层策略讲究：环境消毒/监控回传/应激观察",
+  "tier": "quality",
+  "category": "pets",
+  "path": "pets/chongwu-rituo-xuanze-bijiao-guizhe-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26n"
+ },
+ {
+  "slug": "gou-xizao-pinlv-shiying-duibi-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "gou-xizao-pinlv-shiying-duibi-guizhe-shixin-jiangju-fenceng-ceyue",
+  "description": "狗洗澡频率适应对比规则守信讲究分层：犬种毛质/季节驱虫/皮肤状态",
+  "tier": "quality",
+  "category": "pets",
+  "path": "pets/gou-xizao-pinlv-shiying-duibi-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P26n"
+ },
+ {
+  "slug": "mao-diaomao-shuji-celue-duibi-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "mao-diaomao-shuji-celue-duibi-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "description": "猫掉毛梳理策略对比规则讲究分层守信：梳子选择/换毛季频次/化毛膏",
+  "tier": "quality",
+  "category": "pets",
+  "path": "pets/mao-diaomao-shuji-celue-duibi-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26n"
+ },
+ {
+  "slug": "yimiao-hou-huli-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "yimiao-hou-huli-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "description": "疫苗后护理规则守信讲究分层：48小时观察/洗澡禁忌/应激反应",
+  "tier": "quality",
+  "category": "pets",
+  "path": "pets/yimiao-hou-huli-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26n"
+ },
+ {
+  "slug": "chongwu-shiti-jiancha-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "chongwu-shiti-jiancha-guizhe-fenceng-ceyue-jiangju-shixin",
+  "description": "宠物身体检查规则分层策略讲究：口腔牙齿/耳道皮肤/体重曲线",
+  "tier": "quality",
+  "category": "pets",
+  "path": "pets/chongwu-shiti-jiancha-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P26n"
+ },
+ {
+  "slug": "chongwu-linian-banshou-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "chongwu-linian-banshou-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "description": "宠物殡葬办理规则守信讲究分层：遗体安置/机构资质/价格透明",
+  "tier": "quality",
+  "category": "pets",
+  "path": "pets/chongwu-linian-banshou-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26n"
  }
 ]
