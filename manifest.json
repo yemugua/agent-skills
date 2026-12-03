@@ -285038,5 +285038,59 @@
   "category": "travel",
   "path": "travel/liulang-dai-zhunbei-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
   "source_batch": "biz-P26x"
+ },
+ {
+  "slug": "tafa-ranfa-shijian-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "烫发染发时间规则守信讲究分层",
+  "description": "烫发染发分层守信：间隔半年/头皮测试/孕期禁做，烫完第二天就洗卷没了红线",
+  "tier": "quality",
+  "category": "beauty",
+  "path": "beauty/tafa-ranfa-shijian-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26y"
+ },
+ {
+  "slug": "anmo-tuina-jinji-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "按摩推拿禁忌规则讲究分层",
+  "description": "按摩推拿禁忌分层守信：急性扭伤禁揉/骨伤就医/力度沟通，脖子一扭咔咔响红线",
+  "tier": "quality",
+  "category": "beauty",
+  "path": "beauty/anmo-tuina-jinji-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26y"
+ },
+ {
+  "slug": "yuyue-guhao-shijian-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "预约挂号时间规则分层讲究",
+  "description": "预约挂号时间分层讲究：放号时间/退号时限/错峰就诊，不预约白跑一趟红线",
+  "tier": "quality",
+  "category": "beauty",
+  "path": "beauty/yuyue-guhao-shijian-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P26y"
+ },
+ {
+  "slug": "lifadian-banka-shencn-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "理发店办卡审视规则守信分层",
+  "description": "理发店办卡审视分层守信：店租风险/试用单次/余额控制，一次充五千店跑路红线",
+  "tier": "quality",
+  "category": "beauty",
+  "path": "beauty/lifadian-banka-shencn-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26y"
+ },
+ {
+  "slug": "meibai-liaocheng-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "美白疗程规则讲究分层守信",
+  "description": "牙齿美白疗程规则讲究分层守信：冷光美白频率/敏感期饮食/家用托盘，做完就喝咖啡前功尽弃红线",
+  "tier": "quality",
+  "category": "beauty",
+  "path": "beauty/meibai-liaocheng-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26y"
+ },
+ {
+  "slug": "meijia-gongju-xiaodu-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "美甲工具消毒规则守信分层",
+  "description": "美甲工具消毒规则守信分层讲究：一次性耗材/观察消毒流程/皮肤破损拒做，共用锉刀交叉感染红线",
+  "tier": "quality",
+  "category": "beauty",
+  "path": "beauty/meijia-gongju-xiaodu-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26y"
  }
 ]
