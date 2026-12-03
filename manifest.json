@@ -284108,5 +284108,65 @@
   "category": "consumer",
   "path": "consumer/shouhou-jiaoyi-jilu-baocun-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
   "source_batch": "biz-P26g"
+ },
+ {
+  "slug": "kuaizi-liyi-jinhui-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "kuaizi-liyi-jinhui-guizhe-fenceng-ceyue-jiangju-shixin",
+  "title": "筷子礼仪忌讳规则：分层策略与讲究话术",
+  "description": "插筷/敲碗/指人三大忌讳的分层应对与讲解，宴请、家宴、商务餐全场景适用",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/kuaizi-liyi-jinhui-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P26h"
+ },
+ {
+  "slug": "zhuanpan-canzhuo-shiyong-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "zhuanpan-canzhuo-shiyong-guizhe-shixin-jiangju-fenceng-ceyue",
+  "title": "转盘餐桌使用规则：分层守信与讲究策略",
+  "description": "转盘顺时针慢转、他人夹菜停转、公筷优先的分层规则与话术",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/zhuanpan-canzhuo-shiyong-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P26h"
+ },
+ {
+  "slug": "pinitzuo-shiyong-liyi-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "pinitzuo-shiyong-liyi-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "title": "拼桌使用礼仪规则：分层守信与讲究",
+  "description": "先询问、物品收纳、餐位让渡的拼桌分层礼仪",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/pinitzuo-shiyong-liyi-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26h"
+ },
+ {
+  "slug": "gongjiao-rangzuo-shiyong-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "gongjiao-rangzuo-shiyong-guizhe-shixin-jiangju-fenceng-ceyue",
+  "title": "公交让座使用规则：分层守信与讲究",
+  "description": "观察需求、婉拒回应、孕妇老幼识别的让座分层策略",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/gongjiao-rangzuo-shiyong-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P26h"
+ },
+ {
+  "slug": "paidui-chadui-chuzhi-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "paidui-chadui-chuzhi-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "title": "排队插队处置规则：分层策略与讲究话术",
+  "description": "提醒话术、工作人员求助、特殊通道解释的插队处置分层",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/paidui-chadui-chuzhi-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26h"
+ },
+ {
+  "slug": "jingjiu-dangjiu-fangfa-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "jingjiu-dangjiu-fangfa-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "title": "敬酒挡酒方法规则：分层守信与讲究",
+  "description": "开车代驾、以茶代酒、节奏控制的挡酒分层方法",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/jingjiu-dangjiu-fangfa-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26h"
  }
 ]
