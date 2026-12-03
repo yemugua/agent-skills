@@ -283454,5 +283454,59 @@
   "category": "education",
   "path": "education/shuxie-zuoye-shijian-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
   "source_batch": "biz-P25u"
+ },
+ {
+  "slug": "diaoyu-yuer-dapei-duibi-guizhe-fenceng-ceyue-jiangju",
+  "name": "diaoyu-yuer-dapei-duibi-guizhe-fenceng-ceyue-jiangju",
+  "description": "钓鱼鱼饵搭配对比规则分层策略讲究：荤素季节/商品饵开饵/状态调整，饵硬过黏不入口红线",
+  "tier": "quality",
+  "category": "sports",
+  "path": "sports/diaoyu-yuer-dapei-duibi-guizhe-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P25v"
+ },
+ {
+  "slug": "diaowei-xuanze-shijian-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "diaowei-xuanze-shijian-guizhe-shixin-jiangju-fenceng-ceyue",
+  "description": "钓位选择时间规则守信讲究分层：铧尖深浅/早晚阳面/天气风向，大风天钓下风口红线",
+  "tier": "quality",
+  "category": "sports",
+  "path": "sports/diaowei-xuanze-shijian-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P25v"
+ },
+ {
+  "slug": "tiyuren-jingji-jiaolu-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "tiyuren-jingji-jiaolu-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "description": "体育人阶段交流规则讲究分层策略：新手老手话题/场合分寸/战绩炫耀，暗讽别人装备红线",
+  "tier": "quality",
+  "category": "sports",
+  "path": "sports/tiyuren-jingji-jiaolu-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P25v"
+ },
+ {
+  "slug": "yuhuo-chuli-baoxian-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "yuhuo-chuli-baoxian-guizhe-shixin-jiangju-fenceng-ceyue",
+  "description": "渔获处理保鲜规则守信讲究分层：活鱼暂养/放血保鲜/冰块运输，渔获闷在袋里发臭红线",
+  "tier": "quality",
+  "category": "sports",
+  "path": "sports/yuhuo-chuli-baoxian-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P25v"
+ },
+ {
+  "slug": "luxing-zhuangbei-qingliang-duibi-guizhe-fenceng-ceyue-jiangju",
+  "name": "luxing-zhuangbei-qingliang-duibi-guizhe-fenceng-ceyue-jiangju",
+  "description": "旅行装备轻量对比规则分层策略讲究：一物多用/负重上限/分区收纳，负重超体重三分之一红线",
+  "tier": "quality",
+  "category": "sports",
+  "path": "sports/luxing-zhuangbei-qingliang-duibi-guizhe-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P25v"
+ },
+ {
+  "slug": "yuer-chang-anquan-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "yuer-chang-anquan-guizhe-shixin-jiangju-fenceng-ceyue",
+  "description": "鱼场安全规则守信讲究分层：岸边湿滑/高压线禁抛/夜钓结伴，高压线下抛竿红线",
+  "tier": "quality",
+  "category": "sports",
+  "path": "sports/yuer-chang-anquan-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P25v"
  }
 ]
