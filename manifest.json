@@ -282758,5 +282758,59 @@
   "category": "home",
   "path": "home/yueji-dongji-xiujian-celue-guizhe-shixin-ceyue-jiangju/SKILL.md",
   "source_batch": "biz-P25h"
+ },
+ {
+  "slug": "laonianquan-huli-shiying-tiaozheng-guizhe-fenceng-ceyue",
+  "name": "老年犬护理适宜调整规则分层策略",
+  "description": "老年犬护理适宜调整规则分层策略：软食换粮/关节保护/体检加密，照成犬节奏遛老年犬红线",
+  "tier": "quality",
+  "category": "pets",
+  "path": "pets/laonianquan-huli-shiying-tiaozheng-guizhe-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P25i"
+ },
+ {
+  "slug": "laoniaomao-huli-shijianbiao-guizhe-shixin-jiangju-fenceng",
+  "name": "老年猫护理时间表规则守信讲究分层",
+  "description": "老年猫护理时间表规则守信讲究分层：饮水监控/猫砂盆低位/保暖窝点，换了家具位置应激红线",
+  "tier": "quality",
+  "category": "pets",
+  "path": "pets/laoniaomao-huli-shijianbiao-guizhe-shixin-jiangju-fenceng/SKILL.md",
+  "source_batch": "biz-P25i"
+ },
+ {
+  "slug": "gou-jiaoliu-xinsheng-celue-guizhe-ceyue-jiangju-shixin",
+  "name": "狗交流新声策略规则策略讲究守信",
+  "description": "狗交流新声策略规则策略讲究守信：吠声含义/肢体语言/安抚方法，打骂训练加深恐惧红线",
+  "tier": "quality",
+  "category": "pets",
+  "path": "pets/gou-jiaoliu-xinsheng-celue-guizhe-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P25i"
+ },
+ {
+  "slug": "mao-jiayu-huanjie-fangfa-duibi-guizhe-fenceng-ceyue-jiangju",
+  "name": "猫减压缓解方法对比规则分层策略讲究",
+  "description": "猫减压缓解方法对比规则分层策略讲究：垂直空间/藏身处/费洛蒙，硬抱强撸红线",
+  "tier": "quality",
+  "category": "pets",
+  "path": "pets/mao-jiayu-huanjie-fangfa-duibi-guizhe-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P25i"
+ },
+ {
+  "slug": "chongwu-yongyao-jiliang-jihsuan-guizhe-shixin-jiangju-fenceng",
+  "name": "宠物用药剂量核算规则守信讲究分层",
+  "description": "宠物用药剂量核算规则守信讲究分层：人药禁忌/体重换算/喂药手法，随手给人药红线",
+  "tier": "quality",
+  "category": "pets",
+  "path": "pets/chongwu-yongyao-jiliang-jihsuan-guizhe-shixin-jiangju-fenceng/SKILL.md",
+  "source_batch": "biz-P25i"
+ },
+ {
+  "slug": "chongwu-jiri-chuhang-celue-guizhe-ceyue-fenceng-jiangju",
+  "name": "宠物假日出行策略规则策略分层讲究",
+  "description": "宠物假日出行策略规则策略分层讲究：车程适应/服务区休整/晕车应对，密闭车厢暴晒红线",
+  "tier": "quality",
+  "category": "pets",
+  "path": "pets/chongwu-jiri-chuhang-celue-guizhe-ceyue-fenceng-jiangju/SKILL.md",
+  "source_batch": "biz-P25i"
  }
 ]
