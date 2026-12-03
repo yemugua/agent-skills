@@ -282704,5 +282704,59 @@
   "category": "finance",
   "path": "finance/dange-cunduan-shiying-renqun-duibi-guizhe-fenceng-jiangju/SKILL.md",
   "source_batch": "biz-P25g"
+ },
+ {
+  "slug": "huatu-peizhi-jihsuan-duibi-guizhe-fenceng-ceyue",
+  "name": "huatu-peizhi-jihsuan-duibi-guizhe-fenceng-ceyue",
+  "description": "花土配制核算对比规则分层策略：园土腐叶土配比/酸碱度/消毒方法，直接挖园土种死红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/huatu-peizhi-jihsuan-duibi-guizhe-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P25h"
+ },
+ {
+  "slug": "shifei-fangfa-fenceng-shiying-guizhe-jiangju-shixin",
+  "name": "shifei-fangfa-fenceng-shiying-guizhe-jiangju-shixin",
+  "description": "施肥方法分层适宜规则讲究守信：薄肥勤施/肥种选择/休眠期停肥，浓肥烧根红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/shifei-fangfa-fenceng-shiying-guizhe-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P25h"
+ },
+ {
+  "slug": "huacao-huanpen-shiji-guizhe-ceyue-fenceng-jiangju",
+  "name": "huacao-huanpen-shiji-guizhe-ceyue-fenceng-jiangju",
+  "description": "花草换盆时机规则策略分层讲究：春秋换盆/脱盆手法/缓苗养护，大热天换盆蔫死红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/huacao-huanpen-shiji-guizhe-ceyue-fenceng-jiangju/SKILL.md",
+  "source_batch": "biz-P25h"
+ },
+ {
+  "slug": "moli-hua-huakong-celue-guizhe-shixin-jiangju-fenceng",
+  "name": "moli-hua-huakong-celue-guizhe-shixin-jiangju-fenceng",
+  "description": "茉莉花花期调控策略规则守信分层：修剪促花/光照时长/浇水控花，花后不剪来年不开红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/moli-hua-huakong-celue-guizhe-shixin-jiangju-fenceng/SKILL.md",
+  "source_batch": "biz-P25h"
+ },
+ {
+  "slug": "lanhua-huakong-shijian-ceyue-guizhe-fenceng-jiangju",
+  "name": "lanhua-huakong-shijian-ceyue-guizhe-fenceng-jiangju",
+  "description": "兰花花期调控时间策略规则分层讲究：温差促蕾/控水时机/翻盆避花期，花期翻盆掉蕾红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/lanhua-huakong-shijian-ceyue-guizhe-fenceng-jiangju/SKILL.md",
+  "source_batch": "biz-P25h"
+ },
+ {
+  "slug": "yueji-dongji-xiujian-celue-guizhe-shixin-ceyue-jiangju",
+  "name": "yueji-dongji-xiujian-celue-guizhe-shixin-ceyue-jiangju",
+  "description": "月季冬季修剪策略规则守信策略讲究：修剪时机/芽位选择/伤口保护，入冬不剪来年花少红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/yueji-dongji-xiujian-celue-guizhe-shixin-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P25h"
  }
 ]
