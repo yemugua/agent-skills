@@ -284330,5 +284330,59 @@
   "category": "sports",
   "path": "sports/jianshen-daka-xiguan-yangcheng-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
   "source_batch": "biz-P26k"
+ },
+ {
+  "slug": "dianre-tan-shiyong-anquan-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "电热毯使用安全规则分层策略讲究：整夜通电/折叠存放/老人儿童档位，湿被子铺电热毯红线",
+  "description": "电热毯使用安全规则分层策略讲究：整夜通电/折叠存放/老人儿童档位，湿被子铺电热毯红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/dianre-tan-shiyong-anquan-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P26l"
+ },
+ {
+  "slug": "nuanfengji-shiyong-juili-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "暖风机使用距离规则守信讲究分层：可燃物距离/倾倒断电/浴室防水，对着窗帘烤红线",
+  "description": "暖风机使用距离规则守信讲究分层：可燃物距离/倾倒断电/浴室防水，对着窗帘烤红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/nuanfengji-shiyong-juili-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P26l"
+ },
+ {
+  "slug": "zhengdanqi-shiyong-shijian-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "蒸蛋器使用时间规则讲究分层守信：水量刻度/蛋激熟度/清洗水垢，干烧空壶红线",
+  "description": "蒸蛋器使用时间规则讲究分层守信：水量刻度/蛋激熟度/清洗水垢，干烧空壶红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/zhengdanqi-shiyong-shijian-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26l"
+ },
+ {
+  "slug": "diandunguo-shiyong-gonglu-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "电炖锅使用功率规则守信讲究分层：预约功能/食材容量/档位选择，过夜狂炖千烧红线",
+  "description": "电炖锅使用功率规则守信讲究分层：预约功能/食材容量/档位选择，过夜狂炖千烧红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/diandunguo-shiyong-gonglu-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26l"
+ },
+ {
+  "slug": "jiaoshiji-shiyong-anquan-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "绞肉机使用安全规则分层策略讲究：手远离刀口/骨头硬物禁入/清洗断电，运转时伸手掏肉红线",
+  "description": "绞肉机使用安全规则分层策略讲究：手远离刀口/骨头硬物禁入/清洗断电，运转时伸手掏肉红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/jiaoshiji-shiyong-anquan-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P26l"
+ },
+ {
+  "slug": "diankaobei-shiyong-fangtang-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "电烤杯使用防烫规则讲究分层守信：加热时长/杯身材质/儿童远离，微波炉烤金属杯红线",
+  "description": "电烤杯使用防烫规则讲究分层守信：加热时长/杯身材质/儿童远离，微波炉烤金属杯红线",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/diankaobei-shiyong-fangtang-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26l"
  }
 ]
