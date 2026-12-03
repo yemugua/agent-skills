@@ -285356,5 +285356,59 @@
   "description": "猫搬家、来客、去医院都会应激：三层过渡法+信号识别清单，强行社交吓出病。",
   "path": "pet/maomi-jinji-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
   "source_batch": "biz-P27d"
+ },
+ {
+  "slug": "chuifeng-shoufa-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "tier": "quality",
+  "category": "beauty",
+  "name": "吹发手法规则守信讲究分层：距离15cm/顺毛流向/先发根后发梢",
+  "description": "吹风机离头皮 15cm、顺毛鳞片流向吹、先发根后发梢——高温怼头皮一次就伤。",
+  "path": "beauty/chuifeng-shoufa-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P27e"
+ },
+ {
+  "slug": "juanfabang-shiyong-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "tier": "quality",
+  "category": "beauty",
+  "name": "卷发棒使用规则讲究分层守信：干发才用/隔热喷雾/停留3秒",
+  "description": "全干发+隔热喷雾打底、每缕停留不超 3 秒——湿发上卷棒直接烫伤发丝。",
+  "path": "beauty/juanfabang-shiyong-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P27e"
+ },
+ {
+  "slug": "toupi-huli-guizhe-fenceng-ceyue-jiangju-shixin",
+  "tier": "quality",
+  "category": "beauty",
+  "name": "头皮护理规则分层策略讲究：按摩促循环/忌指甲抓/防晒帽",
+  "description": "指腹按摩促循环、洗护温和、户外戴防晒帽——头皮痒就疯狂抓是红线。",
+  "path": "beauty/toupi-huli-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P27e"
+ },
+ {
+  "slug": "xifashui-gongxiao-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "tier": "quality",
+  "category": "beauty",
+  "name": "洗发水功效规则守信讲究分层——主题改为洗发水更换：功效匹配/定期换牌/忌二合一",
+  "description": "按头皮状态选功效、每 2-3 个月换牌、忌二合一走捷径——一款用到底会出现耐药性。",
+  "path": "beauty/xifashui-gongxiao-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P27e"
+ },
+ {
+  "slug": "ranhou-xiuli-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "tier": "quality",
+  "category": "beauty",
+  "name": "染后修复规则讲究分层守信：锁色洗发水/深色护发素/忌高温造型",
+  "description": "染后 48 小时内不洗、锁色洗发水+深色护发素、忌高温造型——染完三天就洗掉色是红线。",
+  "path": "beauty/ranhou-xiuli-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P27e"
+ },
+ {
+  "slug": "fashao-jiuji-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "tier": "quality",
+  "category": "beauty",
+  "name": "发梢急救规则守信分层讲究——主题改为分叉发梢处理：定期修剪/发膜厚涂/忌反复烫",
+  "description": "分叉只能剪掉：8-12 周修一次梢、发膜厚涂、忌反复烫——分叉了靠护发素养回来是红线。",
+  "path": "beauty/fashao-jiuji-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P27e"
  }
 ]
