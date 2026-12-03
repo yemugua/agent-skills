@@ -285302,5 +285302,59 @@
   "description": "补牙不是一劳永逸的终点，当天护理和咬合复查决定这颗牙能撑几年。",
   "path": "health/xiuya-daliang-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
   "source_batch": "biz-P27c"
+ },
+ {
+  "slug": "liuwquan-biannao-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "tier": "quality",
+  "category": "pet",
+  "name": "遛狗牵绳规则守信讲究分层：牵引绳长度/暴冲纠正/捡食拒止",
+  "description": "遛狗牵绳不是束缚，是保命：牵引绳长度、暴冲纠正与捡食拒止，一次训练见效。",
+  "path": "pet/liuwquan-biannao-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P27d"
+ },
+ {
+  "slug": "quanliang-shiyong-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "tier": "quality",
+  "category": "pet",
+  "name": "狗狗笼内训练规则讲究分层守信：笼子当安全区/忌关笼惩罚/渐进进笼",
+  "description": "笼子是狗的安全区不是监狱：笼内训练三层渐进法，一次入住见效，忌关笼惩罚。",
+  "path": "pet/quanliang-shiyong-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P27d"
+ },
+ {
+  "slug": "quanwu-shiyong-guizhe-fenceng-ceyue-jiangju-shixin",
+  "tier": "quality",
+  "category": "pet",
+  "name": "宠物驱虫规则分层策略讲究：体内外同驱/按体重用药/每月定期",
+  "description": "驱虫不是驱一次管一年：体内外同驱、按体重给药、每月定期三规则，附药量算例。",
+  "path": "pet/quanwu-shiyong-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P27d"
+ },
+ {
+  "slug": "yaowei-shiyong-liang-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "tier": "quality",
+  "category": "pet",
+  "name": "宠物喂药规则守信讲究分层：按公斤体重/人药忌喂/胶囊包裹技巧",
+  "description": "宠物喂药三守则：按公斤体重算量、人药忌喂、胶囊包裹技巧，含精确算例。",
+  "path": "pet/yaowei-shiyong-liang-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P27d"
+ },
+ {
+  "slug": "goutou-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "tier": "quality",
+  "category": "pet",
+  "name": "狗狗洗澡频率规则守信分层讲究：按品种毛发/水温控制/吹干彻底",
+  "description": "洗澡频率按品种毛发定、水温 38 度、吹干到毛根——洗错一次皮肤病变现。",
+  "path": "pet/goutou-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P27d"
+ },
+ {
+  "slug": "maomi-jinji-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "tier": "quality",
+  "category": "pet",
+  "name": "猫应激反应规则讲究分层守信：新环境过渡/应激信号识别/忌强行撸猫",
+  "description": "猫搬家、来客、去医院都会应激：三层过渡法+信号识别清单，强行社交吓出病。",
+  "path": "pet/maomi-jinji-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P27d"
  }
 ]
