@@ -283616,5 +283616,59 @@
   "category": "outdoor",
   "path": "outdoor/huxai-qiujiu-xinsheng-celue-guizhe-shixin-jiangju-fenceng/SKILL.md",
   "source_batch": "biz-P25x"
+ },
+ {
+  "slug": "daikanfang-zhunbei-cailiao-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "带看房准备材料规则分层策略讲究守信",
+  "description": "带看房准备材料规则分层策略讲究守信：房屋亮点清单/产证核对/钥匙管理",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/daikanfang-zhunbei-cailiao-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P25y"
+ },
+ {
+  "slug": "zuke-shaixuan-celue-duibi-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "租客筛选策略对比规则守信讲究分层",
+  "description": "租客筛选策略对比规则守信讲究分层：身份核实/工作稳定性/合同条款",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/zuke-shaixuan-celue-duibi-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P25y"
+ },
+ {
+  "slug": "fangwu-weihu-zhouqi-jihsuan-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "房屋维护周期核算规则分层策略讲究守信",
+  "description": "房屋维护周期核算规则分层策略讲究守信：水电检修/墙面翻新/设备更换",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/fangwu-weihu-zhouqi-jihsuan-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P25y"
+ },
+ {
+  "slug": "weituo-zhongjie-hetong-guizhe-jiangju-fenceng-ceyue-shixin",
+  "name": "委托中介合同规则讲究分层守信",
+  "description": "委托中介合同规则讲究分层守信：佣金比例/独家期限/违约责任",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/weituo-zhongjie-hetong-guizhe-jiangju-fenceng-ceyue-shixin/SKILL.md",
+  "source_batch": "biz-P25y"
+ },
+ {
+  "slug": "fangwu-chushou-dingjia-celue-duibi-guizhe-fenceng-ceyue-jiangju",
+  "name": "房屋出售定价策略对比规则分层策略讲究",
+  "description": "房屋出售定价策略对比规则分层策略讲究：同小区成交价/挂牌周期/议价空间",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/fangwu-chushou-dingjia-celue-duibi-guizhe-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P25y"
+ },
+ {
+  "slug": "fangwu-jiaoge-qingdan-shixin-guizhe-jiangju-fenceng-ceyue",
+  "name": "房屋交割清单守信规则讲究分层",
+  "description": "房屋交割清单守信规则讲究分层：水电燃气结清/家具家电清点/钥匙门卡移交",
+  "tier": "quality",
+  "category": "home",
+  "path": "home/fangwu-jiaoge-qingdan-shixin-guizhe-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P25y"
  }
 ]
