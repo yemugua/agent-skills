@@ -283238,5 +283238,59 @@
   "description": "职业资格证补款规则守信讲究分层，分层策略+红线提醒",
   "path": "career/zhiye-zigezheng-bukuan-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
   "source_batch": "biz-P25q"
+ },
+ {
+  "slug": "jiazhao-tijian-yaoqiu-duibi-guizhe-fenceng-ceyue-jiangju",
+  "tier": "quality",
+  "category": "career",
+  "name": "驾照体检要求对比规则分层策略讲究",
+  "description": "体检项目/指定医院/换证时限，体检报告过期红线",
+  "path": "career/jiazhao-tijian-yaoqiu-duibi-guizhe-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P25r"
+ },
+ {
+  "slug": "zhengjianzhao-huizhi-shenqing-guizhe-shixin-jiangju-fenceng-ceyue",
+  "tier": "quality",
+  "category": "career",
+  "name": "证件照回执申请规则守信讲究分层",
+  "description": "拍照点资质/回执有效期/用途区分，用旧回执办证红线",
+  "path": "career/zhengjianzhao-huizhi-shenqing-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P25r"
+ },
+ {
+  "slug": "zhengjian-cailiao-fuyin-guizhe-fenceng-ceyue-jiangju-shixin",
+  "tier": "quality",
+  "category": "career",
+  "name": "证件材料复印规则分层策略讲究守信",
+  "description": "正反面要求/份数预留/用途标注，复印件不加用途标注红线",
+  "path": "career/zhengjian-cailiao-fuyin-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P25r"
+ },
+ {
+  "slug": "banzheng-yuyue-shijian-celue-guizhe-jiangju-fenceng-ceyue",
+  "tier": "quality",
+  "category": "career",
+  "name": "办证预约时间策略规则讲究分层守信",
+  "description": "窗口时段/材料预审/取件方式，高峰期不预约白跑红线",
+  "path": "career/banzheng-yuyue-shijian-celue-guizhe-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P25r"
+ },
+ {
+  "slug": "zhengjian-guashi-baoshi-guizhe-shixin-jiangju-fenceng-ceyue",
+  "tier": "quality",
+  "category": "career",
+  "name": "证件挂失保失规则守信讲究分层",
+  "description": "挂失渠道/登报要求/补办衔接，丢了不挂失被冒用红线",
+  "path": "career/zhengjian-guashi-baoshi-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P25r"
+ },
+ {
+  "slug": "zhengjian-youxiaoqi-tixing-guizhe-fenceng-ceyue-jiangju-shixin",
+  "tier": "quality",
+  "category": "career",
+  "name": "证件有效期提醒规则分层策略讲究守信",
+  "description": "到期前换证/签证余期/长期证件检查，护照余期不足出行受阻红线",
+  "path": "career/zhengjian-youxiaoqi-tixing-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P25r"
  }
 ]
