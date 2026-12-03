@@ -284546,5 +284546,59 @@
   "category": "car",
   "path": "car/weizhang-yijiao-shixian-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
   "source_batch": "biz-P26o"
+ },
+ {
+  "slug": "jianshenhuan-shiyong-shijian-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "jianshenhuan-shiyong-shijian-guizhe-fenceng-ceyue-jiangju-shixin",
+  "description": "健身环使用时间规则分层策略讲究：游戏强度/热身环节/房间空间，穿着拖鞋玩健身环红线",
+  "tier": "quality",
+  "category": "sports",
+  "path": "sports/jianshenhuan-shiyong-shijian-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P26p"
+ },
+ {
+  "slug": "tiaosheng-luodi-xuanze-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "tiaosheng-luodi-xuanze-guizhe-shixin-jiangju-fenceng-ceyue",
+  "description": "跳绳落地选择规则守信讲究分层：地面材质/鞋底缓冲/膝盖保护，水泥地硬跳红线",
+  "tier": "quality",
+  "category": "sports",
+  "path": "sports/tiaosheng-luodi-xuanze-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P26p"
+ },
+ {
+  "slug": "yangwoqizuo-zishi-guizhe-fenceng-ceyue-jiangju",
+  "name": "yangwoqizuo-zishi-guizhe-fenceng-ceyue-jiangju",
+  "description": "仰卧起坐姿势规则分层策略讲究：动作幅度/腰部代偿/频率控制，抱头猛拉脖子红线",
+  "tier": "quality",
+  "category": "sports",
+  "path": "sports/yangwoqizuo-zishi-guizhe-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26p"
+ },
+ {
+  "slug": "lalq-shiyong-cuoshi-fangfa-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "lalq-shiyong-cuoshi-fangfa-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "description": "拉力器使用措施方法规则讲究分层守信：弹力带固定/回弹保护/渐进阻力，弹力带回弹打脸红线",
+  "tier": "quality",
+  "category": "sports",
+  "path": "sports/lalq-shiyong-cuoshi-fangfa-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26p"
+ },
+ {
+  "slug": "wuoli-xunlian-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "wuoli-xunlian-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "description": "握力训练规则守信讲究分层：握力器档位/频次休息/双手均衡，天天练到手抖红线",
+  "tier": "quality",
+  "category": "sports",
+  "path": "sports/wuoli-xunlian-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26p"
+ },
+ {
+  "slug": "zuozhi-taitai-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "zuozhi-taitai-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "description": "坐姿体态规则讲究分层守信：屏幕高度/腰背支撑/定时起身，弓背瘫坐八小时红线",
+  "tier": "quality",
+  "category": "sports",
+  "path": "sports/zuozhi-taitai-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26p"
  }
 ]
