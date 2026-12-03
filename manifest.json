@@ -283292,5 +283292,59 @@
   "description": "到期前换证/签证余期/长期证件检查，护照余期不足出行受阻红线",
   "path": "career/zhengjian-youxiaoqi-tixing-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
   "source_batch": "biz-P25r"
+ },
+ {
+  "slug": "liuxue-mianshi-moni-guizhe-fenceng-ceyue-jiangju-shixin",
+  "tier": "quality",
+  "category": "school",
+  "name": "留学面试模拟规则分层策略讲究守信",
+  "description": "常见问题库/故事线打磨/在线面试设备，背模板念稿红线",
+  "path": "school/liuxue-mianshi-moni-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P25s"
+ },
+ {
+  "slug": "yuyanban-jiudu-shiying-guizhe-shixin-jiangju-fenceng-ceyue",
+  "tier": "quality",
+  "category": "education",
+  "name": "语言班进度适应规则守信讲究分层",
+  "description": "出勤要求/结课考试/正课衔接，语言班出勤不够拒签红线",
+  "path": "education/yuyanban-jiudu-shiying-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P25s"
+ },
+ {
+  "slug": "guoji-xueshengzheng-shiyong-guizhe-fenceng-ceyue-jiangju-shixin",
+  "tier": "quality",
+  "category": "education",
+  "name": "国际学生证使用规则分层策略讲究守信",
+  "description": "优惠范围/有效期/真伪核验，假 ISIC 被拒入场红线",
+  "path": "education/guoji-xueshengzheng-shiyong-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P25s"
+ },
+ {
+  "slug": "liuxue-huikuan-guizhe-duibi-guizhe-fenceng-ceyue-jiangju-shixin",
+  "tier": "quality",
+  "category": "finance",
+  "name": "留学汇款规则对比规则分层策略讲究",
+  "description": "学费缴纳渠道/额度申报/汇率时机，走私人换汇红线",
+  "path": "finance/liuxue-huikuan-guizhe-duibi-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P25s"
+ },
+ {
+  "slug": "liuxue-baoxian-goumai-duibi-guizhe-shixin-jiangju-fenceng-ceyue",
+  "tier": "quality",
+  "category": "finance",
+  "name": "留学保险购买对比规则守信讲究分层",
+  "description": "学校强制险/补充医疗/理赔流程，不带保险入境红线",
+  "path": "finance/liuxue-baoxian-goumai-duibi-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P25s"
+ },
+ {
+  "slug": "guiguo-qiuzhi-shijian-ceyue-guizhe-shixin-jiangju-fenceng-ceyue",
+  "tier": "quality",
+  "category": "career",
+  "name": "归国求职时间策略规则守信讲究分层",
+  "description": "秋招春招节点/学历认证前置/应届身份保留，毕业了才办认证错过校招红线",
+  "path": "career/guiguo-qiuzhi-shijian-ceyue-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P25s"
  }
 ]
