@@ -282380,5 +282380,59 @@
   "category": "health",
   "path": "health/yiyuan-peihu-shijian-jiangju-guizhe-ceyue-fenceng/SKILL.md",
   "source_batch": "biz-P25a"
+ },
+ {
+  "slug": "danbaifen-shiyong-shijianbiao-duibi-guizhe-fenceng",
+  "name": "蛋白粉使用时间表对比规则分层",
+  "description": "练后窗口/餐间补缺/用量上限，当饭吃红线",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/danbaifen-shiyong-shijianbiao-duibi-guizhe-fenceng/SKILL.md",
+  "source_batch": "biz-P25b"
+ },
+ {
+  "slug": "danbaifen-fuzuoyong-panduan-shixin-guizhe-ceyue",
+  "name": "蛋白粉副作用判断守信规则策略",
+  "description": "腹胀乳糖/肾功能/水分补充，超量长期喝红线",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/danbaifen-fuzuoyong-panduan-shixin-guizhe-ceyue/SKILL.md",
+  "source_batch": "biz-P25b"
+ },
+ {
+  "slug": "paobu-erji-shiying-shijian-ceyue-guizhe-jiangju",
+  "name": "跑步耳机适应时间策略规则讲究",
+  "description": "骨传导/开放耳/音量控制，夜跑戴降噪红线",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/paobu-erji-shiying-shijian-ceyue-guizhe-jiangju/SKILL.md",
+  "source_batch": "biz-P25b"
+ },
+ {
+  "slug": "paobu-shoubiao-gongneng-duibi-xuanze-guizhe-fenceng",
+  "name": "跑步手表功能对比选择规则分层",
+  "description": "心率/配速/续航需求，堆功能不看数据准红线",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/paobu-shoubiao-gongneng-duibi-xuanze-guizhe-fenceng/SKILL.md",
+  "source_batch": "biz-P25b"
+ },
+ {
+  "slug": "yundong-neiyi-zhicheng-xuanze-guizhe-ceyue-jiangju",
+  "name": "运动内衣支撑选择规则策略讲究",
+  "description": "强度分级/尺码贴合/面料速干，普通内衣当运动内衣红线",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/yundong-neiyi-zhicheng-xuanze-guizhe-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P25b"
+ },
+ {
+  "slug": "yundong-wa-huanxin-zhouqi-jihsuan-shixin-guizhe-fenceng",
+  "name": "运动袜换新周期核算守信规则分层",
+  "description": "厚度缓震/材质排汗/破洞即换，破洞还穿磨脚红线",
+  "tier": "quality",
+  "category": "health",
+  "path": "health/yundong-wa-huanxin-zhouqi-jihsuan-shixin-guizhe-fenceng/SKILL.md",
+  "source_batch": "biz-P25b"
  }
 ]
