@@ -282434,5 +282434,59 @@
   "category": "health",
   "path": "health/yundong-wa-huanxin-zhouqi-jihsuan-shixin-guizhe-fenceng/SKILL.md",
   "source_batch": "biz-P25b"
+ },
+ {
+  "slug": "maoni-dayi-shoucang-guizhe-jihsuan-ceyue-fenceng",
+  "name": "毛呢大衣收纳规则核算策略分层",
+  "category": "home",
+  "tier": "quality",
+  "path": "home/maoni-dayi-shoucang-guizhe-jihsuan-ceyue-fenceng/SKILL.md",
+  "description": "毛呢大衣收纳规则核算策略分层",
+  "source_batch": "biz-P25c"
+ },
+ {
+  "slug": "fengyi-xuanze-mianliao-duibi-guizhe-jiangju-shixin",
+  "name": "风衣选择面料对比规则讲究守信",
+  "category": "home",
+  "tier": "quality",
+  "path": "home/fengyi-xuanze-mianliao-duibi-guizhe-jiangju-shixin/SKILL.md",
+  "description": "风衣选择面料对比规则讲究守信",
+  "source_batch": "biz-P25c"
+ },
+ {
+  "slug": "baonuan-neiyi-caizhi-fenceng-guizhe-ceyue-jiangju",
+  "name": "保暖内衣材质分层规则策略讲究",
+  "category": "home",
+  "tier": "quality",
+  "path": "home/baonuan-neiyi-caizhi-fenceng-guizhe-ceyue-jiangju/SKILL.md",
+  "description": "保暖内衣材质分层规则策略讲究",
+  "source_batch": "biz-P25c"
+ },
+ {
+  "slug": "shoutao-xuanze-nuan-jihsuan-duibi-guizhe-fenceng-ceyue",
+  "name": "手套选择保暖核算对比规则分层策略",
+  "category": "home",
+  "tier": "quality",
+  "path": "home/shoutao-xuanze-nuan-jihsuan-duibi-guizhe-fenceng-ceyue/SKILL.md",
+  "description": "手套选择保暖核算对比规则分层策略",
+  "source_batch": "biz-P25c"
+ },
+ {
+  "slug": "weijin-dapei-shiyong-guizhe-jiangju-shixin-fenceng",
+  "name": "围巾搭配使用规则讲究守信分层",
+  "category": "home",
+  "tier": "quality",
+  "path": "home/weijin-dapei-shiyong-guizhe-jiangju-shixin-fenceng/SKILL.md",
+  "description": "围巾搭配使用规则讲究守信分层",
+  "source_batch": "biz-P25c"
+ },
+ {
+  "slug": "baowenbei-qingxi-zhouqi-guizhe-ceyue-shixin",
+  "name": "保温杯清洗周期规则策略守信",
+  "category": "home",
+  "tier": "quality",
+  "path": "home/baowenbei-qingxi-zhouqi-guizhe-ceyue-shixin/SKILL.md",
+  "description": "保温杯清洗周期规则策略守信",
+  "source_batch": "biz-P25c"
  }
 ]
