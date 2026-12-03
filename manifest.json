@@ -284654,5 +284654,59 @@
   "category": "home",
   "path": "home/chongwu-yongpin-xiaodu-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
   "source_batch": "biz-P26q"
+ },
+ {
+  "slug": "jie-haizi-fangxue-shijian-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "jie-haizi-fangxue-shijian-guizhe-shixin-jiangju-fenceng-ceyue",
+  "description": "接孩子放学时间规则守信讲究分层：接送点约定/迟到告知/委托他人，让人贩子有机可乘红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/jie-haizi-fangxue-shijian-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P26r"
+ },
+ {
+  "slug": "jiaxiao-goutong-celue-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "jiaxiao-goutong-celue-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "description": "家教沟通策略规则讲究分层守信：定期联系/问题反馈/家校配合，只在出事才找老师红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/jiaxiao-goutong-celue-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26r"
+ },
+ {
+  "slug": "ertong-chengche-anquan-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "ertong-chengche-anquan-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "description": "儿童乘车安全规则守信讲究分层：安全座椅/车门锁/视线不离，让孩子单独留车内红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/ertong-chengche-anquan-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26r"
+ },
+ {
+  "slug": "ertong-shangwang-shijian-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "ertong-shangwang-shijian-guizhe-fenceng-ceyue-jiangju-shixin",
+  "description": "儿童上网时间规则分层策略讲究守信：屏幕时间约定/内容过滤/睡前禁用，放任孩子刷短视频红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/ertong-shangwang-shijian-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P26r"
+ },
+ {
+  "slug": "wanju-goumai-jiyue-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "wanju-goumai-jiyue-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "description": "玩具购买约定规则守信讲究分层：购买规则/零花钱关联/协商方法，孩子哭闹就妥协红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/wanju-goumai-jiyue-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26r"
+ },
+ {
+  "slug": "haizi-duzi-zaijia-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "haizi-duzi-zaijia-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "description": "孩子独自在家规则讲究分层守信：门锁安全/应急联系/访客规则，留低龄儿童独自在家红线",
+  "tier": "quality",
+  "category": "parenting",
+  "path": "parenting/haizi-duzi-zaijia-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26r"
  }
 ]
