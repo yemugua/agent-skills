@@ -283508,5 +283508,59 @@
   "category": "sports",
   "path": "sports/yuer-chang-anquan-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
   "source_batch": "biz-P25v"
+ },
+ {
+  "slug": "yumaoqiuchang-shiyong-guizhe-fenceng-ceyue-shixin",
+  "name": "yumaoqiuchang-shiyong-guizhe-fenceng-ceyue-shixin",
+  "description": "羽毛球场使用规则分层策略讲究守信：场地预约/着装鞋底/礼仪让场，穿硬底鞋上木地板红线",
+  "tier": "quality",
+  "category": "sports",
+  "path": "sports/yumaoqiuchang-shiyong-guizhe-fenceng-ceyue-shixin/SKILL.md",
+  "source_batch": "biz-P25w"
+ },
+ {
+  "slug": "yumaoqiu-wopai-jiuzheng-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "yumaoqiu-wopai-jiuzheng-guizhe-shixin-jiangju-fenceng-ceyue",
+  "description": "羽毛球握拍纠正规则守信讲究分层：正反手握法/发力放松/常见错误，死握拍腕部受伤红线",
+  "tier": "quality",
+  "category": "sports",
+  "path": "sports/yumaoqiu-wopai-jiuzheng-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P25w"
+ },
+ {
+  "slug": "paobu-reshen-liucheng-shijianbiao-guizhe-fenceng-ceyue-jiangju",
+  "name": "paobu-reshen-liucheng-shijianbiao-guizhe-fenceng-ceyue-jiangju",
+  "description": "跑步热身流程时间表规则分层策略讲究：动态热身顺序/时长配比/冷天加时，不热身直接猛跑红线",
+  "tier": "quality",
+  "category": "sports",
+  "path": "sports/paobu-reshen-liucheng-shijianbiao-guizhe-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P25w"
+ },
+ {
+  "slug": "yundong-lashen-jingtaishijian-guizhe-shixin-jiangju-fenceng-ceyue",
+  "name": "yundong-lashen-jingtaishijian-guizhe-shixin-jiangju-fenceng-ceyue",
+  "description": "运动拉伸静态时间规则守信讲究分层：静态保持时长/疼痛边界/呼吸配合，拉到疼还在压红线",
+  "tier": "quality",
+  "category": "sports",
+  "path": "sports/yundong-lashen-jingtaishijian-guizhe-shixin-jiangju-fenceng-ceyue/SKILL.md",
+  "source_batch": "biz-P25w"
+ },
+ {
+  "slug": "yundong-buhui-shijian-ceyue-guizhe-fenceng-ceyue-jiangju",
+  "name": "yundong-buhui-shijian-ceyue-guizhe-fenceng-ceyue-jiangju",
+  "description": "运动补水时间策略规则分层讲究：运动前中后/少量多次/电解质时机，一口气猛灌冰水红线",
+  "tier": "quality",
+  "category": "sports",
+  "path": "sports/yundong-buhui-shijian-ceyue-guizhe-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P25w"
+ },
+ {
+  "slug": "yundong-houshou-jinshi-guizhe-jiangju-fenceng-ceyue-shixin",
+  "name": "yundong-houshou-jinshi-guizhe-jiangju-fenceng-ceyue-shixin",
+  "description": "运动后收进食规则讲究分层守信：黄金窗口/蛋白质碳水/忌口时间，运动完暴喒红线",
+  "tier": "quality",
+  "category": "sports",
+  "path": "sports/yundong-houshou-jinshi-guizhe-jiangju-fenceng-ceyue-shixin/SKILL.md",
+  "source_batch": "biz-P25w"
  }
 ]
