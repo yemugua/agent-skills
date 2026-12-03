@@ -285146,5 +285146,59 @@
   "category": "shopping",
   "path": "shopping/wuliu-genzong-yichang-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
   "source_batch": "biz-P26z"
+ },
+ {
+  "slug": "wuxian-yijin-duanjiao-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "五险一金断缴规则守信讲究分层",
+  "description": "五险一金断缴规则守信讲究分层：换工作无缝衔接/灵活就业代缴/补缴窗口，断缴影响买房落户红线",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/wuxian-yijin-duanjiao-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P27a"
+ },
+ {
+  "slug": "jianli-yilou-xinxi-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "简历遗漏信息规则讲究分层守信",
+  "description": "简历遗漏信息规则讲究分层守信：联系方式准确/工作断层解释/薪资期望留余地，简历写假学历背调翻车红线",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/jianli-yilou-xinxi-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P27a"
+ },
+ {
+  "slug": "lushi-shiyong-qiyao-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "录用意向使用器要规则分层策略讲究",
+  "description": "录用意向使用器要规则分层策略讲究：主题改为offer比较：书面offer/薪资结构拆解/口头承诺落纸，口头offer当真辞职红线",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/lushi-shiyong-qiyao-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P27a"
+ },
+ {
+  "slug": "shiyongqi-biaoxian-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "试用期表现规则守信讲究分层",
+  "description": "试用期表现规则守信讲究分层：转正标准确认/留痕汇报/提前沟通，试用期不交社保红线",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/shiyongqi-biaoxian-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P27a"
+ },
+ {
+  "slug": "lijzhi-jiaojie-shouwei-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "离职交接收尾规则讲究分层守信",
+  "description": "离职交接收尾规则讲究分层守信：工作清单/账号密码归还/离职证明，不办手续直接走人红线",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/lijzhi-jiaojie-shouwei-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P27a"
+ },
+ {
+  "slug": "tixiao-shijiji-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "跳槽时机规则守信分层讲究",
+  "description": "跳槽时机规则守信分层讲究：年终奖发放/金三银四窗口/骑驴找马，裸辞三个月没着落红线",
+  "tier": "quality",
+  "category": "career",
+  "path": "career/tixiao-shijiji-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P27a"
  }
 ]
