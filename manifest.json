@@ -284984,5 +284984,59 @@
   "category": "home",
   "path": "home/penzai-fanghan-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
   "source_batch": "biz-P26w"
+ },
+ {
+  "slug": "jiji-songji-shijian-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "接机送机时间规则守信分层讲究",
+  "description": "接机送机分层守信：航班落地时间/接机口确认/停车安排，不看航班动态白等一小时红线",
+  "tier": "quality",
+  "category": "travel",
+  "path": "travel/jiji-songji-shijian-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26x"
+ },
+ {
+  "slug": "hangban-anjian-liucheng-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "航班安检流程规则讲究分层守信",
+  "description": "航班安检流程分层守信：液体限制/充电宝规定/提前到场，充电宝托运被拦红线",
+  "tier": "quality",
+  "category": "travel",
+  "path": "travel/hangban-anjian-liucheng-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26x"
+ },
+ {
+  "slug": "jiudian-ruzhu-yanfang-guizhe-fenceng-ceyue-jiangju-shixin",
+  "name": "酒店入住退房规则分层策略讲究守信",
+  "description": "酒店入住退房分层：证件准备/押金确认/查房时间，退房前不查遗漏物红线",
+  "tier": "quality",
+  "category": "travel",
+  "path": "travel/jiudian-ruzhu-yanfang-guizhe-fenceng-ceyue-jiangju-shixin/SKILL.md",
+  "source_batch": "biz-P26x"
+ },
+ {
+  "slug": "hangban-yanchang-quanli-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "航班延误权利规则守信讲究分层",
+  "description": "航班延误分层守信：延误险/食宿安排/改签优先级，干等不问补偿红线",
+  "tier": "quality",
+  "category": "travel",
+  "path": "travel/hangban-yanchang-quanli-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26x"
+ },
+ {
+  "slug": "xinyang-jiqian-guizhe-jiangju-fenceng-ceyue-jiangju",
+  "name": "行李寄存规则讲究分层守信",
+  "description": "机场行李寄存分层守信：按小时计费/贵重随身/取件凭证，凭证丢了取不出行李红线",
+  "tier": "quality",
+  "category": "travel",
+  "path": "travel/xinyang-jiqian-guizhe-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26x"
+ },
+ {
+  "slug": "liulang-dai-zhunbei-guizhe-shixin-jiangju-fenceng-ceyue-jiangju",
+  "name": "旅行备份准备规则守信分层讲究",
+  "description": "旅行备份分层守信：证件拍照/行程共享/紧急联系人，护照丢了寸步难行红线",
+  "tier": "quality",
+  "category": "travel",
+  "path": "travel/liulang-dai-zhunbei-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
+  "source_batch": "biz-P26x"
  }
 ]
