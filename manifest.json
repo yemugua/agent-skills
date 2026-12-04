@@ -285572,5 +285572,59 @@
   "source_batch": "biz-P12u",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "bengji-taojie",
+  "category": "sport",
+  "name": "蹦极与高空弹跳体验比价",
+  "description": "蹦极与高空弹跳项目比价、资质核验与安全账。",
+  "source_batch": "biz-P12v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "piaoliu-jiating",
+  "category": "sport",
+  "name": "亲子漂流场地比价与安全",
+  "description": "亲子漂流场地比价、身高年龄限制与安全核验账。",
+  "source_batch": "biz-P12v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "gaotie-jingyi",
+  "category": "travel",
+  "name": "高铁静音车厢与选座攻略",
+  "description": "高铁静音车厢勾选、选座靠窗过道与儿童票省钱账。",
+  "source_batch": "biz-P12v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hangkong-mile",
+  "category": "travel",
+  "name": "航空里程兑换与常旅客账",
+  "description": "航空里程攒法、兑换价值算账与常旅客合规账。",
+  "source_batch": "biz-P12v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jiazhuang-dianti",
+  "category": "home",
+  "name": "老旧小区加装电梯费用分摊",
+  "description": "老旧小区加装电梯费用分摊、补贴申领与邻里协商账。",
+  "source_batch": "biz-P12v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "sanfutian-jiqiu",
+  "category": "health",
+  "name": "三伏贴贴敷与冬病夏治账",
+  "description": "三伏贴贴敷流程、适用人群与冬病夏治费用账。",
+  "source_batch": "biz-P12v",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
