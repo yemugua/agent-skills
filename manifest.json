@@ -285518,5 +285518,59 @@
   "category": "home",
   "path": "home/ranqi-baojing-chuzhi-guizhe-shixin-jiangju-fenceng-ceyue-jiangju/SKILL.md",
   "source_batch": "biz-P27g"
+ },
+ {
+  "slug": "huaxue-jika-zhuangbei",
+  "category": "sport",
+  "name": "滑雪场季卡与装备租赁年账",
+  "description": "滑雪场季卡比单次票划算的算账法、装备租赁年账与雪场避坑红线。",
+  "source_batch": "biz-P12u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hongpa-guan-baochang",
+  "category": "leisure",
+  "name": "轰趴馆包场比价与押金纠纷",
+  "description": "轰趴馆包场比价公式、押金留证清单与纠纷应对话术。",
+  "source_batch": "biz-P12u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dianjing-jiudian",
+  "category": "leisure",
+  "name": "电竞酒店比价与押金",
+  "description": "电竞酒店按房与机比价算账法、押金规则与设备纠纷红线。",
+  "source_batch": "biz-P12u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "pantan-jiaonan",
+  "category": "sport",
+  "name": "攀岩馆年卡与新手课程",
+  "description": "攀岩馆年卡回本算例、新手课程比价与安全装备红线。",
+  "source_batch": "biz-P12u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yibao-jiating-gongji",
+  "category": "health",
+  "name": "医保个人账户家庭共济",
+  "description": "医保个人账户家庭共济绑定流程、共济算例与合规使用红线。",
+  "source_batch": "biz-P12u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "lijiaojing-peijing",
+  "category": "health",
+  "name": "离焦镜配镜账与近视防控方案",
+  "description": "离焦镜配镜价格账、验配流程与近视防控合规红线。",
+  "source_batch": "biz-P12u",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
