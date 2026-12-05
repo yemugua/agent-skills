@@ -286706,5 +286706,59 @@
   "source_batch": "biz-P27y",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-shequ",
+  "category": "life",
+  "name": "宠物友好社区与携宠公约",
+  "description": "宠物友好社区公约起草、携宠公约条款、邻里协商与物业沟通的完整实操指南。",
+  "source_batch": "biz-P27z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-tousu-yu-weiquan",
+  "category": "wedding",
+  "name": "婚礼投诉维权与婚庆纠纷",
+  "description": "婚庆纠纷投诉维权全流程：合同留证、损失算账、12315与消协路径、退费谈判话术。",
+  "source_batch": "biz-P27z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-xiaoermen-yu-wenxian",
+  "category": "wedding",
+  "name": "婚礼小程序与文创周边",
+  "description": "婚礼电子请柬小程序选型、电子签到与文创周边定制的完整账，比价到元。",
+  "source_batch": "biz-P27z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-fangche",
+  "category": "outdoor",
+  "name": "宠物友好房车与营地车",
+  "description": "宠物友好房车租赁、营地车选配与携宠自驾的完整账，含改装清单与营地规则核验。",
+  "source_batch": "biz-P27z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-zhanhui",
+  "category": "leisure",
+  "name": "宠物友好展会与宠物市集",
+  "description": "宠物友好展会与宠物市集的逛展攻略：门票算账、互动体验比价、携宠礼仪与避坑。",
+  "source_batch": "biz-P27z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-wuquan",
+  "category": "leisure",
+  "name": "宠物友好舞厅与音乐现场",
+  "description": "宠物友好舞厅与音乐现场的选场、携宠礼仪、门票算账与噪音/过敏应对手册。",
+  "source_batch": "biz-P27z",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
