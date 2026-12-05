@@ -287570,5 +287570,59 @@
   "source_batch": "biz-P28o",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "fanban-jiaonan",
+  "category": "sport",
+  "name": "帆板与桨板冲浪入门",
+  "description": "帆板与桨板冲浪入门：板型选择、俱乐部比价、装备租买账、安全红线。",
+  "source_batch": "biz-P28p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhufa-chuanlong",
+  "category": "sport",
+  "name": "竹筏漂流与古法竹筏",
+  "description": "竹筏漂流与古法竹筏：古法筏与机筏区别、景区比价、乘筏安全账与维权红线。",
+  "source_batch": "biz-P28p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "huasuo-yu-huadao",
+  "category": "sport",
+  "name": "滑索与滑道体验",
+  "description": "滑索与滑道体验：景区滑索、高山滑道比价、体重身高限制、套票算例与安全红线。",
+  "source_batch": "biz-P28p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "neihushi-bingji",
+  "category": "sport",
+  "name": "室内蹦极与高空弹跳塔",
+  "description": "室内蹦极与高空弹跳塔：场馆比价、体重限制、套餐算例与安全确认红线。",
+  "source_batch": "biz-P28p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "neihushi-fengdong",
+  "category": "sport",
+  "name": "室内风洞与飞行体验",
+  "description": "室内风洞与飞行体验：风洞馆比价、飞行档位、体重限制、套餐算例与安全红线。",
+  "source_batch": "biz-P28p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-neihushi-shejian",
+  "category": "pet",
+  "name": "宠物室内射箭与敏捷",
+  "description": "宠物室内射箭与敏捷：宠物友好射箭馆比价、宠物敏捷课程、装备账与安全红线。",
+  "source_batch": "biz-P28p",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
