@@ -287516,5 +287516,59 @@
   "source_batch": "biz-P28n",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "shuangban-huaxue",
+  "category": "sport",
+  "name": "单板滑雪与公园进阶",
+  "description": "单板滑雪入门到公园进阶：雪场雪票选择、装备买租账、进阶路线与避坑红线。",
+  "source_batch": "biz-P28o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "bingguan-yundong",
+  "category": "sport",
+  "name": "冰壶入门与冰上棋牌",
+  "description": "冰壶入门与冰上棋牌：冰壶馆体验、装备账、冰上棋牌选择与避坑红线。",
+  "source_batch": "biz-P28o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "bmx-gongju",
+  "category": "sport",
+  "name": "BMX小轮车与泵道技巧",
+  "description": "BMX小轮车与泵道技巧：入门整车、护具、泵道馆课程与预算算例及红线。",
+  "source_batch": "biz-P28o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shuicao-yu-feiyu",
+  "category": "sport",
+  "name": "滑水与飞鱼船体验",
+  "description": "滑水与飞鱼船体验：俱乐部比价、装备账、一日游玩预算算例与水上安全红线。",
+  "source_batch": "biz-P28o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "saoting-yundong",
+  "category": "sport",
+  "name": "赛艇与皮划艇竞速",
+  "description": "赛艇与皮划艇竞速：体验课、俱乐部年卡、装备账与划行安全红线。",
+  "source_batch": "biz-P28o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-neihushi-panyan",
+  "category": "pet",
+  "name": "宠物室内攀岩与抱石",
+  "description": "宠物室内攀岩与抱石：宠物攀岩馆比价、护爪装备、抱石课程与安全红线。",
+  "source_batch": "biz-P28o",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
