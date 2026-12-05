@@ -287246,5 +287246,59 @@
   "source_batch": "biz-P28i",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "panying-jiaonan",
+  "category": "sport",
+  "name": "攀冰与冰壁训练",
+  "description": "攀冰与冰壁训练：装备选型、室内馆课程、野外向导课价格算例与安全红线。",
+  "source_batch": "biz-P28j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yueye-pao-jingji",
+  "category": "sport",
+  "name": "越野跑赛事与训练",
+  "description": "越野跑赛事与训练：报名费、装备清单、12周训练计划与关门时间红线。",
+  "source_batch": "biz-P28j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "huaban-gongyuan",
+  "category": "sport",
+  "name": "滑板公园与陆地冲浪",
+  "description": "滑板公园与陆地冲浪：滑板选型、公园门票、陆地冲浪板价格算例与护具红线。",
+  "source_batch": "biz-P28j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "neihushi-chonglang",
+  "category": "sport",
+  "name": "室内冲浪与模拟冲浪",
+  "description": "室内冲浪与模拟冲浪：浪机类型、防寒装备、场馆次卡价格算例与耳压红线。",
+  "source_batch": "biz-P28j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-kangfu-xunlian",
+  "category": "pet",
+  "name": "宠物康复训练",
+  "description": "宠物康复训练：适应症筛选、水疗与平衡训练、8次疗程算例与资质红线。",
+  "source_batch": "biz-P28j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-linghun-peixun",
+  "category": "pet",
+  "name": "宠物临终陪护训练",
+  "description": "宠物临终陪护训练：症状识别、舒缓护理、上门服务与告别仪式价格算例。",
+  "source_batch": "biz-P28j",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
