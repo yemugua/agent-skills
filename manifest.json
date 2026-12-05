@@ -288002,5 +288002,59 @@
   "source_batch": "biz-P28w",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "jiuzhuang-gaizao-cailiao-yu-tiaojian",
+  "category": "home",
+  "name": "旧房改造材料与申报条件",
+  "description": "旧房改造前先算清三条补贴通道：家装厨卫焕新、居家适老化改造、地方旧房装修补贴，材料清单与申报条件一次讲透。",
+  "source_batch": "biz-P28x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jiuzhuang-gaizao-shenbao-yu-daozhang",
+  "category": "home",
+  "name": "旧房改造申报与到账查询",
+  "description": "旧房改造补贴申报五步走：领券、上传发票、审核、发放、到账核验，附到账时间账与常见驳回原因速查。",
+  "source_batch": "biz-P28x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xinnengyuan-che-xianzhuang-shuijian",
+  "category": "car",
+  "name": "新能源车购置税减免",
+  "description": "新能源车购置税减免政策与算例：2024-2025 免征、2026-2027 减半，附缴税公式与 4S 店核验话术。",
+  "source_batch": "biz-P28x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xinnengyuan-che-baofei-gengxin",
+  "category": "car",
+  "name": "新能源车报废更新补贴",
+  "description": "新能源车报废更新补贴申领全流程：旧车报废条件、2 万元补贴标准、系统申报与到账核验，附算例。",
+  "source_batch": "biz-P28x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xinnengyuan-che-xianxia-yu-butie",
+  "category": "car",
+  "name": "新能源车下乡与补贴",
+  "description": "新能源车下乡活动全攻略：下乡车型目录、厂商优惠与地方消费券叠加，家用充电桩报装流程与算例。",
+  "source_batch": "biz-P28x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xinnengyuan-che-baojiaolv-yu-ershou",
+  "category": "car",
+  "name": "新能源车保值率与二手处置",
+  "description": "新能源车保值率与二手处置全账：三年保值率区间、电池健康度检测、挂价公式与过户质保转移。",
+  "source_batch": "biz-P28x",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
