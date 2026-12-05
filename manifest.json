@@ -288818,5 +288818,59 @@
   "source_batch": "biz-P29l",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-xiyiji-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能洗衣机国补申领与计算",
+  "description": "智能洗衣机国补申领入口、资格码领取、20% 补贴算例与能效核验，附下单前避坑清单。",
+  "source_batch": "biz-P29m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-kongtiao-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能空调国补申领与比价",
+  "description": "智能空调国补申领与线上线下比价方法、匹数与能效核验、精确算例，附砍价话术。",
+  "source_batch": "biz-P29m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-liang-yi-jia-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能晾衣架国补申领与流程",
+  "description": "智能晾衣架国补申领流程、吊顶承重与取电核验、精确算例，附安装避坑清单。",
+  "source_batch": "biz-P29m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-yin-xiang-tai-deng-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能音箱台灯国补申领与计算",
+  "description": "智能音箱台灯国补申领口径核验、补贴算例与组合购买省钱账，附下单前核对清单。",
+  "source_batch": "biz-P29m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-men-ling-xiang-yu-chuanganqi-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能门铃与传感器国补申领与流程",
+  "description": "智能门铃与传感器国补申领流程、电池与贴装核验、精确算例，附安装避坑清单。",
+  "source_batch": "biz-P29m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-wu-xian-chong-dian-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能无线充电国补申领与流程",
+  "description": "智能无线充电国补申领流程、协议与功率核验、精确算例，附兼容性避坑清单。",
+  "source_batch": "biz-P29m",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
