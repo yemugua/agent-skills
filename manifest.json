@@ -287732,5 +287732,59 @@
   "source_batch": "biz-P28r",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "tuoyu-shoufei-bijia",
+  "category": "life",
+  "name": "托育收费与月均账",
+  "description": "托育收费构成拆解、普惠与市场价对照、按出勤折算的月均账与隐藏收费识别。",
+  "source_batch": "biz-P28s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "tuoyu-yueling-fenban",
+  "category": "life",
+  "name": "托育月龄分班与师生比",
+  "description": "托育月龄分班规则、混龄与升班节点、师生比核验算例与分班适配信号。",
+  "source_batch": "biz-P28s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shengyu-yiliao-baoxiao",
+  "category": "health",
+  "name": "生育医疗费用报销",
+  "description": "生育医疗费用报销与生育津贴的区别、申报流程、异地就医与男职工配偶报销算例。",
+  "source_batch": "biz-P28s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shengyu-hou-xiaohuo",
+  "category": "health",
+  "name": "产后消火与回奶管理",
+  "description": "产后消火（堵奶涨奶清热）与回奶管理：涨奶处置、回奶四步法、清火饮食与费用算例。",
+  "source_batch": "biz-P28s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shengyu-hou-zhufang",
+  "category": "life",
+  "name": "月子房与月嫂比价",
+  "description": "月子房与月嫂比价：月子中心套餐拆解、住家月嫂价位表、日均价算例与隐形消费清单。",
+  "source_batch": "biz-P28s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shengyu-xinli-yu-qingxu",
+  "category": "health",
+  "name": "产后心理与情绪管理",
+  "description": "产后心理与情绪管理：情绪低落与抑郁区分、爱丁堡量表自测、就医路径与费用算例。",
+  "source_batch": "biz-P28s",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
