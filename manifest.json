@@ -287786,5 +287786,59 @@
   "source_batch": "biz-P28s",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "tuoyu-tiyanke-yu-canguan",
+  "category": "life",
+  "name": "托育体验课与参观清单",
+  "description": "托育体验课与参观清单：试听课怎么约、参观核验 12 项、收费算例与砍价话术。",
+  "source_batch": "biz-P28t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shengyu-hou-jianfei-yu-suxing",
+  "category": "health",
+  "name": "产后减脂与塑形管理",
+  "description": "产后减脂与塑形管理：哺乳期安全缺口、腹直肌分离自查、训练价格算例与机构筛选话术。",
+  "source_batch": "biz-P28t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shengyu-hou-xingshenghuo",
+  "category": "health",
+  "name": "产后性生活恢复与避孕",
+  "description": "产后性生活恢复与避孕：恢复信号自查、42 天复查、避孕方式价格算例与就诊沟通话术。",
+  "source_batch": "biz-P28t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shengyu-hou-duvai-yu-fashao",
+  "category": "health",
+  "name": "产后堵奶发烧与就医",
+  "description": "产后堵奶发烧与就医：堵奶自查手法、退热处理、必须就医信号与门诊费用算例。",
+  "source_batch": "biz-P28t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shengyu-hou-yao-yu-henai",
+  "category": "health",
+  "name": "产后腰疼与妊娠纹修复",
+  "description": "产后腰疼与妊娠纹修复：腰疼分级自查、核心修复训练、妊娠纹项目价格算例与防坑话术。",
+  "source_batch": "biz-P28t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "tuoyu-shibo-yu-anquan",
+  "category": "life",
+  "name": "托育师生比与安全员配置",
+  "description": "托育师生比与安全员配置：分班师生比标准、安全员配置核验、监控消防账与家长问话清单。",
+  "source_batch": "biz-P28t",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
