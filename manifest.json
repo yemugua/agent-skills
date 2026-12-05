@@ -288656,5 +288656,59 @@
   "source_batch": "biz-P29i",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "diao-ding-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "吊顶国补申领与计算",
+  "description": "吊顶国补申领与计算：集成吊顶与石膏板吊顶价目、补贴申领口径、补贴直减算例，本篇给工具表与红线。",
+  "source_batch": "biz-P29j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shi-hua-xian-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "石膏线国补申领与比价",
+  "description": "石膏线国补申领与比价：石膏线价目、雕花加价与接缝工艺、补贴直减算例，本篇给工具表与红线。",
+  "source_batch": "biz-P29j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ti-jiao-xian-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "踢脚线国补申领与流程",
+  "description": "踢脚线国补申领与流程：PVC、木质、铝合金踢脚线价目、申领五步流程与算例，本篇给工具表与红线。",
+  "source_batch": "biz-P29j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "di-ban-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "地板国补申领与计算",
+  "description": "地板国补申领与计算：强化/实木复合/纯实木地板价目、补贴申领口径、补贴直减算例，本篇给工具表与红线。",
+  "source_batch": "biz-P29j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "di-di-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "地毯国补申领与比价",
+  "description": "地毯国补申领与比价：化纤与羊毛地毯价目、补贴申领口径、补贴直减算例，本篇给工具表与红线。",
+  "source_batch": "biz-P29j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ruan-zhuang-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "软装国补申领与流程",
+  "description": "软装国补申领与流程：窗帘、沙发套、床品等软装价目、申领流程与算例，本篇给工具表与红线。",
+  "source_batch": "biz-P29j",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
