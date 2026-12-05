@@ -287354,5 +287354,59 @@
   "source_batch": "biz-P28k",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "feixing-yuhang-jiaonan",
+  "category": "sport",
+  "name": "滑翔伞与动力伞体验",
+  "description": "滑翔伞与动力伞体验：双人伞价格、考证费用、气象窗口与保险核验账。",
+  "source_batch": "biz-P28l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "paoku-yundong",
+  "category": "sport",
+  "name": "跑酷与城市障碍训练",
+  "description": "跑酷与城市障碍训练：馆课价格、装备清单、训练安全分层与城市法规边界。",
+  "source_batch": "biz-P28l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "meirenyu-qianshui",
+  "category": "sport",
+  "name": "美人鱼潜水与自由潜",
+  "description": "美人鱼潜水与自由潜：课程价格、装备账、浅水昏迷风险与教练资质核验。",
+  "source_batch": "biz-P28l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "pihuatie-nianka",
+  "category": "sport",
+  "name": "皮划艇与桨板年卡",
+  "description": "皮划艇与桨板年卡：年卡价格、单次平衡点、自购装备账与水域安全规则。",
+  "source_batch": "biz-P28l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "conglin-feiyue",
+  "category": "outdoor",
+  "name": "丛林飞跃与树上探险",
+  "description": "丛林飞跃与树上探险：通票比价、体重限制、安全带双检与恐高症风险清单。",
+  "source_batch": "biz-P28l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-jingshen-peixun",
+  "category": "pet",
+  "name": "宠物精神训练与嗅闻游戏",
+  "description": "宠物精神训练与嗅闻游戏：嗅闻垫价格、精力消耗换算、室内游戏方案与零食热量红线。",
+  "source_batch": "biz-P28l",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
