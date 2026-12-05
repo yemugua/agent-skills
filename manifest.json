@@ -288548,5 +288548,59 @@
   "source_batch": "biz-P29g",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "matong-weixiu-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "马桶维修国补申领与流程",
+  "description": "马桶换新领国补 15%-20%、维修配件别被师傅加价，本篇给修换判断、申领流程与完整算例。",
+  "source_batch": "biz-P29h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shuilongtou-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "水龙头国补申领与比价",
+  "description": "水龙头换新走国补省 15%-20%，面盆厨房恒温三类比价与防铅算例，一篇讲清。",
+  "source_batch": "biz-P29h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jiaofa-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "角阀国补申领与计算",
+  "description": "角阀全屋换新自购 15-35 元/只、国补叠加省到底，本篇给选型表、公式与全屋算例。",
+  "source_batch": "biz-P29h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xiaoliushui-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "下水道疏通国补申领与流程",
+  "description": "下水道堵塞分级处理：皮搋子 15 元救 vs 师傅 120 元坑，本篇给疏通流程、工具价目与算例。",
+  "source_batch": "biz-P29h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "cilang-meifeng-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "瓷砖美缝国补申领与计算",
+  "description": "瓷砖美缝环氧彩砂 20-60 元/㎡，材料自购 vs 包工包料差价账，本篇给选型、公式与算例。",
+  "source_batch": "biz-P29h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "qiangmian-shuaxin-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "墙面刷新国补申领与比价",
+  "description": "墙面刷新乳胶漆 25-45 元/㎡，线上线下比价与旧墙翻新坑，本篇给工序表、算例与话术。",
+  "source_batch": "biz-P29h",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
