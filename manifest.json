@@ -286166,5 +286166,59 @@
   "source_batch": "biz-P27o",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-qu",
+  "category": "travel",
+  "name": "宠物友好景区与携宠入园规定",
+  "description": "宠物友好景区与携宠入园规定：哪些景区能带宠物、预约流程、门票与宠物费怎么算、文明游园红线。",
+  "source_batch": "biz-P27p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-churujing",
+  "category": "travel",
+  "name": "宠物出入境检疫与手续",
+  "description": "宠物出入境检疫与手续：芯片、疫苗、抗体滴度、官方检疫证明全流程与费用账，各国要求差异。",
+  "source_batch": "biz-P27p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-gaikoufei",
+  "category": "wedding",
+  "name": "婚礼改口费与压床红包",
+  "description": "婚礼改口费与压床红包：行情区间、双方父母互给规则、压床红包怎么包、地域差异与记账口径。",
+  "source_batch": "biz-P27p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-wujin-suanfa",
+  "category": "wedding",
+  "name": "婚礼五金与三金区别",
+  "description": "婚礼五金与三金区别：三金（戒指项链耳环）与五金（加手镯吊坠）的克重行情、金价算法与预算账。",
+  "source_batch": "biz-P27p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-jingjiufu-xuangou",
+  "category": "wedding",
+  "name": "婚礼敬酒服与西装租赁",
+  "description": "婚礼敬酒服与西装租赁：敬酒服租赁价、西装租赁与定制对比、押金条款与议价要点。",
+  "source_batch": "biz-P27p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-shoubanghua-xiongfa",
+  "category": "wedding",
+  "name": "婚礼手捧花与胸花行情",
+  "description": "婚礼手捧花与胸花行情：花材单价、成品捧花与 DIY 成本账、胸花怎么订不溢价。",
+  "source_batch": "biz-P27p",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
