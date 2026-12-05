@@ -288710,5 +288710,59 @@
   "source_batch": "biz-P29j",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "xue-xi-ji-guobu-shenbao-yu-jisuan",
+  "category": "life",
+  "name": "学习机国补申领与计算",
+  "description": "学习机（学习平板）国家补贴申领资格、渠道入口、补贴比例与到手价精确算例，附防先涨后补核验话术。",
+  "source_batch": "biz-P29k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ci-dian-bi-guobu-shenbao-yu-bijia",
+  "category": "life",
+  "name": "词典笔国补申领与比价",
+  "description": "词典笔国家补贴申领入口、补贴算例与三渠道比价方法，附发票拆分与捆绑课程防坑话术。",
+  "source_batch": "biz-P29k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xue-hua-ping-ban-guobu-shenbao-yu-liucheng",
+  "category": "life",
+  "name": "学习平板国补申领与流程",
+  "description": "学习平板国家补贴五步申领全流程（领资格选品立减发票凭证），附到手价算例与限购规则。",
+  "source_batch": "biz-P29k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "er-tong-shoubiao-guobu-shenbao-yu-jisuan",
+  "category": "life",
+  "name": "儿童手表国补申领与计算",
+  "description": "儿童电话手表国家补贴申领资格、补贴算例与整机价格核验，附SIM资费与防丢定位避坑要点。",
+  "source_batch": "biz-P29k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-shouhuan-guobu-shenbao-yu-bijia",
+  "category": "life",
+  "name": "智能手环国补申领与比价",
+  "description": "智能手环国家补贴申领入口、补贴算例与低价补得少的选购策略，附清仓款比价与发票核验。",
+  "source_batch": "biz-P29k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-chao-mi-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能马桶国补申领与流程",
+  "description": "智能马桶国家补贴五步申领流程（领资格选品立减发票安装验收），补贴算例与安装避坑要点。",
+  "source_batch": "biz-P29k",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
