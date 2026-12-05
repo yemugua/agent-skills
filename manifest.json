@@ -286436,5 +286436,59 @@
   "source_batch": "biz-P27t",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-jianshen",
+  "category": "pet",
+  "name": "宠物友好健身房与携宠运动",
+  "description": "宠物友好健身房与携宠运动：场馆筛选、装备清单、课程比价与携宠健身总预算账。",
+  "source_batch": "biz-P27u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-luying",
+  "category": "outdoor",
+  "name": "宠物友好露营与携宠营地",
+  "description": "宠物友好露营与携宠营地：营地筛选、装备清单、携宠露营总预算账。",
+  "source_batch": "biz-P27u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-movies",
+  "category": "leisure",
+  "name": "宠物友好电影院与演出",
+  "description": "宠物友好电影院与演出：场次筛选、携宠观影规则、票价算例与携宠观影总预算账。",
+  "source_batch": "biz-P27u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-dongwuyuan",
+  "category": "leisure",
+  "name": "宠物友好动物园与水族馆",
+  "description": "宠物友好动物园与水族馆：入园规定、携宠路线、票价算例与携宠游园总预算账。",
+  "source_batch": "biz-P27u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-ktv",
+  "category": "leisure",
+  "name": "宠物友好KTV与宠物派对房",
+  "description": "宠物友好KTV与宠物派对房：场地筛选、携宠包场规则、场次算例与宠物派对筹备清单。",
+  "source_batch": "biz-P27u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-buxingjie",
+  "category": "leisure",
+  "name": "宠物友好步行街与夜市",
+  "description": "宠物友好步行街与夜市：街区筛选、携宠夜逛规则、消费算例与携宠夜逛总预算账。",
+  "source_batch": "biz-P27u",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
