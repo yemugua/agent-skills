@@ -285842,5 +285842,59 @@
   "source_batch": "biz-P27i",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "gugumi-jiancha",
+  "category": "health",
+  "name": "骨密度检查与骨质疏松防治",
+  "description": "骨密度检查与骨质疏松防治：DXA 检查人群与费用、骨折风险算例、补钙维 D 方案与就医信号。",
+  "source_batch": "biz-P27j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shejanguan-nianka",
+  "category": "sport",
+  "name": "射箭馆年卡与新手课程",
+  "description": "射箭馆年卡与新手课程：馆型比价、年卡次卡算账、入门装备租买与教练课避坑。",
+  "source_batch": "biz-P27j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jingnian-pijiu",
+  "category": "food",
+  "name": "精酿啤酒馆比价与品鉴",
+  "description": "精酿啤酒馆比价与品鉴：单杯价与杯型换算、酒精度换算、套餐算账与点单词。",
+  "source_batch": "biz-P27j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yidi-yiyi-liucheng",
+  "category": "health",
+  "name": "异地就医备案与报销",
+  "description": "异地就医备案与报销：备案渠道与类型、住院报销算例、急诊补备案与结算疑问话术。",
+  "source_batch": "biz-P27j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "banlang-banniang",
+  "category": "life",
+  "name": "伴郎伴娘职责与红包行情",
+  "description": "伴郎伴娘职责与红包行情：职责清单、红包行情与预算算例、挡门敬酒话术与婚闹红线。",
+  "source_batch": "biz-P27j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "linchuang-yiyuan",
+  "category": "health",
+  "name": "临终关怀病房选择",
+  "description": "临终关怀病房选择：机构类型与费用算例、疼痛管理沟通、预立医疗决定与哀伤辅导资源。",
+  "source_batch": "biz-P27j",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
