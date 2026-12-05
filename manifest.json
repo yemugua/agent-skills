@@ -286382,5 +286382,59 @@
   "source_batch": "biz-P27s",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-yiyuan",
+  "category": "pet",
+  "name": "宠物友好医院与携宠就医",
+  "description": "宠物友好医院筛选、携宠就医全流程与诊查费用算例。",
+  "source_batch": "biz-P27t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-gongyuan",
+  "category": "pet",
+  "name": "宠物友好公园与社区",
+  "description": "宠物友好公园与社区怎么找、入园规矩、装备清单与邻里公约话术。",
+  "source_batch": "biz-P27t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-wenquan",
+  "category": "travel",
+  "name": "宠物友好温泉与民宿",
+  "description": "宠物友好温泉与民宿预订、清洁费行情、入住五问与违约条款避坑。",
+  "source_batch": "biz-P27t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-jiazu-zhengshu",
+  "category": "pet",
+  "name": "宠物血统证书与家族档案",
+  "description": "宠物血统证书真伪核验、费用行情、家族档案建档与血统骗局识别。",
+  "source_batch": "biz-P27t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-lengyan-yu-paopaoji",
+  "category": "wedding",
+  "name": "婚礼冷焰火与泡泡机租赁",
+  "description": "婚礼冷焰火与泡泡机租赁选型、行情算例、合同条款与消防红线。",
+  "source_batch": "biz-P27t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-wurenji-biaoyan",
+  "category": "wedding",
+  "name": "婚礼无人机表演与灯光秀",
+  "description": "婚礼无人机表演与灯光秀选型、价格行情、合同要点与空域安全红线。",
+  "source_batch": "biz-P27t",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
