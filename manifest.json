@@ -286814,5 +286814,59 @@
   "source_batch": "biz-P28a",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-baolingqiu",
+  "category": "sport",
+  "name": "宠物友好保龄球馆",
+  "description": "宠物友好保龄球馆的球道预订、宠物位规则、球鞋租赁与计次年卡全账。",
+  "source_batch": "biz-P28b",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-feibiao",
+  "category": "leisure",
+  "name": "宠物友好飞镖与桌游吧",
+  "description": "宠物友好飞镖与桌游吧的场地计费、宠物位低消、套餐陷阱与带宠开局全账。",
+  "source_batch": "biz-P28b",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-baijiu",
+  "category": "leisure",
+  "name": "宠物友好酒吧与精酿馆",
+  "description": "宠物友好酒吧与精酿馆的酒单价位、宠物位低消、露台选店与带宠小酌全账。",
+  "source_batch": "biz-P28b",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-bufang",
+  "category": "leisure",
+  "name": "宠物友好茶馆与茶室",
+  "description": "宠物友好茶馆与茶室的茶位费、宠物茶位、包间计费与带宠品茶全账。",
+  "source_batch": "biz-P28b",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-shufa",
+  "category": "leisure",
+  "name": "宠物友好书法与画室",
+  "description": "宠物友好书法与画室的课时费、宠物画像、画材损耗与带宠创作全账。",
+  "source_batch": "biz-P28b",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-wangqiu",
+  "category": "sport",
+  "name": "宠物友好网球场与泳池",
+  "description": "宠物友好网球场与泳池的场地计费、宠物泳池规则、宠物游泳课与带宠运动全账。",
+  "source_batch": "biz-P28b",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
