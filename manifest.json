@@ -288056,5 +288056,59 @@
   "source_batch": "biz-P28x",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "xinnengyuan-che-baoxian-bijia",
+  "category": "car",
+  "name": "新能源车保险比价与险种选择",
+  "description": "新能源车险怎么买不花冤枉钱：险种结构、2025-2026 真实报价算例、比价话术与省钱红线。",
+  "source_batch": "biz-P28y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xinnengyuan-che-ziran-yu-peichang",
+  "category": "car",
+  "name": "新能源车自燃与理赔",
+  "description": "新能源车自燃理赔全流程：自燃险已并入车损险、五条理赔路径、48 小时报案要点、定损算例与拒赔申诉话术。",
+  "source_batch": "biz-P28y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xinnengyuan-che-sheishui-yu-paoshui",
+  "category": "car",
+  "name": "新能源车涉水泡水与定损",
+  "description": "电车泡水定损全解：涉水险已并入车损险、三级泡水定损算例、充电桩水损与拒赔应对话术。",
+  "source_batch": "biz-P28y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xinnengyuan-che-nianjian-yu-xhu",
+  "category": "car",
+  "name": "新能源车年检与注销",
+  "description": "新能源车年检新规与注销全流程：10 年内只检 2 次、检测费算例、报废/异地/灭失三条注销路径与指标回收。",
+  "source_batch": "biz-P28y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "znjj-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能家居国补申领与流程",
+  "description": "智能家居国补怎么领：2025-2026 补贴标准、申领六步流程、真实算例与客服确认话术。",
+  "source_batch": "biz-P28y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "znjj-guobu-biaozhun-yu-duibi",
+  "category": "home",
+  "name": "智能家居国补标准与品类对比",
+  "description": "智能家居国补标准与品类对比：各级补贴比例表、门锁/照明/安防/全屋算例、省级差异与叠加规则。",
+  "source_batch": "biz-P28y",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
