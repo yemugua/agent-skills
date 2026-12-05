@@ -286274,5 +286274,59 @@
   "source_batch": "biz-P27q",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-kelon-jiedu",
+  "category": "pet",
+  "name": "宠物克隆服务解析与费用",
+  "description": "宠物克隆费用拆解、合同条款核验、健康保障期与重克隆条款，帮你在 10-25 万的大额订单前做出清醒决策。",
+  "source_batch": "biz-P27r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-xian-liang-zhili",
+  "category": "pet",
+  "name": "宠物鲜粮与鲜食自制",
+  "description": "宠物鲜粮配比公式、家庭自制成本账、营养预混剂与生骨肉安全边界，让自制鲜粮不再凭感觉。",
+  "source_batch": "biz-P27r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-minjie-xunlian",
+  "category": "pet",
+  "name": "宠物敏捷训练课程",
+  "description": "宠物敏捷训练课程比价、器材投入账、家庭简易套装与入门课表，让狗在跳跃隧道中消耗精力。",
+  "source_batch": "biz-P27r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-hua-tong-yindao",
+  "category": "wedding",
+  "name": "婚礼花童与戒童安排",
+  "description": "婚礼花童与戒童的数量安排、服装道具费用、替补预案与彩排协调清单，让小朋友环节不翻车。",
+  "source_batch": "biz-P27r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-live-zhibo",
+  "category": "wedding",
+  "name": "婚礼直播与云婚礼",
+  "description": "婚礼直播机位比价、云婚礼平台费用、隐私设置与亲友远程观礼方案，让异地亲友不错过仪式。",
+  "source_batch": "biz-P27r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-zhifu-anquan",
+  "category": "wedding",
+  "name": "婚礼支付安全与防骗",
+  "description": "婚礼大额支付防骗：定金比例、尾款节点、电子红包风险与合同凭证清单，守住 5 万-30 万的婚庆支出。",
+  "source_batch": "biz-P27r",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
