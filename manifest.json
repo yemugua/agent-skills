@@ -288764,5 +288764,59 @@
   "source_batch": "biz-P29k",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-hua-shua-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能花洒国补申领与计算",
+  "description": "智能恒温花洒国补申领入口、补贴比例算例与立减叠加策略，附发票核验与防坑清单。",
+  "source_batch": "biz-P29l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-mao-jin-jia-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能毛巾架国补申领与比价",
+  "description": "电热智能毛巾架国补申领入口、补贴算例与线上线下比价清单，附安装避坑要点。",
+  "source_batch": "biz-P29l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-yu-ba-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能浴霸国补申领与流程",
+  "description": "智能风暖浴霸国补五步申领流程、补贴算例与安装避坑要点，附客服核验话术。",
+  "source_batch": "biz-P29l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-liang-ba-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能凉霸国补申领与计算",
+  "description": "智能凉霸国补申领入口、补贴计算公式与算例，附吊顶适配与选购避坑要点。",
+  "source_batch": "biz-P29l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-reshuiqi-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能热水器国补申领与比价",
+  "description": "智能热水器国补申领入口、补贴算例与线上线下比价清单，附安装辅材避坑要点。",
+  "source_batch": "biz-P29l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-bing-xiang-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能冰箱国补申领与流程",
+  "description": "智能冰箱国补申领五步流程、补贴算例与送装验收清单，附预留位测量要点。",
+  "source_batch": "biz-P29l",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
