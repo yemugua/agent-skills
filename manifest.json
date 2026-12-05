@@ -287840,5 +287840,59 @@
   "source_batch": "biz-P28t",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "yueru-butie-shenbao-yu-liucheng",
+  "category": "life",
+  "name": "育儿补贴申领流程与到账查询",
+  "description": "育儿补贴线上线下申领全流程：资格核对、步骤拆解、到账查询与发放节奏账。",
+  "source_batch": "biz-P28u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yueru-butie-biaozhun-yu-duibi",
+  "category": "life",
+  "name": "育儿补贴标准与地区对比",
+  "description": "育儿补贴国家标准与地方提标对比：3600 元/年基础线、各市加码幅度与累计金额账。",
+  "source_batch": "biz-P28u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yueru-butie-cailiao-yu-tiaojian",
+  "category": "life",
+  "name": "育儿补贴材料与年龄户籍条件",
+  "description": "育儿补贴申报材料清单与年龄户籍条件核验：出生证明、户口簿、监护人证件逐项过。",
+  "source_batch": "biz-P28u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yueru-butie-yanqi-yu-bufa",
+  "category": "life",
+  "name": "育儿补贴延期与补发",
+  "description": "育儿补贴发放延期与补发处理：延期原因排查、补发申请流程、跨年衔接与到账核对。",
+  "source_batch": "biz-P28u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yueru-butie-geshui-yu-tuishui",
+  "category": "finance",
+  "name": "育儿补贴与个税专项扣除",
+  "description": "育儿补贴免税口径与个税退税联动：补贴不计税、婴幼儿照护扣除 2000 元/月算例。",
+  "source_batch": "biz-P28u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yueru-butie-xianshang-yu-xianxia",
+  "category": "life",
+  "name": "育儿补贴线上申报与线下窗口",
+  "description": "育儿补贴线上申报与线下窗口双通道对比：渠道选择、代办规则与办理时间成本账。",
+  "source_batch": "biz-P28u",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
