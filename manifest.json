@@ -286004,5 +286004,59 @@
   "source_batch": "biz-P27l",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-mudi-xuanze",
+  "category": "pet",
+  "name": "宠物墓园与殡葬服务比价",
+  "description": "宠物墓园与殡葬服务比价：火化、骨灰安置、告别仪式全程费用拆解与避坑清单。",
+  "source_batch": "biz-P27m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-tuoche-xuanze",
+  "category": "pet",
+  "name": "宠物推车与外出装备",
+  "description": "宠物推车与外出装备选购比价：按体重匹配承重、配件拆价与渠道避坑。",
+  "source_batch": "biz-P27m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xie-chong-gaotie",
+  "category": "travel",
+  "name": "携宠乘高铁规定与宠物托运",
+  "description": "携宠乘高铁规定与宠物托运：哪些车能带宠、托运费用与检疫证明全流程。",
+  "source_batch": "biz-P27m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-siyi-bijia",
+  "category": "wedding",
+  "name": "婚礼司仪主持比价",
+  "description": "婚礼司仪主持比价：档期、套餐拆分与砍价话术，让每一场主持都算得清钱。",
+  "source_batch": "biz-P27m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-huayi-zhuangbei",
+  "category": "wedding",
+  "name": "婚礼花艺与手捧花行情",
+  "description": "婚礼花艺与手捧花行情：桌花、胸花、拱门逐项算价与当季花材避坑。",
+  "source_batch": "biz-P27m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-yingyang-zizhi",
+  "category": "pet",
+  "name": "宠物自制粮与营养搭配",
+  "description": "宠物自制粮与营养搭配：配方比例、每日克数与成本算例，自制不翻车。",
+  "source_batch": "biz-P27m",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
