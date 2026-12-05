@@ -286652,5 +286652,59 @@
   "source_batch": "biz-P27x",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-chonglang",
+  "category": "sport",
+  "name": "宠物友好冲浪与水上乐园",
+  "description": "携宠水上乐园与宠物冲浪的选园、救生装备、费用算例与安全红线：选园核查表、SUP携宠冲浪项目、装备清单、精确费用算例与安全红线。",
+  "source_batch": "biz-P27y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-qianshui",
+  "category": "sport",
+  "name": "宠物友好潜水与浮潜体验",
+  "description": "携宠浮潜与宠物友好潜水体验的选店、装备、费用算例与水下安全红线：选店核查表、犬只下水装备、费用算例与防溺水红线。",
+  "source_batch": "biz-P27y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-fanchuan",
+  "category": "sport",
+  "name": "宠物友好帆船与皮划艇",
+  "description": "携宠帆船出航与皮划艇体验的项目选择、装备、费用算例与海上安全红线：项目对比、装备清单、精确算例与出海安全红线。",
+  "source_batch": "biz-P27y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-party",
+  "category": "leisure",
+  "name": "宠物友好聚会与社交活动",
+  "description": "宠物友好聚会与社交活动的场地选择、派对策划、费用算例与群宠相处红线：场地核查表、派对策划单、精确算例与邀约话术。",
+  "source_batch": "biz-P27y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-shejiao",
+  "category": "life",
+  "name": "宠物友好社交平台与匹配",
+  "description": "宠物社交平台与匹配（遛狗搭子、宠物社群、繁殖匹配）的选平台、防骗、费用算例与信息红线：平台对比、匹配流程、防骗话术。",
+  "source_batch": "biz-P27y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-dianzi-qingjian",
+  "category": "wedding",
+  "name": "婚礼电子请柬与线上签到",
+  "description": "婚礼电子请柬与线上签到的工具选型、费用算例、宾客信息合规与防钓鱼红线：工具选型表、签到功能核对、精确算例与合规红线。",
+  "source_batch": "biz-P27y",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
