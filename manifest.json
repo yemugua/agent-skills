@@ -286922,5 +286922,59 @@
   "source_batch": "biz-P28c",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-gaoerfufen",
+  "category": "sport",
+  "name": "宠物友好高尔夫球场",
+  "description": "宠物友好高尔夫球场怎么选、携宠规则与费用算例、文明携宠沟通话术。",
+  "source_batch": "biz-P28d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-lanqiu",
+  "category": "sport",
+  "name": "宠物友好篮球馆",
+  "description": "宠物友好篮球馆怎么选、宠物随行规则与散客费用算例、文明携宠沟通话术。",
+  "source_batch": "biz-P28d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-paiqiu",
+  "category": "sport",
+  "name": "宠物友好排球场馆",
+  "description": "宠物友好排球场馆怎么选、宠物随行规则与场地费算例、文明携宠沟通话术。",
+  "source_batch": "biz-P28d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-maishu",
+  "category": "sport",
+  "name": "宠物友好马术俱乐部",
+  "description": "宠物友好马术俱乐部怎么选、宠物随行禁区与课时费算例、文明携宠沟通话术。",
+  "source_batch": "biz-P28d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-wenhua",
+  "category": "leisure",
+  "name": "宠物友好文化馆与展览",
+  "description": "宠物友好文化馆与展览怎么选、展厅携宠规则与门票算例、文明携宠沟通话术。",
+  "source_batch": "biz-P28d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-zixishi",
+  "category": "leisure",
+  "name": "宠物友好自习室与创客空间",
+  "description": "宠物友好自习室与创客空间怎么选、计费规则与月费算例、文明携宠沟通话术。",
+  "source_batch": "biz-P28d",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
