@@ -285626,5 +285626,59 @@
   "source_batch": "biz-P12v",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxing-jiudian",
+  "category": "travel",
+  "name": "宠物友好酒店预订与清洁费",
+  "description": "宠物友好酒店预订筛选、清洁费与押金算账、入住核验与维权路径。",
+  "source_batch": "biz-P12w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yimei-jigou-zizhi",
+  "category": "health",
+  "name": "医美机构资质与医生执照核验",
+  "description": "医美机构执业资质核验、医生执照与主诊备案查询、合规治疗红线。",
+  "source_batch": "biz-P12w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "qinzi-hongbei-ke",
+  "category": "parenting",
+  "name": "亲子烘焙课比价与食安",
+  "description": "亲子烘焙课比价核算、班级食安核验与预付费避坑。",
+  "source_batch": "biz-P12w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yongchi-jianshen-nianka",
+  "category": "fitness",
+  "name": "酒店泳池健身房年卡比价",
+  "description": "酒店泳池健身房年卡/月卡比价、单次成本核算与办卡避坑。",
+  "source_batch": "biz-P12w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "kuaidi-yizhan-qujian",
+  "category": "life",
+  "name": "快递驿站取件与丢件索赔",
+  "description": "快递驿站取件流程、滞留费规则、丢件索赔算账与证据链。",
+  "source_batch": "biz-P12w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxing-canting",
+  "category": "food",
+  "name": "宠物友好餐厅预订",
+  "description": "宠物友好餐厅筛选、宠物费与最低消费算账、携宠用餐礼仪与责任。",
+  "source_batch": "biz-P12w",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
