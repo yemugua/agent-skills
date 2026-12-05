@@ -287894,5 +287894,59 @@
   "source_batch": "biz-P28u",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "jiadian-yijiuhuanxin-butie-jisuan",
+  "category": "home",
+  "name": "家电以旧换新补贴计算",
+  "description": "家电以旧换新补贴怎么算：能效比例、封顶额度、叠加公式与真实算例。",
+  "source_batch": "biz-P28v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shouji-yijiuhuanxin-butie",
+  "category": "life",
+  "name": "手机以旧换新与回收价",
+  "description": "手机以旧换新与回收价：国补 15% 怎么领、旧机值多少、三条换新路径对比。",
+  "source_batch": "biz-P28v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "qiche-yijiuhuanxin-butie",
+  "category": "car",
+  "name": "汽车以旧换新补贴",
+  "description": "汽车以旧换新补贴：报废更新 2 万/置换更新 1.5 万怎么领、材料清单与申领流程。",
+  "source_batch": "biz-P28v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yijiuhuanxin-cailiao-yu-liucheng",
+  "category": "life",
+  "name": "以旧换新材料与线上流程",
+  "description": "以旧换新材料清单与线上流程：家电/数码/汽车三类核销五步走，缺什么补什么。",
+  "source_batch": "biz-P28v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yijiuhuanxin-biaozhun-yu-duibi",
+  "category": "life",
+  "name": "以旧换新标准与品类对比",
+  "description": "以旧换新标准对比：家电 20%/数码 15%/汽车 2 万，同预算选哪个品类补贴最厚。",
+  "source_batch": "biz-P28v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yijiuhuanxin-yanqi-yu-bufa",
+  "category": "life",
+  "name": "以旧换新补贴延期与补发",
+  "description": "以旧换新补贴延期与补发：额度告急怎么办、补贴未到账怎么追、补发路径与话术。",
+  "source_batch": "biz-P28v",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
