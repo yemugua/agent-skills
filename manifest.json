@@ -287408,5 +287408,59 @@
   "source_batch": "biz-P28l",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "shanglang-jiaonan",
+  "category": "sport",
+  "name": "冲浪入门与板型选择",
+  "description": "冲浪入门与板型选择：软板短板怎么选、首年租板还是买板、离岸流识别与俱乐部比价账。",
+  "source_batch": "biz-P28m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "lunhua-jiaonan",
+  "category": "sport",
+  "name": "轮滑入门与护具选择",
+  "description": "轮滑入门与护具选择：四件套护具怎么选鞋、广场轮径与刹车技巧、儿童轮滑装备预算账。",
+  "source_batch": "biz-P28m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "bingqiu-jiaonan",
+  "category": "sport",
+  "name": "冰球入门与装备",
+  "description": "冰球入门与装备：护具全套预算、冰鞋球杆选购、俱乐部散客冰时与青训班比价账。",
+  "source_batch": "biz-P28m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "huayang-huabing",
+  "category": "sport",
+  "name": "花样滑冰入门与考级",
+  "description": "花样滑冰入门与考级：考级大纲动作清单、花样鞋选购、俱乐部课程与考级费用预算账。",
+  "source_batch": "biz-P28m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "pindao-yundong",
+  "category": "sport",
+  "name": "泵道骑行与泵道公园",
+  "description": "泵道骑行与泵道公园：泵道车与轮径选择、进出弯技术、门票年卡与新手课预算账。",
+  "source_batch": "biz-P28m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-xiangwei-xunlian",
+  "category": "pet",
+  "name": "宠物响片训练与行为塑造",
+  "description": "宠物响片训练与行为塑造：标记-奖励时序、塑形七步法、线上课与零食预算账、常见行为问题模板。",
+  "source_batch": "biz-P28m",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
