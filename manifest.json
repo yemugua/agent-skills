@@ -286868,5 +286868,59 @@
   "source_batch": "biz-P28b",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-yoga",
+  "category": "sport",
+  "name": "宠物友好瑜伽馆与冥想空间",
+  "description": "宠物友好瑜伽馆怎么选、宠物入馆规则、课费算例与文明携宠沟通话术。",
+  "source_batch": "biz-P28c",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-wushu",
+  "category": "sport",
+  "name": "宠物友好武术馆与跆拳馆",
+  "description": "宠物友好武术馆与跆拳馆怎么选、宠物陪伴区规则、学费算例与文明携宠话术。",
+  "source_batch": "biz-P28c",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-yumaoqiu",
+  "category": "sport",
+  "name": "宠物友好羽毛球场馆",
+  "description": "宠物友好羽毛球场馆怎么选、宠物围栏区与价目、场地费算例和文明携宠话术。",
+  "source_batch": "biz-P28c",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-zuqiu",
+  "category": "sport",
+  "name": "宠物友好足球与五人制",
+  "description": "宠物友好足球与五人制怎么选、宠物随行规则、场地费算例和文明携宠话术。",
+  "source_batch": "biz-P28c",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-pingpang",
+  "category": "sport",
+  "name": "宠物友好乒乓球馆",
+  "description": "宠物友好乒乓球馆怎么选、宠物角落与价目、场地费算例和文明携宠话术。",
+  "source_batch": "biz-P28c",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-taiqiu",
+  "category": "leisure",
+  "name": "宠物友好台球厅",
+  "description": "宠物友好台球厅怎么选、宠物吧台区与价目、台费算例和文明携宠话术。",
+  "source_batch": "biz-P28c",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
