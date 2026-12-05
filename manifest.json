@@ -286058,5 +286058,59 @@
   "source_batch": "biz-P27m",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-trust-yiyang",
+  "category": "pet",
+  "name": "宠物信托与身后财产安排",
+  "description": "宠物信托与身后财产安排：宠物无法继承遗产的法律现实、托付链条搭建与年费用算例，让毛孩子在你之后有人管、有钱花。",
+  "source_batch": "biz-P27n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-duizhi-xuangou",
+  "category": "wedding",
+  "name": "婚礼对戒与戒托选购",
+  "description": "婚礼对戒与戒托选购：戒托材质、钻石4C、培育钻对比与改圈改款费用算例，一对对戒的总预算怎么定。",
+  "source_batch": "biz-P27n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-dangao-dingzhi",
+  "category": "wedding",
+  "name": "婚礼蛋糕与甜品台",
+  "description": "婚礼蛋糕与甜品台：层数公式、人均克数、翻糖奶油价差与甜品台配置算例，100人婚礼甜品预算一次算清。",
+  "source_batch": "biz-P27n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-qingjian-shebei",
+  "category": "wedding",
+  "name": "婚礼请柬与伴手礼包装",
+  "description": "婚礼请柬与伴手礼包装：电子/纸质请柬单价、伴手礼盒成本与份数算例，150人婚礼请柬伴手礼总预算一次算清。",
+  "source_batch": "biz-P27n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-laoling-huli",
+  "category": "pet",
+  "name": "宠物老龄化照护",
+  "description": "宠物老龄化照护：7岁起体检频率、关节与肾脏护理、老年处方粮价差与年度医疗预算算例，老年毛孩子的钱花在哪。",
+  "source_batch": "biz-P27n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-hangkong-tuoyun",
+  "category": "travel",
+  "name": "宠物航空托运与检疫证明",
+  "description": "宠物航空托运与检疫证明：官方检疫证明办理、IATA航空箱尺寸公式、托运运价算例，宠物坐飞机的全流程费用与红线。",
+  "source_batch": "biz-P27n",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
