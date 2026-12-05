@@ -287138,5 +287138,59 @@
   "source_batch": "biz-P28g",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-nianye-fan",
+  "category": "pet",
+  "name": "宠物年夜饭与新春礼盒",
+  "description": "宠物年夜饭与新春礼盒选购：价目拆解、成分核验、过敏排查与送礼算例。",
+  "source_batch": "biz-P28h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-yuebing",
+  "category": "pet",
+  "name": "宠物月饼与节日定制",
+  "description": "宠物月饼与节日定制：无糖配方核验、按体重分食、礼盒比价与送礼算例。",
+  "source_batch": "biz-P28h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-dingzhi-xingxiang",
+  "category": "pet",
+  "name": "宠物定制相框与纪念摆件",
+  "description": "宠物定制相框与纪念摆件：材质比价、爪印采集、晶石避坑与纪念预算算例。",
+  "source_batch": "biz-P28h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-zhineng-xiangquan",
+  "category": "pet",
+  "name": "宠物智能项圈与GPS定位",
+  "description": "宠物智能项圈与GPS定位：定位技术对比、资费拆解、防丢算例与选购红线。",
+  "source_batch": "biz-P28h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-ai-huoban",
+  "category": "pet",
+  "name": "宠物AI陪伴与智能互动",
+  "description": "宠物AI陪伴与智能互动：设备选型、功能拆解、订阅算例与陪伴边界红线。",
+  "source_batch": "biz-P28h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-kapian-yu-chengka",
+  "category": "wedding",
+  "name": "婚礼卡片与请帖字帖",
+  "description": "婚礼卡片与请帖字帖：印刷比价、手写字帖练习、请柬礼仪规范与全套预算算例。",
+  "source_batch": "biz-P28h",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
