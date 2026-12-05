@@ -288164,5 +288164,59 @@
   "source_batch": "biz-P28z",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "bingxiang-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "冰箱国补申领与比价",
+  "description": "冰箱国补资格领取、能效档位比价、立减金额算例与到手价核验，3000元档1级比2级多省300元。",
+  "source_batch": "biz-P29a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xiyiji-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "洗衣机国补申领与流程",
+  "description": "洗衣机国补资格领取、滚筒波轮与洗烘一体选型、补贴立减算例及安装收费核验。",
+  "source_batch": "biz-P29a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "kongtiao-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "空调国补申领与计算",
+  "description": "空调国补每人可补3件、1.5匹与3匹补贴算例、安装费陷阱核验与旧机回收留证。",
+  "source_batch": "biz-P29a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "reshuiqi-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "热水器国补申领与比价",
+  "description": "热水器国补申领、燃气与电热选型、3000元档立减600元算例及燃气改造安全核验。",
+  "source_batch": "biz-P29a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "pingban-guobu-shenbao-yu-liucheng",
+  "category": "life",
+  "name": "平板国补申领与流程",
+  "description": "平板数码国补15%上限500元、3333元触顶点测算、资格领取与退货资格退回规则。",
+  "source_batch": "biz-P29a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shexiangtou-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "摄像头国补申领与计算",
+  "description": "摄像头国补按当地扩围目录申领、15%立减算例、云存储套路避坑与隐私红线。",
+  "source_batch": "biz-P29a",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
