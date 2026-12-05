@@ -288602,5 +288602,59 @@
   "source_batch": "biz-P29h",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "rujiao-qi-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "乳胶漆国补申领与计算",
+  "description": "乳胶漆国补申领与计算：申领口径、漆价行情、补贴直减算例与验收话术，本篇给工具表、算例与红线。",
+  "source_batch": "biz-P29i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "qiang-zhi-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "墙纸国补申领与比价",
+  "description": "墙纸国补申领与比价：墙纸胶价行情、线上线下价差、补贴直减算例与验收话术，本篇给工具表与红线。",
+  "source_batch": "biz-P29i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ji-jiao-hua-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "硅藻泥国补申领与流程",
+  "description": "硅藻泥国补申领与流程：真假鉴别、肌理工艺价、补贴申领五步流程与算例，本篇给工具表与红线。",
+  "source_batch": "biz-P29i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chu-quan-ji-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "除甲醛国补申领与计算",
+  "description": "除甲醛国补申领与计算：治理服务价目、补贴申领口径、CMA 检测费用与算例，本篇给工具表与红线。",
+  "source_batch": "biz-P29i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chuang-lian-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "窗帘国补申领与比价",
+  "description": "窗帘国补申领与比价：窗帘布料行情、辅料加价坑、补贴直减算例与验收话术，本篇给工具表与红线。",
+  "source_batch": "biz-P29i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "deng-ju-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "灯具国补申领与流程",
+  "description": "灯具国补申领与流程：灯具补贴口径、光源参数、申领五步流程与算例，本篇给工具表与红线。",
+  "source_batch": "biz-P29i",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
