@@ -286490,5 +286490,59 @@
   "source_batch": "biz-P27u",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-huaxue",
+  "category": "sport",
+  "name": "宠物友好滑雪场与雪宠乐园",
+  "description": "宠物友好滑雪场与雪宠乐园：携宠雪场筛选、雪宠乐园项目价目、携宠滑雪装备与冬季携宠出行总预算账。",
+  "source_batch": "biz-P27v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-mishi",
+  "category": "leisure",
+  "name": "宠物友好密室与剧本杀",
+  "description": "宠物友好密室与剧本杀：携宠剧本杀门店筛选、宠物加场费用、携宠密室安全规则与一场携宠剧本杀总预算账。",
+  "source_batch": "biz-P27v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-bowuguan",
+  "category": "leisure",
+  "name": "宠物友好博物馆与展览",
+  "description": "宠物友好博物馆与展览：携宠观展场馆筛选、宠物票与导览收费、携宠观展礼仪与一次携宠展览总预算账。",
+  "source_batch": "biz-P27v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-zhiwuyuan",
+  "category": "leisure",
+  "name": "宠物友好植物园与公园",
+  "description": "宠物友好植物园与公园：携宠入园规则、宠物票与年卡算账、草坪分区遛宠与一次携宠游园总预算。",
+  "source_batch": "biz-P27v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-jishi",
+  "category": "leisure",
+  "name": "宠物友好集市与宠物展会",
+  "description": "宠物友好集市与宠物展会：携宠逛展筛选、门票与消费算账、领养日避坑与一次携宠逛展总预算。",
+  "source_batch": "biz-P27v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-caizhai",
+  "category": "outdoor",
+  "name": "宠物友好采摘园与农家乐",
+  "description": "宠物友好采摘园与农家乐：携宠采摘园筛选、按斤计费算账、携宠农家乐住宿与一次采摘出行总预算。",
+  "source_batch": "biz-P27v",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
