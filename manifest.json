@@ -288218,5 +288218,59 @@
   "source_batch": "biz-P29a",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chudian-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "厨电国补申领与计算",
+  "description": "灶具、吸油烟机、洗碗机、微波炉、电饭煲等国补申领路径、能效补贴率与到手价精确计算。",
+  "source_batch": "biz-P29b",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jingshuiqi-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "净水器国补申领与比价",
+  "description": "净水器国补申领路径、补贴立减计算与线上线下比价、滤芯长期成本账。",
+  "source_batch": "biz-P29b",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "reshui-guan-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "热水管国补申领与流程",
+  "description": "老房热水管改造（循环管、保温防冻）与热水器以旧换新国补申领全流程及费用计算。",
+  "source_batch": "biz-P29b",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "menjin-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能门禁国补申领与计算",
+  "description": "老小区智能门禁改造的财政补贴申请流程、居民分摊费用计算与自装智能门锁的省钱路径。",
+  "source_batch": "biz-P29b",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "saodiji-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "扫地机器人国补申领与比价",
+  "description": "扫地机器人地方补贴申领路径、补贴立减计算与大促国补叠加比价方法。",
+  "source_batch": "biz-P29b",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "kongqijinghua-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "空气净化器国补申领与流程",
+  "description": "空气净化器地方补贴申领流程、补贴立减计算与选购参数避坑指南。",
+  "source_batch": "biz-P29b",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
