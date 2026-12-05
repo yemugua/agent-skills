@@ -285788,5 +285788,59 @@
   "source_batch": "biz-P27h",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "zhenrenCS-yundong",
+  "category": "sport",
+  "name": "真人CS与团建场地比价",
+  "description": "真人CS与团建场地比价：怎么把一场团建从人均五百砍到两百出头还不掉档次。",
+  "source_batch": "biz-P27i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zixi-shi-ka",
+  "category": "leisure",
+  "name": "付费自习室与图书馆预约",
+  "description": "付费自习室与图书馆预约：备考党怎么用一张月卡加免费座位，把学习成本压到每天三块钱。",
+  "source_batch": "biz-P27i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "daibu-zhen-yimiao",
+  "category": "health",
+  "name": "带状疱疹疫苗与接种账",
+  "description": "带状疱疹疫苗与接种账：50 岁后打一针省下的不只是钱，是疼三年的后遗神经痛。",
+  "source_batch": "biz-P27i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "guoaiyuan-jiance",
+  "category": "health",
+  "name": "过敏原检测与回避清单",
+  "description": "过敏原检测与回避清单：花六百块查清「到底对什么过敏」，比反复挂耳鼻喉科省钱省心。",
+  "source_batch": "biz-P27i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chuangche-lvyou",
+  "category": "travel",
+  "name": "床车旅行与车内过夜",
+  "description": "床车旅行与车内过夜：两个人一床一车七天，把住宿预算从两千压到三百。",
+  "source_batch": "biz-P27i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jieyan-men-zhiliao",
+  "category": "health",
+  "name": "戒烟门诊与尼古丁替代",
+  "description": "戒烟门诊与尼古丁替代：一年一万多的烟钱，用两千块的正规方案戒掉，还省下复诊时间。",
+  "source_batch": "biz-P27i",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
