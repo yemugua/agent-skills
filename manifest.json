@@ -286760,5 +286760,59 @@
   "source_batch": "biz-P27z",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-yundong",
+  "category": "sport",
+  "name": "宠物友好运动馆与球类场地",
+  "description": "宠物友好运动馆与球类场地的预约、收费、分区与带宠入场规则全账。",
+  "source_batch": "biz-P28a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-wudao-yujia",
+  "category": "sport",
+  "name": "宠物友好舞蹈教室与瑜伽馆",
+  "description": "宠物友好瑜伽馆与舞蹈教室的课程价格、垫位隔离与带宠上课全流程账。",
+  "source_batch": "biz-P28a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-jiujian",
+  "category": "sport",
+  "name": "宠物友好击剑馆与马术",
+  "description": "宠物友好击剑馆与马术中心的预约门槛、体验课价格与带宠骑马规则账。",
+  "source_batch": "biz-P28a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-tushuguan",
+  "category": "leisure",
+  "name": "宠物友好书店与图书馆",
+  "description": "宠物友好书店与图书馆的会员制、借阅规则与带宠阅读选店全账。",
+  "source_batch": "biz-P28a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-zhuiliguang-yu-yanwuji",
+  "category": "wedding",
+  "name": "婚礼追光灯与烟雾机租赁",
+  "description": "婚礼追光灯与烟雾机租赁的价格表、套餐算例与安全合规全账。",
+  "source_batch": "biz-P28a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-shuiguan",
+  "category": "leisure",
+  "name": "宠物友好水族馆与海洋馆",
+  "description": "宠物友好水族馆与海洋馆的门票价格、亲子套票算例与带宠观展规则账。",
+  "source_batch": "biz-P28a",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
