@@ -287030,5 +287030,59 @@
   "source_batch": "biz-P28e",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-yan",
+  "category": "leisure",
+  "name": "宠物友好剧院与音乐厅",
+  "description": "携宠看剧看演出全流程：宠物友好剧场准入三查、宠物票规则、分区选座、全场总账与订票话术。",
+  "source_batch": "biz-P28f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-bawang",
+  "category": "leisure",
+  "name": "宠物友好电竞馆与游戏厅",
+  "description": "携宠开黑全流程：宠物友好电竞馆与游戏厅准入、包间计价、宠物位加费、4小时总账与包场话术。",
+  "source_batch": "biz-P28f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-hema",
+  "category": "leisure",
+  "name": "宠物友好萌宠乐园与互动馆",
+  "description": "宠物友好萌宠乐园与互动馆全流程：门票结构、互动项目价目、二次消费控费、一家三口一犬算例与排队话术。",
+  "source_batch": "biz-P28f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-shuiliao",
+  "category": "leisure",
+  "name": "宠物友好水疗SPA馆",
+  "description": "宠物水疗SPA馆全流程：项目价目、犬种时长差异、全套算例、办卡回本账与水质问询话术。",
+  "source_batch": "biz-P28f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-dengguang-yinxiang",
+  "category": "wedding",
+  "name": "婚礼灯光音响总包比价",
+  "description": "婚礼灯光音响总包比价全流程：行情分档、拆分报价陷阱、议价公式、30桌算例与砍价话术。",
+  "source_batch": "biz-P28f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-leng-can-hui",
+  "category": "wedding",
+  "name": "婚礼冷餐会与茶歇服务",
+  "description": "婚礼冷餐会与茶歇服务全流程：按位计价结构、茶歇台行情、100人算例、食品安全三证与询价话术。",
+  "source_batch": "biz-P28f",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
