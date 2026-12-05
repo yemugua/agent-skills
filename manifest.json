@@ -287624,5 +287624,59 @@
   "source_batch": "biz-P28p",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "neihushi-panyan-bing",
+  "category": "sport",
+  "name": "室内攀冰与冰壁训练馆",
+  "description": "室内攀冰与冰壁训练馆：真冰壁与人造冰壁比价、装备租买账、新手入门课算例与安全红线。",
+  "source_batch": "biz-P28q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "neihushi-bangqiu",
+  "category": "sport",
+  "name": "室内棒球与打击笼",
+  "description": "室内棒球与打击笼：打击笼档位比价、软式棒球体验课、装备租买账与击球安全红线。",
+  "source_batch": "biz-P28q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-neihushi-gaoerfufen",
+  "category": "pet",
+  "name": "宠物室内高尔夫模拟器",
+  "description": "宠物室内高尔夫模拟器：携宠挥杆的打位比价、宠物入场规则、教学课算例与宠物安全红线。",
+  "source_batch": "biz-P28q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-neihushi-jiujian",
+  "category": "pet",
+  "name": "宠物室内击剑与剑道",
+  "description": "宠物室内击剑与剑道：剑道体验课比价、面具装备租借、8 课次入门账与道场安全红线。",
+  "source_batch": "biz-P28q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-neihushi-maishu",
+  "category": "pet",
+  "name": "宠物室内马术与沙池",
+  "description": "宠物室内马术与沙池：室内沙池马术课比价、牵乘与自主骑行、装备租借账与马匹安全红线。",
+  "source_batch": "biz-P28q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-neihushi-bingqiu",
+  "category": "pet",
+  "name": "宠物室内冰球与冰上运动",
+  "description": "宠物室内冰球与冰上运动：室内冰场时段比价、冰球装备租赁、教学课算例与冰上安全红线。",
+  "source_batch": "biz-P28q",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
