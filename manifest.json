@@ -285680,5 +285680,59 @@
   "source_batch": "biz-P12w",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "qianmian-jiazheng",
+  "category": "sport",
+  "name": "水肺潜水考证与潜水旅行年账",
+  "description": "水肺潜水 OW/AOW 考证比价、潜水旅行年账与装备租赁核算。",
+  "source_batch": "biz-P12x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "supaban-jiaonan",
+  "category": "sport",
+  "name": "桨板 SUP 新手课程与装备",
+  "description": "桨板 SUP 新手课程比价、装备租买账与安全守则。",
+  "source_batch": "biz-P12x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hpv-liuyimiao",
+  "category": "health",
+  "name": "HPV 疫苗预约与接种账",
+  "description": "HPV 疫苗预约渠道、九价三针总账与接种记录管理。",
+  "source_batch": "biz-P12x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "tuokouxiu-yuyin",
+  "category": "leisure",
+  "name": "脱口秀与线下演出票务",
+  "description": "脱口秀线下演出票务比价、抢票攻略与观演权益账。",
+  "source_batch": "biz-P12x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "boluozhadan-guolv",
+  "category": "travel",
+  "name": "玻璃栈道与景区索道比价",
+  "description": "玻璃栈道与景区索道联票比价、鞋套费陷阱与排队账。",
+  "source_batch": "biz-P12x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hengwen-huasha",
+  "category": "home",
+  "name": "恒温花洒与卫浴升级账",
+  "description": "恒温花洒套装比价、安装改造账与水温安全核算。",
+  "source_batch": "biz-P12x",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
