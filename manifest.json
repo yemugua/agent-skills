@@ -286328,5 +286328,59 @@
   "source_batch": "biz-P27r",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-baojian-yasuan",
+  "category": "pet",
+  "name": "宠物保健品与营养补剂",
+  "description": "宠物保健品选购与剂量账：软骨素、鱼油、益生菌、卵磷脂怎么补、补多少、怎么辨劣，守住一年上千元的保健品开支。",
+  "source_batch": "biz-P27s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-jibing-yuan-yuce",
+  "category": "pet",
+  "name": "宠物基因检测与遗传病预测",
+  "description": "宠物基因检测全账：品种鉴定、遗传病携带筛查怎么选、结果怎么读、多少钱，避开「测一次管一生」的误区。",
+  "source_batch": "biz-P27s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yiniao-yanghu",
+  "category": "pet",
+  "name": "鹦鹉饲养与行为训练",
+  "description": "鹦鹉饲养与行为训练全账：笼具站架、滋养丸配比、上手回笼、噪音管理，一只玄凤的年度账本与训练时间表。",
+  "source_batch": "biz-P27s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-fenqi-zhifu",
+  "category": "wedding",
+  "name": "婚礼分期付款与资金安排",
+  "description": "婚礼大额支出分期与资金安排账：婚庆公司分期、信用卡免息、花呗白条怎么用，月供红线与资金时间线。",
+  "source_batch": "biz-P27s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-kanjia-yu-tuikuan",
+  "category": "wedding",
+  "name": "婚礼砍价策略与退款维权",
+  "description": "婚礼砍价与退款维权全账：婚庆报价水分拆解、四大金刚砍价路径、定金订金法律边界、12315 维权流程。",
+  "source_batch": "biz-P27s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-wugan-peixun",
+  "category": "pet",
+  "name": "宠物五感训练与嗅闻游戏",
+  "description": "宠物五感训练与嗅闻游戏全账：嗅闻垫、藏食寻宝、声音脱敏、触觉按摩的玩法与成本，犬猫每天 15 分钟的脑力消耗方案。",
+  "source_batch": "biz-P27s",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
