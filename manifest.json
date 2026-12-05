@@ -287192,5 +287192,59 @@
   "source_batch": "biz-P28h",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-kongqijinghua",
+  "category": "pet",
+  "name": "宠物空气净化与异味治理",
+  "description": "宠物空气净化与异味治理：净化器选型、异味源排查、除味算例与消毒红线。",
+  "source_batch": "biz-P28i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-shangmen-peiyang",
+  "category": "pet",
+  "name": "宠物上门喂养与遛狗",
+  "description": "宠物上门喂养与遛狗：服务比价、上门协议、寄养算例与交接红线。",
+  "source_batch": "biz-P28i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-maopajia",
+  "category": "pet",
+  "name": "宠物猫爬架与猫窝选购",
+  "description": "宠物猫爬架与猫窝选购：结构安全、尺寸匹配、组合算例与散味红线。",
+  "source_batch": "biz-P28i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-zhenjiu",
+  "category": "pet",
+  "name": "宠物针灸与中医理疗",
+  "description": "宠物针灸与中医理疗：适应症筛选、资质核验、疗程算例与禁忌红线。",
+  "source_batch": "biz-P28i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-tuina",
+  "category": "pet",
+  "name": "宠物推拿按摩与康复",
+  "description": "宠物推拿按摩与康复：手法分类、适应症、居家操作算例与禁忌红线。",
+  "source_batch": "biz-P28i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-xinli",
+  "category": "pet",
+  "name": "宠物心理与行为矫正",
+  "description": "宠物心理与行为矫正：问题分类、矫正方案、行为课程算例与强制红线。",
+  "source_batch": "biz-P28i",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
