@@ -287300,5 +287300,59 @@
   "source_batch": "biz-P28j",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "neihushi-huaxue",
+  "category": "sport",
+  "name": "室内滑雪场与四季雪场",
+  "description": "室内滑雪场与四季雪场：雪票构成、季卡次卡、装备租赁、教学课比价与全年滑雪总账。",
+  "source_batch": "biz-P28k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "tiaosky-jiaonan",
+  "category": "sport",
+  "name": "跳伞与风洞飞行体验",
+  "description": "跳伞与风洞飞行体验：双人跳伞价格构成、风洞室内飞行、AFF 考证路线与天气取消条款。",
+  "source_batch": "biz-P28k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xishui-tubu",
+  "category": "outdoor",
+  "name": "溯溪与溪降徒步",
+  "description": "溯溪与溪降徒步：装备清单、俱乐部一日团比价、溪降体验价格与安全红线。",
+  "source_batch": "biz-P28k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "luya-gongju",
+  "category": "sport",
+  "name": "路亚钓具与拟饵选择",
+  "description": "路亚钓具与拟饵选择：竿轮线配置、按目标鱼种选饵、入门套装预算算例与禁渔规定。",
+  "source_batch": "biz-P28k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shuangxian-tiao",
+  "category": "sport",
+  "name": "双绳跳跃与高空弹跳塔",
+  "description": "双绳跳跃与高空弹跳塔：项目价格、体重限制、安全带检查与蹦极对比。",
+  "source_batch": "biz-P28k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-jingyu-peixun",
+  "category": "pet",
+  "name": "宠物精力管理与运动量",
+  "description": "宠物精力管理与运动量：按品种体型定运动量、猫犬运动方案、消耗精力工具与预算算例。",
+  "source_batch": "biz-P28k",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
