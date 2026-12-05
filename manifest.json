@@ -288380,5 +288380,59 @@
   "source_batch": "biz-P29d",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "saomiaoyi-guobu-shenbao-yu-jisuan",
+  "category": "office",
+  "name": "扫描仪国补申领与计算",
+  "description": "扫描仪国家补贴申领入口、补贴立减计算与办公设备补贴叠加算例。",
+  "source_batch": "biz-P29e",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-yinxiangqi-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能音箱国补申领与比价",
+  "description": "智能音箱国家补贴申领路径、补贴立减计算与多平台到手价比价。",
+  "source_batch": "biz-P29e",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dian-dong-chuang-lian-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "电动窗帘国补申领与流程",
+  "description": "电动窗帘国家补贴申领、电机选型与安装调试全流程。",
+  "source_batch": "biz-P29e",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-kaiguan-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能开关国补申领与计算",
+  "description": "智能开关国家补贴申领、全屋换装计算与取电方式选型。",
+  "source_batch": "biz-P29e",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "lu-you-qi-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "路由器国补申领与比价",
+  "description": "路由器国家补贴申领、补贴立减计算与多渠道到手价比价。",
+  "source_batch": "biz-P29e",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ji-kong-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "监控国补申领与流程",
+  "description": "监控摄像头国家补贴申领、选型安装与云存储避坑全流程。",
+  "source_batch": "biz-P29e",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
