@@ -286112,5 +286112,59 @@
   "source_batch": "biz-P27n",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-lingshi-pinpai",
+  "category": "pet",
+  "name": "宠物零食品牌与成分鉴别",
+  "description": "宠物零食品牌与成分鉴别：冻干/肉干/洁齿骨配料表解读、第三方检测报告核验、单价算例与避坑清单。",
+  "source_batch": "biz-P27o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-chejia-anquan",
+  "category": "pet",
+  "name": "宠物车载安全与出行装备",
+  "description": "宠物车载安全与出行装备：车载安全座椅/航空箱固定方案、晕车预防、行车禁止事项与装备预算算例。",
+  "source_batch": "biz-P27o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youyong-guan",
+  "category": "pet",
+  "name": "宠物游泳馆与水中运动",
+  "description": "宠物游泳馆与水中运动：犬猫游泳适用性判断、泳池卫生核验、课时价格算例与水中运动安全红线。",
+  "source_batch": "biz-P27o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-shengri-party",
+  "category": "pet",
+  "name": "宠物生日派对与纪念服务",
+  "description": "宠物生日派对与纪念服务：宠物蛋糕/派对布置/爪印纪念的行情价格、DIY 与商家方案算例及食品安全红线。",
+  "source_batch": "biz-P27o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-fenziqian-bianzhi",
+  "category": "wedding",
+  "name": "婚礼份子钱行情与记账",
+  "description": "婚礼份子钱行情与记账：随礼金额地域行情、关系档位记账表、对等公式与电子记账模板。",
+  "source_batch": "biz-P27o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-xiuhe-xuangou",
+  "category": "wedding",
+  "name": "婚礼秀禾服与敬酒服选购",
+  "description": "婚礼秀禾服与敬酒服选购：秀禾服/敬酒服版型面料行情、租赁与定制算例、试穿避坑与定金红线。",
+  "source_batch": "biz-P27o",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
