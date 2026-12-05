@@ -285950,5 +285950,59 @@
   "source_batch": "biz-P27k",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "bengchang-gongyuan",
+  "category": "sport",
+  "name": "蹦床公园与亲子运动",
+  "description": "蹦床公园亲子运动：价格与办卡测算、项目选择、安全要求与陪同红线。",
+  "source_batch": "biz-P27l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yelian-yuehu",
+  "category": "health",
+  "name": "叶黄素与护眼补充剂",
+  "description": "叶黄素与护眼补充剂：剂量选择、价格测算、蓝帽子识别与使用红线。",
+  "source_batch": "biz-P27l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chuanchuan-xiang",
+  "category": "food",
+  "name": "串串香店选型与人均账",
+  "description": "串串香店选型与人均账：锅底签签计价、人均算例、选型清单与肠胃红线。",
+  "source_batch": "biz-P27l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "manyue-jiu-ban",
+  "category": "life",
+  "name": "满月酒与周岁宴筹备",
+  "description": "满月酒与周岁宴筹备：桌数与预算测算、流程清单、礼金登记与婴儿安全红线。",
+  "source_batch": "biz-P27l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "qiguan-donations",
+  "category": "health",
+  "name": "器官捐献登记与流程",
+  "description": "器官捐献登记与流程：线上登记、家属沟通、意愿撤销与生前预嘱红线。",
+  "source_batch": "biz-P27l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "kangfu-yiliao",
+  "category": "health",
+  "name": "康复医疗与术后康复选择",
+  "description": "康复医疗与术后康复选择：项目价格、医保报销测算、机构选型与治疗红线。",
+  "source_batch": "biz-P27l",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
