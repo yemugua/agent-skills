@@ -287084,5 +287084,59 @@
   "source_batch": "biz-P28f",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-dianmo",
+  "category": "pet",
+  "name": "宠物友好美容SPA馆",
+  "description": "宠物友好美容SPA馆全流程：SPA项目拆解价目、小型犬套餐算例、诊疗资质核验与询价话术。",
+  "source_batch": "biz-P28g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-meifa",
+  "category": "pet",
+  "name": "宠物友好美发与写真馆",
+  "description": "宠物友好美发与写真馆全流程：造型档位价目、写真套餐算例、样片核验与预订避坑话术。",
+  "source_batch": "biz-P28g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-yanglao",
+  "category": "pet",
+  "name": "宠物友好养老与临终关怀",
+  "description": "宠物友好养老与临终关怀全流程：老年宠物托管价目、安宁疗护算例、寄养协议核验与询价话术。",
+  "source_batch": "biz-P28g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-jiankang",
+  "category": "pet",
+  "name": "宠物友好体检与健康管理",
+  "description": "宠物友好体检与健康管理全流程：体检项目拆分价目、年度健康账算例、诊疗资质核验与询价话术。",
+  "source_batch": "biz-P28g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-zhenghun-yu-zhiyuan",
+  "category": "wedding",
+  "name": "婚礼证婚与誓言撰写",
+  "description": "婚礼证婚与誓言撰写全流程：证婚词代写行情、誓言撰写算例、证婚礼仪核验与避坑话术。",
+  "source_batch": "biz-P28g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-jiayang",
+  "category": "life",
+  "name": "宠物友好家政与上门服务",
+  "description": "宠物友好家政与上门服务全流程：上门喂养遛狗价目、春节返乡算例、钥匙托管协议与避坑话术。",
+  "source_batch": "biz-P28g",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
