@@ -286976,5 +286976,59 @@
   "source_batch": "biz-P28d",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-lanmen-yu-jieqin",
+  "category": "wedding",
+  "name": "婚礼拦门与接亲游戏",
+  "description": "接亲拦门游戏怎么设计才热闹不伤人：游戏清单、红包预算、堵门话术与吉时控制账。",
+  "source_batch": "biz-P28e",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-jingjiu-liucheng",
+  "category": "wedding",
+  "name": "婚礼敬酒流程与酒水账",
+  "description": "敬酒流程怎么走不冷场不喝倒：逐桌顺序、时间控制、酒水采购量按桌算的总账。",
+  "source_batch": "biz-P28e",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-wei-zhu-yan",
+  "category": "wedding",
+  "name": "婚礼围桌宴与冷餐会",
+  "description": "围桌宴还是冷餐会怎么选：两种宴席形态对比、桌数与人数换算、酒店报价谈判账。",
+  "source_batch": "biz-P28e",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-qian-dao-tai",
+  "category": "wedding",
+  "name": "婚礼签到台与合影区布置",
+  "description": "签到台与合影区布置账：功能分区、布置清单、礼金登记安全与预算总账。",
+  "source_batch": "biz-P28e",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-wuquan-yan",
+  "category": "leisure",
+  "name": "宠物友好演出与音乐会",
+  "description": "携宠看演出怎么约：场馆携宠政策、携宠票加价、宠物寄存与观演礼仪账。",
+  "source_batch": "biz-P28e",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-wuquan-she",
+  "category": "leisure",
+  "name": "宠物友好舞蹈社与选美比赛",
+  "description": "宠物舞蹈社课程与选美比赛怎么参加：课程费用周期、报名费奖品、比美红线账。",
+  "source_batch": "biz-P28e",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
