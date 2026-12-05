@@ -288434,5 +288434,65 @@
   "source_batch": "biz-P29e",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-cha-suo-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能插座国补申领与计算",
+  "description": "智能插座国补申领与计算：小家电补贴比例、算例与下单立减流程。",
+  "source_batch": "biz-P29f",
+  "tier": "quality",
+  "version": "2.0.0",
+  "path": "home/zhi-neng-cha-suo-guobu-shenbao-yu-jisuan/SKILL.md"
+ },
+ {
+  "slug": "wang-xian-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "网线国补申领与比价",
+  "description": "网线国补申领与比价：线材等级比价、补贴类目确认与算例。",
+  "source_batch": "biz-P29f",
+  "tier": "quality",
+  "version": "2.0.0",
+  "path": "home/wang-xian-guobu-shenbao-yu-bijia/SKILL.md"
+ },
+ {
+  "slug": "ren-yan-shi-bie-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "人脸识别国补申领与流程",
+  "description": "人脸识别国补申领与流程：类目确认、五步申领与算例。",
+  "source_batch": "biz-P29f",
+  "tier": "quality",
+  "version": "2.0.0",
+  "path": "home/ren-yan-shi-bie-guobu-shenbao-yu-liucheng/SKILL.md"
+ },
+ {
+  "slug": "zhi-wen-suo-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "指纹锁国补申领与计算",
+  "description": "指纹锁国补申领与计算：15%/20% 两档补贴算例与申领流程。",
+  "source_batch": "biz-P29f",
+  "tier": "quality",
+  "version": "2.0.0",
+  "path": "home/zhi-wen-suo-guobu-shenbao-yu-jisuan/SKILL.md"
+ },
+ {
+  "slug": "xing-li-xiang-guobu-shenbao-yu-bijia",
+  "category": "life",
+  "name": "行李箱国补申领与比价",
+  "description": "行李箱国补申领与比价：材质比价、补贴算例与申领流程。",
+  "source_batch": "biz-P29f",
+  "tier": "quality",
+  "version": "2.0.0",
+  "path": "life/xing-li-xiang-guobu-shenbao-yu-bijia/SKILL.md"
+ },
+ {
+  "slug": "shou-na-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "收纳国补申领与流程",
+  "description": "收纳国补申领与流程：家居小额补贴算例与申领四步。",
+  "source_batch": "biz-P29f",
+  "tier": "quality",
+  "version": "2.0.0",
+  "path": "home/shou-na-guobu-shenbao-yu-liucheng/SKILL.md"
  }
 ]
