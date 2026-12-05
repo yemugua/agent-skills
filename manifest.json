@@ -288110,5 +288110,59 @@
   "source_batch": "biz-P28y",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "znjj-guobu-fafang-yu-daozhang",
+  "category": "home",
+  "name": "智能家居国补发放与到账查询",
+  "description": "智能家居国补发放渠道、到账时间、查询路径与对账算例，红包未到账怎么办。",
+  "source_batch": "biz-P28z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "znjj-guobu-yanqi-yu-bufa",
+  "category": "home",
+  "name": "智能家居国补延期与补发",
+  "description": "智能家居国补政策延期公告、补发申请路径、材料清单与算例。",
+  "source_batch": "biz-P28z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shouji-guobu-shenbao-yu-liucheng",
+  "category": "life",
+  "name": "手机国补申领与流程",
+  "description": "手机国补申领资格、领券下单激活全流程、资格券与退货规则算例。",
+  "source_batch": "biz-P28z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shouji-guobu-biaozhun-yu-duibi",
+  "category": "life",
+  "name": "手机国补标准与机型对比",
+  "description": "手机国补补贴标准表、机型价格带对比算例、平台叠加规则与避坑清单。",
+  "source_batch": "biz-P28z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "bijiben-guobu-shenbao-yu-jisuan",
+  "category": "life",
+  "name": "笔记本国补申领与计算",
+  "description": "笔记本国补品类归属、申领资格、补贴比例与封顶、两笔算例和叠加避坑。",
+  "source_batch": "biz-P28z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dianshi-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "电视国补申领与比价",
+  "description": "电视国补能效档补贴标准、申领流程、三档比价算例和避坑清单。",
+  "source_batch": "biz-P28z",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
