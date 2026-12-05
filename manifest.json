@@ -286544,5 +286544,59 @@
   "source_batch": "biz-P27v",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-panyan",
+  "category": "sport",
+  "name": "宠物友好攀岩馆与抱石",
+  "description": "携宠抱石攀岩：馆规与分区、携宠清洁费、装备租赁、押金与保险账，一次下单不踩坑。",
+  "source_batch": "biz-P27w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-jubensha",
+  "category": "leisure",
+  "name": "宠物友好剧本杀与桌游吧",
+  "description": "携宠玩剧本杀：宠物分区与押金、盒装本价目、人数拼场与时长账，预订前照着核对。",
+  "source_batch": "biz-P27w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-feipan",
+  "category": "sport",
+  "name": "宠物友好飞盘与敏捷公园",
+  "description": "携宠玩飞盘与敏捷公园：场地费、敏捷课程、器材租赁与保险账，一次安排不踩坑。",
+  "source_batch": "biz-P27w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-weidianying",
+  "category": "wedding",
+  "name": "婚礼微电影与爱情短片定制",
+  "description": "婚礼微电影与爱情短片定制：机位套餐、脚本共创、剪辑档期与版权条款，照着谈不踩坑。",
+  "source_batch": "biz-P27w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-shahua-yishu",
+  "category": "wedding",
+  "name": "婚礼沙画表演与定制",
+  "description": "婚礼沙画表演与定制：画师档期、绘制时长、定制图案加项与设备电源条款，照着订不踩坑。",
+  "source_batch": "biz-P27w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-diaoyu",
+  "category": "sport",
+  "name": "宠物友好钓鱼与船钓",
+  "description": "携宠钓鱼与船钓：钓场与包船价目、宠物上船规定、救生与清洁费账，照着订不踩坑。",
+  "source_batch": "biz-P27w",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
