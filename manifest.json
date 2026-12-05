@@ -288326,5 +288326,59 @@
   "source_batch": "biz-P29c",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "taishiji-guobu-shenbao-yu-jisuan",
+  "category": "life",
+  "name": "台式机国补申领与计算",
+  "description": "台式机国家补贴申领路径、补贴立减计算与能效档位避坑指南。",
+  "source_batch": "biz-P29d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xianshiqi-guobu-shenbao-yu-bijia",
+  "category": "life",
+  "name": "显示器国补申领与比价",
+  "description": "显示器国家补贴申领路径、补贴立减计算与三平台国补叠加比价方法。",
+  "source_batch": "biz-P29d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dayinji-guobu-shenbao-yu-liucheng",
+  "category": "office",
+  "name": "打印机国补申领与流程",
+  "description": "打印机国家补贴申领流程、补贴立减计算与家用商用机型边界。",
+  "source_batch": "biz-P29d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "touyingyi-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "投影仪国补申领与计算",
+  "description": "投影仪国家补贴申领路径、补贴立减计算与 1080P/4K 档位算例。",
+  "source_batch": "biz-P29d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-chuanganqi-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能传感器国补申领与流程",
+  "description": "智能传感器国家补贴申领流程、补贴立减计算与低单价品类申领要点。",
+  "source_batch": "biz-P29d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "men-suo-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能门锁国补申领与比价",
+  "description": "智能门锁国家补贴申领路径、补贴立减计算与线上线下安装费比价。",
+  "source_batch": "biz-P29d",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
