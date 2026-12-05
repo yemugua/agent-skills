@@ -285896,5 +285896,59 @@
   "source_batch": "biz-P27j",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "reqi-qixing-tijiao",
+  "category": "sport",
+  "name": "热气球与低空飞行体验",
+  "description": "热气球与低空飞行体验：场地比价、装备检查、风速安全与拍照装备清单。",
+  "source_batch": "biz-P27k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhinen-shachuang",
+  "category": "home",
+  "name": "智能纱窗与防蚊改造",
+  "description": "智能纱窗与防蚊改造：纱窗材质比价、安装方式、防蚊灯与室内驱蚊算例。",
+  "source_batch": "biz-P27k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "weilu-zhucha",
+  "category": "food",
+  "name": "围炉煮茶店比价与装备",
+  "description": "围炉煮茶店比价与装备：门店比价、炭火茶具清单、户外围炉安全与菜品算例。",
+  "source_batch": "biz-P27k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "sifangcai-yuding",
+  "category": "food",
+  "name": "私房菜预订与家宴定制",
+  "description": "私房菜预订与家宴定制：私房菜比价、家宴定制流程、菜单设计与食安红线算例。",
+  "source_batch": "biz-P27k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "tan-shi-quan",
+  "category": "legal",
+  "name": "探视权行使与抚养费执行",
+  "description": "探视权行使与抚养费执行：探视权协议、抚养费执行与变更、证据留存与法律话术算例。",
+  "source_batch": "biz-P27k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "guxue-donations",
+  "category": "health",
+  "name": "骨髓捐献入库流程",
+  "description": "骨髓捐献入库流程：入库条件与流程、HLA 配型、捐献类型与恢复期算例。",
+  "source_batch": "biz-P27k",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
