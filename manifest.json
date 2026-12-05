@@ -287462,5 +287462,59 @@
   "source_batch": "biz-P28m",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "fangban-chuan-jiaonan",
+  "category": "sport",
+  "name": "帆船入门与OP级训练",
+  "description": "帆船入门与OP级训练：船型选择、OP营课比价、装备清单、考证路径与安全红线。",
+  "source_batch": "biz-P28n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "longzhou-guanli",
+  "category": "sport",
+  "name": "龙舟队组建与训练",
+  "description": "龙舟队组建与训练：组队配置、器材租赁、教练课费、赛事报名与安全红线。",
+  "source_batch": "biz-P28n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shuishang-motuo",
+  "category": "sport",
+  "name": "水上摩托与水上飞人",
+  "description": "水上摩托与水上飞人：项目比价、考证路径、装备清单、体验算例与安全红线。",
+  "source_batch": "biz-P28n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "huacao-yu-huasuo",
+  "category": "sport",
+  "name": "滑草与滑沙体验",
+  "description": "滑草与滑沙体验：场地比价、装备租赁、亲子套餐算例与安全红线。",
+  "source_batch": "biz-P28n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "gaoqiang-suji",
+  "category": "sport",
+  "name": "高墙速降与绳索挑战",
+  "description": "高墙速降与绳索挑战：项目比价、装备检查、团建包场算例与安全红线。",
+  "source_batch": "biz-P28n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-shengzao-peixun",
+  "category": "pet",
+  "name": "宠物敏捷进阶与障碍赛",
+  "description": "宠物敏捷进阶与障碍赛：器材选购、课程比价、参赛算例与训练红线。",
+  "source_batch": "biz-P28n",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
