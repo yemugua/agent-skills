@@ -286220,5 +286220,59 @@
   "source_batch": "biz-P27p",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-shangchang",
+  "category": "pet",
+  "name": "宠物友好商场与携宠购物",
+  "description": "宠物友好商场与携宠购物：三类场所准入判断、携宠装备价位、推车租赁押金与首套装备预算账。",
+  "source_batch": "biz-P27q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-peizhong-yusuan",
+  "category": "pet",
+  "name": "宠物配种费用与血统选择",
+  "description": "宠物配种费用与血统选择：猫犬配种费行情、血统证书成本、体检预算与配种合同防坑要点。",
+  "source_batch": "biz-P27q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-chufang-liang-xuanze",
+  "category": "pet",
+  "name": "宠物处方粮与特殊配方粮选择",
+  "description": "宠物处方粮与特殊配方粮选择：四类处方粮价位、按体重算每日口粮成本、兽医处方必要性与网购验真。",
+  "source_batch": "biz-P27q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-touwei-xungou",
+  "category": "wedding",
+  "name": "婚礼头纱与配饰选购",
+  "description": "婚礼头纱与配饰选购：短纱长纱价位、买与租对比、发饰耳饰配件预算与试戴防坑清单。",
+  "source_batch": "biz-P27q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-jietuo-xuangou",
+  "category": "wedding",
+  "name": "婚礼戒托与对戒托选购",
+  "description": "婚礼戒托与对戒托选购：铂金18K金材质价位、托与钻分开买省两成、镶嵌工费与钢印验真防坑。",
+  "source_batch": "biz-P27q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-jishi-baoxiu",
+  "category": "wedding",
+  "name": "婚礼纪实跟拍与快剪服务",
+  "description": "婚礼纪实跟拍与快剪服务：单机双机价位、快剪当天出片值不值、套系加购项与合同必写条款。",
+  "source_batch": "biz-P27q",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
