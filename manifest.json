@@ -286598,5 +286598,59 @@
   "source_batch": "biz-P27w",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-bengchang",
+  "category": "sport",
+  "name": "宠物友好蹦床公园",
+  "description": "宠物友好蹦床公园：宠物专场与携宠入园政策、门票与宠物费算账、预约流程与安全红线，照着订不踩坑。",
+  "source_batch": "biz-P27x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-dengshan",
+  "category": "outdoor",
+  "name": "宠物友好登山与徒步",
+  "description": "宠物友好登山与徒步：允许携宠的步道清单、宠物登山装备、门票与保险算账、高原高温红线，照着走不累不罚。",
+  "source_batch": "biz-P27x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-qixing",
+  "category": "sport",
+  "name": "宠物友好骑行与滑板公园",
+  "description": "宠物友好骑行与滑板公园：携宠轮滑滑板场政策、装备租赁与宠物推车、场地材质伤爪防护，费用算例一次算清。",
+  "source_batch": "biz-P27x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chongwu-youxian-yecan",
+  "category": "outdoor",
+  "name": "宠物友好野餐与聚会",
+  "description": "宠物友好野餐与聚会：携宠野餐场地选择、宠物餐垫与饮水装备、食物禁忌清单、聚会场地租赁算账，一次办妥。",
+  "source_batch": "biz-P27x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-banishouli-dingzhi",
+  "category": "wedding",
+  "name": "婚礼定制伴手礼与回礼",
+  "description": "婚礼定制伴手礼与回礼：选品单价区间、打样费、包装计价、批量算账与打样验收流程，200 桌预算一次算清。",
+  "source_batch": "biz-P27x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hunli-xiantang-yu-huita",
+  "category": "wedding",
+  "name": "婚礼喜糖与回礼糖盒",
+  "description": "婚礼喜糖与回礼糖盒：散装与盒装单价、糖品搭配、定制糖盒计价、按桌数算总账与验收留样，防临期与三无。",
+  "source_batch": "biz-P27x",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
