@@ -288872,5 +288872,59 @@
   "source_batch": "biz-P29m",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dian-zi-yue-du-qi-guobu-shenbao-yu-jisuan",
+  "category": "life",
+  "name": "电子阅读器国补申领与计算",
+  "description": "电子阅读器国补申领渠道、15%补贴计算公式与两档真实算例，附下单核验与退货补退话术。",
+  "source_batch": "biz-P29n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-yan-jing-guobu-shenbao-yu-bijia",
+  "category": "life",
+  "name": "智能眼镜国补申领与比价",
+  "description": "智能眼镜国补申领步骤与跨平台比价方法，附补贴基数陷阱算例和客服砍价话术。",
+  "source_batch": "biz-P29n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-jie-zhi-guobu-shenbao-yu-liucheng",
+  "category": "life",
+  "name": "智能戒指国补申领与流程",
+  "description": "智能戒指国补申领五步流程、补贴计算与尺码退货风险要点，附算例和客服话术。",
+  "source_batch": "biz-P29n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-shou-zhi-ji-guobu-shenbao-yu-jisuan",
+  "category": "life",
+  "name": "智能手表旗舰版国补申领与计算",
+  "description": "智能手表旗舰版国补申领与补贴计算，含套装拆价陷阱、精确算例和客服确认话术。",
+  "source_batch": "biz-P29n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-er-ji-shuang-she-bei-guobu-shenbao-yu-bijia",
+  "category": "life",
+  "name": "智能耳机双设备国补申领与比价",
+  "description": "智能耳机双设备连接国补申领与跨平台比价，含补贴基数陷阱算例和客服确认话术。",
+  "source_batch": "biz-P29n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-yin-xiang-qi-dai-ping-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能音箱带屏国补申领与流程",
+  "description": "智能音箱带屏国补申领五步流程、补贴计算与隐私设置要点，附算例和客服话术。",
+  "source_batch": "biz-P29n",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
