@@ -296983,5 +296983,53 @@
   "description": "转化插头/热水壶清单+酒店配套核对法+闲置率算例",
   "tier": "quality",
   "source_batch": "biz-P35s"
+ },
+ {
+  "slug": "zhangbei-shouji-daziti-shezhi",
+  "category": "family",
+  "name": "长辈手机大字体设置",
+  "description": "字体/图标分级调整步骤+误触减少设置+机型适配差异",
+  "tier": "quality",
+  "source_batch": "biz-P35t"
+ },
+ {
+  "slug": "zhangbei-shouji-fangzha-shezhi",
+  "category": "family",
+  "name": "长辈手机防诈设置",
+  "description": "国家反诈中心App安装步骤+转账延迟到账设置+常见骗局分级红线",
+  "tier": "quality",
+  "source_batch": "biz-P35t"
+ },
+ {
+  "slug": "jiaozhangbei-yong-weixin-fukuan",
+  "category": "family",
+  "name": "教长辈用微信付款",
+  "description": "零钱 vs 银行卡选择+付款码截图风险红线+限额设置算例",
+  "tier": "quality",
+  "source_batch": "biz-P35t"
+ },
+ {
+  "slug": "zhangbei-shouji-qingli-dingyue",
+  "category": "family",
+  "name": "长辈手机清理订阅",
+  "description": "自动续费排查步骤+乱扣费申诉话术+月省算例",
+  "tier": "quality",
+  "source_batch": "biz-P35t"
+ },
+ {
+  "slug": "jia-zhangbei-yong-dingche-ruanjian",
+  "category": "family",
+  "name": "教长辈用打车软件",
+  "description": "一键叫车模式设置+现金支付避免+安全联系人绑定",
+  "tier": "quality",
+  "source_batch": "biz-P35t"
+ },
+ {
+  "slug": "zhangbei-shouji-shengyin-shezhi",
+  "category": "family",
+  "name": "长辈手机声音设置",
+  "description": "音量/铃声分级调整+来电振动补偿+听不清场景应对",
+  "tier": "quality",
+  "source_batch": "biz-P35t"
  }
 ]
