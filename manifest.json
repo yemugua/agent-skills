@@ -289034,5 +289034,59 @@
   "source_batch": "biz-P29p",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "yin-shui-ji-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "饮水机国补申领与计算",
+  "description": "饮水机国补申领四步流程、立式台式分档选购、补贴算例与客服话术。",
+  "source_batch": "biz-P29q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-bing-ji-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "制冰机国补申领与比价",
+  "description": "制冰机国补申领流程、日产冰量分档、比价算例与客服话术。",
+  "source_batch": "biz-P29q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-ti-zhi-cheng-guobu-shenbao-yu-liucheng",
+  "category": "life",
+  "name": "智能体脂秤国补申领与流程",
+  "description": "智能体脂秤国补申领五步流程、四电极八电极选购、补贴算例与客服话术。",
+  "source_batch": "biz-P29q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xue-ya-ji-guobu-shenbao-yu-jisuan",
+  "category": "health",
+  "name": "血压计国补申领与计算",
+  "description": "电子血压计国补申领五步流程、上臂式选购、补贴算例与客服话术。",
+  "source_batch": "biz-P29q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xue-tang-yi-guobu-shenbao-yu-bijia",
+  "category": "health",
+  "name": "血糖仪国补申领与比价",
+  "description": "血糖仪国补申领五步流程、试纸年成本比价、补贴算例与客服话术。",
+  "source_batch": "biz-P29q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dian-dong-yi-lun-guobu-shenbao-yu-liucheng",
+  "category": "life",
+  "name": "电动轮椅国补申领与流程",
+  "description": "电动轮椅国补申领流程、手电动分档选购、补贴算例与客服话术。",
+  "source_batch": "biz-P29q",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
