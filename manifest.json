@@ -294659,6 +294659,102 @@
   "source_batch": "biz-P34f"
  },
  {
+  "slug": "tudou-fanya-chucun",
+  "category": "home",
+  "name": "土豆发芽与储藏",
+  "description": "避光温度临界点、发芽含龙葵素的处理边界、整袋土豆损耗率算例，冬季囤土豆必看",
+  "tier": "quality",
+  "source_batch": "biz-P34g"
+ },
+ {
+  "slug": "baicai-dongchu-fangfa",
+  "category": "home",
+  "name": "大白菜囤储方法",
+  "description": "外叶保护、切除顺序、阳台/楼道储藏损耗率对比算例，冬储大白菜一冬天不烂心",
+  "tier": "quality",
+  "source_batch": "biz-P34g"
+ },
+ {
+  "slug": "pingguo-chucun-fenzhuang",
+  "category": "home",
+  "name": "苹果分装储藏",
+  "description": "坏果传染排查周期、报纸/保鲜袋分装成本算例，一箱苹果存到过年不烂一传染十",
+  "tier": "quality",
+  "source_batch": "biz-P34g"
+ },
+ {
+  "slug": "ganju-shuiguo-shixiao",
+  "category": "home",
+  "name": "柑橘类水果时效",
+  "description": "常温/冷藏保质期表、霉变排查频次、散买 vs 整箱算例，橘子柚子冬囤不烂筐",
+  "tier": "quality",
+  "source_batch": "biz-P34g"
+ },
+ {
+  "slug": "shiwu-bingxian-fengzhuang",
+  "category": "home",
+  "name": "食材冰鲜分装冻结",
+  "description": "按餐分装克重表、反复解冻风险红线、冷冻保质期表，一次备餐吃一个月不坏",
+  "tier": "quality",
+  "source_batch": "biz-P34g"
+ },
+ {
+  "slug": "dongji-guoshi-xuangou",
+  "category": "home",
+  "name": "冬季干果选储",
+  "description": "霉变哈喇味判定、坚果开封后保质期表、大包装 vs 小包装算例，年货坚果不白买",
+  "tier": "quality",
+  "source_batch": "biz-P34g"
+ },
+ {
+  "slug": "reben-hongganji-xuangou",
+  "category": "home",
+  "name": "热泵烘干机选购：热泵vs冷凝耗电差与烘千次成本算例",
+  "description": "热泵烘干机选购：热泵vs冷凝耗电差与烘千次成本算例：含对照表、临界点金额算例与标准红线段，一次使用即见效。",
+  "tier": "quality",
+  "source_batch": "biz-P34h"
+ },
+ {
+  "slug": "honggan-shijian-shuwei",
+  "category": "home",
+  "name": "烘干时间与缩水防护：面料温度对照表与羊毛禁烘红线",
+  "description": "烘干时间与缩水防护：面料温度对照表与羊毛禁烘红线：含对照表、临界点金额算例与标准红线段，一次使用即见效。",
+  "tier": "quality",
+  "source_batch": "biz-P34h"
+ },
+ {
+  "slug": "maoyi-shouxi-yanzhan",
+  "category": "home",
+  "name": "毛衣手洗防变形：水温按压手法与晾平定型法",
+  "description": "毛衣手洗防变形：水温按压手法与晾平定型法：含对照表、临界点金额算例与标准红线段，一次使用即见效。",
+  "tier": "quality",
+  "source_batch": "biz-P34h"
+ },
+ {
+  "slug": "xiyi-ningzhu-yongliang",
+  "category": "home",
+  "name": "洗衣凝珠与用量核算：凝珠vs洗衣液单次成本对比与残留风险",
+  "description": "洗衣凝珠与用量核算：凝珠vs洗衣液单次成本对比与残留风险：含对照表、临界点金额算例与标准红线段，一次使用即见效。",
+  "tier": "quality",
+  "source_batch": "biz-P34h"
+ },
+ {
+  "slug": "roushun-shiyong-changhe",
+  "category": "home",
+  "name": "柔顺剂适用场景：禁用面料清单与冬季静电用法与年成本",
+  "description": "柔顺剂适用场景：禁用面料清单与冬季静电用法与年成本：含对照表、临界点金额算例与标准红线段，一次使用即见效。",
+  "tier": "quality",
+  "source_batch": "biz-P34h"
+ },
+ {
+  "slug": "xiyi-dianfei-hesuan",
+  "category": "home",
+  "name": "洗衣机月度电费核算：程序耗电表与热水洗成本差与错峰",
+  "description": "洗衣机月度电费核算：程序耗电表与热水洗成本差与错峰：含对照表、临界点金额算例与标准红线段，一次使用即见效。",
+  "tier": "quality",
+  "source_batch": "biz-P34h"
+ },
+ {
   "slug": "dong-ji-qian-zhi-bao-yang",
   "category": "home",
   "name": "冬季家庭前置过滤器保养",
