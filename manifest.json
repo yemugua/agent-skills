@@ -290816,5 +290816,59 @@
   "source_batch": "biz-P30w",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-qi-che-fu-hu-jian-cha-qing-dan",
+  "category": "car",
+  "name": "冬季汽车养护检查清单",
+  "description": "入冬前 12 项自查清单与 DIY、门店分工对照，帮你把冬季用车隐患一次排查到位。",
+  "source_batch": "biz-P30x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "fang-shu-ye-geng-huan-yu-bijia",
+  "category": "car",
+  "name": "防冻液更换与比价",
+  "description": "按冰点选择公式给防冻液定规格，按升算清更换成本，把混加禁忌一次讲透。",
+  "source_batch": "biz-P30x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "qing-wu-shui-dong-ji-xuan-xuan",
+  "category": "car",
+  "name": "冬季玻璃水选购与防冻等级",
+  "description": "按冰点匹配防冻等级，算清浓缩兑水账，避开喷嘴结冰堵塞的冬季通病。",
+  "source_batch": "biz-P30x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-re-che-shi-jian-yu-wu-ya",
+  "category": "car",
+  "name": "冬季热车时间与误区",
+  "description": "破除原地长时间怠速热车的误区，用转速与水温判断热车节点，给出正确热车流程。",
+  "source_batch": "biz-P30x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chi-lun-qi-dong-ji-jian-jia",
+  "category": "car",
+  "name": "冬季胎压监测与调整",
+  "description": "用低温胎压变化公式看懂冬天胎压为什么掉，教你冷胎测量与胎压监测灯正确解读。",
+  "source_batch": "biz-P30x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dian-chi-dong-ji-bao-yang-yu-jiu-yuan",
+  "category": "car",
+  "name": "冬季蓄电池保养与搭电救援",
+  "description": "识别亏电征兆，自检电瓶电压，掌握搭电步骤与救援费用比价，冬季不再半路没电。",
+  "source_batch": "biz-P30x",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
