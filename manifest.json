@@ -290546,5 +290546,59 @@
   "source_batch": "biz-P30r",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "hua-xue-chang-xuanze-yu-bijia",
+  "category": "travel",
+  "name": "滑雪场选择与比价",
+  "description": "雪票类型、装备租赁单价、新手课程套餐三线比价，一次算清全家滑雪预算，避免到雪场才发现多花钱。",
+  "source_batch": "biz-P30s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "bing-xue-xian-lu-you-xian-zhi-xian-lu",
+  "category": "travel",
+  "name": "冰雪旅游线路选择",
+  "description": "跟团与自由行成本逐项拆解，识别冰雪大世界等门票打包套路，算得清钱才选得对线路。",
+  "source_batch": "biz-P30s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "wen-quan-tian-shu-xuan-ze-yu-bijia",
+  "category": "travel",
+  "name": "温泉汤池选择与比价",
+  "description": "私汤与大众池价差拆解，通票与单池选择，餐饮捆绑避坑，算得清才泡得值。",
+  "source_batch": "biz-P30s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hua-xue-an-quan-yu-she-bei",
+  "category": "travel",
+  "name": "滑雪安全与装备选择",
+  "description": "护具清单、第三方责任险与新手红线动作三件套，把安全成本算进预算再上雪道。",
+  "source_batch": "biz-P30s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "huan-nian-kuai-le-xing-bao-jia",
+  "category": "entertainment",
+  "name": "跨年活动报价与预订",
+  "description": "酒店跨年套餐、散场拼车与演出票真伪核验三件事，比完价再订，跨年不花冤枉钱。",
+  "source_batch": "biz-P30s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yuan-dan-duan-lu-you-li-xian",
+  "category": "travel",
+  "name": "元旦短途游线路",
+  "description": "高铁两小时圈票价、住宿门票组合与返程票衔接三件套，元旦短途游算清账再出发。",
+  "source_batch": "biz-P30s",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
