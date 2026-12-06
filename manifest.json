@@ -297559,5 +297559,53 @@
   "description": "宠物用品团购核算：含对照表、精确金额算例与避坑红线。",
   "tier": "quality",
   "source_batch": "biz-P36e"
+ },
+ {
+  "slug": "xiche-dala-zhouqi-bijia",
+  "category": "life",
+  "name": "xiche-dala-zhouqi-bijia",
+  "description": "洗车打蜡周期比价：洗车频次表+打蜡收益公式+月卡vs单次算例",
+  "tier": "quality",
+  "source_batch": "biz-P36f"
+ },
+ {
+  "slug": "che-neishi-qingjie-liucheng",
+  "category": "life",
+  "name": "che-neishi-qingjie-liucheng",
+  "description": "车内饰清洁流程：分区清洁顺序表+用品清单+请人vs自洁成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P36f"
+ },
+ {
+  "slug": "cheqi-yanghu-biyao-xing",
+  "category": "life",
+  "name": "cheqi-yanghu-biyao-xing",
+  "description": "车漆养护必要性：鸟粪树胶损伤时限红线+补漆笔vs喷漆价差算例",
+  "tier": "quality",
+  "source_batch": "biz-P36f"
+ },
+ {
+  "slug": "yugua-genghuan-shiji",
+  "category": "life",
+  "name": "yugua-genghuan-shiji",
+  "description": "雨刮器更换时机：刮不净判定法+无骨/有骨比价+自行更换算例",
+  "tier": "quality",
+  "source_batch": "biz-P36f"
+ },
+ {
+  "slug": "taiya-zijian-hongxian",
+  "category": "life",
+  "name": "taiya-zijian-hongxian",
+  "description": "胎压自检红线：标胎压换算表+季节修正+亏气行驶风险",
+  "tier": "quality",
+  "source_batch": "biz-P36f"
+ },
+ {
+  "slug": "beitaixing-shiyong-liucheng",
+  "category": "life",
+  "name": "beitaixing-shiyong-liucheng",
+  "description": "备胎使用流程：非全尺寸限速红线+更换步骤+补胎救援成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P36f"
  }
 ]
