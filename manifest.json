@@ -292220,5 +292220,59 @@
   "source_batch": "biz-P31w",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-chuang-hu-feng-mi",
+  "category": "home",
+  "name": "冬季家庭窗户密封",
+  "description": "冬天窗边漏风结露怎么办：手背测风、纸条定位、密封条与玻璃胶三步自查，几十元材料止住大部分漏风。",
+  "source_batch": "biz-P31x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-chuang-hu-yu-ce-yue",
+  "category": "home",
+  "name": "家庭窗户与预算",
+  "description": "家庭窗户密封与改造怎么花钱：密封材料预算表逐项列价，整窗更换与局部密封的分档投入对比，先算账再动工。",
+  "source_batch": "biz-P31x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-chuang-hu-yu-ce-yue",
+  "category": "home",
+  "name": "冬季窗户与预算",
+  "description": "入冬前给窗户做密封改造的分项拆账：材料费、人工费逐项列价，自己动手与请师傅的账怎么算，一次看懂冬季窗户改造花多少钱。",
+  "source_batch": "biz-P31x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chuang-hu-yu-yu-ce-yue",
+  "category": "home",
+  "name": "窗户燃用与预算",
+  "description": "窗户“用了才明白”的三件事：密封止漏、换气通风、纱窗防虫，一张三件套清单加算例，把冬季窗户的通风换气账一次算清。",
+  "source_batch": "biz-P31x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-chuang-hu-an-quan",
+  "category": "home",
+  "name": "家庭窗户安全",
+  "description": "家庭窗户安全自查与防盗改造：儿童窗限位、防盗扣、窗磁报警器的清单与算例，低成本把窗户从隐患变成保险。",
+  "source_batch": "biz-P31x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-chuang-hu-yu-yu-ce",
+  "category": "home",
+  "name": "冬季窗户与燃用",
+  "description": "冬季窗户改造的总账与手续：改造前查物业报备、改造中拆旧清运、改造后保修核对，把窗户改造的缴费与报装流程一次走通。",
+  "source_batch": "biz-P31x",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
