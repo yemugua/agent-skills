@@ -298093,5 +298093,53 @@
   "description": "胶钉选择+固定间距表+返工成本算例。家居小损伤自修决策与成本算例，一次操作即可见效。",
   "tier": "quality",
   "source_batch": "biz-P36p"
+ },
+ {
+  "slug": "chaoshi-maicai-luxian-guihua",
+  "category": "home",
+  "name": "超市买菜路线规划",
+  "description": "动线分区法+清单按区排列法+冲动购物止损算例",
+  "tier": "quality",
+  "source_batch": "biz-P36q"
+ },
+ {
+  "slug": "dongjian-fubei-canzhu-fa",
+  "category": "home",
+  "name": "冻存备餐法",
+  "description": "分装规格表+解冻安全红线+外卖替代省钱算例",
+  "tier": "quality",
+  "source_batch": "biz-P36q"
+ },
+ {
+  "slug": "shicai-fenguichucun-biaozhu",
+  "category": "home",
+  "name": "食材分区储存标注",
+  "description": "冷藏层位图+保存期对照+标签管理法",
+  "tier": "quality",
+  "source_batch": "biz-P36q"
+ },
+ {
+  "slug": "yizhou-canyu-yusuan-fenpei",
+  "category": "home",
+  "name": "一周餐费预算分配",
+  "description": "人均餐标设定+荤素配比公式+超支预警算例",
+  "tier": "quality",
+  "source_batch": "biz-P36q"
+ },
+ {
+  "slug": "jiangjia-daka-huodong-bilie",
+  "category": "home",
+  "name": "降价囤货活动比价",
+  "description": "单价换算法+真促销判定+囤货上限红线",
+  "tier": "quality",
+  "source_batch": "biz-P36q"
+ },
+ {
+  "slug": "shengcai-annquan-shiyong-hongxian",
+  "category": "home",
+  "name": "剩菜安全使用红线",
+  "description": "冷藏时限表+回锅沸腾要求+高风险品种清单",
+  "tier": "quality",
+  "source_batch": "biz-P36q"
  }
 ]
