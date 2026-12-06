@@ -296161,5 +296161,53 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P35b"
+ },
+ {
+  "slug": "chuanghua-jianzhi-rumen",
+  "category": "family",
+  "name": "窗花剪纸入门",
+  "description": "对称折剪步骤、安全剪刀年龄分级、材料总成本算例，首次开剪即出成品",
+  "tier": "quality",
+  "source_batch": "biz-P35c"
+ },
+ {
+  "slug": "ertong-shougong-caidan-hesuan",
+  "category": "family",
+  "name": "儿童手工材料账单",
+  "description": "按年龄段项目清单、耗材月成本算例、囤货vs现买临界公式",
+  "tier": "quality",
+  "source_batch": "biz-P35c"
+ },
+ {
+  "slug": "zhitu-huodong-zhoumo-anpai",
+  "category": "family",
+  "name": "亲子手工周末安排",
+  "description": "2小时活动流程表、难度分级对照、材料预算算例",
+  "tier": "quality",
+  "source_batch": "biz-P35c"
+ },
+ {
+  "slug": "ertong-lianzi-jihua",
+  "category": "family",
+  "name": "儿童练字计划",
+  "description": "每日时长红线、描红vs字帖成本算例、进度验收标准",
+  "tier": "quality",
+  "source_batch": "biz-P35c"
+ },
+ {
+  "slug": "qinzi-yuedu-shijianbiao",
+  "category": "family",
+  "name": "亲子共读时间表",
+  "description": "分龄书目节奏、睡前15分钟法、绘本借阅vs购买成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P35c"
+ },
+ {
+  "slug": "ertong-huihua-qimeng-gongju",
+  "category": "family",
+  "name": "儿童绘画启蒙工具",
+  "description": "分龄工具清单、机构vs家庭启蒙成本算例、兴趣保护红线",
+  "tier": "quality",
+  "source_batch": "biz-P35c"
  }
 ]
