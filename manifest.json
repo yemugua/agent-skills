@@ -290330,5 +290330,59 @@
   "source_batch": "biz-P30n",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "nian-zhong-jiang-ji-shui-duibi-jisuan",
+  "category": "finance",
+  "name": "年终奖单独计税与并入综合对比测算",
+  "description": "年终奖单独计税与并入综合所得的对照公式与两档算例，48000 元两种方式差 3150 元，何时该并、何时该留一次算清。",
+  "source_batch": "biz-P30o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "nian-zhong-jiang-mangqu-fangkeng-jisuan",
+  "category": "finance",
+  "name": "年终奖盲区陷阱与多发少拿对照",
+  "description": "年终奖临界点盲区自查与多发少拿对照表，36001 元比 36000 元到手反而少 2309 元，六个盲区区间一次避坑。",
+  "source_batch": "biz-P30o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "nian-zhong-jiang-li-cai-anpai",
+  "category": "finance",
+  "name": "年终奖到账后的理财安排与比价",
+  "description": "年终奖到账后的三层放置方案与收益对照，3 万元分层一年多赚 138 元，应急、灵活、锁定三层一次配好。",
+  "source_batch": "biz-P30o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ge-ren-yang-lao-jin-dikou-shenling",
+  "category": "finance",
+  "name": "个人养老金年底存入抵个税操作",
+  "description": "个人养老金年底前存入抵税的四步操作与税率档省税账，12000 元按 20% 税率档省 2400 元，额度当年有效不结转。",
+  "source_batch": "biz-P30o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "geshui-app-fujia-kouchu-niandi-queren",
+  "category": "finance",
+  "name": "个税APP专项附加扣除年底确认",
+  "description": "个税 App 专项附加扣除年底确认清单与租房房贷取舍账，省会租房比房贷每年多扣 6000 元，六项信息逐项核对再确认。",
+  "source_batch": "biz-P30o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "nian-di-ji-fen-qing-ling-pandian",
+  "category": "finance",
+  "name": "年底积分里程会员权益清零盘点",
+  "description": "年底积分里程会员权益清零盘点路径与流失价值估算，四类账户一次查完，示例合计约 765 元不盘点就蒸发。",
+  "source_batch": "biz-P30o",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
