@@ -300049,5 +300049,53 @@
   "description": "五种方式对比+时间价值折算+换乘临界点算例",
   "tier": "quality",
   "source_batch": "biz-P38d"
+ },
+ {
+  "slug": "shiyejin-shenling-tiaojian-jine",
+  "category": "career",
+  "name": "失业金申领条件金额",
+  "description": "申领资格+金额测算+断领后果算例",
+  "tier": "quality",
+  "source_batch": "biz-P38e"
+ },
+ {
+  "slug": "lizhi-jiangji-shenqing-fa",
+  "category": "career",
+  "name": "离职降级申请法",
+  "description": "被动离职认定+证据留存+领取资格算例",
+  "tier": "quality",
+  "source_batch": "biz-P38e"
+ },
+ {
+  "slug": "jingji-buchang-n-plus-yi-jisuan",
+  "category": "career",
+  "name": "经济补偿N+1计算",
+  "description": "基数认定+年限叠加+协商溢价算例",
+  "tier": "quality",
+  "source_batch": "biz-P38e"
+ },
+ {
+  "slug": "shiyeqi-shebao-duanjiao-xianjie",
+  "category": "career",
+  "name": "失业期社保断缴衔接",
+  "description": "医保衔接步骤+灵活就业缴费+影响消除算例",
+  "tier": "quality",
+  "source_batch": "biz-P38e"
+ },
+ {
+  "slug": "shiyeqi-jiuji-peixun-shenqing",
+  "category": "career",
+  "name": "失业期救助培训申请",
+  "description": "培训补贴项目+申领流程+补贴金额算例",
+  "tier": "quality",
+  "source_batch": "biz-P38e"
+ },
+ {
+  "slug": "chongxin-jiuye-shijian-guizhe",
+  "category": "career",
+  "name": "重新就业时间规则",
+  "description": "金领期限+再就业申报+续算规则算例",
+  "tier": "quality",
+  "source_batch": "biz-P38e"
  }
 ]
