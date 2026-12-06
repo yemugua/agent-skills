@@ -298771,5 +298771,53 @@
   "description": "电池/接收头排查表+通用遥控选购+报修成本算例，五分钟自查省一次上门费",
   "tier": "quality",
   "source_batch": "biz-P37d"
+ },
+ {
+  "slug": "fangshai-shuang-zhishu-bijia-xuangou",
+  "category": "life",
+  "name": "防晒霜指数比价选购",
+  "description": "SPF/PA解读法+肤质适配表+年用量成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P37e"
+ },
+ {
+  "slug": "zheyangsan-xuangou-bijia",
+  "category": "life",
+  "name": "遮阳伞选购比价",
+  "description": "UPF参数+黑胶/银胶对比+伞骨耐用算例",
+  "tier": "quality",
+  "source_batch": "biz-P37e"
+ },
+ {
+  "slug": "shaishang-fenji-chuli-hongxian",
+  "category": "life",
+  "name": "晒伤分级处理红线",
+  "description": "红肿/脱皮/水泡分级+家庭处置+就医边界",
+  "tier": "quality",
+  "source_batch": "biz-P37e"
+ },
+ {
+  "slug": "fangshai-bu-ji-shijian-guizhe",
+  "category": "life",
+  "name": "防晒补涂时间规则",
+  "description": "SPF时限表+出汗游泳补涂+用量红线",
+  "tier": "quality",
+  "source_batch": "biz-P37e"
+ },
+ {
+  "slug": "fangshai-penwu-shiyong-guizhe",
+  "category": "life",
+  "name": "防晒喷雾使用规则",
+  "description": "吸入风险红线+喷涂手法+全身覆盖算例",
+  "tier": "quality",
+  "source_batch": "biz-P37e"
+ },
+ {
+  "slug": "nanshi-fangshai-daijian-celue",
+  "category": "life",
+  "name": "男士防晒带检策略",
+  "description": "懒人防晒方案+产品精简选型+年度预算算例",
+  "tier": "quality",
+  "source_batch": "biz-P37e"
  }
 ]
