@@ -295765,5 +295765,59 @@
   "description": "冰箱李斯特菌防护：含时间线/判据表/红线与就医边界",
   "tier": "quality",
   "source_batch": "biz-P34t"
+ },
+ {
+  "slug": "tijian-baogao-zhibiao-zhuizong",
+  "category": "health",
+  "name": "体检报告指标逐年追踪",
+  "description": "指标变化率公式+异常趋势预警表+数字化归档模板",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P34u"
+ },
+ {
+  "slug": "tijian-suiji-jihua-biaoge",
+  "category": "health",
+  "name": "按年龄段体检计划表",
+  "description": "分龄项目清单+频次表+年预算分段算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P34u"
+ },
+ {
+  "slug": "jiating-chengyuan-tijian-danganguan",
+  "category": "health",
+  "name": "家庭成员体检档案管理",
+  "description": "归档分类表+就医时调取要点+多成员提醒法",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P34u"
+ },
+ {
+  "slug": "tijian-yichang-fucha-tixing",
+  "category": "health",
+  "name": "体检异常复查提醒",
+  "description": "复查时限表+拖延风险分级+预约催办法",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P34u"
+ },
+ {
+  "slug": "chengren-mianyi-jiezhong-hesuan",
+  "category": "health",
+  "name": "成人疫苗接种核算",
+  "description": "流感/肺炎/带状疱疹年成本表+接种优先级排序+与自费权衡",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P34u"
+ },
+ {
+  "slug": "manxing-bing-nianjian-qingdan",
+  "category": "health",
+  "name": "慢病患者年度检查清单",
+  "description": "高血压/糖尿病检查项频次表+漏检风险红线+费用预估",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P34u"
  }
 ]
