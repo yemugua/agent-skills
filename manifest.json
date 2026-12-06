@@ -289250,5 +289250,59 @@
   "source_batch": "biz-P29t",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "wu-ren-ji-guobu-shenbao-yu-jisuan",
+  "category": "life",
+  "name": "无人机国补申领与计算",
+  "description": "消费级无人机国补资格核验、补贴公式与到手价算例，先查目录再下单。",
+  "source_batch": "biz-P29u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-mao-yan-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能猫眼国补申领与比价",
+  "description": "智能猫眼国补资格核验、跨渠道比价与到手价算例，装前先算账。",
+  "source_batch": "biz-P29u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ti-gan-you-xi-ji-guobu-shenbao-yu-liucheng",
+  "category": "life",
+  "name": "体感游戏机国补申领与流程",
+  "description": "体感游戏机国补资格核验、补贴计算、五步申领流程与避坑话术。",
+  "source_batch": "biz-P29u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-qu-shi-ji-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能除湿机国补申领与计算",
+  "description": "智能除湿机国补资格核验、补贴公式与到手价算例，梅雨季前算清账。",
+  "source_batch": "biz-P29u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-jia-shi-qi-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能加湿器国补申领与比价",
+  "description": "智能加湿器国补资格核验、跨渠道比价与到手价算例，换季前算清账。",
+  "source_batch": "biz-P29u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-jia-shi-qu-shi-yi-ti-ji-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "净化加湿一体机国补申领与流程",
+  "description": "净化加湿一体机国补资格核验、补贴计算、五步申领流程与耗材账。",
+  "source_batch": "biz-P29u",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
