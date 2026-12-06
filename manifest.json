@@ -295867,5 +295867,53 @@
   "description": "汗后失温窗口识别、复温步骤与恢复饮品成本对比",
   "tier": "quality",
   "source_batch": "biz-P34v"
+ },
+ {
+  "slug": "hanjia-fanxiang-shijian-cehua",
+  "category": "travel",
+  "name": "寒假返乡时间规划",
+  "description": "错峰日历+票价曲线表+假期总预算拆分算例",
+  "tier": "quality",
+  "source_batch": "biz-P34w"
+ },
+ {
+  "slug": "chunjie-jiapiao-shijian-dian",
+  "category": "travel",
+  "name": "春节机票购买时点",
+  "description": "提前天数-票价曲线+腊月二十后涨幅红线+备用方案算例",
+  "tier": "quality",
+  "source_batch": "biz-P34w"
+ },
+ {
+  "slug": "chunjie-huoche-houpiao-celue",
+  "category": "travel",
+  "name": "春节火车票候补策略",
+  "description": "放票时间节点表+候补成功率提升步骤+加速包无用红线",
+  "tier": "quality",
+  "source_batch": "biz-P34w"
+ },
+ {
+  "slug": "xuesheng-xingli-yunhui",
+  "category": "travel",
+  "name": "学生行李托运回家",
+  "description": "三种托运方式单价对比表+打包限重红线+到货时效算例",
+  "tier": "quality",
+  "source_batch": "biz-P34w"
+ },
+ {
+  "slug": "sushe-guanbi-dianyuan",
+  "category": "travel",
+  "name": "假期宿舍电器断电清单",
+  "description": "断电顺序表+冰箱清空红线+贵重物品寄存成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P34w"
+ },
+ {
+  "slug": "hanjia-kuaidi-daishou",
+  "category": "travel",
+  "name": "假期快递代收安排",
+  "description": "驿站超期费规则+代收风险红线+寄件时点算例",
+  "tier": "quality",
+  "source_batch": "biz-P34w"
  }
 ]
