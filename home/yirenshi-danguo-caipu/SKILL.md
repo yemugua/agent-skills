@@ -1,5 +1,5 @@
 ---
-name: yirenshi-danguo-caipu
+name: 一人食电锅菜谱
 description: 一人食电锅菜谱：份量控制与营养均衡，摆脱长期外卖凑合
 tier: quality
 version: 2.0.0

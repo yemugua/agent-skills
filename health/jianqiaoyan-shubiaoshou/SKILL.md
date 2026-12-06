@@ -1,5 +1,5 @@
 ---
-name: jianqiaoyan-shubiaoshou
+name: 腕管综合征/腱鞘炎与鼠标手
 tier: quality
 version: 2.0.0
 category: health

@@ -1,5 +1,5 @@
 ---
-name: bangouzheng-nianjian-liucheng
+name: 办狗证与限养区合规
 category: tool
 tier: quality
 version: 2.0.0

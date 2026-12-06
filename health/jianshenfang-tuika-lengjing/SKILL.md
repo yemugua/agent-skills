@@ -1,5 +1,5 @@
 ---
-name: jianshenfang-tuika-lengjing
+name: 健身房冷静期退卡
 description: 健身房冷静期退卡：7天冷静期条款、转卡费用与口头退卡承诺红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: ai-huansheng-zhapian
+name: AI换声诈骗
 description: AI换声诈骗识别：家人语音核验暗号设置与单凭声音转账红线，含视频通话核验流程。
 tier: quality
 version: 2.0.0

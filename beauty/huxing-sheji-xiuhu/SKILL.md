@@ -1,5 +1,5 @@
 ---
-name: huxing-sheji-xiuhu
+name: 胡型设计与修胡
 description: 胡型设计与修胡：络腮胡留须算例、脸型配胡型、修胡工具与拔胡子风险，附红线提醒
 tier: quality
 version: 2.0.0

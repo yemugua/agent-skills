@@ -1,5 +1,5 @@
 ---
-name: luohu-jifen-yinjin
+name: 积分落户与人才引进
 tier: quality
 version: 2.0.0
 category: career

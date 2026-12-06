@@ -1,5 +1,5 @@
 ---
-name: liandai-danbao-qianxian
+name: 连带担保与保证期限
 category: legal
 description: 连带担保与保证期限：担保责任算例、保证期间认定、免责情形、骗保红线
 tier: quality

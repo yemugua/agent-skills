@@ -1,5 +1,5 @@
 ---
-name: wenwan-shouchuan-xuanze
+name: 手串挑选与盘玩保养
 category: video
 description: 小叶紫檀/星月菩提价差、盘玩保养、染料做旧红线
 tier: quality

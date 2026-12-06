@@ -1,5 +1,5 @@
 ---
-name: fangzi-huanxiao-shengji-panduan
+name: 房子换小升级判断
 description: 房子换小升级判断：置换成本/学区迁移核算，冲动跟风换房红线
 tier: quality
 version: 2.0.0

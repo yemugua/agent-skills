@@ -1,5 +1,5 @@
 ---
-name: zuanjie-gia-xuangou
+name: 钻戒选购与回收价决策
 description: 钻戒选购与回收价决策：4C标准表、GIA证书核验、品牌溢价算例、回收折价率红线、定制 vs 品牌怎么选
 category: finance
 tier: quality

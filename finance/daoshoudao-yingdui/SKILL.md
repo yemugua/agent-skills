@@ -1,5 +1,5 @@
 ---
-name: daoshoudao-yingdui
+name: 闲鱼到手刀与恶意压价应对
 description: 闲鱼到手刀与恶意压价应对：到手刀话术拆解+拒收/部分退款处置+平台介入话术+损失算例
 tier: quality
 version: 2.0.0

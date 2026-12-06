@@ -1,5 +1,5 @@
 ---
-name: yuyinfang-chongzhi-taolu
+name: 语音房/陪玩充值与打赏陷阱
 description: 语音房/陪玩充值与打赏陷阱：充值折扣套路算例、诱导打赏识别、未成年人退款路径与平台投诉话术。
 category: finance
 tier: quality

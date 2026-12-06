@@ -1,5 +1,5 @@
 ---
-name: shouji-fashang-chuli-shunxu
+name: 手机发烫按「降亮度→停重载→摘壳→移开热源」顺序处理
 description: 手机发烫按「降亮度→停重载→摘壳→移开热源」顺序处理，5分钟内可降温，严禁放冰箱等错误降温方式
 tier: quality
 version: 2.0.0

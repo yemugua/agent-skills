@@ -3,7 +3,7 @@ tier: quality
 version: 2.0.0
 source_batch: biz-P15p
 category: finance
-name: famian-jiaomu-shibai
+name: 发面/酵母失败排查手册
 title: 发面/酵母失败排查手册
 ---
 

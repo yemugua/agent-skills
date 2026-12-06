@@ -1,5 +1,5 @@
 ---
-name: laohhua-yanjing-shipei
+name: 老花镜渐进多焦点验配
 description: 老花镜/渐进多焦点验配：度数变化表、渐进片价格算例与验配机构选择
 tier: quality
 version: 2.0.0

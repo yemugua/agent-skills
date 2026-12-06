@@ -1,5 +1,5 @@
 ---
-name: nuoche-erma-privacy
+name: 挪车二维码隐私：虚拟号码绑定，真实手机号暴露红线
 description: 挪车二维码隐私：虚拟号码绑定，真实手机号暴露红线
 tier: quality
 version: 2.0.0

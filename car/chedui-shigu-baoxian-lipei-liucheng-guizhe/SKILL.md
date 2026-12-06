@@ -1,5 +1,5 @@
 ---
-name: chedui-shigu-baoxian-lipei-liucheng-guizhe
+name: 车辆事故保险理赔流程规则
 description: 车辆事故保险理赔流程规则：48小时报案/现场取证/定损协商，私了后报案红线
 tier: quality
 version: 2.0.0

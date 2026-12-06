@@ -1,5 +1,5 @@
 ---
-name: kongtiao-shengdian-wendu-ceyue
+name: 空调省电温度策略
 description: 空调省电温度策略：26度基准/睡眠模式/配合风扇与短时外出调温，一开一关更费电红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: maoluan-nao-luanbiao
+name: 猫乱尿乱标与猫砂盆策略
 category: tool
 description: 猫乱尿乱标与猫砂盆策略：猫砂盆数量公式（n+1）、位置/类型排查、猫砂价差算例与纠偏步骤
 tier: quality

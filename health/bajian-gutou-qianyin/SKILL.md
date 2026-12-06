@@ -1,5 +1,5 @@
 ---
-name: bajian-gutou-qianyin
+name: 探颈/圆肩/头前引自查矫正
 tier: quality
 version: 2.0.0
 category: health

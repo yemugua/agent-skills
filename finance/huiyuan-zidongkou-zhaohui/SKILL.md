@@ -1,5 +1,5 @@
 ---
-name: huiyuan-zidongkou-zhaohui
+name: 会员自动扣费追回与账号找回
 category: finance
 tier: quality
 version: 2.0.0

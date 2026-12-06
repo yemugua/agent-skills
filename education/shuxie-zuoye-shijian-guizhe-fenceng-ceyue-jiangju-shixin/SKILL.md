@@ -1,5 +1,5 @@
 ---
-name: shuxie-zuoye-shijian-guizhe-fenceng-ceyue-jiangju-shixin
+name: 书写作业时间管理：分层规则
 description: 书写作业时间规则分层策略讲究守信：番茄钟分段/先难后易/检查环节，边写边玩拖到半夜红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: qitingdianping-genghuan
+name: 电瓶亏电搭电与更换
 category: finance
 title: 电瓶亏电搭电与更换
 tier: quality

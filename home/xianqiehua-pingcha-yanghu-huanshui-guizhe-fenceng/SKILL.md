@@ -1,5 +1,5 @@
 ---
-name: xianqiehua-pingcha-yanghu-huanshui-guizhe-fenceng
+name: 鲜切花瓶插养护换水规则分层
 description: 鲜切花瓶插养护换水规则分层：两日一换/45度剪根/水位高度，只添水不换水红线
 tier: quality
 version: 2.0.0

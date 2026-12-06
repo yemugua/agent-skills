@@ -1,5 +1,5 @@
 ---
-name: yinhang-nianfei-xiaojifei-duibi-guizhe-jiangju-fenceng
+name: 银行年费小额管理费对比规则讲究分层
 description: 银行年费小额管理费对比规则讲究分层：小额管理费/短信费/减免条件，dormant卡悄悄扣费红线
 tier: quality
 version: 2.0.0

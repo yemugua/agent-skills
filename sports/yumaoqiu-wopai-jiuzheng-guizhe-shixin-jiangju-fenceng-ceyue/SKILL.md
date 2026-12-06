@@ -1,5 +1,5 @@
 ---
-name: yumaoqiu-wopai-jiuzheng-guizhe-shixin-jiangju-fenceng-ceyue
+name: 羽毛球握拍纠正规则守信讲究分层
 description: 羽毛球握拍纠正规则守信讲究分层：正反手握法/发力放松/常见错误，死握拍腕部受伤红线
 tier: quality
 version: 2.0.0

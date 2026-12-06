@@ -1,5 +1,5 @@
 ---
-name: ertong-youyong-zhuangbei-shijian-ceyue-jiangju-guizhe
+name: 儿童游泳装备时间策略讲究规则
 description: "儿童游泳装备时间策略讲究规则：泳镜/浮力装备/泳后清洁，充气圈当救生装备红线"
 tier: quality
 version: 2.0.0

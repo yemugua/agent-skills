@@ -1,5 +1,5 @@
 ---
-name: shenshou-shebao-jicheng
+name: 身故后保险/社保/公积金申领
 category: finance
 description: 身故后保险/社保/公积金申领：丧葬费抚恤金算例、保险身故理赔材料清单、公积金提取时限、拖延申领红线。
 tier: quality

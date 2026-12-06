@@ -1,5 +1,5 @@
 ---
-name: liuxue-jijin-dailiban
+name: 留学存款证明与保证金办理
 category: education
 description: 留学存款证明与保证金办理：存期/币种/冻结期计算与代办风险。
 tier: quality

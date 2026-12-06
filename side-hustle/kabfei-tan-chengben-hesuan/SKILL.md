@@ -1,5 +1,5 @@
 ---
-name: kabfei-tan-chengben-hesuan
+name: 咖啡摊成本核算：单杯成本与定价毛利
 description: 咖啡摊成本核算：单杯成本与定价毛利
 tier: quality
 version: 2.0.0

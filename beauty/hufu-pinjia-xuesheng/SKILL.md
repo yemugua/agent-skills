@@ -1,5 +1,5 @@
 ---
-name: hufu-pinjia-xuesheng
+name: 学生党平价护肤与假货识别
 category: 平价护肤
 description: 学生党平价护肤与假货识别：学生党护肤的答案是"基础三件套+大容量"，而不是追大牌小样。本技能给出百元套装算例、平替逻辑和假货渠道识别。…
 tier: quality

@@ -1,5 +1,5 @@
 ---
-name: zhantai-houche-anquan-guizhe
+name: 站台候车安全规则
 description: 站台候车安全规则：黄线内候车、行李摆放规范，禁止抢上抢下。
 tier: quality
 version: 2.0.0

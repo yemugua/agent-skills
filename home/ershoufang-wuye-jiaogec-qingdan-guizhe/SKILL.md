@@ -1,5 +1,5 @@
 ---
-name: ershoufang-wuye-jiaogec-qingdan-guizhe
+name: 二手房物业交割清单规则
 description: 二手房物业交割清单规则：欠费查询、水电气过户、车位绑定与违约金算例
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: mao-jiayu-huanjie-fangfa-duibi-guizhe-fenceng-ceyue-jiangju
+name: 猫减压缓解方法对比策略
 description: 猫减压缓解方法对比规则分层策略：垂直空间/藏身处/费洛蒙，硬抱强撸红线
 tier: quality
 version: 2.0.0

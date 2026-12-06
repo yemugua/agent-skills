@@ -1,5 +1,5 @@
 ---
-name: moto-jiazhao-kaoshi
+name: 摩托车驾照考取全流程
 description: 摩托车驾照考取全流程：D/E/F照差别、报名培训费算例、科目安排、扣分规则与保险上浮账。
 category: tool
 tier: quality

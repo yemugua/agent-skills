@@ -1,5 +1,5 @@
 ---
-name: xiaochi-tan-dingjia-weixing
+name: 小吃摊定价微调：尾数定价与组合套餐
 description: 小吃摊定价微调：尾数定价与组合套餐
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: xueli-jigou-zige-hecha
+name: 学历机构资质
 description: 学历机构资质：办学许可/备案查询，包过承诺红线
 tier: quality
 version: 2.0.0

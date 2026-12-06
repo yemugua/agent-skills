@@ -1,5 +1,5 @@
 ---
-name: paopao-shuiji-shiyong-anquan
+name: 泡泡水机使用安全
 description: 泡泡水机使用安全：水质/电压/儿童误触，自制电池改装红线
 tier: quality
 version: 2.0.0

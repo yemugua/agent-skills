@@ -1,5 +1,5 @@
 ---
-name: meibai-tiemian-fengxian
+name: 牙齿美白与贴面风险
 description: 牙齿美白与贴面风险：含总价算例、可复制话术与红线提醒
 tier: quality
 version: 2.0.0

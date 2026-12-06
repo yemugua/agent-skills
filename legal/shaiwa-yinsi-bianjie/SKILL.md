@@ -1,5 +1,5 @@
 ---
-name: shaiwa-yinsi-bianjie
+name: 晒娃隐私与儿童照片保护
 description: 晒娃隐私与儿童照片保护：晒娃界限算例、照片泄露渠道、肖像权要点与滥用照片红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: kafeiting-dianlu-chazuo-anquan
+name: 客厅电路插座安全：大功率分路插线板级联与串插红线
 description: 大功率分路插线板级联与串插红线（客厅电路插座安全，家庭安全检查/应急操作可执行清单）
 tier: quality
 version: 2.0.0

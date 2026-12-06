@@ -1,5 +1,5 @@
 ---
-name: yiwu-chuzhou-mianfei-fangfa-duibi-guizhe-fenceng
+name: 衣物除皱免费方法对比规则分层
 description: 衣物除皱免费方法对比规则分层：浴室蒸汽/湿毛巾/低温烘干，高温直烫化纤红线
 tier: quality
 version: 2.0.0

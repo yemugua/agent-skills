@@ -1,5 +1,5 @@
 ---
-name: lvzhi-langen-jiuhuo
+name: 绿植烂根黄叶自救与换盆
 description: 绿植烂根黄叶自救与换盆：原因自查表、换盆费用算例、土壤配方、抢救步骤与植物医院比价红线。
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: daiji-xiaohao-shengdian
+name: 电器待机功耗与省电清单
 description: 电器待机功耗与省电清单：年费算例与错峰
 category: finance
 tier: quality

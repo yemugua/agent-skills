@@ -1,5 +1,5 @@
 ---
-name: xianshou-shudan-xuanpin
+name: 二手书摊选品：品类定价与成色分级
 description: 二手书摊选品：品类定价与成色分级
 tier: quality
 version: 2.0.0

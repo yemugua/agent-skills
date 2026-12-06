@@ -1,5 +1,5 @@
 ---
-name: shanmu-huiyuandian-bijia
+name: 山姆/Costco仓储超市会员回本
 description: 山姆/Costco仓储超市会员回本：会员费算例、自有品牌选择、代购加价与大包装浪费红线，算清年费值不值。
 category: finance
 tier: quality

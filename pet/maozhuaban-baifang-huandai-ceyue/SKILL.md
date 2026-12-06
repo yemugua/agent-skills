@@ -1,5 +1,5 @@
 ---
-name: maozhuaban-baifang-huandai-ceyue
+name: 猫抓板摆放换代策略
 description: 猫抓板摆放换代策略：高度/位置/淘汰周期，只有一块抓板红线
 tier: quality
 version: 2.0.0

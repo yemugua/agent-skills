@@ -1,5 +1,5 @@
 ---
-name: jiaju-weixiu-buyao
+name: 家具小维修与五金更换自己动手
 description: 家具小维修与五金更换自己动手：铰链/滑轨/合页更换步骤、配件价格算例与请师傅费用对比
 category: tool
 tier: quality

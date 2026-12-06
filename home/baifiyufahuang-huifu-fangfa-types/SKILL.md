@@ -1,5 +1,5 @@
 ---
-name: baifiyufahuang-huifu-fangfa-types
+name: 白衣服发黄恢复方法类型
 description: 白衣服发黄恢复方法类型：氧漂、小苏打、暴晒禁忌，用84直接倒红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: ertong-xuexizhuo-xuanze-shiying-guizhe-fenceng-ceyue-jiangju
+name: 儿童学习桌选择：分层策略与讲究
 description: 儿童学习桌选择适宜规则分层策略讲究：高度升降/桌面分区/材质环保，买超前身高用不上红线
 tier: quality
 version: 2.0.0

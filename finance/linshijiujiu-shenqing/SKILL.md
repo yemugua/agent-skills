@@ -1,5 +1,5 @@
 ---
-name: linshijiujiu-shenqing
+name: 临时救助申领
 category: finance
 tier: quality
 version: 2.0.0

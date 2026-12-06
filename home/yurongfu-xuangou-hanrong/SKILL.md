@@ -1,5 +1,5 @@
 ---
-name: yurongfu-xuangou-hanrong
+name: 羽绒服选购：充绒量/含绒量/防钻绒一次看懂
 tier: quality
 version: 2.0.0
 category: home

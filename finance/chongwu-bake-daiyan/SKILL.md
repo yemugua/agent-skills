@@ -1,5 +1,5 @@
 ---
-name: chongwu-bake-daiyan
+name: 宠物账号变现与接广告：起号路径、商单算例与合规红线
 description: 宠物账号变现与接广告：含可执行步骤、精确金额算例与可复制话术，附红线合规提醒。
 tier: quality
 version: 2.0.0

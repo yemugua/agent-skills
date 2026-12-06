@@ -1,5 +1,5 @@
 ---
-name: duo-pingtai-manjian-dabie
+name: 多平台满减对比
 description: 多平台满减对比：跨店凑单与津贴叠加策略，凑单退款红线
 tier: quality
 version: 2.0.0

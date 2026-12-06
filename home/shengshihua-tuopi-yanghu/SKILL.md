@@ -1,5 +1,5 @@
 ---
-name: shengshihua-tuopi-yanghu
+name: 生石花蜕皮养护
 description: 生石花蜕皮期断水养护与脱皮处理要点，手撕老皮红线。
 tier: quality
 version: 2.0.0

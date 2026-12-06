@@ -1,5 +1,5 @@
 ---
-name: tuancaoke-cika-nianka-duibi
+name: 团操课次卡年卡对比
 description: 团操课次卡年卡对比：出勤频率反算单价，冲动办年卡红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: liugou-shijian-anquan
+name: 遛狗时间与牵引安全：踩"手背5秒法则"出门，用对胸背带
 category: home
 tier: quality
 version: 2.0.0

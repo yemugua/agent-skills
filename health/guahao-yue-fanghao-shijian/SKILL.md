@@ -1,5 +1,5 @@
 ---
-name: guahao-yue-fanghao-shijian
+name: 预约挂号与抢号时间
 description: 三甲医院预约挂号全流程：放号时间测算、退号监控捡漏、爽约黑名单规避与代挂号风险红线。
 category: health
 tier: quality

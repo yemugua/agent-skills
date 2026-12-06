@@ -1,5 +1,5 @@
 ---
-name: chongwu-jiyang-bijia-kaocha
+name: 宠物寄养比价考察
 description: 宠物寄养比价考察：环境/疫苗要求/监控，低价无资质红线
 tier: quality
 version: 2.0.0

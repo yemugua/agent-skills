@@ -1,5 +1,5 @@
 ---
-name: jianfei-kaluli-kuaisun
+name: 减重热量缺口快速估算
 description: 减重热量缺口算例：TDEE 估算与缺口设定，极端节食红线。
 tier: quality
 version: 2.0.0

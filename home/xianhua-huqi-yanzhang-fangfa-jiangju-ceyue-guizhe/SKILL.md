@@ -1,5 +1,5 @@
 ---
-name: xianhua-huqi-yanzhang-fangfa-jiangju-ceyue-guizhe
+name: 鲜花花期延长方法讲究策略
 description: 鲜花花期延长方法讲究策略：营养剂/避光降温/乙烯远离，和水果同放红线
 tier: quality
 version: 2.0.0

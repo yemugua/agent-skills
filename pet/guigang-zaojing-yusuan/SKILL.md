@@ -1,5 +1,5 @@
 ---
-name: guigang-zaojing-yusuan
+name: 龟缸晒台/过滤选型与预算算例
 tier: quality
 version: 2.0.0
 source_batch: biz-P19z

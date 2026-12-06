@@ -1,5 +1,5 @@
 ---
-name: jiankang-dangna-guizhe-shixin-jiangju-fenceng-ceyue-jiangju
+name: 健康档案规则守信分层讲究
 description: 健康档案规则守信分层讲究：报告按年归档/关键指标对比/过敏史记录——主题为健康档案规则守信分层讲究，可执行分层策略，红线：体检完报告就扔红线。
 tier: quality
 version: 2.0.0

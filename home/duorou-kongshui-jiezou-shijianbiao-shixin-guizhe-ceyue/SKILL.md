@@ -1,5 +1,5 @@
 ---
-name: duorou-kongshui-jiezou-shijianbiao-shixin-guizhe-ceyue
+name: 多肉控水节奏时间表守信规则
 description: 多肉控水节奏时间表守信规则：干透浇透/季节调整/徒长判断，天天喷水红线
 tier: quality
 version: 2.0.0

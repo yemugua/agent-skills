@@ -1,5 +1,5 @@
 ---
-name: jianshenka-nianka-huiyuan
+name: 健身卡/年卡/转让卡消费与退卡
 category: finance
 description: 健身卡/年卡/转让卡消费与退卡：年卡摊算、倒闭前兆识别、转让流程费、退卡维权话术与预售卡红线。
 tier: quality

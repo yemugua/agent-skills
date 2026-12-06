@@ -1,5 +1,5 @@
 ---
-name: shengyu-baoxian-baoxiao-liucheng
+name: 生育保险报销流程
 description: 生育保险报销流程：报销材料/时限/异地生育，出院后拖延报销红线
 tier: quality
 version: 2.0.0

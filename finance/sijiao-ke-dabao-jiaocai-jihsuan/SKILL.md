@@ -1,5 +1,5 @@
 ---
-name: sijiao-ke-dabao-jiaocai-jihsuan
+name: 私教课打包教材核算
 description: 私教课打包教材核算：课时单价/教练流动，一次性囤几十节红线
 tier: quality
 version: 2.0.0

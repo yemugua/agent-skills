@@ -1,5 +1,5 @@
 ---
-name: lusheng-caoqian-huodong
+name: 拉伸与热身活动
 description: 拉伸与热身误区：静态拉伸的正确时机与流程，弹震式拉筋红线。
 tier: quality
 version: 2.0.0

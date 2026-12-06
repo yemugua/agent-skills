@@ -1,5 +1,5 @@
 ---
-name: richeng-guanli-tixing-shixin-fenji-guizhe
+name: 日程管理提醒守信分层规则
 description: 日程管理提醒守信分层规则
 tier: quality
 version: 2.0.0

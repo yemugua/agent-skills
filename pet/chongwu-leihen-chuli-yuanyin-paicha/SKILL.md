@@ -1,5 +1,5 @@
 ---
-name: chongwu-leihen-chuli-yuanyin-paicha
+name: 宠物泪痕处理原因排查（宠物饲养）
 description: 宠物泪痕处理原因排查（宠物饲养）
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: baonuan-neiyi-caizhi-fenceng-guizhe-ceyue-jiangju
+name: 保暖内衣材质分层规则策略讲究
 description: 保暖内衣材质分层规则策略讲究
 tier: quality
 version: 2.0.0

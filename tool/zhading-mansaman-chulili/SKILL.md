@@ -1,5 +1,5 @@
 ---
-name: zhading-mansaman-chulili
+name: 轮胎扎钉与慢撒气处置
 category: tool
 title: 轮胎扎钉与慢撒气处置
 tier: quality

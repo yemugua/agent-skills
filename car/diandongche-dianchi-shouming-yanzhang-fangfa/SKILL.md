@@ -1,5 +1,5 @@
 ---
-name: diandongche-dianchi-shouming-yanzhang-fangfa
+name: 电动车电池寿命延长方法
 description: 电动车电池寿命延长方法：充放电习惯/冬季保暖/亏电存放，含天天快充红线
 tier: quality
 version: 2.0.0

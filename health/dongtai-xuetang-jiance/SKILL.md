@@ -1,5 +1,5 @@
 ---
-name: dongtai-xuetang-jiance
+name: 动态血糖仪选购与医保报销
 category: health
 description: 动态血糖仪选购与医保报销：试纸年账、校准误区、报销路径算例。
 tier: quality

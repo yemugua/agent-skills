@@ -1,5 +1,5 @@
 ---
-name: diandongche-chengren-xianzhi-fenceng-guizhe-jiangju-ceyue
+name: 电动车载人限制分层策略
 description: 电动车载人限制分层规则讲究策略：法规年龄/安全座椅/载物规定，后排站娃红线
 tier: quality
 version: 2.0.0

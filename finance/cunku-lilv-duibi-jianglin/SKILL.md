@@ -1,5 +1,5 @@
 ---
-name: cunku-lilv-duibi-jianglin
+name: 存款利率比价
 description: 存款利率比价与加息技巧：大额存单转让/民营银行利率，存款保险上限外风险红线
 tier: quality
 version: 2.0.0

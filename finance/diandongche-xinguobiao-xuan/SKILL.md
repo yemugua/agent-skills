@@ -1,5 +1,5 @@
 ---
-name: diandongche-xinguobiao-xuan
+name: 电动自行车新国标选购与上牌
 description: 电动自行车新国标选购与上牌：3C认证核查、旧车置换补贴算例、铅酸vs锂电成本对比、上牌全流程。
 category: finance
 tier: quality

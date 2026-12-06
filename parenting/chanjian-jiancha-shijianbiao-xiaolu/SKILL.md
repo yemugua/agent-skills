@@ -1,5 +1,5 @@
 ---
-name: chanjian-jiancha-shijianbiao-xiaolu
+name: 产检检查时间表小路（孕周×项目速查）
 description: 产检检查时间表小路：NT/四维/糖耐节点，漏检大项目红线
 tier: quality
 version: 2.0.0

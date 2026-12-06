@@ -1,5 +1,5 @@
 ---
-name: guadangji-shiyong-liucheng-jiangju-shixin-guizhe
+name: 挂烫机使用流程讲究守信规则
 description: 挂烫机使用流程讲究守信规则：挂衣拉紧/自上而下/水箱清洁，衣服没拉平就烫红线
 tier: quality
 version: 2.0.0

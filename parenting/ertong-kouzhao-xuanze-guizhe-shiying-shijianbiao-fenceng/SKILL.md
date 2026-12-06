@@ -1,5 +1,5 @@
 ---
-name: ertong-kouzhao-xuanze-guizhe-shiying-shijianbiao-fenceng
+name: 儿童口罩选择适宜时间表规则分层
 description: "儿童口罩选择适宜时间表规则分层：尺寸/佩戴时长/更换频率，成人口罩给幼儿红线"
 tier: quality
 version: 2.0.0

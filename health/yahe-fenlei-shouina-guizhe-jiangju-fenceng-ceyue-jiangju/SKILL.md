@@ -1,5 +1,5 @@
 ---
-name: yahe-fenlei-shouina-guizhe-jiangju-fenceng-ceyue-jiangju
+name: 药盒分类收纳规则讲究分层守信
 description: 药盒分类收纳规则讲究分层守信：早晚分格/原包装留存/儿童够不到——主题为药盒分类收纳规则讲究分层守信，可执行分层策略，红线：混装吃错药红线。
 tier: quality
 version: 2.0.0

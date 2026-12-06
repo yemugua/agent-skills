@@ -1,5 +1,5 @@
 ---
-name: tizhixheng-xuangou-bijia
+name: 体脂秤与运动手环比价
 category: finance
 tier: quality
 version: 2.0.0

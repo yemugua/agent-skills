@@ -1,5 +1,5 @@
 ---
-name: dianzi-jiazhao-shiyong-guizhe-shixin-jiangju-fenceng-ceyue
+name: 电子驾照使用
 description: 电子驾照使用规则守信讲究分层：申领条件/效力范围/纸质件备用
 tier: quality
 version: 2.0.0

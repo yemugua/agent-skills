@@ -1,5 +1,5 @@
 ---
-name: gonglu-che-rummen-yusuan
+name: 公路车入门
 category: finance
 description: 公路车入门：整车价段表、升级件优先级算例、二手公路车验车与fitting费用，算得出钱、写得出预算单。
 tier: quality

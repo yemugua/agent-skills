@@ -1,5 +1,5 @@
 ---
-name: xiyiji-rongliang-xuangou-shiying-guizhe-jiangju-ceyue
+name: 洗衣机容量选购适应策略
 description: 洗衣机容量选购适应规则讲究策略：家庭人数/床品需求/水位适配，盲目大容量费水红线
 tier: quality
 version: 2.0.0

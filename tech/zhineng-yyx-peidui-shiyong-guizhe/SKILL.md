@@ -1,5 +1,5 @@
 ---
-name: zhineng-yyx-peidui-shiyong-guizhe
+name: 智能音箱配对使用规则
 description: 智能音箱配对使用规则：唤醒词/隐私麦克风/设备分组，长期不开麦克风红线
 tier: quality
 version: 2.0.0

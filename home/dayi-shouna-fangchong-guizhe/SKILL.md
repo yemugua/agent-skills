@@ -1,5 +1,5 @@
 ---
-name: dayi-shouna-fangchong-guizhe
+name: 大衣换季收纳防虫规则
 description: 大衣换季收纳防虫规则：干洗后收/透木衣架/防虫剂位置，带污直接入柜红线
 tier: quality
 version: 2.0.0

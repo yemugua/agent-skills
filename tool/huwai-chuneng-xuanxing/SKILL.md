@@ -1,5 +1,5 @@
 ---
-name: huwai-chuneng-xuanxing
+name: 户外电源与便携储能选购
 description: 户外电源与便携储能选购：Wh容量换算、露营/应急场景算例、品牌差价
 tier: quality
 version: 2.0.0

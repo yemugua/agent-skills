@@ -1,5 +1,5 @@
 ---
-name: hufa-jingyou-shiyong-shijianbiao-duibi-guizhe-shixin-fenceng
+name: 护发精油使用时间表对比分层
 description: 护发精油使用时间表对比规则守信分层：发尾优先/湿发干发/用量控制，抹到头皮闷痘红线
 tier: quality
 version: 2.0.0

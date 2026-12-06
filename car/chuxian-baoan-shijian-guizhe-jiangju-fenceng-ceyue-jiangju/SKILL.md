@@ -1,5 +1,5 @@
 ---
-name: chuxian-baoan-shijian-guizhe-jiangju-fenceng-ceyue-jiangju
+name: 出险报案时间规则讲究分层守信
 description: 出险报案时间规则讲究分层守信：48小时报案/现场保护/定损配合，私了后想走保险红线
 tier: quality
 version: 2.0.0

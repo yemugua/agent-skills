@@ -1,5 +1,5 @@
 ---
-name: chongwu-shiyao-jinji
+name: 宠物误食急救
 description: 宠物误食急救：催吐禁忌/送医时机，民间偏方红线
 tier: quality
 version: 2.0.0

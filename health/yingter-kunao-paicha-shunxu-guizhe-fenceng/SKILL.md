@@ -1,5 +1,5 @@
 ---
-name: yingter-kunao-paicha-shunxu-guizhe-fenceng
+name: 婴儿哭闹排查顺序规则分层
 description: 婴儿哭闹排查顺序规则分层：按饿/胀/困/冷热逐项排查，严禁一味喂奶安抚
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: zhichuang-yingdui-fenji
+name: 痔疮应对分级
 description: 痔疮应对分级：饮食坐浴护理方案、手术指征判断、按度数与症状选择处理方式。
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: shuidian-ranqi-zongzha
+name: 水电燃气总闸总阀定位与应急
 category: finance
 tier: quality
 version: 2.0.0

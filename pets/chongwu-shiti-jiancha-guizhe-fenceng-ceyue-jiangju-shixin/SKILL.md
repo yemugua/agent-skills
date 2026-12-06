@@ -1,5 +1,5 @@
 ---
-name: chongwu-shiti-jiancha-guizhe-fenceng-ceyue-jiangju-shixin
+name: 宠物身体检查策略讲究
 description: 宠物身体检查规则分层策略讲究：口腔牙齿/耳道皮肤/体重曲线
 tier: quality
 version: 2.0.0

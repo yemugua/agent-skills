@@ -1,5 +1,5 @@
 ---
-name: jietiao-guifan-libi
+name: 借条规范与砍头息防范
 category: finance
 description: 借条规范与砍头息防范：借条必备要素算例、砍头息违法认定、利率上限计算、现金交付红线
 tier: quality

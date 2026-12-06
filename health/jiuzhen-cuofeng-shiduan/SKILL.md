@@ -1,5 +1,5 @@
 ---
-name: jiuzhen-cuofeng-shiduan
+name: 错峰就医与人少时段
 description: 错峰就医与人少时段：周一拥堵测算、下午黄金时段、急诊分级常识与候诊秩序红线。
 category: health
 tier: quality

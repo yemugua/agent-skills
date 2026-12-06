@@ -1,5 +1,5 @@
 ---
-name: zhuyuan-chuangwei-paidui
+name: 住院床位排队与手术排期
 description: 住院床位排队与手术排期：等床位时间测算、择期手术安排、加急申请正规通道与塞红包红线。
 category: health
 tier: quality

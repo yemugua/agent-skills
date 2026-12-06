@@ -1,5 +1,5 @@
 ---
-name: diandongche-yutian-qixing-shixin-guizhe
+name: 电动车雨天骑行守信规则
 description: 电动车雨天骑行守信规则：减速控制/刹车距离/避免积水，含雨天猛捏刹车红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: sijiao-tuik-chutiao-jihsuan-fangfa
+name: 私教退课处理核算方法
 description: 私教退课处理核算方法：课时有效期、退费比例、合同条款与口头承诺退费红线
 tier: quality
 version: 2.0.0

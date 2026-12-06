@@ -1,5 +1,5 @@
 ---
-name: xiaofen-xuefa-jiem
+name: 学法减分与买卖分数
 description: 学法减分与买卖分数：学法减分流程与算例、免分途径盘点、买卖分数违法后果、销分代办红线。
 tier: quality
 version: 2.0.0

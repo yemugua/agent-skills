@@ -1,5 +1,5 @@
 ---
-name: ershou-shouji-yanji
+name: 二手手机验机与避坑
 description: 二手手机验机与避坑：扩容机/魔改机/有锁机识别表+爱思全绿验机步骤+验机宝费用算例+到手价对比
 tier: quality
 version: 2.0.0

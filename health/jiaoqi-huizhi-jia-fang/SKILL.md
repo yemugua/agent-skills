@@ -1,5 +1,5 @@
 ---
-name: jiaoqi-huizhi-jia-fang
+name: 脚气/灰指甲传染与用药
 description: 脚气/灰指甲传染与用药：抗真菌疗程算例+家庭共患预防+诊所vs药店比价+停药复发红线
 tier: quality
 version: 2.0.0

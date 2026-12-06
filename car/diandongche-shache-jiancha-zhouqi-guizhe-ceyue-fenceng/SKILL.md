@@ -1,5 +1,5 @@
 ---
-name: diandongche-shache-jiancha-zhouqi-guizhe-ceyue-fenceng
+name: 电动车刹车检查周期规则策略分层
 description: 电动车刹车检查周期规则策略分层：把手行程/刹车片厚度/异响判断，刹车失灵才想起红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: diandongche-chongdian-fanghuo
+name: 电动车充电与防火
 tier: quality
 version: 2.0.0
 category: home

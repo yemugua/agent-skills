@@ -1,5 +1,5 @@
 ---
-name: sushe-kuaidi-dianshi-shijianbiao-guizhe-ceyue
+name: 宿舍快递点收时间表规则策略
 description: 宿舍快递点收时间表规则策略：代收码/囤积清理/贵重当面签，快递长期囤积红线
 tier: quality
 version: 2.0.0

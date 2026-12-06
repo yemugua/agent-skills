@@ -1,5 +1,5 @@
 ---
-name: hunsha-zu-buyu-bi
+name: 租婚纱 vs 买婚纱 vs 跟妆比价
 description: 租婚纱 vs 买婚纱 vs 跟妆比价：租金档位算例、改衣费陷阱、试纱定金红线、敬酒服搭配省钱方案
 category: finance
 tier: quality

@@ -1,5 +1,5 @@
 ---
-name: kaoyan-xianchang-huowangshang-queren
+name: 考研现场确认/网上确认材料清单与照片要求
 description: 梳理现场确认与网上确认的办理方式、材料清单、证件照规格与审核时限，确保一次通过。
 tier: quality
 version: 2.0.0

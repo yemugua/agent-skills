@@ -1,5 +1,5 @@
 ---
-name: wangluo-pingtai-zhaohui
+name: 平台资金找回
 description: 被骗资金找回：报警材料清单、止付时限与官方渠道，杜绝找黑客追款红线。
 tier: quality
 version: 2.0.0

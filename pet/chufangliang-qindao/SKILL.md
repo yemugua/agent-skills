@@ -1,5 +1,5 @@
 ---
-name: chufangliang-qindao
+name: 处方粮渠道与假货
 description: 处方粮渠道与假货：兽医师开方算例、正规渠道清单、电商假粮辨别、替代粮红线
 tier: quality
 version: 2.0.0

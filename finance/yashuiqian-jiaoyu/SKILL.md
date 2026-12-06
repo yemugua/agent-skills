@@ -1,5 +1,5 @@
 ---
-name: yashuiqian-jiaoyu
+name: 压岁钱怎么给怎么管
 tier: quality
 version: 2.0.0
 source_batch: biz-P18h

@@ -1,5 +1,5 @@
 ---
-name: zhongyati-jicai-baoxiao
+name: 种植牙集采降价与医保报销
 description: 种植牙集采降价与医保报销：含总价算例、可复制话术与红线提醒
 tier: quality
 version: 2.0.0

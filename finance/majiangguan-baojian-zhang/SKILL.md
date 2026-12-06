@@ -1,5 +1,5 @@
 ---
-name: majiangguan-baojian-zhang
+name: 麻将馆包间/茶楼消费账
 description: 麻将馆包间/茶楼消费账：包间费算例、茶水套路识别、自助机收费陷阱与会员卡红线。
 category: finance
 tier: quality

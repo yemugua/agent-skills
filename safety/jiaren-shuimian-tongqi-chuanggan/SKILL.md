@@ -1,5 +1,5 @@
 ---
-name: jiaren-shuimian-tongqi-chuanggan
+name: 家人睡眠通风窗缝：睡前通风煤烟预警与全密闭燃气取暖红线
 description: 睡前通风煤烟预警与全密闭燃气取暖红线（家人睡眠通风窗缝，家庭安全检查/应急操作可执行清单）
 tier: quality
 version: 2.0.0

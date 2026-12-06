@@ -1,5 +1,5 @@
 ---
-name: gaofei-nashui-jisuan
+name: 稿费纳税：酬金所得/优惠算例，漏报追缴红线
 description: 稿酬所得个税计算：减征30%优惠算例、合并计税对比、申报操作步骤，规避漏报被追缴红线。
 tier: quality
 version: 2.0.0

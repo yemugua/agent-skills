@@ -1,5 +1,5 @@
 ---
-name: jingxi-chewhua-shijian-celue-guizhe-jiangju-fenceng
+name: 惊喜策划时间策略规则讲究分层
 description: 惊喜策划时间策略规则讲究分层：保密范围/时机选择/退路预案，发群里漏馅红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: neixiang-haizi-shejiao
+name: 内向孩子社交与校园关系
 category: health
 tier: quality
 version: 2.0.0

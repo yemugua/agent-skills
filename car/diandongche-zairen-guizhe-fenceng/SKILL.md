@@ -1,5 +1,5 @@
 ---
-name: diandongche-zairen-guizhe-fenceng
+name: 电动车载人规则分层
 description: 电动车载人规则分层：成人/儿童/法规差异，含违规载人被罚红线
 tier: quality
 version: 2.0.0

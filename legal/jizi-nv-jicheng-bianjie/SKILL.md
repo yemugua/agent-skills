@@ -1,5 +1,5 @@
 ---
-name: jizi-nv-jicheng-bianjie
+name: 继子女继承权与抚养义务认定
 description: 继子女继承权与抚养义务认定：形成扶养关系判定、遗产份额算例、赡养义务边界
 category: legal
 tier: quality

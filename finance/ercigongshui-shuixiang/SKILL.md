@@ -1,5 +1,5 @@
 ---
-name: ercigongshui-shuixiang
+name: 二次供水与水箱清洗
 category: finance
 description: 二次供水与水箱清洗：精品实操指南，含算例、话术与红线。
 tier: quality

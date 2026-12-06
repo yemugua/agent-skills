@@ -1,5 +1,5 @@
 ---
-name: gou-jianshi-luanshi
+name: 狗捡食拒食训练与中毒急救
 category: health
 description: 狗捡食拒食训练与中毒急救：拒食训练步骤、户外捡食风险、中毒症状表与就医费用算例
 tier: quality

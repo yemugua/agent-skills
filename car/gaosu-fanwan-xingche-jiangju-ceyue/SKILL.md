@@ -1,5 +1,5 @@
 ---
-name: gaosu-fanwan-xingche-jiangju-ceyue
+name: 高速返程行车讲究策略
 description: 高速返程行车讲究策略：错峰出发、疲劳驾驶预警信号、服务区休整节奏，连续开4小时不休息的红线。
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: jibing-fuyin-zhengming
+name: 病历复印与诊断证明办理
 category: tool
 title: 病历复印与诊断证明办理
 tier: quality

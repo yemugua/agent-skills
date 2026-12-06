@@ -1,5 +1,5 @@
 ---
-name: dacu-shijian-taocan-zengpin-biijia-guizhe
+name: 大促时段套餐赠品比价规则
 description: 大促时段套餐赠品比价规则
 tier: quality
 version: 2.0.0

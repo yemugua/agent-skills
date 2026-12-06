@@ -1,5 +1,5 @@
 ---
-name: reshuiqi-gandiao-guizhe-fenceng-ceyue-jiangju-shixin
+name: 电热水器断电使用规则分层策略讲究
 description: 电热水器断电使用规则分层策略讲究：洗澡断电/温控设置/长期外出断电，通电边烧边洗红线
 tier: quality
 version: 2.0.0

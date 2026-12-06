@@ -1,5 +1,5 @@
 ---
-name: liuxue-diy-shenqing
+name: DIY留学申请时间线与网申系统操作指南
 category: education
 description: DIY留学申请时间线与网申系统操作指南，规避中介保offer陷阱。
 tier: quality

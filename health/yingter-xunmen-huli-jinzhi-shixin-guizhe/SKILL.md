@@ -1,5 +1,5 @@
 ---
-name: yingter-xunmen-huli-jinzhi-shixin-guizhe
+name: 婴儿囟门护理禁忌守信规则
 description: 婴儿囟门护理禁忌守信规则：清洗力度/碰撞防护/闭合时间，严禁用力按压
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: shouji-beifen-liangzhong-fangfa-duibi-guizhe
+name: 手机备份两种方法对比规则
 description: 手机备份两种方法对比规则
 tier: quality
 version: 2.0.0

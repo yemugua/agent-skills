@@ -1,5 +1,5 @@
 ---
-name: xiechong-chuxing-gongyuan
+name: 携宠进公园与餐厅
 description: 携宠进公园与餐厅：携宠入内规定，犬只不牵绳红线
 tier: quality
 version: 2.0.0

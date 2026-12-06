@@ -1,5 +1,5 @@
 ---
-name: yanzhengma-hongzha-yingdui
+name: 验证码轰炸与短信轰炸应对
 category: legal
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: jifen-yongzhen-huixue
+name: 信用卡积分防过期与回血
 category: finance
 description: 信用卡积分防过期与回血：各银行过期规则、兑换比价算例、积分合家合并与黄牛收积分风险红线。
 tier: quality

@@ -1,5 +1,5 @@
 ---
-name: shouji-pingmu-shiyong
+name: 屏幕使用时间管理
 description: 屏幕使用时间管理：专注模式/未成年人保护，卸载监控软件红线
 tier: quality
 version: 2.0.0

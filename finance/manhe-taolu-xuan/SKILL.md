@@ -1,5 +1,5 @@
 ---
-name: manhe-taolu-xuan
+name: 盲盒潮玩隐藏款理性消费与倒卖账
 category: finance
 description: 盲盒/潮玩理性消费：隐藏款概率表、端盒vs单抽算例、二手行情波动与退坑出法。
 tier: quality

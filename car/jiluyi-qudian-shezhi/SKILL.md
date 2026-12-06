@@ -1,5 +1,5 @@
 ---
-name: jiluyi-qudian-shezhi
+name: 记录仪取电设置：停车监控/保险盒取电
 description: 行车记录仪取电方式对比与设置：停车监控、保险盒降压线、阅读灯取电，私改电路保险失效红线。
 tier: quality
 version: 2.0.0

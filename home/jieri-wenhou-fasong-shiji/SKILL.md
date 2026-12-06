@@ -1,5 +1,5 @@
 ---
-name: jieri-wenhou-fasong-shiji
+name: 节日问候发送时机
 description: 群发个性化/回复礼仪，复制粘贴群发红线
 tier: quality
 version: 2.0.0

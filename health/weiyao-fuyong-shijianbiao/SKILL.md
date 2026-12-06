@@ -1,5 +1,5 @@
 ---
-name: weiyao-fuyong-shijianbiao
+name: 胃药服用时间表
 description: 胃药服用时间表：抑酸剂、胃黏膜保护剂、促动力药的饭前饭后规则与常见联用错误。
 tier: quality
 version: 2.0.0

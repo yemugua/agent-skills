@@ -1,5 +1,5 @@
 ---
-name: zhangdan-daiban-shouquan-fangfan
+name: 账单代办授权防范
 description: 子女代管账单前的授权设置：亲情卡限额、代扣开关排查，防止无限额代扣。
 tier: quality
 version: 2.0.0

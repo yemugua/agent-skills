@@ -1,5 +1,5 @@
 ---
-name: kongtiao-zhire-pengwo-shijianbiao
+name: 空调制热把握时间表
 description: 空调制热把握时间表：开机预热时长/电辅热使用时机/温差设置电费算例，辅热整夜常开不关红线
 tier: quality
 version: 2.0.0

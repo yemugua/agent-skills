@@ -1,5 +1,5 @@
 ---
-name: erke-fashao-chuli-jiein
+name: 儿童发烧家庭处理节奏
 description: 儿童发烧家庭处理节奏：物理降温正确做法、退烧药使用时机表、捂汗退烧红线与就医信号
 tier: quality
 version: 2.0.0

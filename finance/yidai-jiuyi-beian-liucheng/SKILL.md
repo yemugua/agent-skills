@@ -1,5 +1,5 @@
 ---
-name: yidai-jiuyi-beian-liucheng
+name: 异地就医备案与直接结算
 category: finance
 title: 异地就医备案与直接结算
 tier: quality

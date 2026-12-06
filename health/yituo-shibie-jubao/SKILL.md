@@ -1,5 +1,5 @@
 ---
-name: yituo-shibie-jubao
+name: 医托套路识别与举报
 description: 医托套路识别与举报：常见话术拆解、假专家识别、正规科室核实方法与被拉客应对红线。
 category: health
 tier: quality

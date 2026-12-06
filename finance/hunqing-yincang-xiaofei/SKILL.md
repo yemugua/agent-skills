@@ -1,5 +1,5 @@
 ---
-name: hunqing-yincang-xiaofei
+name: 婚庆公司隐形消费拆解
 description: 婚庆公司隐形消费拆解：报价单逐项算例、四大金刚单订 vs 套餐、加项话术反制、定金比例红线
 category: finance
 tier: quality

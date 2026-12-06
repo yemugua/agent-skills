@@ -1,5 +1,5 @@
 ---
-name: reshuiqi-xizao-shunxu-duandian-guizhe
+name: 热水器洗澡顺序断电规则：先断电、后洗澡、洗完关
 description: 电热水器洗澡顺序断电规则：先断电再洗、温控设置、洗后关闭流程，杜绝边加热边洗的漏电风险，附耗电核算
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: zhaoyin-shouquan-kaicha
+name: 噪音扰民取证与报警：把楼上吵闹的邻居告到消停
 description: 噪音扰民取证与报警：噪音取证算例、检测标准、110报警、调解红线
 tier: quality
 version: 2.0.0

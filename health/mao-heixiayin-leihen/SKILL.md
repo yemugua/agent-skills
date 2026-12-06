@@ -1,5 +1,5 @@
 ---
-name: mao-heixiayin-leihen
+name: 黑下巴泪痕与日常护理
 category: health
 description: 黑下巴泪痕与日常护理：成因表、护理产品价差算例、擦洗步骤与就医信号
 tier: quality

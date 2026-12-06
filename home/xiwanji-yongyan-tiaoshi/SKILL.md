@@ -1,5 +1,5 @@
 ---
-name: xiwanji-yongyan-tiaoshi
+name: 洗碗机用盐与亮碟剂
 description: 洗碗机用盐与亮碟剂：要点、费用算例与避坑红线。
 tier: quality
 version: 2.0.0

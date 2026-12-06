@@ -1,5 +1,5 @@
 ---
-name: chainuan-zhuche-dan
+name: 柴油驻车加热器（柴暖）安装与使用成本账
 description: 柴油驻车加热器安装与使用成本：柴暖油耗算例、安装价差、年检合规
 tier: quality
 version: 2.0.0

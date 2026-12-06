@@ -3,7 +3,7 @@ tier: quality
 version: 2.0.0
 source_batch: biz-P15c
 category: health
-name: feiyan-miao-jiadao
+name: 中老年疫苗接种账
 description: 中老年疫苗接种账：肺炎/流感/带状疱疹疫苗价格算例、接种优先级、免费与自费差异与禁忌红线。
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: renvigongxue-yi-zhuo
+name: 人体工学椅与升降桌选购：久坐腰痛成因、价差算例与千元万元区别
 category: finance
 tier: quality
 version: 2.0.0

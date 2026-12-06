@@ -1,5 +1,5 @@
 ---
-name: wangyueche-jiajia-weiquan
+name: 网约车动态加价与绕路维权：溢价看得懂、绕路有证据、退款有期限
 category: finance
 tier: quality
 version: 2.0.0

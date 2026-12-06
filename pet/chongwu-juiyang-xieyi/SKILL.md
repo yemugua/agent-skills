@@ -1,5 +1,5 @@
 ---
-name: chongwu-juiyang-xieyi
+name: 宠物寄养协议
 description: 宠物寄养协议：饮食/医疗授权条款，紧急联系缺失红线
 tier: quality
 version: 2.0.0

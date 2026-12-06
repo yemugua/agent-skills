@@ -1,5 +1,5 @@
 ---
-name: yizhu-liqu-yuoshu
+name: 遗嘱类型与效力
 category: legal
 description: 遗嘱类型与效力：自书/代书/打印/录音/公证遗嘱要件对照表、预立遗嘱流程与费用算例、形式瑕疵导致失效的红线。
 tier: quality

@@ -1,5 +1,5 @@
 ---
-name: baitan-jinhuo-qudao
+name: 摆摊进货渠道：1688对比本地批发市场，起订量与样品测试一次搞懂
 description: 摆摊进货渠道对比与成本核算：1688与本地批发市场怎么选，起订量怎么谈，样品测试怎么做，含补货公式与尾货红线
 tier: quality
 version: 2.0.0

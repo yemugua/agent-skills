@@ -1,5 +1,5 @@
 ---
-name: chongwu-yifu-shiying-panduan
+name: 宠物衣服适宜判断
 description: 宠物衣服适宜判断：短毛/低温/皮肤保护，长期穿衣捂皮肤红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: hunli-zhici-moban
+name: 婚礼致辞与誓词创作
 description: 婚礼致辞与誓词创作：新郎/父亲致辞算例结构、誓词个性化、忘词预案，附可复制模板与红线提醒。
 category: wedding
 tier: quality

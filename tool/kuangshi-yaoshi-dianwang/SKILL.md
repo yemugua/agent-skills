@@ -1,5 +1,5 @@
 ---
-name: kuangshi-yaoshi-dianwang
+name: 全屋WiFi组网与面板AP选型
 category: tool
 description: 全屋WiFi组网与面板AP选型：AC+AP vs Mesh 成本算例、弱电箱改造清单、宽带入户改桥接协商话术。
 tier: quality

@@ -1,5 +1,5 @@
 ---
-name: chengren-gaokao-baoming-liucheng
+name: 成人高考报名流程
 description: 成人高考报名流程：时间轴/现场确认，替考红线
 tier: quality
 version: 2.0.0

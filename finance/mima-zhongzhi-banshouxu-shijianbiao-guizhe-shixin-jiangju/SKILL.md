@@ -1,5 +1,5 @@
 ---
-name: mima-zhongzhi-banshouxu-shijianbiao-guizhe-shixin-jiangju
+name: 密码重置办手续时间表规则守信讲究
 description: 密码重置办手续时间表规则守信讲究：柜面重置/线上验证/预留手机，重置密码后不改绑定手机红线
 tier: quality
 version: 2.0.0

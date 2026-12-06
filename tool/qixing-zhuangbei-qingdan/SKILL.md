@@ -1,5 +1,5 @@
 ---
-name: qixing-zhuangbei-qingdan
+name: 骑行入门的钱，80%花在头盔和三小件就够——先按清单配齐安全
 category: tool
 description: 骑行装备：头盔/手套/尾灯必备清单、入门vs进阶算例、夜骑安全红线，首套不花冤枉钱。
 tier: quality

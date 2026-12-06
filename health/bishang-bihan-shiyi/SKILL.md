@@ -1,5 +1,5 @@
 ---
-name: bishang-bihan-shiyi
+name: 避寒避暑旅居地选择与健康准备
 description: 避寒避暑旅居地选择与健康准备：候鸟人群慢病备药清单、气候适应期、异地就医备案衔接、水土不服应对
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: naiping-xiaodu-yongpin
+name: 奶瓶消毒/吸奶器等母婴小家电选购
 description: 奶瓶消毒/吸奶器等母婴小家电选购：设备价格算例、必买与可省清单、二手吸奶器红线、背奶成本账
 category: finance
 tier: quality

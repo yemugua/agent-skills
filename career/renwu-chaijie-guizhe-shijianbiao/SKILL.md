@@ -1,5 +1,5 @@
 ---
-name: renwu-chaijie-guizhe-shijianbiao
+name: 任务拆解规则与时间表：目标倒推 / 里程碑 / 日清单
 description: 任务拆解规则时间表：目标倒推/里程碑/日清单，大任务直接开干红线
 tier: quality
 version: 2.0.0

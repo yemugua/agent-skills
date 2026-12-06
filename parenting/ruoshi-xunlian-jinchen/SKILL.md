@@ -1,5 +1,5 @@
 ---
-name: ruoshi-xunlian-jinchen
+name: 弱视儿童遮盖训练进程管理
 description: 弱视儿童遮盖训练进程管理：分龄遮盖时长标准、复查节点提醒、疗效追踪与放弃治疗红线
 tier: quality
 version: 2.0.0

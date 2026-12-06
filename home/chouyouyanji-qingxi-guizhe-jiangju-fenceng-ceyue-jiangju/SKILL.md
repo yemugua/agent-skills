@@ -1,5 +1,5 @@
 ---
-name: chouyouyanji-qingxi-guizhe-jiangju-fenceng-ceyue-jiangju
+name: 抽油烟机清洗规则讲究分层守信
 description: 抽油烟机清洗规则讲究分层守信：滤网浸泡/忌自拆电机/去油剂选型，油网重到滴油才洗红线
 tier: quality
 version: 2.0.0

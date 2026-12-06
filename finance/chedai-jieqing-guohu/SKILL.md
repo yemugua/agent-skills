@@ -3,7 +3,7 @@ tier: quality
 version: 2.0.0
 source_batch: biz-P19r
 category: finance
-name: chedai-jieqing-guohu
+name: 贷款车过户与继承：未解押不能过户
 description: 贷款车过户与继承：未解押不能过户，继承解押路径
 ---
 

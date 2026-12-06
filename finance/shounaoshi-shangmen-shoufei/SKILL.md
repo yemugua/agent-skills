@@ -1,5 +1,5 @@
 ---
-name: shounaoshi-shangmen-shoufei
+name: 整理师上门服务收费与效果
 category: finance
 tier: quality
 version: 2.0.0

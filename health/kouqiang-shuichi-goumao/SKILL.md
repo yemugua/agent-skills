@@ -1,5 +1,5 @@
 ---
-name: kouqiang-shuichi-goumao
+name: 狗猫刷牙与口腔护理
 category: health
 tier: quality
 version: 2.0.0

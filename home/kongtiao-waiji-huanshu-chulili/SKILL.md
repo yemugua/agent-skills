@@ -1,5 +1,5 @@
 ---
-name: kongtiao-waiji-huanshu-chulili
+name: 空调外机化霜处理
 description: 空调外机化霜处理：制热暂停属正常/清理外机遮挡/故障判断标准，化霜时手动关机红线
 tier: quality
 version: 2.0.0

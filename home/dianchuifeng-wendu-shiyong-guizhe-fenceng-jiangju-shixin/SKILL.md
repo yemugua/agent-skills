@@ -1,5 +1,5 @@
 ---
-name: dianchuifeng-wendu-shiyong-guizhe-fenceng-jiangju-shixin
+name: 电吹风温度使用讲究守信
 description: 电吹风温度使用规则分层讲究守信：档位距离/风嘴用途/冷风定型，高温贴头皮吹伤发质红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: kongtiao-shendu-qingxi-zhouqi
+name: 空调深度清洁周期
 description: 空调深度清洁周期：蒸发器散热片每年清洗时机/自洗与请人分工/价格对比，只洗滤网当深度清洁红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: shouji-jinhui-qingli-shunxu
+name: 手机进灰清理顺序
 description: 手机进灰清理顺序：听筒/充电口/镜头，用针猛捅充电口红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: jichang-tingche-yuding-duibi-ceyue
+name: 机场停车预订对比策略
 description: 机场停车预订对比策略：官方停车场vs第三方、接驳时长核算、提前预订价格对比，到现场付全价的红线。
 tier: quality
 version: 2.0.0

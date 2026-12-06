@@ -1,5 +1,5 @@
 ---
-name: zhiye-jineng-butie-bijiao
+name: 技能提升vs职业培训补贴
 category: finance
 tier: quality
 version: 2.0.0

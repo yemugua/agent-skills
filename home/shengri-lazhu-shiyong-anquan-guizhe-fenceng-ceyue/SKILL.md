@@ -1,5 +1,5 @@
 ---
-name: shengri-lazhu-shiyong-anquan-guizhe-fenceng-ceyue
+name: 生日蜡烛使用安全规则分层策略
 description: 生日蜡烛使用安全规则分层策略：儿童距离/明火看护/吹灭方式，蜡烛引燃装饰红线
 tier: quality
 version: 2.0.0

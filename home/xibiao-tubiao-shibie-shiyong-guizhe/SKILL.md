@@ -1,5 +1,5 @@
 ---
-name: xibiao-tubiao-shibie-shiyong-guizhe
+name: 洗标图标识别使用规则
 description: 洗标图标识别使用规则：水温、漂白、熨烫标志，不看洗标直接机洗红线
 tier: quality
 version: 2.0.0

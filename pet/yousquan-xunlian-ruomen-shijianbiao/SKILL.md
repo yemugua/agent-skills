@@ -1,5 +1,5 @@
 ---
-name: yousquan-xunlian-ruomen-shijianbiao
+name: 幼犬训练入门时间表（宠物饲养）
 description: 幼犬训练入门时间表（宠物饲养）
 tier: quality
 version: 2.0.0

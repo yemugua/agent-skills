@@ -1,5 +1,5 @@
 ---
-name: licaichanpin-danbao-shuohuang
+name: 2022年资管新规全面落地后，银行理财全部转为净值型，法律上
 tier: quality
 version: 2.0.0
 category: finance

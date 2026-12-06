@@ -1,5 +1,5 @@
 ---
-name: jiacai-yile-baoxiao
+name: 甲乙类药与自费药报销账
 category: finance
 title: 甲乙类药与自费药报销账
 tier: quality

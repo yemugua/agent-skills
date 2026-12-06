@@ -1,5 +1,5 @@
 ---
-name: wuye-qianfei-shuibu
+name: 物业催缴欠费与限水断电：欠多少、能不能抗辩、断电违不违法
 description: 物业催缴欠费与限水断电：欠费诉讼算例、服务不达标抗辩、断水断电违法、滞纳金红线
 tier: quality
 version: 2.0.0

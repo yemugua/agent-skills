@@ -1,5 +1,5 @@
 ---
-name: guzi-chigu-huandai
+name: 吃谷入坑与痛包预算
 category: video
 description: 吧唧/立牌/色纸价位表、痛包DIY预算、代购跑路红线
 tier: quality

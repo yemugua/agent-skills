@@ -1,5 +1,5 @@
 ---
-name: biqi-xuanze-nianling-guizhe-shixin-jiangju-fenceng-ceyue
+name: 笔具选择：年龄分层规则
 description: 笔具选择年龄规则守信讲究分层：握笔胶套/铅笔型号/中性笔粗细，幼儿园用细杆钢笔红线
 tier: quality
 version: 2.0.0

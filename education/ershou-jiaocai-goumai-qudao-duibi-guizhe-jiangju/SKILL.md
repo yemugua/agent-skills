@@ -1,5 +1,5 @@
 ---
-name: ershou-jiaocai-goumai-qudao-duibi-guizhe-jiangju
+name: 二手教材购买渠道对比规则讲究
 description: 二手教材购买渠道对比规则讲究：学长群/平台比价/笔记价值，买错版本书线
 tier: quality
 version: 2.0.0

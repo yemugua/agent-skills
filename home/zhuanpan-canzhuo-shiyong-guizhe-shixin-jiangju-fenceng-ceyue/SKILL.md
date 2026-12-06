@@ -1,5 +1,5 @@
 ---
-name: zhuanpan-canzhuo-shiyong-guizhe-shixin-jiangju-fenceng-ceyue
+name: 转盘餐桌使用规则：分层守信与讲究策略
 description: 转盘顺时针慢转、他人夹菜停转、公筷优先的分层规则与话术
 tier: quality
 version: 2.0.0

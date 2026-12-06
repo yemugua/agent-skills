@@ -3,7 +3,7 @@ tier: quality
 version: 2.0.0
 source_batch: biz-P15p
 category: finance
-name: shiliao-baocun-lengdong
+name: 食材保存与解冻正确方法
 title: 食材保存与解冻正确方法
 ---
 

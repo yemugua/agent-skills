@@ -1,5 +1,5 @@
 ---
-name: yijiandaifa-wuhuoyuan
+name: 一件代发与无货源模式真实利润
 description: 一件代发与无货源模式真实利润：客单价/退货率算例+1688选品+平台规则红线，别只看宣传价差
 category: finance
 tier: quality

@@ -1,5 +1,5 @@
 ---
-name: kaoyan-shuxue-cuoti-gonglue-guizhe-shixin-jiangju-fenceng
+name: 考研数学错题处理攻略，按错题本方法、基础题优先、模拟限时分层，眼高手低只攻难题是失分主因。
 description: 考研数学错题处理攻略，按错题本方法、基础题优先、模拟限时分层，眼高手低只攻难题是失分主因。
 tier: quality
 version: 2.0.0

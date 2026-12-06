@@ -1,5 +1,5 @@
 ---
-name: chongfengyi-xi-dian-fangfa-jiangju-shixin-guizhe
+name: 冲锋衣洗点方法讲究守新规则
 description: 冲锋衣洗点方法讲究守新规则：中性洗剂、防水涂层保护、机洗禁忌全流程，教你不洗坏防水膜，洗后如何恢复防泼水性能。
 tier: quality
 version: 2.0.0

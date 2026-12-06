@@ -1,5 +1,5 @@
 ---
-name: hunli-yusuan-chaohi
+name: 婚礼预算表与超支撑点
 description: 婚礼预算表与超支撑点：分项预算模板、超支常见项算例、婚礼贷风险、止损决策红线
 category: finance
 tier: quality

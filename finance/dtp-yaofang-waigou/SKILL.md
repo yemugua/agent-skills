@@ -1,5 +1,5 @@
 ---
-name: dtp-yaofang-waigou
+name: 外购处方与DTP药房购药
 category: finance
 title: 外购处方与DTP药房购药
 tier: quality

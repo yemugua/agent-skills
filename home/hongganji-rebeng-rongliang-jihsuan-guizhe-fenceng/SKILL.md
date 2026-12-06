@@ -1,5 +1,5 @@
 ---
-name: hongganji-rebeng-rongliang-jihsuan-guizhe-fenceng
+name: 烘干机热泵容量分层
 description: 烘干机热泵容量核算规则分层：家庭人口/堆叠安装/能耗对比，选小容量反复烘红线
 tier: quality
 version: 2.0.0

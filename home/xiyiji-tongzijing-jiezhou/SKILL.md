@@ -1,5 +1,5 @@
 ---
-name: xiyiji-tongzijing-jiezhou
+name: 洗衣机桶自净节奏
 description: 洗衣机桶自净节奏：每月自清洁、滤网清理、留门通风，一年不洗桶红线
 tier: quality
 version: 2.0.0

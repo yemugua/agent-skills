@@ -1,5 +1,5 @@
 ---
-name: puhuibao-canshen
+name: 惠民保/普惠保值不值得投的判断方法
 category: finance
 tier: quality
 version: 2.0.0

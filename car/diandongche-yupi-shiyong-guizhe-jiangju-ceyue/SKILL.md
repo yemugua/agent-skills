@@ -1,5 +1,5 @@
 ---
-name: diandongche-yupi-shiyong-guizhe-jiangju-ceyue
+name: 电动车雨披使用规则讲究策略
 description: 电动车雨披使用规则讲究策略：尺寸选大不选小/不遮后视/收车晾晒，雨天披着全遮头红线
 tier: quality
 version: 2.0.0

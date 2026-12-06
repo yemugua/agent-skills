@@ -1,5 +1,5 @@
 ---
-name: lingyang-xieyi-fanzha
+name: 领养协议与假领养骗局：要点、算例与解约红线
 description: 领养协议与假领养骗局：含可执行步骤、精确金额算例与可复制话术，附红线合规提醒。
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: laoren-bugai-shijianbiao-shixin
+name: 老人补钙时间表守信
 description: 老人补钙时间表守信：钙剂什么时候吃吸收最好、维生素D怎么搭配、骨密度多久查一次，都说清楚，并守住"大把补钙当万能"的红线。
 tier: quality
 version: 2.0.0

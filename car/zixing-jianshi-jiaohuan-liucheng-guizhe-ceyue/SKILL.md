@@ -1,5 +1,5 @@
 ---
-name: zixing-jianshi-jiaohuan-liucheng-guizhe-ceyue
+name: 自行协商快处流程规则策略
 description: 自行协商快处流程规则策略：快处APP/责任认定书/撤离现场，小事故堵路等交警红线
 tier: quality
 version: 2.0.0

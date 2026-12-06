@@ -1,5 +1,5 @@
 ---
-name: cunkuan-lixl-lixisuan-fangfa-jiangju-guizhe-ceyue
+name: 存款利息利息算法讲究规则策略
 description: 存款利息利息算法讲究规则策略：单利复利/活期定期差异/结息日，以为活期也有高息红线
 tier: quality
 version: 2.0.0

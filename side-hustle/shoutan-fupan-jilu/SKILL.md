@@ -1,5 +1,5 @@
 ---
-name: shoutan-fupan-jilu
+name: 收摊复盘记录：销量客流天气记录表
 description: 收摊复盘记录：销量客流天气记录表
 tier: quality
 version: 2.0.0

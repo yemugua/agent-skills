@@ -1,5 +1,5 @@
 ---
-name: ertong-jiaoyu-jijin-dingji-celue
+name: 儿童教育基金定存策略
 description: 儿童教育基金定存策略：起点早/定投纪律/到期匹配，追涨杀跌红线
 tier: quality
 version: 2.0.0

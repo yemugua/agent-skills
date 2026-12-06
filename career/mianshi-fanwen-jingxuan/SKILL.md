@@ -1,5 +1,5 @@
 ---
-name: mianshi-fanwen-jingxuan
+name: 反问环节精选
 description: 反问环节精选：团队、成长、考核三类高质量反问问题清单与使用方法，避免只问薪资假期。
 tier: quality
 version: 2.0.0

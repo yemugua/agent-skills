@@ -1,5 +1,5 @@
 ---
-name: canyin-banzheng-liucheng
+name: 餐饮开店办证顺序：执照→食品经营许可→消防，顺序错了白花钱
 description: 餐饮开店办证正确顺序：营业执照、食品经营许可证、消防及环保备案的先后关系，含时间线与中介代办红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: wuzhudeng-dianwei-buju
+name: 无主灯点位布置：筒射灯间距/色温/防眩光，电工费用算例
 description: 无主灯点位布置：筒射灯间距/色温/防眩光，电工费用算例
 tier: quality
 version: 2.0.0

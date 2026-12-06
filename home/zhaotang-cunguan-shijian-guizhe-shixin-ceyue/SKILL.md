@@ -1,5 +1,5 @@
 ---
-name: zhaotang-cunguan-shijian-guizhe-shixin-ceyue
+name: 灶糖存管时间规则守信策略
 description: 灶糖存管时间规则守信策略：购买时机、防化保存、分享分寸，避免供台久放招虫
 tier: quality
 version: 2.0.0

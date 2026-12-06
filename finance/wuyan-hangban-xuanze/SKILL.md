@@ -1,5 +1,5 @@
 ---
-name: wuyan-hangban-xuanze
+name: 红眼航班与错峰低价出行
 category: finance
 description: 红眼航班与错峰低价：红眼航班算例、错峰日历、行李费与安全风险红线。
 tier: quality

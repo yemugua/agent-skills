@@ -1,5 +1,5 @@
 ---
-name: chexian-zhonglei-eodu
+name: 车险种类与额度：买对不买多，额度买够才叫保险
 category: finance
 description: 车险种类与额度：交强险算例、三者额度、车损险、医保外责任险与出险涨保费红线
 tier: quality

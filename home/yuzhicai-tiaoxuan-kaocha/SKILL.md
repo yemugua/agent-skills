@@ -1,5 +1,5 @@
 ---
-name: yuzhicai-tiaoxuan-kaocha
+name: 预制菜挑选考察
 description: 预制菜挑选考察：配料表/复热方式/存储把关，规避三无预制菜
 tier: quality
 version: 2.0.0

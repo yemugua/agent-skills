@@ -1,5 +1,5 @@
 ---
-name: ertong-yachi-wougou-fengbi-shiji-guizhe-ceyue
+name: 儿童牙齿窝沟封闭时机规则策略
 description: "儿童牙齿窝沟封闭时机规则策略：六龄齿/乳磨牙/复查周期，长蛀牙才想起红线"
 tier: quality
 version: 2.0.0

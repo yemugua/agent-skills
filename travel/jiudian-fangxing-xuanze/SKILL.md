@@ -1,5 +1,5 @@
 ---
-name: jiudian-fangxing-xuanze
+name: 酒店房型选择
 description: 含早价差值不值、升级房型怎么算账、无窗房和虚假房型的常见套路
 tier: quality
 category: travel

@@ -1,5 +1,5 @@
 ---
-name: shuinyan-ercidahuo
+name: 水淹车定损与二次打火后果处置
 description: 水淹车定损与二次打火后果处置：水淹等级判定、定损流程、二次打火拒赔红线、残值处置算例
 tier: quality
 version: 2.0.0

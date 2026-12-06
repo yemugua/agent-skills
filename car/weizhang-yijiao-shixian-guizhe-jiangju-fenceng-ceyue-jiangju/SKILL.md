@@ -1,5 +1,5 @@
 ---
-name: weizhang-yijiao-shixian-guizhe-jiangju-fenceng-ceyue-jiangju
+name: 违章缴缴时限分层守信
 description: 违章缴缴时限规则讲究分层守信：滞纳金规则/复核申诉/异地缴款
 tier: quality
 version: 2.0.0

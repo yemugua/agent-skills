@@ -1,5 +1,5 @@
 ---
-name: yanxi-yanqi-tuiding
+name: 宴席延期/取消与退费
 category: finance
 description: 宴席延期/取消与退费：不可抗力退桌算例、改期谈判话术、订金与定金区别与全损红线
 tier: quality

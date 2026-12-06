@@ -1,5 +1,5 @@
 ---
-name: yingter-dabian-guancha-changjian-yichang-jiangju-guizhe
+name: 婴儿大便观察常见异常讲究规则
 description: 婴儿大便观察常见异常讲究规则：看颜色/性状/次数变化，严禁用成人标准判断
 tier: quality
 version: 2.0.0

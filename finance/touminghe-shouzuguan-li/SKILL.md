@@ -1,5 +1,5 @@
 ---
-name: touminghe-shouzuguan-li
+name: 透明盒/标签收纳系统成本
 category: finance
 tier: quality
 version: 2.0.0

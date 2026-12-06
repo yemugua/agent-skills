@@ -1,5 +1,5 @@
 ---
-name: nai-cha-he-huo-fang-keng
+name: 奶茶餐饮合伙开店：股权、出资、退出三件事，签约前必须写死
 description: 奶茶餐饮合伙开店避坑：股权分配、出资方式、退出条款怎么写，含出资比例算例与口头合伙红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: dianreqi-dianre-yidengji
+name: 电热毯安全使用：档位、预热、人群禁忌
 tier: quality
 version: 2.0.0
 category: home

@@ -1,5 +1,5 @@
 ---
-name: taiyangjing-pianguang
+name: 太阳镜偏光镜选购
 description: 太阳镜/偏光镜选购：UV400标准、偏光vs普通价差算例与劣质墨镜红线
 tier: quality
 version: 2.0.0

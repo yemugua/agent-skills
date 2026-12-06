@@ -1,5 +1,5 @@
 ---
-name: shuifei-jieti-yichang
+name: 阶梯水价与水费异常
 category: finance
 description: 阶梯水价与水费异常：精品实操指南，含算例、话术与红线。
 tier: quality

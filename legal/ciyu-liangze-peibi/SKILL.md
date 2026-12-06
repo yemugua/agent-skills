@@ -1,5 +1,5 @@
 ---
-name: ciyu-liangze-peibi
+name: 主责同责次责赔偿比例
 description: 主责同责次责赔偿比例：责任比例表、交强险与三者险分担算例、复核申请流程
 tier: quality
 version: 2.0.0

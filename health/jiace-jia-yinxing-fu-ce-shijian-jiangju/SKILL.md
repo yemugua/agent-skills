@@ -1,5 +1,5 @@
 ---
-name: jiace-jia-yinxing-fu-ce-shijian-jiangju
+name: 检测假阴性复测时间讲究
 description: 检测假阴性复测时间讲究
 tier: quality
 version: 2.0.0

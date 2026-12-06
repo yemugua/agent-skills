@@ -1,5 +1,5 @@
 ---
-name: kongtiao-loushui-paicha-shunxu
+name: 空调漏水排查顺序
 description: 空调漏水排查顺序：排水管堵塞/滤网脏堵/安装坡度自查流程与报修话术，直接换整机加钱红线
 tier: quality
 version: 2.0.0

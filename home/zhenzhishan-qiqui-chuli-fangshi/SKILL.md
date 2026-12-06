@@ -1,5 +1,5 @@
 ---
-name: zhenzhishan-qiqui-chuli-fangshi
+name: 针织衫起球处理方式
 description: 针织衫起球处理方式：毛球修剪器/手捡/洗涤翻面，用手硬拽毛球红线
 tier: quality
 version: 2.0.0

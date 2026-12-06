@@ -1,5 +1,5 @@
 ---
-name: tuiqian-fei-yuding-guizhe-tiushi
+name: 退签费用与预订规则提示
 description: 退签费用与预订规则提示：改签窗口、退票阶梯费率，避免临近改签亏手续费。
 tier: quality
 version: 2.0.0

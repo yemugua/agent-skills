@@ -1,5 +1,5 @@
 ---
-name: huapen-xuangou-cailiao-duibi-guizhe-ceyue-fenceng
+name: 花盆选购材料对比规则策略分层
 description: 花盆选购材料对比规则策略分层：陶盆透气/塑料轻便/托盘配套，只看颜值不选透气红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: shiipei-genzhang-jiangjie
+name: 水培根系讲解
 description: 水培植物根系养护：换水频率与营养液浓度讲解，水位过高红线。
 tier: quality
 version: 2.0.0

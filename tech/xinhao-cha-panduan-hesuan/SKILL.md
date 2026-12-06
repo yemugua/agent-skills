@@ -1,5 +1,5 @@
 ---
-name: xinhao-cha-panduan-hesuan
+name: 手机信号差
 description: 手机信号差，按「SIM卡→手机基带→运营商」三层排查，先用0元手段定位问题在哪一层，再决定花不花钱，避免白买信号放大器
 tier: quality
 version: 2.0.0

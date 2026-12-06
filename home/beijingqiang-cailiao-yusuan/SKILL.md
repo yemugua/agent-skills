@@ -1,5 +1,5 @@
 ---
-name: beijingqiang-cailiao-yusuan
+name: 电视背景墙材料预算：木饰面/岩板/乳胶漆造型价差，防翻车
 description: 电视背景墙材料预算：木饰面/岩板/乳胶漆造型价差，防翻车
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: minsuxuan-fang-chaxiang
+name: 民宿选房差评怎么读
 description: 民宿差评里藏着刷评痕迹、卫生真相和位置造假，学会反着读广告
 tier: quality
 category: travel

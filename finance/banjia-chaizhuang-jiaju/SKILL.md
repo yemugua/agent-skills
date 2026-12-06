@@ -1,5 +1,5 @@
 ---
-name: banjia-chaizhuang-jiaju
+name: 搬家拆装家具与空调拆装费用
 category: finance
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: ct-zengqiang-xuanke
+name: CT平扫vs增强vs核磁检查选择
 category: tool
 description: CT平扫vs增强vs核磁检查选择：辐射量对比、增强剂风险、自费比例算例。
 tier: quality

@@ -1,5 +1,5 @@
 ---
-name: xuesheng-piao-renzheng-shiyong-guizhe
+name: 学生票认证与使用规则
 description: 学生票认证与使用规则：优惠区间、核验次数、资质条件，禁止借用他人证件购票。
 tier: quality
 version: 2.0.0

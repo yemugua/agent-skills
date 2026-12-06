@@ -1,5 +1,5 @@
 ---
-name: neitui-qingluo-shixin-liucheng-guizhe
+name: 内推请托守信
 description: 内推请托守信流程规则：关系铺垫/进展同步/感谢回馈，拿了内推就失联红线
 tier: quality
 version: 2.0.0

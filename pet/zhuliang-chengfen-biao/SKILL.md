@@ -1,5 +1,5 @@
 ---
-name: zhuliang-chengfen-biao
+name: 主粮成分表与选粮
 description: 主粮成分表与选粮：肉粉算例、无谷营销拆解、膨化/烘焙/风干对比、测评带货红线
 tier: quality
 version: 2.0.0

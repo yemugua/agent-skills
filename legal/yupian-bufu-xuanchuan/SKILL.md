@@ -1,5 +1,5 @@
 ---
-name: yupian-bufu-xuanchuan
+name: 实物与图片不符的维权方法
 category: legal
 tier: quality
 version: 2.0.0

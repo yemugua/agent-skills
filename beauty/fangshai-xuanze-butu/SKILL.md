@@ -1,5 +1,5 @@
 ---
-name: fangshai-xuanze-butu
+name: 防晒霜选择与补涂
 category: 防晒霜
 description: 防晒霜选择与补涂：防晒的本质是防紫外线能量累积，选错或补涂不及时，等于白涂还多花钱。本技能用算例把 SPF/PA、物理 vs 化学防晒、补…
 tier: quality

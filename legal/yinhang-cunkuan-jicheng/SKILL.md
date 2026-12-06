@@ -1,5 +1,5 @@
 ---
-name: yinhang-cunkuan-jicheng
+name: 存款与理财遗产支取
 category: legal
 tier: quality
 version: 2.0.0

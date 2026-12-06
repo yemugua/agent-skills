@@ -1,5 +1,5 @@
 ---
-name: lianmingkuan-shouji-xianzhi
+name: 联名款/限定款消费陷阱
 category: finance
 tier: quality
 version: 2.0.0

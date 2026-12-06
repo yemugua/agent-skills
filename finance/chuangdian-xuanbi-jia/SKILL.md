@@ -1,5 +1,5 @@
 ---
-name: chuangdian-xuanbi-jia
+name: 床垫选购与价位段拆解
 description: 床垫选购与价位段拆解：乳胶/弹簧/棕垫价差算例、试躺要点、电商卷包床垫风险与换新周期
 category: finance
 tier: quality

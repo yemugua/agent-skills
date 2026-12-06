@@ -1,5 +1,5 @@
 ---
-name: lizhi-jiaojie-wenjian-types
+name: 离职交接文档类型
 description: 离职交接文档类型：工作清单/账号密码移交/权限回收，只口头交接红线
 tier: quality
 version: 2.0.0

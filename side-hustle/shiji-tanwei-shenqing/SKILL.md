@@ -1,5 +1,5 @@
 ---
-name: shiji-tanwei-shenqing
+name: 市集摊位申请：主办方资质核验与摊位费算例
 description: 市集摊位申请：主办方资质核验与摊位费算例
 tier: quality
 version: 2.0.0

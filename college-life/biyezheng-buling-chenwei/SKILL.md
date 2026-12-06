@@ -1,5 +1,5 @@
 ---
-name: biyezheng-buling-chenwei
+name: 毕业证学位证领取与补办
 description: 毕业证学位证领取与补办：领取流程、丢失证明补办、图像采集与押证违法红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: linqishipin-goumai
+name: 临期食品购买与保质期
 description: 临期食品购买与保质期：临期折扣算例、保质期计算、储存条件与临期区假折扣红线，安全省钱不吃亏。
 category: finance
 tier: quality

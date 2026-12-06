@@ -1,5 +1,5 @@
 ---
-name: yurongfu-goumai-chongrong-jihsuan-duibi-guizhe
+name: 羽绒服购买充绒核算对比规则
 description: 羽绒服购买充绒核算对比规则：教你在店里用充绒量、蓬松度、含绒量三项参数横向对比不同价位的羽绒服，判断哪件真正保暖、哪件在收智商税。
 tier: quality
 version: 2.0.0

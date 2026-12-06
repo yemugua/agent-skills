@@ -1,5 +1,5 @@
 ---
-name: jiufang-fanxin-yusuan-chaifen
+name: 旧房翻新预算拆解
 description: 旧房翻新预算拆解：硬装/软装/家电占比算例与低价全包陷阱识别，增项封顶红线
 tier: quality
 version: 2.0.0

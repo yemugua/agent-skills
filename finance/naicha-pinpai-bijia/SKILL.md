@@ -1,5 +1,5 @@
 ---
-name: naicha-pinpai-bijia
+name: 奶茶品牌价格与配方热量
 description: 奶茶品牌价格与配方热量：常见品牌价目表、糖度热量表、自制替代算例与月消费预算
 category: finance
 tier: quality

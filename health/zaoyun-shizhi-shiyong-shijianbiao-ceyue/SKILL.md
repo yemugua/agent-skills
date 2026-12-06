@@ -1,5 +1,5 @@
 ---
-name: zaoyun-shizhi-shiyong-shijianbiao-ceyue
+name: 早孕试纸使用时间表策略
 description: 早孕试纸使用时间表策略
 tier: quality
 version: 2.0.0

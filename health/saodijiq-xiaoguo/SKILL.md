@@ -1,5 +1,5 @@
 ---
-name: saodijiq-xiaoguo
+name: 扫地机/洗地机/拖地机真实效果与选购：适用表、耗材年费与噱头识别
 category: health
 tier: quality
 version: 2.0.0

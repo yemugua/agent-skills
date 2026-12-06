@@ -1,5 +1,5 @@
 ---
-name: gaoda-pinzhuang-rumen
+name: 高达模型入门预算与工具清单算例
 category: finance
 description: 高达模型入门：机体推荐价段、工具清单算例、代工价格与零件丢失补件渠道。
 tier: quality

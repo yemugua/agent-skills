@@ -1,5 +1,5 @@
 ---
-name: yaotong-yabing-liucheng
+name: 牙疼应急处置与就诊分级
 description: 牙疼应急处置与就诊分级：含总价算例、可复制话术与红线提醒
 tier: quality
 version: 2.0.0

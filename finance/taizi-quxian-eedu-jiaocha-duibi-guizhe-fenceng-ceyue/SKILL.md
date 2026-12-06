@@ -1,5 +1,5 @@
 ---
-name: taizi-quxian-eedu-jiaocha-duibi-guizhe-fenceng-ceyue
+name: 柜台取现额度交叉对比规则分层策略
 description: 柜台取现额度交叉对比规则分层策略：预约金额/大额手续/身份核实，直接去柜台白跑红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: chunhou-louniao-kaige
+name: 产后漏尿与盆底肌自训
 tier: quality
 version: 2.0.0
 category: health

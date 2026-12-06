@@ -1,5 +1,5 @@
 ---
-name: paobuji-shiyong-guizhe
+name: 跑步机使用规范：从速度坡度递进到扶手依赖
 description: 跑步机使用规范：坡度速度递进原则、扶手依赖红线与紧急停机流程
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: qingke-chifan-yusuan-jianxiang
+name: 请客吃饭预算减相
 description: 点菜量/酒水/买单姿态，死抢买单伤感情红线
 tier: quality
 version: 2.0.0

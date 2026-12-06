@@ -1,5 +1,5 @@
 ---
-name: hunli-huanjie-xianqu-liancheng
+name: 婚礼环节衔接练成
 description: 婚礼环节衔接练成：开场/交换/敬酒动线排练，环节冷场红线
 tier: quality
 version: 2.0.0

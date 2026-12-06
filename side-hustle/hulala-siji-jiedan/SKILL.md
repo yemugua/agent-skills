@@ -1,5 +1,5 @@
 ---
-name: hulala-siji-jiedan
+name: 同城货运接单
 tier: quality
 version: 2.0.0
 category: side-hustle

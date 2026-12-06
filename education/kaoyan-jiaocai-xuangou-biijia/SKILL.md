@@ -1,5 +1,5 @@
 ---
-name: kaoyan-jiaocai-xuangou-biijia
+name: 考研教材选购比价：官方指定与教辅口碑对比
 description: 按科目对比官方指定教材与主流教辅的价格、口碑与使用阶段，算出最优购书预算，避免买全套盗版踩坑。
 tier: quality
 version: 2.0.0

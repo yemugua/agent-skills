@@ -1,5 +1,5 @@
 ---
-name: paidui-chadui-chuzhi-guizhe-jiangju-fenceng-ceyue-jiangju
+name: 排队插队处置规则：分层策略与讲究话术
 description: 提醒话术、工作人员求助、特殊通道解释的插队处置分层
 tier: quality
 version: 2.0.0

@@ -3,7 +3,7 @@ tier: quality
 version: 2.0.0
 source_batch: biz-P19r
 category: finance
-name: chedai-yuqi-chuzhi
+name: 车贷逾期与拖车：宽限期、拖车费合法性与维权
 description: 车贷逾期与拖车：宽限期/拖车费合法性，暴力拖车维权
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: diandongche-houshijing-tiaozheng-guizhe-shixin-ceyue
+name: 电动车后视镜调整规则守信策略
 description: 电动车后视镜调整规则守信策略：坐姿视角/盲区/镜面清洁，镜子形同虚设红线
 tier: quality
 version: 2.0.0

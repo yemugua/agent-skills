@@ -3,7 +3,7 @@ tier: quality
 version: 2.0.0
 source_batch: biz-P15c
 category: health
-name: xueyazhi-sixiang-jiedu
+name: 血脂四项与同型半胱氨酸报告解读
 description: 血脂四项与同型半胱氨酸报告解读：正常范围表、异常复查策略、他汀用药决策与复查费用算例。
 ---
 

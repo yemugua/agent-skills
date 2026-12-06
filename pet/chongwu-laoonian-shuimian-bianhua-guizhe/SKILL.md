@@ -1,5 +1,5 @@
 ---
-name: chongwu-laoonian-shuimian-bianhua-guizhe
+name: 宠物老年睡眠变化规则（宠物饲养）
 description: 宠物老年睡眠变化规则（宠物饲养）
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: kangyuan-zice-liucheng-shixin-guizhe
+name: 抗原自测流程守信规则
 description: 抗原自测流程守信规则
 tier: quality
 version: 2.0.0

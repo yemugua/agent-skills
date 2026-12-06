@@ -1,5 +1,5 @@
 ---
-name: danbafen-shiyong-jiliang
+name: 蛋白粉剂量与时机
 description: 蛋白粉剂量与时机：按每公斤体重算例、过量伤肾传闻澄清与肾功能异常者红线
 tier: quality
 version: 2.0.0

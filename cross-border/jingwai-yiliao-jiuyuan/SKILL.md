@@ -1,5 +1,5 @@
 ---
-name: jingwai-yiliao-jiuyuan
+name: 境外医疗与领事保护
 description: 境外医疗与领事保护：旅行保险算例、12308 求助流程、就医步骤与垫付红线。
 tier: quality
 version: 2.0.0

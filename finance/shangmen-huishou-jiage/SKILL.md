@@ -1,5 +1,5 @@
 ---
-name: shangmen-huishou-jiage
+name: 闲置处理与上门回收价格
 category: finance
 tier: quality
 version: 2.0.0

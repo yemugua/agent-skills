@@ -1,5 +1,5 @@
 ---
-name: luying-zhangpeng-dajian-guizhe-shixin-jiangju-fenceng-ceyue
+name: 露营帐篷搭建规则守信讲究分层
 description: 露营帐篷搭建规则守信讲究分层：选址排水/风绳地钉/收纳干燥
 tier: quality
 version: 2.0.0

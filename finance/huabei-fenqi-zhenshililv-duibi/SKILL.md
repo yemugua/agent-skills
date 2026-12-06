@@ -1,5 +1,5 @@
 ---
-name: huabei-fenqi-zhenshililv-duibi
+name: 花呗分期真实利率对比
 description: 花呗分期真实利率对比：名义费率换算IRR/提前还款规则，把手续费当利率红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: yingter-changjiaotong-shibie-shijianbiao-ceyue
+name: 婴儿肠绞痛识别时间表策略
 description: 婴儿肠绞痛识别时间表策略：黄昏哭/飞机抱/排气操为主，严禁随意用药
 tier: quality
 version: 2.0.0

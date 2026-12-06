@@ -1,5 +1,5 @@
 ---
-name: dingzhigui-jijia-fangshi-biijia-guizhe
+name: 定制柜计价方式比价规则
 description: 定制柜计价方式比价规则：投影面积vs展开面积/五金另计/板材价内含，只听报价单价红线
 tier: quality
 version: 2.0.0

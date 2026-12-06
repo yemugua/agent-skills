@@ -1,5 +1,5 @@
 ---
-name: jiashigi-shuizhi-fangfan
+name: 加湿器水质选择
 description: 加湿器水质选择：要点、费用算例与避坑红线。
 tier: quality
 version: 2.0.0

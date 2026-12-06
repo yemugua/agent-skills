@@ -1,5 +1,5 @@
 ---
-name: diankaobei-xuangou-bijia-hesuan
+name: 电烤箱选购比价核算
 description: 电烤箱选购比价核算：容量/温控/热风循环，摆设式超薄款红线
 tier: quality
 version: 2.0.0

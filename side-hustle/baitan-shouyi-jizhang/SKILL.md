@@ -1,5 +1,5 @@
 ---
-name: baitan-shouyi-jizhang
+name: 摆摊收入记账
 description: 摆摊收入记账：流水与利润分开记，含现金混用红线。
 tier: quality
 version: 2.0.0

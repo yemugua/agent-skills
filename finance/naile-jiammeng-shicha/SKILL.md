@@ -1,5 +1,5 @@
 ---
-name: naile-jiammeng-shicha
+name: 奶茶加盟实地考察与风险
 category: finance
 tier: quality
 version: 2.0.0

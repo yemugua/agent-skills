@@ -1,5 +1,5 @@
 ---
-name: baoxianhe-shiyong-jiaodie-shijianbiao-guizhe
+name: 保鲜盒使用交代时间表规则
 description: 保鲜盒使用交代时间表规则：生熟分色/冷冻留缝/定期除味按周执行，剩菜保存一眼可辨。
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: qinglv-tongju-fengxian-shijie
+name: 情侣同居风险须知
 description: 情侣同居风险须知：财产混同、退租责任与同居协议要点
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: shaihou-guanglaohua-fanghu
+name: 晒伤修复与光老化防护
 description: 晒伤修复与光老化防护：晒后修复步骤+防晒霜用量算例+硬防晒性价比+就医红线
 tier: quality
 version: 2.0.0

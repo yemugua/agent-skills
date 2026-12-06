@@ -1,5 +1,5 @@
 ---
-name: shoutao-xuanze-nuan-jihsuan-duibi-guizhe-fenceng-ceyue
+name: 手套选择保暖核算对比规则分层策略
 description: 手套选择保暖核算对比规则分层策略
 tier: quality
 version: 2.0.0

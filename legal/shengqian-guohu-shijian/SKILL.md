@@ -1,5 +1,5 @@
 ---
-name: shengqian-guohu-shijian
+name: 生前过户与继承对比
 category: legal
 tier: quality
 version: 2.0.0

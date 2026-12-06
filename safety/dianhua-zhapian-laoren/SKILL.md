@@ -1,5 +1,5 @@
 ---
-name: dianhua-zhapian-laoren
+name: 老人电话诈骗
 description: 老人电话诈骗防识：保健品、冒充公检法等经典话术拆解与独自转账红线，含家庭核验流程。
 tier: quality
 version: 2.0.0

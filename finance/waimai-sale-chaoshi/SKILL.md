@@ -1,5 +1,5 @@
 ---
-name: waimai-sale-chaoshi
+name: 外卖洒了、超时、送错的赔付标准速查
 category: finance
 tier: quality
 version: 2.0.0

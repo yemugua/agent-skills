@@ -1,5 +1,5 @@
 ---
-name: wangke-tuifei-tiaokuan
+name: 网课退费条款
 description: 网课退费条款：按进度退费算例，分期贷买课红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: yiwu-chuansle-jiuji-fenli-guizhe
+name: 衣物串色救济分离规则
 description: 衣物串色救济分离规则：84氧泡、染色诊断、同色共洗，新衣首次混洗红线
 tier: quality
 version: 2.0.0

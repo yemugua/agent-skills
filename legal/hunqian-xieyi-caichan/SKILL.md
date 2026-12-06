@@ -1,5 +1,5 @@
 ---
-name: hunqian-xieyi-caichan
+name: 婚前财产协议与房产加名利弊
 description: 婚前财产协议与房产加名利弊：协议必备条款、加名/不加名算例、公证费用
 category: legal
 tier: quality

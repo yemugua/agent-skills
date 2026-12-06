@@ -1,5 +1,5 @@
 ---
-name: zihua-vlog-shijia
+name: 旅行vlog拍摄剪辑实操
 category: video
 description: 分镜清单、卡点音乐版权、平台流量分成算例
 tier: quality

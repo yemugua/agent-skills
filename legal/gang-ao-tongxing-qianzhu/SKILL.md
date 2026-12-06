@@ -1,5 +1,5 @@
 ---
-name: gang-ao-tongxing-qianzhu
+name: 港澳通行证签注种类与次数选择
 category: legal
 description: 港澳通行证签注种类与次数选择：个人旅游/商务/探亲签注费用算例与自助签注机。
 tier: quality

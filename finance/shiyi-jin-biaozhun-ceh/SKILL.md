@@ -1,5 +1,5 @@
 ---
-name: shiyi-jin-biaozhun-ceh
+name: 失业金标准与停发情形
 category: finance
 tier: quality
 version: 2.0.0

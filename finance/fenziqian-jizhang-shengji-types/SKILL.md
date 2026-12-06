@@ -1,5 +1,5 @@
 ---
-name: fenziqian-jizhang-shengji-types
+name: 份子钱记账升级类型
 description: 份子钱记账升级类型：礼金簿/回收率/未来预算，记账记成攀比红线
 tier: quality
 version: 2.0.0

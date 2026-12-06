@@ -1,5 +1,5 @@
 ---
-name: hunli-yingji-yuan-celue-fenceng
+name: 婚礼应急员策略分层
 description: 婚礼应急员策略分层：责任分工/备用物品，无人牵头红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: shouji-paizhao-gougu
+name: 手机拍照构图
 description: 手机拍照构图：三分线/夜景模式，数码变焦红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: xi-bi-fangfa-xuanze
+name: 洗鼻方法与洗鼻器选择
 description: 洗鼻方法与洗鼻器选择：生理盐水配比、高渗盐水、儿童洗鼻、水温与自来水洗鼻红线。
 tier: quality
 version: 2.0.0

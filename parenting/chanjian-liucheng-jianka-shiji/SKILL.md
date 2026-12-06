@@ -1,5 +1,5 @@
 ---
-name: chanjian-liucheng-jianka-shiji
+name: 产检流程建卡时机
 description: 产检流程建卡时机：建档材料清单/社区转卡流程，错过建卡高峰红线
 tier: quality
 version: 2.0.0

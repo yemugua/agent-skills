@@ -1,5 +1,5 @@
 ---
-name: linli-hemmu-xiangchu-fangshi
+name: 邻里和睦相处方式
 description: 噪音/公共区域/守望互助，占公共空间红线
 tier: quality
 version: 2.0.0

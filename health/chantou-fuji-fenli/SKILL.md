@@ -1,5 +1,5 @@
 ---
-name: chantou-fuji-fenli
+name: 产后腹直肌分离与康复机构
 description: 产后腹直肌分离与康复机构：自测方法、机构套餐价差算例、家庭训练优先原则、过度治疗红线
 category: health
 tier: quality

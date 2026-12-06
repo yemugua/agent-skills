@@ -1,5 +1,5 @@
 ---
-name: jiaxiao-baoming-bijia-kaocha
+name: 驾校报名比价考察
 description: 驾校报名比价与实地考察方法：资质核验、教练口碑、合同条款，避开低价全包后加价套路。
 tier: quality
 version: 2.0.0

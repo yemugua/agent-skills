@@ -1,5 +1,5 @@
 ---
-name: yajin-teshui-weiquan
+name: 酒店押金拖欠与退房纠纷
 description: 酒店押金拖欠与退房纠纷：可执行的规则表、金额算例与话术模板，一次使用即见效。
 tier: quality
 version: 2.0.0

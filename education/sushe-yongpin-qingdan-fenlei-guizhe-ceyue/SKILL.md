@@ -1,5 +1,5 @@
 ---
-name: sushe-yongpin-qingdan-fenlei-guizhe-ceyue
+name: 宿舍用品清单分类规则策略
 description: 宿舍用品清单分类规则策略：床品/收纳/电器合规，大功率电器进宿舍红线
 tier: quality
 version: 2.0.0

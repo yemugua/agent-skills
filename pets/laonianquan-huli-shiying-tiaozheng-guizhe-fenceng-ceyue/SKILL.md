@@ -1,5 +1,5 @@
 ---
-name: laonianquan-huli-shiying-tiaozheng-guizhe-fenceng-ceyue
+name: 老年犬护理适宜调整策略
 description: 老年犬护理适宜调整规则分层策略：软食换粮/关节保护/体检加密，照成犬节奏遛老年犬红线
 tier: quality
 version: 2.0.0

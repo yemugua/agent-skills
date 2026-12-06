@@ -1,5 +1,5 @@
 ---
-name: jinghuash-lvxin-chengben
+name: 净水器滤芯全周期成本：更换周期表、年费算例与耗材绑定套路
 category: finance
 tier: quality
 version: 2.0.0

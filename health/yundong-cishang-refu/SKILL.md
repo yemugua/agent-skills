@@ -1,5 +1,5 @@
 ---
-name: yundong-cishang-refu
+name: 运动损伤冷热敷处理
 description: 运动损伤冷热敷处理：48小时分界、温度时长参数与扭伤即热敷红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: knxigai-banyueban-yundong
+name: 膝盖疼还能不能运动
 category: health
 tier: quality
 version: 2.0.0

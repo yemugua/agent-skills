@@ -1,5 +1,5 @@
 ---
-name: yurongfu-shouna-yaqi-cunchang-shijianbiao-guizhe
+name: 羽绒服收纳压气存放时间表规则
 description: 羽绒服收纳压气存放时间表规则：换季收纳按悬挂为主、压缩袋限时、防潮剂配置执行，附 1-7 天压缩红线时间表，防止来年蓬松度塌掉。
 tier: quality
 version: 2.0.0

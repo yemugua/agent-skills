@@ -1,5 +1,5 @@
 ---
-name: yundong-buhui-shijian-ceyue-guizhe-fenceng-ceyue-jiangju
+name: 运动补水时间策略规则分层讲究：运动前中后/少量多次/电解质时机，一口气猛灌冰水红线
 description: 运动补水时间策略规则分层讲究：运动前中后/少量多次/电解质时机，一口气猛灌冰水红线
 tier: quality
 version: 2.0.0

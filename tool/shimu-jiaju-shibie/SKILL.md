@@ -1,5 +1,5 @@
 ---
-name: shimu-jiaju-shibie
+name: 实木家具识别与贴皮辨别
 description: 实木家具识别与贴皮辨别：木种价目表、贴皮鉴别步骤、合同材质话术与假货维权算例
 category: tool
 tier: quality

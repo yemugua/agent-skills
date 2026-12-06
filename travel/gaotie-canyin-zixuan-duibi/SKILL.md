@@ -1,5 +1,5 @@
 ---
-name: gaotie-canyin-zixuan-duibi
+name: 高铁餐饮自选对比
 description: 高铁餐饮自选对比：自带、餐车、外卖配送三种方式成本与便利度对比，警惕陌生代购。
 tier: quality
 version: 2.0.0

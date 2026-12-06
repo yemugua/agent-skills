@@ -1,5 +1,5 @@
 ---
-name: jiazhao-kaoshi-liucheng-daiji
+name: 驾照考试流程带机
 description: 驾照考试全流程带机梳理：科目一到科目四节点安排、预约技巧与考场纪律红线。
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: dange-cunduan-shiying-renqun-duibi-guizhe-fenceng-jiangju
+name: 大额存单适宜人群对比规则分层讲究
 description: 大额存单适宜人群对比规则分层讲究：起存门槛/转让机制/利率锁定，不懂规则提前支取损失利息红线
 tier: quality
 version: 2.0.0

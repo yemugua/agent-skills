@@ -1,5 +1,5 @@
 ---
-name: jirou-suontong-chuli-jieju
+name: 肌肉酸痛处理结局
 description: 肌肉酸痛处理结局：DOMS分级、冷热敷时机与继续训练判断的量化标准，规避剧痛还硬练的红线。
 tier: quality
 version: 2.0.0

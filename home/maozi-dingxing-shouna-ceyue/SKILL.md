@@ -1,5 +1,5 @@
 ---
-name: maozi-dingxing-shouna-ceyue
+name: 帽子定形收纳策略
 description: 帽子定形收纳策略：帽撑/叠放禁忌/防尘，压扁塞抽屉红线
 tier: quality
 version: 2.0.0

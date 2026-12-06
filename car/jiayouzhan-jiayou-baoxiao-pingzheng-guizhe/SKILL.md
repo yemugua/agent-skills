@@ -1,5 +1,5 @@
 ---
-name: jiayouzhan-jiayou-baoxiao-pingzheng-guizhe
+name: 加油站加油报销凭证规则
 description: 加油站加油报销凭证规则：开票抬头/小票保存/电子发票时限，加油不开发票红线
 tier: quality
 version: 2.0.0

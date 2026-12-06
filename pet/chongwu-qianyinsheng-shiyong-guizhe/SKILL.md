@@ -1,5 +1,5 @@
 ---
-name: chongwu-qianyinsheng-shiyong-guizhe
+name: 宠物牵引绳使用规则
 description: 宠物牵引绳使用规则：胸背带/长度/松紧，脖子套项圈硬拉红线
 tier: quality
 version: 2.0.0

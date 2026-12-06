@@ -1,5 +1,5 @@
 ---
-name: chutan-zhuangbei-qingdan
+name: 出摊装备清单
 description: 出摊装备清单：折叠桌/照明/收款码/秤的采购与打包，含占道经营红线。
 tier: quality
 version: 2.0.0

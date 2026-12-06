@@ -1,5 +1,5 @@
 ---
-name: kongtiao-wifi-zhineng-kongzhi-pengwo
+name: 空调WiFi智能控制把握
 description: 空调WiFi智能控制把握：远程开关/耗电确认/断网回退，出门忘关空调红线
 tier: quality
 version: 2.0.0

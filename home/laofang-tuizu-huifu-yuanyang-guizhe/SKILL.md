@@ -1,5 +1,5 @@
 ---
-name: laofang-tuizu-huifu-yuanyang-guizhe
+name: 老房退租恢复原样规则：打孔补墙/保洁验收，随意粉刷押金扣光
 description: 老房退租恢复原样规则：打孔补墙/保洁验收，随意粉刷押金扣光红线
 tier: quality
 version: 2.0.0

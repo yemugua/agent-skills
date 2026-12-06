@@ -1,5 +1,5 @@
 ---
-name: jiaban-diaoxiu-shenqing-fangfa-jieju
+name: 加班调休申请方法与结局：调休单 / 时效期 / 离职清零风险
 description: 加班调休申请方法结局：调休单/时效期/离职清零风险，加班不记账红线
 tier: quality
 version: 2.0.0

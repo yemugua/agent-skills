@@ -1,5 +1,5 @@
 ---
-name: linyu-shuiya-paicha-fenji
+name: 淋浴水压排查分级：先定位再花钱，三级排查顺序表
 description: 淋浴水压排查分级：按花洒堵塞→角阀→增压泵三级顺序定位水小原因，算清维修成本，避免盲目换花洒白花钱
 tier: quality
 version: 2.0.0

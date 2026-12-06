@@ -1,5 +1,5 @@
 ---
-name: cangshu-yongpin-qingdan
+name: 仓鼠笼子尺寸/垫料/跑轮选购清单与预算
 tier: quality
 version: 2.0.0
 source_batch: biz-P19z

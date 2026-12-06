@@ -1,5 +1,5 @@
 ---
-name: huatu-peizhi-jihsuan-duibi-guizhe-fenceng-ceyue
+name: 花土配制核算对比规则分层策略：园土腐叶土配比·酸碱度·操作红线
 description: 花土配制核算对比规则分层策略：园土腐叶土配比/酸碱度/消毒方法，直接挖园土种死红线
 tier: quality
 version: 2.0.0

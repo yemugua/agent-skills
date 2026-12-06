@@ -1,5 +1,5 @@
 ---
-name: kuandai-baoxiu-wangsu
+name: 宽带报修与网速慢排查
 category: tool
 title: 宽带报修与网速慢排查
 tier: quality

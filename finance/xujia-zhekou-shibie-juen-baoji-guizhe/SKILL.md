@@ -1,5 +1,5 @@
 ---
-name: xujia-zhekou-shibie-juen-baoji-guizhe
+name: 虚假折扣识别举报保价规则
 description: 虚假折扣识别举报保价规则
 tier: quality
 version: 2.0.0

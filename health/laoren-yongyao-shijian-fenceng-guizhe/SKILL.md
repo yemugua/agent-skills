@@ -1,5 +1,5 @@
 ---
-name: laoren-yongyao-shijian-fenceng-guizhe
+name: 老人用药时间分层规则
 description: 老人用药时间分层规则：饭前饭后药怎么分、漏服了怎么办、多种药怎么错开，讲清楚，并守住"自行加减药量"的红线。
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: diandan-gongjve-canyin
+name: 点单攻略与隐藏菜单
 category: finance
 tier: quality
 version: 2.0.0

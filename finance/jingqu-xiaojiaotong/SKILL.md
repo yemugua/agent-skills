@@ -1,5 +1,5 @@
 ---
-name: jingqu-xiaojiaotong
+name: 景区小交通/索道/观光车避坑
 description: 景区小交通/索道/观光车避坑：必乘vs可省判断表、联票拆解算例、排队时间成本、天价餐饮应对
 tier: quality
 version: 2.0.0

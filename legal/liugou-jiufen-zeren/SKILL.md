@@ -1,5 +1,5 @@
 ---
-name: liugou-jiufen-zeren
+name: 遛狗不拴绳纠纷与责任
 category: legal
 tier: quality
 version: 2.0.0

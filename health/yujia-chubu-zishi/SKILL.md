@@ -1,5 +1,5 @@
 ---
-name: yujia-chubu-zishi
+name: 瑜伽入门体式
 description: 瑜伽入门体式：山式/猫牛/下犬等基础体式与呼吸配合，强行后弯红线。
 tier: quality
 version: 2.0.0

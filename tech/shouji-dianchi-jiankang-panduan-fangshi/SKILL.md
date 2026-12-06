@@ -1,5 +1,5 @@
 ---
-name: shouji-dianchi-jiankang-panduan-fangshi
+name: 手机电池健康判断方式
 description: 手机电池健康判断方式：循环次数/掉电速度/鼓包检查，软件校准修复红线
 tier: quality
 version: 2.0.0

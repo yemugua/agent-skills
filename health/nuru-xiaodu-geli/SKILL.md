@@ -1,5 +1,5 @@
 ---
-name: nuru-xiaodu-geli
+name: 诺如病毒消毒与隔离
 description: 诺如病毒靠含氯消毒剂灭活，酒精无效；呕吐物处理、隔离期与带病入园红线一次讲清。
 tier: quality
 version: 2.0.0

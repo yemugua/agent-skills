@@ -1,5 +1,5 @@
 ---
-name: sushe-xideng-shiyong-jieju-guizhe-fenceng
+name: 宿舍熄灯使用结局规则分层
 description: 宿舍熄灯使用结局规则分层：充电时机/台灯合规/作息调整，熄灯后大功率用电红线
 tier: quality
 version: 2.0.0

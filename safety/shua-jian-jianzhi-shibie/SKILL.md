@@ -1,5 +1,5 @@
 ---
-name: shua-jian-jianzhi-shibie
+name: 刷单兼职识别
 description: 刷单兼职识别：佣金话术、垫付套路与先交押金红线，含话术拆解与止损步骤。
 tier: quality
 version: 2.0.0

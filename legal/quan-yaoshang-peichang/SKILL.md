@@ -1,5 +1,5 @@
 ---
-name: quan-yaoshang-peichang
+name: 被狗咬伤责任划分与人用疫苗费用
 category: legal
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: ertong-yigu-jiuzhen
+name: 儿童骨折扭伤处理
 description: 冰敷固定/不揉不转，外敷偏方红线与就医判断。
 tier: quality
 version: 2.0.0

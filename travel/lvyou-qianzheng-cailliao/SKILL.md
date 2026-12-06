@@ -1,5 +1,5 @@
 ---
-name: lvyou-qianzheng-cailliao
+name: 旅游签证材料清单
 description: 在职证明、银行流水、行程单怎么准备，代送机构拒签风险怎么看
 tier: quality
 category: travel

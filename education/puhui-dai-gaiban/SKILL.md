@@ -1,5 +1,5 @@
 ---
-name: puhui-dai-gaiban
+name: 助学贷款还款
 description: 助学贷款还款：宽限期/利息计算，逾期征信红线
 tier: quality
 version: 2.0.0

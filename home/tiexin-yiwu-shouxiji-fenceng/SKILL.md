@@ -1,5 +1,5 @@
 ---
-name: tiexin-yiwu-shouxiji-fenceng
+name: 贴身衣物手洗分层
 description: 贴身衣物手洗分层：内衣专洗、洗剂残留、晾晒方式，袜子内衣同盆红线
 tier: quality
 version: 2.0.0

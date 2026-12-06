@@ -1,5 +1,5 @@
 ---
-name: qunuanqi-xuanxing-dianfei
+name: 冬季取暖器选型与电费：电油汀/暖风机/踢脚暖耗电算例与安全红线
 category: finance
 tier: quality
 version: 2.0.0

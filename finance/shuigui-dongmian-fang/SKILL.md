@@ -1,5 +1,5 @@
 ---
-name: shuigui-dongmian-fang
+name: 水龟/陆龟饲养与冬眠管理
 description: 水龟陆龟饲养与冬眠管理：设备年费算例、冬眠前检查清单、加热棒事故红线与生病就医信号。
 tier: quality
 version: 2.0.0

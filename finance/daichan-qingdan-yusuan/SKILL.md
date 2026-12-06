@@ -1,5 +1,5 @@
 ---
-name: daichan-qingdan-yusuan
+name: 待产包清单与囤货预算
 description: 待产包清单与囤货预算：分档预算算例、必买与智商税对照、纸尿裤码数囤货测算、二手转让渠道与红线
 category: finance
 tier: quality

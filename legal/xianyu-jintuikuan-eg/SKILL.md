@@ -1,5 +1,5 @@
 ---
-name: xianyu-jintuikuan-eg
+name: 二手交易仅退款与恶意退货应对
 description: 二手交易仅退款与恶意退货应对：卖家维权流程+证据清单+平台申诉话术+小额诉讼算例
 tier: quality
 version: 2.0.0

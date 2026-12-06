@@ -1,5 +1,5 @@
 ---
-name: tianqi-beitan-yuan
+name: 天气备摊预案
 description: 天气备摊预案：雨天止损与装备防雨，含硬撑出摊红线。
 tier: quality
 version: 2.0.0

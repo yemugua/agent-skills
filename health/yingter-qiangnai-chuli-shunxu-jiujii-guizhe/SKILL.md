@@ -1,5 +1,5 @@
 ---
-name: yingter-qiangnai-chuli-shunxu-jiujii-guizhe
+name: 婴儿呛奶处理顺序急救规则
 description: 婴儿呛奶处理顺序急救规则：侧脸拍背/清理口腔/异常就医，严禁竖抱猛拍
 tier: quality
 version: 2.0.0

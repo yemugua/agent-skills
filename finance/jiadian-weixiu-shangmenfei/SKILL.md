@@ -1,5 +1,5 @@
 ---
-name: jiadian-weixiu-shangmenfei
+name: 家电维修上门费与开机费套路
 category: finance
 title: 家电维修上门费与开机费套路
 tier: quality

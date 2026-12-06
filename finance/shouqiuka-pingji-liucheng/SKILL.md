@@ -1,5 +1,5 @@
 ---
-name: shouqiuka-pingji-liucheng
+name: 球星卡宝可梦卡牌评级流程与出卡账
 category: finance
 description: 球星卡/宝可梦卡牌评级：费用算例、PSA/BGS/CGC对比、拆卡直播坑与出卡平台抽成。
 tier: quality

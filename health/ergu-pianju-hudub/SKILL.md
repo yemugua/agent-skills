@@ -1,5 +1,5 @@
 ---
-name: ergu-pianju-hudub
+name: 儿保体检月龄与生长曲线
 description: 儿保体检月龄与生长曲线：体检月龄表、曲线解读方法、骨密度/微量元素骗局、儿保自费项算例
 category: health
 tier: quality

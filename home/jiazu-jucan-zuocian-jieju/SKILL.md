@@ -1,5 +1,5 @@
 ---
-name: jiazu-jucan-zuocian-jieju
+name: 家族聚餐座次讲究
 description: 主位/长幼/排座避忌，硬压长辈座次红线
 tier: quality
 version: 2.0.0

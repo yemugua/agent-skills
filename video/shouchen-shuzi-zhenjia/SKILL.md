@@ -1,5 +1,5 @@
 ---
-name: shouchen-shuzi-zhenjia
+name: 手办正品与盗版鉴别
 category: video
 description: GSC/T社刻印识别、闲鱼购入验货流程
 tier: quality

@@ -1,5 +1,5 @@
 ---
-name: maoni-dayi-shoucang-guizhe-jihsuan-ceyue-fenceng
+name: 毛呢大衣收纳规则核算策略分层
 description: 毛呢大衣收纳规则核算策略分层
 tier: quality
 version: 2.0.0

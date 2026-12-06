@@ -1,5 +1,5 @@
 ---
-name: baitan-qipan-chengben
+name: 摆摊起步成本与回本账
 description: 摆摊起步成本与回本账：选品毛利表+摊位费/设备投入算例+城市地摊政策，算清多久回本
 category: finance
 tier: quality

@@ -1,5 +1,5 @@
 ---
-name: ertong-fangshai-shuang-xuanze-shiyong-guizhe-fenceng-ceyue
+name: 儿童防晒霜选择使用规则分层策略
 description: "儿童防晒霜选择使用规则分层策略：物理防晒/SPF值/补涂时机，成人防晒给儿童红线"
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: sanjin-xuangou-kezhong
+name: 三金选购与克重套路
 description: 三金（金饰）选购与克重套路：克重价vs一口价算例、工费折扣话术、吊牌作弊识别与红线提醒。
 category: finance
 tier: quality

@@ -1,5 +1,5 @@
 ---
-name: jiaxiao-xuanze-fengxian
+name: 驾校选择与低价套路
 description: 驾校选择与低价套路：学费构成算例、低价班后续收费、外包教练识别、吃拿卡要举报渠道与退费红线。
 tier: quality
 version: 2.0.0

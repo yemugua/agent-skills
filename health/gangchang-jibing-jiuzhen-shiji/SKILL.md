@@ -1,5 +1,5 @@
 ---
-name: gangchang-jibing-jiuzhen-shiji
+name: 肛肠疾病就诊时机
 description: 肛肠疾病就诊时机：便血、肿块、疼痛的分级判断，识别必须当天就医的危险信号。
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: dianreshuiqi-meibang-chugou
+name: 电热水器保养与即热储水选型
 description: 电热水器保养与即热储水选型：镁棒与水垢
 category: finance
 tier: quality

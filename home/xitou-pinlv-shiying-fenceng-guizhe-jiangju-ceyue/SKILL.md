@@ -1,5 +1,5 @@
 ---
-name: xitou-pinlv-shiying-fenceng-guizhe-jiangju-ceyue
+name: 洗头频率适宜分层策略
 description: 洗头频率适宜分层规则讲究策略：发质油性干性/季节运动量/水温控制，一天洗两次头发越洗越油红线
 tier: quality
 version: 2.0.0

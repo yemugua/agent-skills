@@ -1,5 +1,5 @@
 ---
-name: diandongche-shangpai-xinguobiao
+name: 电动车上牌与新国标合规
 tier: quality
 version: 2.0.0
 category: legal

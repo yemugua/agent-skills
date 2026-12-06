@@ -1,5 +1,5 @@
 ---
-name: shifei-zhouqi-yicu-yiyue-shijianbiao-guizhe-fenceng
+name: 施肥周期一次一约时间表规则分层
 description: 施肥周期一次一约时间表规则分层：生长季薄肥/休眠停肥/肥害识别，浓肥烧根红线
 tier: quality
 version: 2.0.0

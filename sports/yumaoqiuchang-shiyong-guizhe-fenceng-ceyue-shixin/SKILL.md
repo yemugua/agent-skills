@@ -1,5 +1,5 @@
 ---
-name: yumaoqiuchang-shiyong-guizhe-fenceng-ceyue-shixin
+name: 羽毛球场使用规则分层策略讲究守信：场地预约/着装鞋底/礼仪让场，穿硬底鞋上木地板红线
 description: 羽毛球场使用规则分层策略讲究守信：场地预约/着装鞋底/礼仪让场，穿硬底鞋上木地板红线
 tier: quality
 version: 2.0.0

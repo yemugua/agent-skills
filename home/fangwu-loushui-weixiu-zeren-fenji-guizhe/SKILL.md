@@ -1,5 +1,5 @@
 ---
-name: fangwu-loushui-weixiu-zeren-fenji-guizhe
+name: 房屋漏水维修责任分层规则
 description: 房屋漏水维修责任分层规则：保修期内、楼上责任、公共部位的判定与费用算例
 tier: quality
 version: 2.0.0

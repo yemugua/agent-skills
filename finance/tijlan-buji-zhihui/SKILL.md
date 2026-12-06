@@ -1,5 +1,5 @@
 ---
-name: tijlan-buji-zhihui
+name: 体测与蛋白粉/肌酸等补剂账
 category: finance
 description: 体测与蛋白粉/肌酸等补剂账：体测数据解读、补剂年费算例、必需与智商税分级、三无补剂红线。
 tier: quality

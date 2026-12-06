@@ -1,5 +1,5 @@
 ---
-name: xianzhi-bianxian-dingshi
+name: 闲置变现定价
 description: 闲置变现定价：原价折旧曲线算例
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: mifeng-guan-cunliang-shiyong-guizhe-fenceng
+name: 密封罐存粮使用规则分层
 description: 密封罐存粮使用规则分层：干燥剂/日期标签/透光避光三步分层管理，让米面杂粮一次放对半年不生虫。
 tier: quality
 version: 2.0.0

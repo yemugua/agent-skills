@@ -1,5 +1,5 @@
 ---
-name: tekzhongbing-lvyou-yusuan
+name: 特种兵旅游预算与健康红线
 description: 特种兵旅游预算与健康红线：极限行程成本算例、疲劳风险信号、意外险选择、住院应急算例
 tier: quality
 version: 2.0.0

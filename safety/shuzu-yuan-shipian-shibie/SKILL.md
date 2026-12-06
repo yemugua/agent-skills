@@ -1,5 +1,5 @@
 ---
-name: shuzu-yuan-shipian-shibie
+name: 打字员骗局识别
 description: 打字员骗局识别：入门费、拉人头模式与高薪低门槛红线，含收费层层加码算例与退出话术。
 tier: quality
 version: 2.0.0

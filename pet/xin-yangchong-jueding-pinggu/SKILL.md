@@ -1,5 +1,5 @@
 ---
-name: xin-yangchong-jueding-pinggu
+name: 新养宠决定评估
 description: 新养宠决定评估：时间/经济/家人共识，冲动接养红线
 tier: quality
 version: 2.0.0

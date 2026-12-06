@@ -1,5 +1,5 @@
 ---
-name: chongwu-zuoche-anquan
+name: 宠物坐车安全
 description: 宠物坐车安全：航空箱固定/晕车应对，散养车内红线
 tier: quality
 version: 2.0.0

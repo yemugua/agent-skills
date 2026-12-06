@@ -1,5 +1,5 @@
 ---
-name: re-mao-chuiling-duibi-xuanze
+name: 热帽吹冷对选择
 description: 热帽吹冷对选择：护发温差/定适造型，高温直吹发根红线
 tier: quality
 version: 2.0.0

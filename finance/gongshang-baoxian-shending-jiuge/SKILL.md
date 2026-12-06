@@ -1,5 +1,5 @@
 ---
-name: gongshang-baoxian-shending-jiuge
+name: 工伤认定申请：48小时规则/举证，私了放弃认定红线
 description: 工伤认定申请：48小时视同工伤规则、举证材料清单、时限与流程算例，规避私了放弃认定红线。
 tier: quality
 version: 2.0.0

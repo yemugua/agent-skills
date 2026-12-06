@@ -1,5 +1,5 @@
 ---
-name: zuozhi-taitai-guizhe-jiangju-fenceng-ceyue-jiangju
+name: 坐姿体态规则讲究分层守信
 description: 坐姿体态规则讲究分层守信：屏幕高度/腰背支撑/定时起身，弓背瘫坐八小时红线
 tier: quality
 version: 2.0.0

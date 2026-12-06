@@ -1,5 +1,5 @@
 ---
-name: yingjibao-qingdan-yusuan
+name: 家庭应急包清单与预算
 category: finance
 tier: quality
 version: 2.0.0

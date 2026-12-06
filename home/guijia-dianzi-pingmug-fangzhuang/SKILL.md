@@ -1,5 +1,5 @@
 ---
-name: guijia-dianzi-pingmug-fangzhuang
+name: 贵重电子屏木防震装框：泡沫/木架/朝向标记，裸屏运输必碎
 description: 贵重电子屏木防震装框：泡沫/木架/朝向标记，裸屏运输红线
 tier: quality
 version: 2.0.0

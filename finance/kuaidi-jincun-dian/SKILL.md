@@ -1,5 +1,5 @@
 ---
-name: kuaidi-jincun-dian
+name: 快递进村代收点与寄大件比价
 category: finance
 title: 快递进村代收点与寄大件比价
 description: 快递进村代收点与寄大件比价：代收点加盟成本算例、二次收费维权、大件物流渠道比价。

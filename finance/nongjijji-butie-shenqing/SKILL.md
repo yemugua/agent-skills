@@ -1,5 +1,5 @@
 ---
-name: nongjijji-butie-shenqing
+name: 农机购置补贴申请与机型比价
 category: finance
 title: 农机购置补贴申请与机型比价
 description: 农机购置补贴申请与机型比价：补贴目录查询、自付金额算例、报废更新与二手农机过户。

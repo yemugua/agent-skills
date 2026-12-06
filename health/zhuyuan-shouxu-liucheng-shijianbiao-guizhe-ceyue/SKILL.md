@@ -1,5 +1,5 @@
 ---
-name: zhuyuan-shouxu-liucheng-shijianbiao-guizhe-ceyue
+name: 住院手续流程时间表规则策略
 description: 住院手续流程时间表规则策略：押金、物品清单、出院结算按小时推进，规避入院手续拖到下午红线
 tier: quality
 version: 2.0.0

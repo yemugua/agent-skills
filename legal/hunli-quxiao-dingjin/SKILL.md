@@ -1,5 +1,5 @@
 ---
-name: hunli-quxiao-dingjin
+name: 婚礼取消与定金损失
 category: legal
 description: 婚礼取消与定金损失：取消时间点损失表、酒店/婚庆定金规则、不可抗力处理与协商减免话术。
 tier: quality

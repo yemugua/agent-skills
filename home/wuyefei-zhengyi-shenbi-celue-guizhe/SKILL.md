@@ -1,5 +1,5 @@
 ---
-name: wuyefei-zhengyi-shenbi-celue-guizhe
+name: 物业费争议申辩策略规则
 description: 物业费争议申辩策略规则：服务不达标取证、协商减免、法律途径与违约金算例
 tier: quality
 version: 2.0.0

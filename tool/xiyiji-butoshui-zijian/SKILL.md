@@ -1,5 +1,5 @@
 ---
-name: xiyiji-butoshui-zijian
+name: 洗衣机不脱水/漏水自查
 category: tool
 title: 洗衣机不脱水/漏水自查
 tier: quality

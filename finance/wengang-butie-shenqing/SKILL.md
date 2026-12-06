@@ -1,5 +1,5 @@
 ---
-name: wengang-butie-shenqing
+name: 稳岗返还补贴申领
 category: finance
 tier: quality
 version: 2.0.0

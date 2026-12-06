@@ -1,5 +1,5 @@
 ---
-name: chaxianban-guozai-shigu
+name: 插线板地线漏保安全
 description: 插线板地线漏保安全：过载算例与选购红线
 category: finance
 tier: quality

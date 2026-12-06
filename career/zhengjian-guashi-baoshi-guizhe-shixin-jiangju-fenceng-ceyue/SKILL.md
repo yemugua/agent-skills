@@ -1,5 +1,5 @@
 ---
-name: zhengjian-guashi-baoshi-guizhe-shixin-jiangju-fenceng-ceyue
+name: 挂失渠道/登报要求/补办衔接，丢了不挂失被冒用红线
 description: 挂失渠道/登报要求/补办衔接，丢了不挂失被冒用红线
 tier: quality
 version: 2.0.0

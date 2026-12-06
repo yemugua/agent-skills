@@ -1,5 +1,5 @@
 ---
-name: tuanke-yueke-shijian-ceyue
+name: 团课约课时间策略
 description: 团课约课时间策略：热门课提前抢、爽约扣次、候补机制与频繁爽约拉黑红线
 tier: quality
 version: 2.0.0

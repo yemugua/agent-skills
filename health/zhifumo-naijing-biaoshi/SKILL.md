@@ -1,5 +1,5 @@
 ---
-name: zhifumo-naijing-biaoshi
+name: 植脂末/奶精与真奶标识
 category: health
 tier: quality
 version: 2.0.0

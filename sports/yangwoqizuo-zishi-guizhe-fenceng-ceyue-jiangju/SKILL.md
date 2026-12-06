@@ -1,5 +1,5 @@
 ---
-name: yangwoqizuo-zishi-guizhe-fenceng-ceyue-jiangju
+name: 仰卧起坐姿势规则分层策略讲究
 description: 仰卧起坐姿势规则分层策略讲究：动作幅度/腰部代偿/频率控制，抱头猛拉脖子红线
 tier: quality
 version: 2.0.0

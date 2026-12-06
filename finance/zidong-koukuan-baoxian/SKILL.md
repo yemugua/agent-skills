@@ -1,5 +1,5 @@
 ---
-name: zidong-koukuan-baoxian
+name: 保险自动扣款与账户安全险
 category: finance
 tier: quality
 version: 2.0.0

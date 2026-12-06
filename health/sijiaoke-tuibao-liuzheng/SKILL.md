@@ -1,5 +1,5 @@
 ---
-name: sijiaoke-tuibao-liuzheng
+name: 私教课退费留证
 description: 私教课退费留证：课时记录/合同条款核对与转让费红线
 tier: quality
 version: 2.0.0

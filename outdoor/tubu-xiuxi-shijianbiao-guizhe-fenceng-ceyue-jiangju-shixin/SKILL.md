@@ -1,5 +1,5 @@
 ---
-name: tubu-xiuxi-shijianbiao-guizhe-fenceng-ceyue-jiangju-shixin
+name: 徒步休息时间表规则分层策略讲究守信：配速节奏/休息时长/午餐选点
 description: 徒步休息时间表规则分层策略讲究守信：配速节奏/休息时长/午餐选点
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: toubaou-chiyao-jinji
+name: 头孢配酒与用药禁忌
 description: 头孢配酒与用药禁忌：双硫仑反应算例、禁忌药物清单、停药间隔时间、抢救红线
 tier: quality
 version: 2.0.0

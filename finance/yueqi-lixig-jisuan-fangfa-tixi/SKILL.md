@@ -1,5 +1,5 @@
 ---
-name: yueqi-lixig-jisuan-fangfa-tixi
+name: 逾期利息计算方法体系
 description: 逾期利息计算方法体系：违约金/日息万分之五/复利，只还最低额当无息红线
 tier: quality
 version: 2.0.0

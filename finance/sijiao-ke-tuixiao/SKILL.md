@@ -1,5 +1,5 @@
 ---
-name: sijiao-ke-tuixiao
+name: 私教课推销与退课
 tier: quality
 version: 2.0.0
 source_batch: biz-P17i

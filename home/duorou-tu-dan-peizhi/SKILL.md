@@ -1,5 +1,5 @@
 ---
-name: duorou-tu-dan-peizhi
+name: 多肉配土成本
 description: 多肉配土方案与成本核算：颗粒比例与铺面石选择，全园土闷根红线。
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: diandongche-luntai-taiya-duibi-guizhe-shixin-jiangju
+name: 电动车轮胎胎压对比讲究
 description: 电动车轮胎胎压对比规则守信讲究：胎压标准/磨损标记/补胎次数，胎压过低耗电爆胎红线
 tier: quality
 version: 2.0.0

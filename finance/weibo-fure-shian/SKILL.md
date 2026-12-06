@@ -3,7 +3,7 @@ tier: quality
 version: 2.0.0
 source_batch: biz-P15p
 category: finance
-name: weibo-fure-shian
+name: 微波复热与隔夜菜安全
 title: 微波复热与隔夜菜安全
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: yundong-houshou-jinshi-guizhe-jiangju-fenceng-ceyue-shixin
+name: 运动后收进食规则讲究分层守信
 description: 运动后收进食规则讲究分层守信：黄金窗口/蛋白质碳水/忌口时间，运动完暴喒红线
 tier: quality
 version: 2.0.0

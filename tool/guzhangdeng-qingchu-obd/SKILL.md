@@ -1,5 +1,5 @@
 ---
-name: guzhangdeng-qingchu-obd
+name: 故障灯亮了自查与OBD检测
 category: tool
 title: 故障灯亮了自查与OBD检测
 tier: quality

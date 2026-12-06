@@ -1,5 +1,5 @@
 ---
-name: banzheng-yuyue-shijian-celue-guizhe-jiangju-fenceng-ceyue
+name: 窗口时段/材料预审/取件方式，高峰期不预约白跑红线
 description: 窗口时段/材料预审/取件方式，高峰期不预约白跑红线
 tier: quality
 version: 2.0.0

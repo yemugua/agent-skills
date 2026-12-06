@@ -3,7 +3,7 @@ tier: quality
 version: 2.0.0
 source_batch: biz-P15p
 category: finance
-name: guopju-xuangou-kaiguo
+name: 炒锅选购与开锅养锅实操指南
 title: 炒锅选购与开锅养锅实操指南
 ---
 

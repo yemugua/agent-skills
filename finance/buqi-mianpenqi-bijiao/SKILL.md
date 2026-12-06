@@ -1,5 +1,5 @@
 ---
-name: buqi-mianpenqi-bijiao
+name: 补漆方式比价与色差风险
 category: finance
 title: 补漆方式比价与色差风险
 tier: quality

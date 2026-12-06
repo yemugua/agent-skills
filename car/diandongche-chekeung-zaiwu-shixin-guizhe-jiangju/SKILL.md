@@ -1,5 +1,5 @@
 ---
-name: diandongche-chekeung-zaiwu-shixin-guizhe-jiangju
+name: 电动车车筐载物守信规则讲究
 description: 电动车车筐载物守信规则讲究：限重/易滑物品/遮挡车牌，超重压头红线
 tier: quality
 version: 2.0.0

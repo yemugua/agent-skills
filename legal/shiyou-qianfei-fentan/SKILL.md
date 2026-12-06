@@ -1,5 +1,5 @@
 ---
-name: shiyou-qianfei-fentan
+name: 合租室友欠费与水电分摊
 title: 合租室友欠费与水电分摊
 category: legal
 tier: quality

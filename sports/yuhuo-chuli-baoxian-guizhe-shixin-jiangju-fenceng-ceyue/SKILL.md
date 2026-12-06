@@ -1,5 +1,5 @@
 ---
-name: yuhuo-chuli-baoxian-guizhe-shixin-jiangju-fenceng-ceyue
+name: 渔获处理保鲜规则守信讲究分层
 description: 渔获处理保鲜规则守信讲究分层：活鱼暂养/放血保鲜/冰块运输，渔获闷在袋里发臭红线
 tier: quality
 version: 2.0.0

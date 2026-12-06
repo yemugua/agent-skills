@@ -1,5 +1,5 @@
 ---
-name: lvzhi-jiaoshui-jianjian-guizhe-fenceng-ceyue-jiangju
+name: 绿植浇水规则：分层策略与讲究
 description: 绿植浇水规则分层策略讲究：见干见湿/托盘积水/季节频率，天天浇灌烂根红线
 tier: quality
 version: 2.0.0

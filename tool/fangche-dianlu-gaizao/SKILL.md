@@ -1,5 +1,5 @@
 ---
-name: fangche-dianlu-gaizao
+name: 房车自驾电路与驻车空调用电账
 description: 房车自驾电路与驻车空调用电账：电池容量、逆变器选型算例、营地补电费用
 tier: quality
 version: 2.0.0

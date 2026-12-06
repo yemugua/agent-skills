@@ -1,5 +1,5 @@
 ---
-name: ranqire-shuiqi-dongjie
+name: 燃气热水器防冻与排空
 description: 燃气热水器防冻与排空操作：冬季外出排空步骤、防冻装置使用，冻裂理赔要点。
 category: home
 tier: quality

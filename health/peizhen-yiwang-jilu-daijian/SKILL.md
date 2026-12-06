@@ -1,5 +1,5 @@
 ---
-name: peizhen-yiwang-jilu-daijian
+name: 陪诊一网记录代检
 description: 陪诊一网记录代检：病历整理/检查陪同
 tier: quality
 version: 2.0.0

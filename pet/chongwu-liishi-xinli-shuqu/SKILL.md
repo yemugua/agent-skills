@@ -1,5 +1,5 @@
 ---
-name: chongwu-liishi-xinli-shuqu
+name: 宠物离世心理疏导
 description: 宠物离世心理疏导：哀伤阶段/儿童解释，冷处理否定情绪红线
 tier: quality
 version: 2.0.0

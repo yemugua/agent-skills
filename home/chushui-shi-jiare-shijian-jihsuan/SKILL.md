@@ -1,5 +1,5 @@
 ---
-name: chushui-shi-jiare-shijian-jihsuan
+name: 储水式加热时间核算：算准烧水时长，定好预加热时段
 description: 储水式电热水器加热时间核算：容量×温差÷功率算出烧水时长，倒推预加热时段，避免现用现加热没热水红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: shoufang-baojie-ruhu
+name: 收房开荒保洁与入场顺序：开荒vs精保差别/家具入场顺序，保结验收标准
 description: 收房开荒保洁与入场顺序：开荒vs精保差别/家具入场顺序，保结验收标准
 tier: quality
 version: 2.0.0

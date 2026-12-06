@@ -1,5 +1,5 @@
 ---
-name: dianshi-hezi-xuangou-biijia-guizhe
+name: 电视盒子选购比价规则
 description: 电视盒子选购比价规则：内容生态/解码能力/广告时长，只看价格买杂牌红线
 tier: quality
 version: 2.0.0

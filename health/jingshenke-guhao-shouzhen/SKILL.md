@@ -1,5 +1,5 @@
 ---
-name: jingshenke-guhao-shouzhen
+name: 精神科挂号首诊
 description: 精神科挂号首诊：如何选对科室、首次就诊如何描述症状与准备资料，以及自行停药的红线提醒。
 tier: quality
 version: 2.0.0

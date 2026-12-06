@@ -1,5 +1,5 @@
 ---
-name: longyang-sanyang-quheng
+name: 笼养/散养/围栏选择
 category: finance
 tier: quality
 version: 2.0.0

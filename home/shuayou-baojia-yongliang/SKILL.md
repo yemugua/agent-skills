@@ -1,5 +1,5 @@
 ---
-name: shuayou-baojia-yongliang
+name: 墙面刷新报价与漆用量
 description: 墙面刷新报价与漆用量：面积/用量算例、一底两面、增项陷阱、保修年限、儿童漆智商税红线
 category: home
 tier: quality

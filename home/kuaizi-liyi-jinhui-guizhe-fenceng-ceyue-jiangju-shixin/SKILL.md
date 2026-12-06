@@ -1,5 +1,5 @@
 ---
-name: kuaizi-liyi-jinhui-guizhe-fenceng-ceyue-jiangju-shixin
+name: 筷子礼仪忌讳规则：分层策略与讲究话术
 description: 插筷/敲碗/指人三大忌讳的分层应对与讲解，宴请、家宴、商务餐全场景适用
 tier: quality
 version: 2.0.0

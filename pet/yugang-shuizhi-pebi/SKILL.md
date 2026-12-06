@@ -1,5 +1,5 @@
 ---
-name: yugang-shuizhi-pebi
+name: 开缸硝化系统建立全流程与水质参数
 tier: quality
 version: 2.0.0
 source_batch: biz-P19z

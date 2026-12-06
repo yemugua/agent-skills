@@ -1,5 +1,5 @@
 ---
-name: wangyueche-hegui-hongxian2
+name: 网约车合规与抽成
 tier: quality
 version: 2.0.0
 category: side-hustle

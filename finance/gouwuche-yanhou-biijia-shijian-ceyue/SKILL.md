@@ -1,5 +1,5 @@
 ---
-name: gouwuche-yanhou-biijia-shijian-ceyue
+name: 购物车延后比价时间策略
 description: 购物车延后比价时间策略
 tier: quality
 version: 2.0.0

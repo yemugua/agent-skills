@@ -1,5 +1,5 @@
 ---
-name: chongwu-xihu-bikeng
+name: 宠物洗护 DIY 与店选：洗澡频率、用品安全与办卡风控
 category: home
 tier: quality
 version: 2.0.0

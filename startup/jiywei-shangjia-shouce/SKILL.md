@@ -1,5 +1,5 @@
 ---
-name: jiywei-shangjia-shouce
+name: 寄卖上架手册
 description: 寄卖上架手册：佣金比例/保底价
 tier: quality
 version: 2.0.0

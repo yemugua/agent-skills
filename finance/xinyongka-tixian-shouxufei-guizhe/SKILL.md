@@ -1,5 +1,5 @@
 ---
-name: xinyongka-tixian-shouxufei-guizhe
+name: 信用卡提现手续费规则
 description: 信用卡提现手续费规则：透支利息按日计/无免息期，把提现当刷卡免息红线
 tier: quality
 version: 2.0.0

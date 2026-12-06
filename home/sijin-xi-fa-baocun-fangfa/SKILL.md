@@ -1,5 +1,5 @@
 ---
-name: sijin-xi-fa-baocun-fangfa
+name: 丝巾系法保存方法
 description: 丝巾系法保存方法：打结收纳/防皱/清洗方式，系死结存放红线
 tier: quality
 version: 2.0.0

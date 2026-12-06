@@ -1,5 +1,5 @@
 ---
-name: jingshui-lvxin-huangou
+name: 净水器换芯渠道与原装价差
 category: finance
 description: 净水器换芯渠道与原装价差：精品实操指南，含算例、话术与红线。
 tier: quality

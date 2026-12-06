@@ -1,5 +1,5 @@
 ---
-name: shunnchan-pofuc-chanqian-juece
+name: 顺产剖腹产产前决策
 description: 顺产剖腹产产前决策：指征评估/医生沟通话术，无指征强要求剖红线
 tier: quality
 version: 2.0.0

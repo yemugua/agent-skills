@@ -1,5 +1,5 @@
 ---
-name: xinshou-shanglu-peilian-shiji
+name: 新手上路陪练时机
 description: 新手上路陪练时机与陪练选择：何时请陪练、练车路线怎么排，拒无陪练直接上高速。
 tier: quality
 version: 2.0.0

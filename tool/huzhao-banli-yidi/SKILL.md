@@ -1,5 +1,5 @@
 ---
-name: huzhao-banli-yidi
+name: 护照异地办理与换发补发
 category: tool
 description: 护照异地办理与换发补发：材料清单、时限、加急费算例与旧照剪角规则。
 tier: quality

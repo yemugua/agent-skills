@@ -1,5 +1,5 @@
 ---
-name: ertong-chuanglian-fangzhu
+name: 儿童坠床与窗户防护
 description: 护栏高度/锁扣安装/悬窗红线与房间布置清单。
 tier: quality
 version: 2.0.0

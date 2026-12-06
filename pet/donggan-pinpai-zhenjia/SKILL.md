@@ -1,5 +1,5 @@
 ---
-name: donggan-pinpai-zhenjia
+name: 冻干品牌与假货
 description: 冻干品牌与假货：主食/零食冻干算例、价格异常辨别、渠道验证、三无冻干红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: hunli-jingjiu-shunxu-jihsuan
+name: 婚礼敬酒顺序核算
 description: 婚礼敬酒顺序核算：桌次/长辈/同事顺序排定，逐桌猛劝酒红线
 tier: quality
 version: 2.0.0

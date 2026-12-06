@@ -1,5 +1,5 @@
 ---
-name: jianzhi-baoshui-luujing
+name: 兼职报税：劳务报酬预扣/汇算，代开假发票红线
 description: 兼职劳务报酬个税：预扣预缴率表、汇算清jekat合并算例、安全话术模板，规避代开假发票红线。
 tier: quality
 version: 2.0.0

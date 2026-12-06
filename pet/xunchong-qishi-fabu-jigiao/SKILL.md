@@ -1,5 +1,5 @@
 ---
-name: xunchong-qishi-fabu-jigiao
+name: 寻宠启事发布技巧
 description: 寻宠启事发布技巧：照片/悬赏/渠道，遭遇敲诈红线
 tier: quality
 version: 2.0.0

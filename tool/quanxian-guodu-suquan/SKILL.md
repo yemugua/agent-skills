@@ -1,5 +1,5 @@
 ---
-name: quanxian-guodu-suquan
+name: APP过度索权与权限管理
 category: tool
 tier: quality
 version: 2.0.0

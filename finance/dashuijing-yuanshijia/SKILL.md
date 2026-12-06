@@ -1,5 +1,5 @@
 ---
-name: dashuijing-yuanshijia
+name: 大师茶年份茶智商税拆解
 description: 大师茶年份茶智商税拆解：虚高溢价案例、仓储真伪核验、购买渠道红线与维权算例
 category: finance
 tier: quality

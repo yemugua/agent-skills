@@ -1,5 +1,5 @@
 ---
-name: suliaodai-shouna-zhediao-guizhe-jiangju
+name: 塑料袋收纳折叠规则讲究
 description: 塑料袋收纳折叠规则讲究：分类留用/体积控制/回收复用三步折叠法，抽拉取用不散乱。
 tier: quality
 version: 2.0.0

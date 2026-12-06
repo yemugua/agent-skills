@@ -1,5 +1,5 @@
 ---
-name: baoxian-xubao-shijian-guizhe-shixin-jiangju-fenceng-ceyue
+name: 保险续保时间规则守信讲究分层
 description: 保险续保时间规则守信讲究分层：脱保风险/比价渠道/优惠窗口，车险过期还上路红线
 tier: quality
 version: 2.0.0

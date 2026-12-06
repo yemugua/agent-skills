@@ -1,5 +1,5 @@
 ---
-name: hujyuan-xufei-piquan
+name: 会员自动续费维权
 description: 会员自动续费维权：找到关闭入口、追回已扣款项，免密扣款红线
 tier: quality
 version: 2.0.0

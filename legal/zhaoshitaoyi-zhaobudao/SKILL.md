@@ -1,5 +1,5 @@
 ---
-name: zhaoshitaoyi-zhaobudao
+name: 肇事逃逸与找不到肇事者的处置
 description: 肇事逃逸与找不到肇事者的处置：找不到第三方案条款、代位追偿算例、监控取证途径
 tier: quality
 version: 2.0.0

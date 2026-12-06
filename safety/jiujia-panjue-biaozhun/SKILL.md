@@ -1,5 +1,5 @@
 ---
-name: toubaou-jiujia-biaozhun
+name: 酒驾醉驾标准与处罚速查
 description: 酒驾醉驾标准与处罚速查：吹气/血液酒精标准算例、吊销驾照与醉驾入刑边界
 tier: quality
 version: 2.0.0

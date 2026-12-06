@@ -1,5 +1,5 @@
 ---
-name: tuizu-yanshou-yajin
+name: 退租验收与押金
 description: 退租验收与押金：水电表读数算例、清洁扣款标准、物业结清流程、随意扣押金红线
 category: home
 tier: quality

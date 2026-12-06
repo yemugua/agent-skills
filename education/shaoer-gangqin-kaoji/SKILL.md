@@ -1,5 +1,5 @@
 ---
-name: shaoer-gangqin-kaoji
+name: 少儿钢琴考级与陪练
 category: education
 tier: quality
 version: 2.0.0

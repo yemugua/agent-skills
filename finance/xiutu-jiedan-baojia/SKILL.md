@@ -1,5 +1,5 @@
 ---
-name: xiutu-jiedan-baojia
+name: 修图接单与定价
 description: 修图接单与定价：精修/批量价目表、平台抽成算例、接单渠道与盗图维权
 category: finance
 tier: quality

@@ -1,5 +1,5 @@
 ---
-name: gang-ao-tai-liuliang
+name: 港澳台及境外流量包比价
 description: 港澳台及境外流量包比价：漫游日包/多国包/当地卡价差算例、eSIM方案与超额扣费红线
 tier: quality
 version: 2.0.0

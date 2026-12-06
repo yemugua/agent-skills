@@ -1,5 +1,5 @@
 ---
-name: yangtai-fanghu-panduan
+name: 阳台防护判断：护栏高度防坠网标准与拆护栏晾衣红线
 description: 护栏高度防坠网标准与拆护栏晾衣红线（阳台防护判断，家庭安全检查/应急操作可执行清单）
 tier: quality
 version: 2.0.0

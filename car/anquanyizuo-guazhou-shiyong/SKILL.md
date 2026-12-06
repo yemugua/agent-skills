@@ -1,5 +1,5 @@
 ---
-name: anquanyizuo-guazhou-shiyong
+name: 安全座椅反向安装：体重分阶段，提前正向红线
 description: 按体重/身高分阶段确定安全座椅反向安装时长，给出切换标准与安装检查清单，提前换正向红线。
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: chongwu-wodian-caizhi-xuanze
+name: 宠物窝垫材质选择
 description: 宠物窝垫材质选择：可拆洗/保暖/防滑，直接放地板无垫红线
 tier: quality
 version: 2.0.0

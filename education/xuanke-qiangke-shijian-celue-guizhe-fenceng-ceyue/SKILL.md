@@ -1,5 +1,5 @@
 ---
-name: xuanke-qiangke-shijian-celue-guizhe-fenceng-ceyue
+name: 选课抢课时间策略规则分层
 description: 选课抢课时间策略规则分层：课程评估/备用方案/退改窗口，全押热门课红线
 tier: quality
 version: 2.0.0

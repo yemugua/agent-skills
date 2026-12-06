@@ -1,5 +1,5 @@
 ---
-name: ershou-shouji-shuju-chedi-qingchu
+name: 二手手机出手/送人前
 description: 二手手机出手/送人前，数据必须做到"退出账号+防恢复覆写"两级清除，只恢复出厂设置等于没删
 tier: quality
 version: 2.0.0

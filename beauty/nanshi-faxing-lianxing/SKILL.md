@@ -1,5 +1,5 @@
 ---
-name: nanshi-faxing-lianxing
+name: 男士发型与脸型匹配
 description: 男士发型与脸型匹配：圆脸/长脸/方脸发型算例、烫发伤发、染发测试与tony沟通话术红线
 tier: quality
 version: 2.0.0

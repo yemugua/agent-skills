@@ -1,5 +1,5 @@
 ---
-name: kongqizhaguo-xuangou-rongliang-duibi
+name: 空气炸锅选购容量对比
 description: 空气炸锅选购容量对比：容量/功率/清洗难度，大容量闲置红线
 tier: quality
 version: 2.0.0

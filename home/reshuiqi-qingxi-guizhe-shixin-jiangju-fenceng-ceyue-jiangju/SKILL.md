@@ -1,5 +1,5 @@
 ---
-name: reshuiqi-qingxi-guizhe-shixin-jiangju-fenceng-ceyue-jiangju
+name: 热水器清洗规则守信讲究分层
 description: 热水器清洗规则守信讲究分层：镁棒更换/内胆排污/两年一深度洗，水越用越黄还硬扛红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: changjing-shiji-changdu-panduan
+name: 肠镜检查适宜时机判断
 description: 肠镜检查适宜时机判断：肠道准备标准、息肉处理方式、准备不彻底被要求重做的避坑要点。
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: buji-zhishangshui-shibie
+name: 健身补剂与智商税
 tier: quality
 version: 2.0.0
 source_batch: biz-P17i

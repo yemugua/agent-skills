@@ -1,5 +1,5 @@
 ---
-name: renshang-shigu-dianfu
+name: 人伤事故垫付与误工费谈判
 description: 人伤事故垫付与误工费谈判：交强险医疗限额、垫付风险、误工营养费标准表、调解话术
 tier: quality
 version: 2.0.0

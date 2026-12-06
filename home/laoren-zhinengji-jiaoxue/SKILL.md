@@ -1,5 +1,5 @@
 ---
-name: laoren-zhinengji-jiaoxue
+name: 老人智能机教学
 description: 教老人用好智能手机：字体放大、常用APP上桌面、防误触设置，一次教学长期受用。
 tier: quality
 version: 2.0.0

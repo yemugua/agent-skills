@@ -3,7 +3,7 @@ tier: quality
 version: 2.0.0
 source_batch: biz-P15c
 category: health
-name: xindiantu-dongtai-bijiao
+name: 普通心电图 vs 动态心电图 vs 心脏彩超选型
 description: 普通心电图 vs 动态心电图 vs 心脏彩超选型：适应症表、价格算例、检查红线与心悸就诊时机。
 ---
 

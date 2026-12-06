@@ -1,5 +1,5 @@
 ---
-name: jizhuan-yunyun-celue-duibi-guizhe-fenceng-ceyue-jiangju
+name: 集转运策略对比：规则分层策略与转运公司讲究
 description: 集转运策略对比：规则分层策略与转运公司讲究，转运比价/合包/清关决策与贵重物品红线
 tier: quality
 version: 2.0.0

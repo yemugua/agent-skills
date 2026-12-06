@@ -1,5 +1,5 @@
 ---
-name: chongwu-baoxian-jupai
+name: 宠物保险理赔与拒赔应对
 category: legal
 tier: quality
 version: 2.0.0

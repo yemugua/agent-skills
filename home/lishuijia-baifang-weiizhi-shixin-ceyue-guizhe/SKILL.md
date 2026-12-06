@@ -1,5 +1,5 @@
 ---
-name: lishuijia-baifang-weiizhi-shixin-ceyue-guizhe
+name: 沥水架摆放位置守信策略规则
 description: 沥水架摆放位置守信策略规则：通风位/接水盘/周期消毒三要素定位，碗筷干得快不返潮。
 tier: quality
 version: 2.0.0

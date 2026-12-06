@@ -1,5 +1,5 @@
 ---
-name: kaoyan-baoming-liucheng-shiji
+name: 考研报名流程与时机把握：预报名/正式报名节点速查
 description: 掌握考研网上预报名与正式报名的时间窗口、填报要点与缴费截止节点，避免错过确认期。
 tier: quality
 version: 2.0.0

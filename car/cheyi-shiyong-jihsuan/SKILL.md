@@ -1,5 +1,5 @@
 ---
-name: cheyi-shiyong-jihsuan
+name: 车衣适用算账：年均价/损伤场景
 description: 按年均价和实际损伤场景算清车衣值不值得贴，给出算例与决策话术，劣质车衣掉胶伤漆红线。
 tier: quality
 version: 2.0.0

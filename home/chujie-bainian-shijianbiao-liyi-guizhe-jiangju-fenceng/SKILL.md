@@ -1,5 +1,5 @@
 ---
-name: chujie-bainian-shijianbiao-liyi-guizhe-jiangju-fenceng
+name: 初一到十五拜年时间表礼仪规则讲究分层
 description: 初一到十五拜年时间表礼仪规则讲究分层：拜年顺序、进门礼仪、逗留时长，一大早砸门是红线
 tier: quality
 version: 2.0.0

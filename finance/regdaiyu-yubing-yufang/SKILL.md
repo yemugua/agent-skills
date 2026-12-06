@@ -1,5 +1,5 @@
 ---
-name: regdaiyu-yubing-yufang
+name: 热带鱼常见病防治与用药
 description: 热带鱼常见病防治与用药：白点烂鳍肠炎识别表、药浴成本算例、隔离缸做法与乱用药红线。
 tier: quality
 version: 2.0.0

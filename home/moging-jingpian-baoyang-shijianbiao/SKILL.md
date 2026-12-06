@@ -1,5 +1,5 @@
 ---
-name: moging-jingpian-baoyang-shijianbiao
+name: 墨镜镜片保养时间表
 description: 墨镜镜片保养时间表：擦拭方式/存放温度/镀膜保护，用衣角干擦红线
 tier: quality
 version: 2.0.0

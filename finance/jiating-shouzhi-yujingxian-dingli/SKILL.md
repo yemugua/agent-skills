@@ -1,5 +1,5 @@
 ---
-name: jiating-shouzhi-yujingxian-dingli
+name: 家庭收支预警线定立
 description: 家庭收支预警线定立：储蓄率/大项资金池双指标，月光无底仓红线
 tier: quality
 version: 2.0.0

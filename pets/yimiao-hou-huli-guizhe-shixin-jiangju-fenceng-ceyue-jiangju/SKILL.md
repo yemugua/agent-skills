@@ -1,5 +1,5 @@
 ---
-name: yimiao-hou-huli-guizhe-shixin-jiangju-fenceng-ceyue-jiangju
+name: 疫苗后护理
 description: 疫苗后护理规则守信讲究分层：48小时观察/洗澡禁忌/应激反应
 tier: quality
 version: 2.0.0

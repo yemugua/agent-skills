@@ -1,5 +1,5 @@
 ---
-name: duorou-xiahei-fei
+name: 多肉/小黑飞/白粉病防治
 description: 多肉病虫害与小黑飞白粉病防治：用药成本算例、多菌灵小白药使用红线、环境改造与智商税识别。
 tier: quality
 version: 2.0.0

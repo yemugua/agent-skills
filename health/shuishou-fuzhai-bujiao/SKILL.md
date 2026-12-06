@@ -1,5 +1,5 @@
 ---
-name: shuishou-fuzhai-bujiao
+name: 睡眠负债的科学补法
 tier: quality
 version: 2.0.0
 source_batch: biz-P15h

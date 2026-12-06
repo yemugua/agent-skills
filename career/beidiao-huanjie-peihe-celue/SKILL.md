@@ -1,5 +1,5 @@
 ---
-name: beidiao-huanjie-peihe-celue
+name: 背调环节配合策略
 description: 背调环节配合策略：提前打招呼/离职原因一致/联系人筛选，背调说谎红线
 tier: quality
 version: 2.0.0

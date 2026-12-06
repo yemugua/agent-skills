@@ -1,5 +1,5 @@
 ---
-name: chongdianzhuang-paichu-guzhang-shunxu
+name: 充电桩排除故障顺序
 description: 充电桩排除故障顺序：接触不良/卡片余额/报错代码，含硬拔充电枪红线
 tier: quality
 version: 2.0.0

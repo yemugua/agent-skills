@@ -1,5 +1,5 @@
 ---
-name: yingying-qinzi-baonuan
+name: 暖宝宝与暖手宝安全挑选：认认证、防烫伤
 tier: quality
 version: 2.0.0
 category: home

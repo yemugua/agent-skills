@@ -1,5 +1,5 @@
 ---
-name: zheguanglian-dingzhi
+name: 窗帘定制与遮光帘报价
 description: 窗帘定制与遮光帘报价：布料/辅料/安装费拆解算例、褶皱倍数、店铺比价与安装验收清单
 category: finance
 tier: quality

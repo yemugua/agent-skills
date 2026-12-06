@@ -1,5 +1,5 @@
 ---
-name: chufang-fanxin-yusuan-yongli
+name: 厨房翻新预算用力
 description: 厨房翻新预算用力：橱柜/台面/电器配比算例，隐藏增项红线
 tier: quality
 version: 2.0.0

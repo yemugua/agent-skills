@@ -1,5 +1,5 @@
 ---
-name: chongwu-helisang-yuchuan
+name: 宠物核磁/CT检查选择与麻醉风险
 category: health
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: cheliang-guakao-fengxian
+name: 车辆挂靠风险
 tier: quality
 version: 2.0.0
 category: side-hustle

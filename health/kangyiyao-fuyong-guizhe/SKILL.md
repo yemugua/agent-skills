@@ -1,5 +1,5 @@
 ---
-name: kangyiyao-fuyong-guizhe
+name: 抗抑郁药复诊规则
 description: 抗抑郁药复诊规则：起效周期、足疗程维持、减药流程与复诊频率，感觉好了就擅自停药的红线提醒。
 tier: quality
 version: 2.0.0

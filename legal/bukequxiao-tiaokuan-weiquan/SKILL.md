@@ -1,5 +1,5 @@
 ---
-name: bukequxiao-tiaokuan-weiquan
+name: 不可取消条款与免费取消博弈
 description: 不可取消条款与免费取消博弈：可执行的规则表、金额算例与话术模板，一次使用即见效。
 tier: quality
 version: 2.0.0

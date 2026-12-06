@@ -1,5 +1,5 @@
 ---
-name: jingdong-plus-huiben
+name: 京东PLUS会员与京豆回本
 description: 京东PLUS会员与京豆回本：PLUS价算例、京豆抵现、东券叠加与运费券红线，给出月均客单门槛判断是否值得开通。
 category: finance
 tier: quality

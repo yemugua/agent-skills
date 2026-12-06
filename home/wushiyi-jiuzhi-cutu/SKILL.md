@@ -1,5 +1,5 @@
 ---
-name: wushiyi-jiuzhi-cutu
+name: 宠物误食急救与催吐：先算毒性，再决定是否催吐
 category: home
 tier: quality
 version: 2.0.0

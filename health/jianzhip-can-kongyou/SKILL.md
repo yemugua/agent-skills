@@ -3,7 +3,7 @@ tier: quality
 version: 2.0.0
 source_batch: biz-P15p
 category: health
-name: jianzhip-can-kongyou
+name: 减脂餐搭配与控油实操
 title: 减脂餐搭配与控油实操
 ---
 

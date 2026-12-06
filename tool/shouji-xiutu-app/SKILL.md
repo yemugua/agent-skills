@@ -1,5 +1,5 @@
 ---
-name: shouji-xiutu-app
+name: 手机修图APP选择与进阶
 description: 手机修图APP选择与进阶：醒图/美图/免费vs付费算例、预设滤镜坑与隐私授权红线
 category: tool
 tier: quality

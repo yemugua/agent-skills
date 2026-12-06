@@ -1,5 +1,5 @@
 ---
-name: gou-puren-baochong-xunlian
+name: 狗扑人爆冲与正向训练
 category: tool
 description: 狗扑人爆冲与正向训练：随行训练步骤、胸背/头套选型算例、训犬师收费行情与惩罚红线
 tier: quality

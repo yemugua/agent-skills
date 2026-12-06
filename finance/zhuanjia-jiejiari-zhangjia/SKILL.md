@@ -1,5 +1,5 @@
 ---
-name: zhuanjia-jiejiari-zhangjia
+name: 节假日酒店涨价与比价策略
 description: 节假日酒店涨价与比价策略：可执行的规则表、金额算例与话术模板，一次使用即见效。
 tier: quality
 version: 2.0.0

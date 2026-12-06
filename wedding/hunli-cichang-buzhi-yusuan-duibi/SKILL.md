@@ -1,5 +1,5 @@
 ---
-name: hunli-cichang-buzhi-yusuan-duibi
+name: 婚礼次场布置预算对比
 description: 婚礼次场布置预算对比：次场vs主场/简化配置，为面子铺张红线
 tier: quality
 version: 2.0.0

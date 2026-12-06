@@ -1,5 +1,5 @@
 ---
-name: wutian-jiashi-dengguang
+name: 雾天驾驶灯光与车距
 description: 雾天驾驶灯光与车距规范：雾灯/双闪/近光的使用时机、跟车距离与车速对照，含远光灯红线。
 tier: quality
 version: 2.0.0

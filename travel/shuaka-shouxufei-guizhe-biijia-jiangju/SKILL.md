@@ -1,5 +1,5 @@
 ---
-name: shuaka-shouxufei-guizhe-biijia-jiangju
+name: 刷卡手续费规则比价讲究
 description: 刷卡手续费规则比价讲究：全币种卡、DCC拒选、动态货币转换避坑话术
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: weibo-lu-shiyong-guizhe-jiangju-fenceng-ceyue-jiangju
+name: 微波炉使用规则讲究分层守信
 description: 微波炉使用规则讲究分层守信：忌金属容器/加热盖留缝/鸡蛋整颗禁热，密封盒加热爆开红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: dianchi-zhulin-huandian
+name: 电动车换电与电池租赁成本账
 description: 电动车换电与电池租赁成本账：换电月卡、整买电池、租电池三方算例，含衰减折旧与适合人群。
 category: tool
 tier: quality

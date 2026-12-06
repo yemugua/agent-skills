@@ -1,5 +1,5 @@
 ---
-name: yinhang-kfu-tiaojie-jiujiefangfa-guizhe-fenceng-ceyue
+name: 银行客服调解解决方法规则分层策略
 description: 银行客服调解解决方法规则分层策略：热线分级/工单跟入/监管部门投诉，跟客服吵架不解决问题
 tier: quality
 version: 2.0.0

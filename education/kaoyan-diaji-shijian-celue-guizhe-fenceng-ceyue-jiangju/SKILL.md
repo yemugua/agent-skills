@@ -1,5 +1,5 @@
 ---
-name: kaoyan-diaji-shijian-celue-guizhe-fenceng-ceyue-jiangju
+name: 考研调剂时间策略规则分层策略讲究
 description: 考研调剂时间策略，按系统开放节点、意向采集与电话沟通分层讲究执行，等复试线出来再调剂必迟。
 tier: quality
 version: 2.0.0

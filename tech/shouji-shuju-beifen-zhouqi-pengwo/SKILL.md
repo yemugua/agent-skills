@@ -1,5 +1,5 @@
 ---
-name: shouji-shuju-beifen-zhouqi-pengwo
+name: 手机数据备份周期把握
 description: 手机数据备份周期把握：云端/电脑/换机迁移，只存一处红线
 tier: quality
 version: 2.0.0

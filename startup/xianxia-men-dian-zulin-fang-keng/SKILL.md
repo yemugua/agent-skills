@@ -1,5 +1,5 @@
 ---
-name: xianxia-men-dian-zulin-fang-keng
+name: 门店租约谈判：免租期、递增条款、转让费，签前逐一谈
 description: 线下门店租赁谈判要点：免租期、租金递增、转让费的处理方法，含谈判算例与顶手费陷阱红线
 tier: quality
 version: 2.0.0

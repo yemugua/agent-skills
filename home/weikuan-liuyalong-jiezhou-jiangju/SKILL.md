@@ -1,5 +1,5 @@
 ---
-name: weikuan-liuyalong-jiezhou-jiangju
+name: 装修尾款留押节奏讲究
 description: 装修尾款留押节奏讲究：5-10%比例/验收后付/保修条款，一完工全付红线
 tier: quality
 version: 2.0.0

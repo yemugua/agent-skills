@@ -1,5 +1,5 @@
 ---
-name: hanzhan-huxi-zanting
+name: 打鼾与睡眠呼吸暂停的识别自测、止鼾产品智商税算例、呼吸机费用与手术决策红线。
 tier: quality
 version: 2.0.0
 source_batch: biz-P15h

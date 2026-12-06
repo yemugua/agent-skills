@@ -1,5 +1,5 @@
 ---
-name: ertong-bugai-panduan-yishi-duibi-guizhe-jiangju
+name: 儿童补钙判断医师对比规则讲究
 description: "儿童补钙判断医师对比规则讲究：饮食评估/骨密度/维生素D，盲目补钙剂红线"
 tier: quality
 version: 2.0.0

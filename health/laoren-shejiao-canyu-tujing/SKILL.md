@@ -1,5 +1,5 @@
 ---
-name: laoren-shejiao-canyu-tujing
+name: 老人社交参与途径
 description: 老人社交参与途径：社区活动/兴趣班/老友圈
 tier: quality
 version: 2.0.0

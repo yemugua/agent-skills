@@ -1,5 +1,5 @@
 ---
-name: chuangye-dai-kuan-tie
+name: 创业担保贷款贴息
 category: finance
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: diandongche-tingfang-anquan-celue
+name: 电动车停放安全策略
 description: 电动车停放安全策略：远离楼道/防盗锁选择/充电位置，含楼道充电过夜红线
 tier: quality
 version: 2.0.0

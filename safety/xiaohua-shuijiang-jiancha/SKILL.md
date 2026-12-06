@@ -1,5 +1,5 @@
 ---
-name: xiaohua-shuijiang-jiancha
+name: 消化水浇检查：电热毯使用年限折叠收纳与带水操作插座红线
 description: 电热毯使用年限折叠收纳与带水操作插座红线（消化水浇检查，家庭安全检查/应急操作可执行清单）
 tier: quality
 version: 2.0.0

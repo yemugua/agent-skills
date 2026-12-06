@@ -1,5 +1,5 @@
 ---
-name: shenqian-se-fenxi-pengwo
+name: 深浅色分洗把握
 description: 深浅色分洗把握：首次掉色测试、固色盐、洗涤剂选择，深浅混洗偷懒红线
 tier: quality
 version: 2.0.0

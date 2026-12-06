@@ -1,5 +1,5 @@
 ---
-name: nianhuo-cunguan-fenceng-guizhe-ceyue-shixin
+name: 年货存管分层规则策略守信
 description: 年货存管分层规则策略守信：干货零食分区、冷藏冷冻、保质期台账，囤到过期是红线
 tier: quality
 version: 2.0.0

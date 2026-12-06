@@ -1,5 +1,5 @@
 ---
-name: tuixing-jiaozheng-langfeiqian
+name: 腿型矫正与拇外翻
 tier: quality
 version: 2.0.0
 category: health

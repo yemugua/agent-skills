@@ -1,5 +1,5 @@
 ---
-name: dianreshuiqi-meibang-huan
+name: 电热水器镁棒更换周期与拆装
 description: 电热水器镁棒更换周期与拆装全流程：断电放水红线、拆装顺序、镁棒价位防虚报。
 category: home
 tier: quality

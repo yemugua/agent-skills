@@ -1,5 +1,5 @@
 ---
-name: shegong-zheng-kaoshi
+name: 社工证报考与社区岗位行情（报考条件+考试科目+工资补贴算例）
 description: 社工证报考与社区岗位行情（报考条件+考试科目+工资补贴算例）
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: chaoyi-jihua-diaozheng
+name: 增肌/减脂计划制定与调整
 category: finance
 description: 增肌/减脂计划制定与调整：训练容量表、饮食热量算例、平台期调整方法与过度训练红线。
 tier: quality

@@ -1,5 +1,5 @@
 ---
-name: zhu-liang-guodu-qihiri
+name: 猫犬换粮过渡与软便处理
 category: finance
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: jianshen-xinshou-xunlianji
+name: 健身新手训练计划
 description: 健身新手训练计划：三分化安排与训练频率，天天练同一部位红线
 tier: quality
 version: 2.0.0

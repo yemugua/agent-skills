@@ -1,5 +1,5 @@
 ---
-name: dayin-zhun-kaozheng-shiji
+name: 考研准考证打印时机与备份策略
 description: 明确准考证开放打印时间、多渠道备份方法与信息核对要点，杜绝考试当天才发现无法打印的风险。
 tier: quality
 version: 2.0.0

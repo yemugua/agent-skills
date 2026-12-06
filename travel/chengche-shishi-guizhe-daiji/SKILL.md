@@ -1,5 +1,5 @@
 ---
-name: chengche-shishi-guizhe-daiji
+name: 乘车实时规则与待机
 description: 乘车实时规则与待机：充电座位使用、大件行李放置、静音车厢礼仪，禁止外放音乐。
 tier: quality
 version: 2.0.0

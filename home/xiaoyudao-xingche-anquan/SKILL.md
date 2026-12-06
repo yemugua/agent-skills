@@ -1,5 +1,5 @@
 ---
-name: xiaoyudao-xingche-anquan
+name: 雨天骑行与刹车安全
 tier: quality
 version: 2.0.0
 category: home

@@ -1,5 +1,5 @@
 ---
-name: fenshou-caichan-fengui-guizhe
+name: 分手财产分割规则
 description: 分手财产分割规则：共同购置认定、彩礼返还条件与分割操作清单
 tier: quality
 version: 2.0.0

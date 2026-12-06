@@ -1,5 +1,5 @@
 ---
-name: ai-zhishaicha-shiyi
+name: 各年龄段癌症早筛清单
 category: health
 tier: quality
 version: 2.0.0

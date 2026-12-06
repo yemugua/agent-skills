@@ -1,5 +1,5 @@
 ---
-name: mcn-qianyue-kan
+name: MCN签约与达人分成
 description: MCN签约与达人分成：合同条款坑、分成比例算例、解约条件与保底陷阱识别
 category: finance
 tier: quality

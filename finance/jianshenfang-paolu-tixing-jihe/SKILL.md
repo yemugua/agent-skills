@@ -1,5 +1,5 @@
 ---
-name: jianshenfang-paolu-tixing-jihe
+name: 健身房跑路提醒集合
 description: 健身房跑路提醒集合：预付费风险/投诉渠道，大额预储值红线
 tier: quality
 version: 2.0.0

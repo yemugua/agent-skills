@@ -1,5 +1,5 @@
 ---
-name: licaipingtai-zhenggui-xuanze
+name: 判断一个理财平台是否正规，唯一硬标准是持牌：在证监会/银保监
 tier: quality
 version: 2.0.0
 category: finance

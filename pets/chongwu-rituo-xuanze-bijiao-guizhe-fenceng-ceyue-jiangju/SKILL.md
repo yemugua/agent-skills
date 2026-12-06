@@ -1,5 +1,5 @@
 ---
-name: chongwu-rituo-xuanze-bijiao-guizhe-fenceng-ceyue-jiangju
+name: 宠物日托选择比较策略讲究
 description: 宠物日托选择比较规则分层策略讲究：环境消毒/监控回传/应激观察
 tier: quality
 version: 2.0.0

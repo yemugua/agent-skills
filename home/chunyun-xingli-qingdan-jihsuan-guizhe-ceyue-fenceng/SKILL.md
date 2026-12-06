@@ -1,5 +1,5 @@
 ---
-name: chunyun-xingli-qingdan-jihsuan-guizhe-ceyue-fenceng
+name: 春运行李清单核算规则策略分层
 description: 春运行李清单核算规则策略分层：证件随身、限重打包、换乘预留，证件放托运是红线
 tier: quality
 version: 2.0.0

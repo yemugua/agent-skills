@@ -1,5 +1,5 @@
 ---
-name: mianrong-shibie-shixiao-jiejue
+name: 面容识别失效时
 description: 面容识别失效时，按「清洁传感器→重录面容→排查系统设置→送修检测」的顺序处理，多数情况10分钟内自行解决，避免直接花几百元换屏换头
 tier: quality
 version: 2.0.0

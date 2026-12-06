@@ -1,5 +1,5 @@
 ---
-name: zuche-haiche-youliang-jihsuan-guizhe
+name: 租车还车油量核算规则
 description: 租车还车油量核算规则：取还油量一致原则、加油小票留存、超里程费计算，空油还车被高额收费的红线。
 tier: quality
 version: 2.0.0

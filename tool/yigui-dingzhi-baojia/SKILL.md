@@ -1,5 +1,5 @@
 ---
-name: yigui-dingzhi-baojia
+name: 全屋定制衣柜报价拆解
 category: tool
 description: 全屋定制衣柜报价拆解：投影面积vs展开面积换算算例、板材与五金核对表、增项清单与签约话术。
 tier: quality

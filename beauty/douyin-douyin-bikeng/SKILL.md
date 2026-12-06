@@ -1,5 +1,5 @@
 ---
-name: douyin-douyin-bikeng
+name: 痘痘闭口护理与刷酸避坑
 category: 祛痘刷酸
 description: 痘痘闭口护理与刷酸避坑：痘痘和闭口的正确打法是"低浓度坚持+防晒"，而不是猛药叠加或交给美容院针清。本技能给出刷酸浓度算例、针清风险和维权红线。…
 tier: quality

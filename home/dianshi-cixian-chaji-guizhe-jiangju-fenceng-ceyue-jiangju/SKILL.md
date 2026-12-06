@@ -1,5 +1,5 @@
 ---
-name: dianshi-cixian-chaji-guizhe-jiangju-fenceng-ceyue-jiangju
+name: 电视插线与插排使用规则：分层讲究与守信
 description: 电视插线插排规则讲究分层守信：功率超载/线材老化/走线防护，大功率电器串一个插排红线
 tier: quality
 version: 2.0.0

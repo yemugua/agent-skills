@@ -1,5 +1,5 @@
 ---
-name: guomin-xiuke-shibie
+name: 过敏反应与过敏性休克识别
 category: health
 tier: quality
 version: 2.0.0

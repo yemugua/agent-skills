@@ -1,5 +1,5 @@
 ---
-name: rufang-qian-yanjian-guizhe-fenceng-ceyue-jiangju-shixin
+name: 租房入住验收规则分层策略讲究
 description: 租房入住验收规则分层策略讲究守信：水电表读数拍照、家具清单、墙上破损标注，退房说不清扣押金是红线。
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: jicheng-gongzheng-liucheng
+name: 继承公证与银行存款查询
 category: legal
 description: 继承公证与银行存款查询：继承权公证费用算例、已故人存款查询流程、房产继承过户步骤、多继承人纠纷红线。
 tier: quality

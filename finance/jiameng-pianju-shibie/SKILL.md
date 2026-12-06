@@ -1,5 +1,5 @@
 ---
-name: jiameng-pianju-shibie
+name: 加盟骗局识别与止损
 description: 加盟骗局识别与止损：加盟费明细表+快招公司特征+签约前尽调清单+解约算例，签约前必查
 category: finance
 tier: quality

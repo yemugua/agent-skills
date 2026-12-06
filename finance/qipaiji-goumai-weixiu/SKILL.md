@@ -1,5 +1,5 @@
 ---
-name: qipaiji-goumai-weixiu
+name: 自动麻将机选购与维修
 description: 自动麻将机选购与维修：机型价差算例、四口机故障自查、上门维修套路红线与二手翻新识别。
 category: finance
 tier: quality

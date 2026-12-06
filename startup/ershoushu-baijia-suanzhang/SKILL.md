@@ -1,5 +1,5 @@
 ---
-name: ershoushu-baijia-suanzhang
+name: 二手书摆摊算账
 description: 二手书摆摊算账：称重收/按本卖价差
 tier: quality
 version: 2.0.0

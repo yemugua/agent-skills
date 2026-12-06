@@ -1,5 +1,5 @@
 ---
-name: lunwen-dabian-fuzhu-cailiao-shijianbiao-ceyue
+name: 论文答辩辅助材料时间表策略（数据图表 / 备份PPT / 打印稿）
 description: 论文答辩辅助材料时间表策略
 tier: quality
 version: 2.0.0

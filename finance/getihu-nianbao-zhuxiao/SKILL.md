@@ -1,5 +1,5 @@
 ---
-name: getihu-nianbao-zhuxiao
+name: 个体户年报与注销流程攻略
 category: finance
 tier: quality
 version: 2.0.0

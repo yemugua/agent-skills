@@ -1,5 +1,5 @@
 ---
-name: wangdai-cuishou-weiquan
+name: 网贷催收与暴力催收维权
 category: legal
 description: 网贷催收与暴力催收维权：爆通讯录取证算例、投诉渠道清单、协商还款话术、反催收骗局红线
 tier: quality

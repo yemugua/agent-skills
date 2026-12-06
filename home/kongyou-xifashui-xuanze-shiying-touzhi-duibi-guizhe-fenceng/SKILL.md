@@ -1,5 +1,5 @@
 ---
-name: kongyou-xifashui-xuanze-shiying-touzhi-duibi-guizhe-fenceng
+name: 控油洗发水选择适宜肤质对比
 description: 控油洗发水选择适宜肤质对比规则分层：头皮类型/成分表/频率适配，跟风买网红款红线
 tier: quality
 version: 2.0.0

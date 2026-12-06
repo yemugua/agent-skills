@@ -1,5 +1,5 @@
 ---
-name: kaoyan-ercizhan-beikao
+name: 二战考研权衡
 category: education
 description: 二战考研权衡：脱产成本算例、心态管理与租房自习、档案留存实操。
 tier: quality

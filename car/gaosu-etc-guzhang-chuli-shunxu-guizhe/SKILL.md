@@ -1,5 +1,5 @@
 ---
-name: gaosu-etc-guzhang-chuli-shunxu-guizhe
+name: 高速ETC故障处理顺序规则
 description: 高速ETC故障处理顺序规则：读卡失败/走人工车道/设备售后，杆下倒车红线
 tier: quality
 version: 2.0.0

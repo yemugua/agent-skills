@@ -1,5 +1,5 @@
 ---
-name: bijiben-zhengli-fangfa-celue-guizhe-jiangju-fenceng-ceyue
+name: 笔记本整理：分层策略
 description: 笔记本整理方法策略规则讲究分层守信：分区索引/课堂重点/复习标记，抄板书不加工红线
 tier: quality
 version: 2.0.0

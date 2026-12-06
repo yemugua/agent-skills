@@ -1,5 +1,5 @@
 ---
-name: riyanshoushu-zhuyuantian
+name: 日间手术与住院天数费用
 category: finance
 title: 日间手术与住院天数费用
 tier: quality

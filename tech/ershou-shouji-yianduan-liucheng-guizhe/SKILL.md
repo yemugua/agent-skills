@@ -1,5 +1,5 @@
 ---
-name: ershou-shouji-yianduan-liucheng-guizhe
+name: 二手手机验机流程规则
 description: 二手手机验机段流程规则：序列号查询/屏幕检测/进水标，只看外观直接付款红线
 tier: quality
 version: 2.0.0

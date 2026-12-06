@@ -1,5 +1,5 @@
 ---
-name: quanwu-jingshui-fangan
+name: 全屋净水/软水机/前置配置
 category: finance
 description: 全屋净水/软水机/前置配置：精品实操指南，含算例、话术与红线。
 tier: quality

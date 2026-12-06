@@ -1,5 +1,5 @@
 ---
-name: ertong-quwen-ye-shiyong-shijianbiao-shixin-guizhe
+name: 儿童驱蚊液使用时间表守信规则
 description: "儿童驱蚊液使用时间表守信规则：浓度年龄/衣物喷洒/清洗时限，含避蚊胺超龄红线"
 tier: quality
 version: 2.0.0

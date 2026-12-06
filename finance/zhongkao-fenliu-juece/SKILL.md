@@ -1,5 +1,5 @@
 ---
-name: zhongkao-fenliu-juece
+name: 中考分流与职校选择决策
 category: finance
 tier: quality
 version: 2.0.0

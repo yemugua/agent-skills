@@ -1,5 +1,5 @@
 ---
-name: dacu-shijian-gonglve-xujiac-fangfa-jieju
+name: 大促时间攻略蓄力方法结局
 description: 大促时间攻略蓄力方法结局
 tier: quality
 version: 2.0.0

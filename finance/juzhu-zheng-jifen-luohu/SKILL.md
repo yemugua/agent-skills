@@ -1,5 +1,5 @@
 ---
-name: juzhu-zheng-jifen-luohu
+name: 居住证积分与积分落户账
 category: finance
 description: 居住证积分与积分落户账：社保/学历/年龄积分表、自测公式与办理时限。
 tier: quality

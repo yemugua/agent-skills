@@ -1,5 +1,5 @@
 ---
-name: laoren-diedao-yufang-huanjing-gaizao
+name: 老人跌倒预防环境改造
 description: 老人跌倒预防环境改造：家里最容易摔倒的五个点位及改造花费说清楚，并守住"怕麻烦不改环境"的红线。
 tier: quality
 version: 2.0.0

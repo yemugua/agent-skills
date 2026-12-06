@@ -1,5 +1,5 @@
 ---
-name: jiuchang-jujue-jiqiao
+name: 酒局拒酒与不喝酒社交
 description: 酒局拒酒与不喝酒社交：以茶代酒算例、挡酒话术模板、被灌酒应对、恶意灌酒红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: yinhxingka-nianfei-mianchu
+name: 银行卡年费减免
 description: 银行卡年费与小额管理费减免：一类户政策/睡眠卡处理，小额账户费扣除红线
 tier: quality
 version: 2.0.0

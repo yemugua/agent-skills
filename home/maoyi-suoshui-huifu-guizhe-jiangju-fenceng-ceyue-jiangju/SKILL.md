@@ -1,5 +1,5 @@
 ---
-name: maoyi-suoshui-huifu-guizhe-jiangju-fenceng-ceyue-jiangju
+name: 毛衣缩水恢复规则讲究分层守信
 description: 毛衣缩水恢复规则讲究分层守信：温水+护发素浸泡/定型拉伸/平铺晾干，热水一烫直接报废红线
 tier: quality
 version: 2.0.0

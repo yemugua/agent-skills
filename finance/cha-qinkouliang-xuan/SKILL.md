@@ -1,5 +1,5 @@
 ---
-name: cha-qinkouliang-xuan
+name: 口粮茶选购与价位段
 description: 口粮茶选购与价位段：六大茶类入门价表、克价算例、避天价茶话术与试饮装策略
 category: finance
 tier: quality

@@ -1,5 +1,5 @@
 ---
-name: shensun-chuli-rice
+name: 运动损伤处理与 RICE
 tier: quality
 version: 2.0.0
 source_batch: biz-P17i

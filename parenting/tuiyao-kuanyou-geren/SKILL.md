@@ -1,5 +1,5 @@
 ---
-name: tuiyao-kuanyou-geren
+name: 未成年人游戏充值与直播打赏退款全流程
 category: parenting
 description: 未成年人游戏充值与直播打赏退款全流程：证据清单、算例、客服话术与冒用成人账号红线
 tier: quality

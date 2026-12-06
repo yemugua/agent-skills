@@ -1,5 +1,5 @@
 ---
-name: quchong-yimiao-rijing
+name: 体内外驱虫与疫苗年费账
 category: finance
 tier: quality
 version: 2.0.0

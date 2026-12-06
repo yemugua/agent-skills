@@ -1,5 +1,5 @@
 ---
-name: chemo-tiehou-yanhou
+name: 贴膜后验收：气泡/畸变标准，劣质膜异味红线
 description: 贴膜完成后按气泡、畸变、清晰度、异味四项逐条验收，给出合格标准与复贴话术，劣质异味膜当场拒收。
 tier: quality
 version: 2.0.0

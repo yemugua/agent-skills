@@ -1,5 +1,5 @@
 ---
-name: zidongxufei-quxiao
+name: 自动续费取消与退费
 category: finance
 tier: quality
 version: 2.0.0

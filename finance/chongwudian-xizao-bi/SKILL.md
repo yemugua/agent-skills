@@ -1,5 +1,5 @@
 ---
-name: chongwudian-xizao-bi
+name: 宠物店洗澡美容比价与自洗
 category: finance
 tier: quality
 version: 2.0.0

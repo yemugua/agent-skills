@@ -1,5 +1,5 @@
 ---
-name: kofen-zhouqi-chazhong-guizhe-fenceng-ceyue-jiangju-shixin
+name: 扣分周期查中策略讲究
 description: 扣分周期查中规则分层策略讲究：记分周期节点/清分条件/满分学习
 tier: quality
 version: 2.0.0

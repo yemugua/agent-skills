@@ -1,5 +1,5 @@
 ---
-name: weizhang-shenli
+name: 违章处理与申诉：先算分、再申诉、后交钱，顺序错了就吃哑巴亏
 category: finance
 description: 违章处理与申诉：扣分周期算例、电子眼申诉、违停贴条与买卖分数红线
 tier: quality

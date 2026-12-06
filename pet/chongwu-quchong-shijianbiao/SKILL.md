@@ -1,5 +1,5 @@
 ---
-name: chongwu-quchong-shijianbiao
+name: 犬猫驱虫日历
 description: 犬猫驱虫日历：体内外周期/体重剂量，超量用药红线
 tier: quality
 version: 2.0.0

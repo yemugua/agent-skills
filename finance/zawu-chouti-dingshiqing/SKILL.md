@@ -1,5 +1,5 @@
 ---
-name: zawu-chouti-dingshiqing
+name: 杂物抽屉与定期清理制度
 category: finance
 tier: quality
 version: 2.0.0

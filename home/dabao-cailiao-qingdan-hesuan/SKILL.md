@@ -1,5 +1,5 @@
 ---
-name: dabao-cailiao-qingdan-hesuan
+name: 打包材料清单核算：纸箱/胶带/缠绕膜用量公式，高价套装别买
 description: 打包材料清单核算：纸箱/胶带/缠绕膜用量，高价套装红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: malasong-baoming-xunlian
+name: 马拉松报名与备赛成本
 category: finance
 description: 马拉松报名与备赛成本：赛事报名费、装备清单算例、训练周期表与心脏筛查红线。
 tier: quality

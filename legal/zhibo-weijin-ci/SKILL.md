@@ -1,5 +1,5 @@
 ---
-name: zhibo-weijin-ci
+name: 直播违规与禁词红线
 description: 直播违规与禁词红线：禁词类别表、限流封禁后果、申诉流程与合规话术替换
 category: legal
 tier: quality

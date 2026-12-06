@@ -1,5 +1,5 @@
 ---
-name: laoren-shili-tingli-shaicha-shijianbiao
+name: 老人视力听力筛查时间表
 description: 老人视力听力筛查时间表：白内障信号识别、助听器验配时机、年检频率一次说清，并守住"听不清就吼"的红线。
 tier: quality
 version: 2.0.0

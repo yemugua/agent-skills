@@ -1,5 +1,5 @@
 ---
-name: tiaocao-shouxi-shijianbiao
+name: 跳槽交接时间表
 description: 跳槽交接时间表：从拿到 offer、提离职、交接期到入职衔接的逐周时间表与各节点动作清单。
 tier: quality
 version: 2.0.0

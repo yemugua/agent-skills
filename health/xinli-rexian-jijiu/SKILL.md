@@ -1,5 +1,5 @@
 ---
-name: xinli-rexian-jijiu
+name: 心理热线求助
 description: 心理热线求助：全国主要心理援助热线号码、什么情况该打、危机识别信号，独自硬扛的红线提醒。
 tier: quality
 version: 2.0.0

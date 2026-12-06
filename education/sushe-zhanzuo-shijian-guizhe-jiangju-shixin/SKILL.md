@@ -1,5 +1,5 @@
 ---
-name: sushe-zhanzuo-shijian-guizhe-jiangju-shixin
+name: 宿舍占座时间规则讲究守信
 description: 宿舍占座时间规则讲究守信：图书馆/教室/人走物离，久占不复红线
 tier: quality
 version: 2.0.0

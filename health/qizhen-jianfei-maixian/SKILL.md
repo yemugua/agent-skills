@@ -1,5 +1,5 @@
 ---
-name: qizhen-jianfei-maixian
+name: 针灸埋线减肥风险与选择
 category: health
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: zaoc-wana-jinji
+name: 早C晚A搭配与禁忌
 category: 护肤成分
 description: 早C晚A搭配与禁忌：早C晚A是被验证最有效的居家抗老组合，但搭配错误轻则泛红刺痛、重则烂脸。本技能用浓度算例讲清怎么建立耐受、哪些组合是雷区…
 tier: quality

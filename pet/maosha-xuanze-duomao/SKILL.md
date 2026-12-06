@@ -1,5 +1,5 @@
 ---
-name: maosha-xuanze-duomao
+name: 猫砂选择与多猫布置
 description: 猫砂选择与多猫布置：豆腐砂/膨润土用量算例、砂盆数量n+1法则、尿闭预警、粉尘红线
 tier: quality
 version: 2.0.0

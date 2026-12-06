@@ -1,5 +1,5 @@
 ---
-name: chufang-chulei-yufang
+name: 猫犬处方粮使用边界
 category: finance
 tier: quality
 version: 2.0.0

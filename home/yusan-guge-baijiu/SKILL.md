@@ -1,5 +1,5 @@
 ---
-name: yusan-guge-baijiu
+name: 雨伞挑选：骨架材质与抗风等级
 tier: quality
 version: 2.0.0
 category: home

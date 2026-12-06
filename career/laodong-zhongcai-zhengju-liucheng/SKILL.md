@@ -1,5 +1,5 @@
 ---
-name: laodong-zhongcai-zhengju-liucheng
+name: 劳动仲裁流程与证据收集
 tier: quality
 version: 2.0.0
 category: career

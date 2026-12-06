@@ -1,5 +1,5 @@
 ---
-name: gongjijin-tiqu-zufang
+name: 公积金提取交房租
 title: 公积金提取交房租
 category: legal
 tier: quality

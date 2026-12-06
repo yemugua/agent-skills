@@ -1,5 +1,5 @@
 ---
-name: nfc-menjin-moni
+name: NFC门禁模拟
 description: NFC门禁模拟：加密卡限制，破解他人卡红线
 tier: quality
 version: 2.0.0

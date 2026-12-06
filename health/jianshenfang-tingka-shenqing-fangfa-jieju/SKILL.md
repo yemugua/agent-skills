@@ -1,5 +1,5 @@
 ---
-name: jianshenfang-tingka-shenqing-fangfa-jieju
+name: 停卡申请方法结局
 description: 停卡申请方法结局：停卡时长限制、费用规则、复卡手续与口头请假当停卡红线
 tier: quality
 version: 2.0.0

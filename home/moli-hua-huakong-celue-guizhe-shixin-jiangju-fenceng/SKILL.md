@@ -1,5 +1,5 @@
 ---
-name: moli-hua-huakong-celue-guizhe-shixin-jiangju-fenceng
+name: 茉莉花花期调控策略规则守信分层
 description: 茉莉花花期调控策略规则守信分层：修剪促花/光照时长/浇水控花，花后不剪来年不开红线
 tier: quality
 version: 2.0.0

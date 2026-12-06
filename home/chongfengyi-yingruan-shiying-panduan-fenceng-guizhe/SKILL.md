@@ -1,5 +1,5 @@
 ---
-name: chongfengyi-yingruan-shiying-panduan-fenceng-guizhe
+name: 冲锋衣硬软适应判断分层规则
 description: 冲锋衣硬软适应判断分层规则：按硬壳/软壳/抓绒内胆三层体系判断你该买什么、什么时候穿哪层，避免花高价买硬壳却只用来挤地铁。
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: tanxin-13xin-nianzhongjiang
+name: 谈薪与13薪年终奖
 tier: quality
 version: 2.0.0
 category: career

@@ -1,5 +1,5 @@
 ---
-name: yundou-shiyong-wendu-fenji-guizhe-ceyue
+name: 熨斗使用温度分级规则策略
 description: 熨斗使用温度分级规则策略：面料对应档位/先试后烫/蒸汽档，真丝高温烫坏红线
 tier: quality
 version: 2.0.0

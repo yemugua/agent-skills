@@ -1,5 +1,5 @@
 ---
-name: gongchengkuan-tuoiqian-susong
+name: 工程款拖欠与优先受偿权
 category: legal
 description: 工程款拖欠与优先受偿权：垫资利息算例、签证单证据链、建设工程优先权行使期限、诉讼时效红线
 tier: quality

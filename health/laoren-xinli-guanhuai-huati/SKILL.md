@@ -1,5 +1,5 @@
 ---
-name: laoren-xinli-guanhuai-huati
+name: 老人心理关怀话术
 description: 老人心理关怀话术：倾听/尊重决策权
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: pingmu-suilie-baoxiu-jiuge-fenji
+name: 屏幕碎裂维修分级
 description: 屏幕碎裂保修解锁分级：官方售后/第三方/自修，碎屏继续硬按红线
 tier: quality
 version: 2.0.0

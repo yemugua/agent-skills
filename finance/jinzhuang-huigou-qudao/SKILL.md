@@ -1,5 +1,5 @@
 ---
-name: jinzhuang-huigou-qudao
+name: 金条投资与回购渠道
 description: 金条投资与回购渠道：银行金条买入算例、手续费对比、回购价差计算与假金条红线提醒。
 category: finance
 tier: quality

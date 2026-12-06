@@ -1,5 +1,5 @@
 ---
-name: yanhuabaozhu-anquan-hesuan
+name: 烟花爆竹安全核算
 description: 烟花爆竹安全核算：燃放区域选择、儿童安全距离与采购量核算，禁放区偷放红线
 tier: quality
 version: 2.0.0

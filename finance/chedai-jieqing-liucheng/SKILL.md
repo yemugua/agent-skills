@@ -3,7 +3,7 @@ tier: quality
 version: 2.0.0
 source_batch: biz-P19r
 category: finance
-name: chedai-jieqing-liucheng
+name: 车贷结清流程：绿本拿回与解押办理
 description: 车贷结清流程：绿本拿回/解押办理，拖延解押红线
 ---
 

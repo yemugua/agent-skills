@@ -1,5 +1,5 @@
 ---
-name: weihun-caichan-gongtong-gouzhi-juen
+name: 婚前共同购置纠缠
 description: 婚前共同购置纠缠：房车登记定性、出资凭证固定与共同购房协议要点
 tier: quality
 version: 2.0.0

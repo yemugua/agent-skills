@@ -1,5 +1,5 @@
 ---
-name: xiwanji-anzhuang-tiaojian-duibi-guizhe-fenceng
+name: 洗碗机安装条件对比
 description: 洗碗机安装条件对比规则分层：嵌入式改造/台式摆放/进出水要求，硬塞窄柜红线
 tier: quality
 version: 2.0.0

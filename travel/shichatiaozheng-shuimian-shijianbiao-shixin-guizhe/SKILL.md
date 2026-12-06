@@ -1,5 +1,5 @@
 ---
-name: shichatiaozheng-shuimian-shijianbiao-shixin-guizhe
+name: 时差调整睡眠时间表守信规则
 description: 时差调整睡眠时间表守信规则：出发前渐进、落地看光、咖啡禁忌的执行时刻表
 tier: quality
 version: 2.0.0

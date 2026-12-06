@@ -1,5 +1,5 @@
 ---
-name: zuche-shigu-chuli-guizhe-fenceng-ceyue-jiangju-shixin
+name: 租车事故处理规则分层策略讲究
 description: 租车事故处理规则分层策略讲究：租车合同条款/现场拍照/保险责任，租车出事不报公司红线
 tier: quality
 version: 2.0.0

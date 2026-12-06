@@ -1,5 +1,5 @@
 ---
-name: xinzi-qiwang-huida-fashu
+name: 薪资期望回答话术
 description: 薪资期望回答话术：区间反问、总包拆解与涨幅锚定，含精确算例，避免虚报期望与当场压价。
 tier: quality
 version: 2.0.0

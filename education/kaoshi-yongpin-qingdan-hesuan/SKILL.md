@@ -1,5 +1,5 @@
 ---
-name: kaoshi-yongpin-qingdan-hesuan
+name: 考试用品清单核算：文具规定与透明袋整理
 description: 逐项核对考点文具规定与禁带物品清单，给出透明文具袋整理模板与备用件预算，避免违禁品带入考场。
 tier: quality
 version: 2.0.0

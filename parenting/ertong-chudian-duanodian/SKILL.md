@@ -1,5 +1,5 @@
 ---
-name: ertong-chudian-duanodian
+name: 儿童触电应急处理
 description: 断电顺序/湿手红线，插座防护罩选择与现场处置。
 tier: quality
 version: 2.0.0

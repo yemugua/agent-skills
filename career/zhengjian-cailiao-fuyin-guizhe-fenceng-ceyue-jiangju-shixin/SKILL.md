@@ -1,5 +1,5 @@
 ---
-name: zhengjian-cailiao-fuyin-guizhe-fenceng-ceyue-jiangju-shixin
+name: 证件材料复印规则分层策略讲究守信
 description: 正反面要求/份数预留/用途标注，复印件不加用途标注红线
 tier: quality
 version: 2.0.0

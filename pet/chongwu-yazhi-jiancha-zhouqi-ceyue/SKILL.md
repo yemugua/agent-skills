@@ -1,5 +1,5 @@
 ---
-name: chongwu-yazhi-jiancha-zhouqi-ceyue
+name: 宠物牙齿检查周期策略（宠物饲养）
 description: 宠物牙齿检查周期策略（宠物饲养）
 tier: quality
 version: 2.0.0

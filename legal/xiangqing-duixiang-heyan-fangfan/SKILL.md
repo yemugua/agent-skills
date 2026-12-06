@@ -1,5 +1,5 @@
 ---
-name: xiangqing-duixiang-heyan-fangfan
+name: 相亲对象核验防范
 description: 相亲对象核验防范：婚姻状况、负债与失信核验方法，防止轻信人设蒙受损失
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: jiaquanfang-tuizu-jiance
+name: 甲醛房退租与检测维权
 title: 甲醛房退租与检测维权
 category: legal
 tier: quality

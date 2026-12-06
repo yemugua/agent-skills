@@ -1,5 +1,5 @@
 ---
-name: jianshenfang-chuwugui-shiyong-guizhe
+name: 健身房储物柜使用规则
 description: 健身房储物柜使用规则：贵重物品随身、锁具检查、租柜费用与过夜红线
 tier: quality
 version: 2.0.0

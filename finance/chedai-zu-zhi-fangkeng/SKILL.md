@@ -3,7 +3,7 @@ tier: quality
 version: 2.0.0
 source_batch: biz-P19r
 category: finance
-name: chedai-zu-zhi-fangkeng
+name: 零首付购车陷阱：融资租赁≠贷款，合同红线逐条拆
 description: 零首付购车陷阱：融资租赁vs贷款，低价引流合同红线
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: weicha-chongdiankou-weixiu-panduan
+name: 充电口充不进电
 description: 充电口充不进电，按「清灰→换线换头→判断口损坏→送修」四步处理，60%的"坏了"其实只是灰尘堵住，自行清灰成本0元即可修复
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: huxing-diushi-buban-liucheng-shijianbiao-guizhe
+name: 护照丢失补办流程时间表规则
 description: 护照丢失补办流程时间表规则：境外领事馆报案/临时证件/回国补办全流程与时间节点
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: jiating-wangluo-mima-guanli-guizhe
+name: 家庭网络密码管理规则
 description: 家庭网络密码管理规则：默认密码必改/访客网络/定期更换，用默认admin红线
 tier: quality
 version: 2.0.0

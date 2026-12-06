@@ -1,5 +1,5 @@
 ---
-name: qianzheng-cailiao-baiwen
+name: 签证材料与拒签应对
 description: 签证材料与拒签应对：材料清单算例、白本护照策略、拒签申诉流程与中介承诺红线。
 tier: quality
 version: 2.0.0

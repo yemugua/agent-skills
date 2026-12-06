@@ -1,5 +1,5 @@
 ---
-name: techangsheng-luqu-zhang
+name: 特长生升学路径与投入账
 category: finance
 tier: quality
 version: 2.0.0

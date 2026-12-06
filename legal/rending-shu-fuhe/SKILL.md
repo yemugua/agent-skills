@@ -1,5 +1,5 @@
 ---
-name: rending-shu-fuhe
+name: 交通事故责任认定与复核
 description: 交通事故责任认定与复核：责任划分算例、认定书内容核对、复核期限、拒签与不领认定书红线。
 tier: quality
 version: 2.0.0

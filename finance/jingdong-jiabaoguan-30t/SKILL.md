@@ -1,5 +1,5 @@
 ---
-name: jingdong-jiabaoguan-30t
+name: 京东30天价保实操
 description: 京东30天价保实操：价保入口算例、客服补差话术、超期处理与改价返券红线，买贵一键追回差价。
 category: finance
 tier: quality

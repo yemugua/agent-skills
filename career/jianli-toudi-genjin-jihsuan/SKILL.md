@@ -1,5 +1,5 @@
 ---
-name: jianli-toudi-genjin-jihsuan
+name: 简历投递跟进核算
 description: 简历投递跟进核算：投递记录/跟进节奏/回复率统计，海投不记录红线
 tier: quality
 version: 2.0.0

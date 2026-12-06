@@ -1,5 +1,5 @@
 ---
-name: manghe-baohe-chaojia
+name: 盲盒炒价与价差套利
 category: video
 description: 隐藏款概率拆解、抽盒机算力账、二级市场价差与接盘红线
 tier: quality

@@ -1,5 +1,5 @@
 ---
-name: shiii-huanye-chuzhi
+name: 绿萝黄叶处置
 description: 绿萝黄叶诊断：水多烂根与缺光两种主因的区分处置，乱施肥红线。
 tier: quality
 version: 2.0.0

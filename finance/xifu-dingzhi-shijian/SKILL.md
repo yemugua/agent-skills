@@ -1,5 +1,5 @@
 ---
-name: xifu-dingzhi-shijian
+name: 西服定制与婚纱租赁比价
 category: finance
 description: 西服定制与婚纱租赁比价：定制周期与价段算例、租赁押金/损坏赔偿、购买vs租赁回本分析。
 tier: quality

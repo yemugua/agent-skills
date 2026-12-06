@@ -1,5 +1,5 @@
 ---
-name: hongbao-erji-huifu-liyi-guizhe-jiangju-fenceng
+name: 红包二级回礼礼仪规则讲究分层
 description: 红包二级回礼礼仪规则讲究分层：回礼时机、金额对等、长辈返还，收了不谢是红线
 tier: quality
 version: 2.0.0

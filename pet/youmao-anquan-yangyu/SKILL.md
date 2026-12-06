@@ -1,5 +1,5 @@
 ---
-name: youmao-anquan-yangyu
+name: 2-6月幼猫奶糕转粮与驱虫日历
 tier: quality
 version: 2.0.0
 source_batch: biz-P19z

@@ -1,5 +1,5 @@
 ---
-name: dianti-kunren-zijiu
+name: 电梯困人自救：警铃/物业电话，掰门爬出红线
 description: 电梯困人自救：警铃/物业电话，掰门爬出红线
 tier: quality
 version: 2.0.0

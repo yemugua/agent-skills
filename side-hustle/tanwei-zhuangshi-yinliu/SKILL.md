@@ -1,5 +1,5 @@
 ---
-name: tanwei-zhuangshi-yinliu
+name: 摊位装饰引流：灯光招牌陈列技巧
 description: 摊位装饰引流：灯光招牌陈列技巧
 tier: quality
 version: 2.0.0

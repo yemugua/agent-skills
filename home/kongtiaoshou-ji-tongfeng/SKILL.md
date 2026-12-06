@@ -1,5 +1,5 @@
 ---
-name: kongtiaoshou-ji-tongfeng
+name: 换季空调停用保养
 description: 换季空调停用保养：内机滤网清洗、外机罩使用、制热测试方法。
 category: home
 tier: quality

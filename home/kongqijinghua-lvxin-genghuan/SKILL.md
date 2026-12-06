@@ -1,5 +1,5 @@
 ---
-name: kongqijinghua-lvxin-genghuan
+name: 净化器滤芯更换
 description: 净化器滤芯更换：要点、费用算例与避坑红线。
 tier: quality
 version: 2.0.0

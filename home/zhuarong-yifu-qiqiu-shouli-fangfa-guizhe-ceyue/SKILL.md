@@ -1,5 +1,5 @@
 ---
-name: zhuarong-yifu-qiqiu-shouli-fangfa-guizhe-ceyue
+name: 抓绒衣服起球处理方法规则策略
 description: 抓绒衣服起球处理方法规则策略：用毛球修剪器、洗涤翻面、减少摩擦三招处理起球，附买前预防选法，禁止用手撕扯。
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: xueye-xunhuan-jiufu
+name: 血液循环恢复操
 description: 久坐血液循环恢复：每小时起身动作序列，跷二郎腿久坐红线。
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: shupai-jiazheng-liucheng-guizhe-shixin-jiangju-fenceng-ceyue
+name: 深度家政流程规则：守信、分层与讲究
 description: 深度家政流程规则守信讲究分层：先扔后收/分区推进/验收标准，乱买收纳盒先整理红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: yangtai-caiyuan-yumiao-yizai-liucheng-guizhe-jiangju
+name: 阳台菜园育苗移栽流程规则讲究
 description: 阳台菜园育苗移栽流程规则讲究：播种深度/间苗/带土移栽，苗挤一堆不移栽红线
 tier: quality
 version: 2.0.0

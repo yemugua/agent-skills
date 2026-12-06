@@ -1,5 +1,5 @@
 ---
-name: tijian-yichang-fucha-guizhe-fenceng-ceyue-jiangju-shixin
+name: 体检异常复查规则分层策略讲究
 description: 体检异常复查规则分层策略讲究：指标临界值/复查时间窗/专科挂号——主题为体检异常复查规则分层策略讲究，可执行分层策略，红线：拿到异常报告不当回事红线。
 tier: quality
 version: 2.0.0

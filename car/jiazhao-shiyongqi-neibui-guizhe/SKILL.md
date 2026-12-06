@@ -1,5 +1,5 @@
 ---
-name: jiazhao-shiyongqi-neibui-guizhe
+name: 驾照实习期内部规则
 description: 驾照实习期内部规则：实习标志要求、扣分与注销规则，实习期上高速陪同硬性规定。
 tier: quality
 version: 2.0.0

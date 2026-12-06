@@ -1,5 +1,5 @@
 ---
-name: laoren-yangyang-can-shijian-jiangju
+name: 老人营养餐时间讲究
 description: 老人营养餐时间讲究：蛋白摄入怎么分配、少食多餐怎么安排、吞咽安全怎么做，讲明白，并守住"只喝粥当营养"的红线。
 tier: quality
 version: 2.0.0

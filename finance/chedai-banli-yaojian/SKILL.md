@@ -3,7 +3,7 @@ tier: quality
 version: 2.0.0
 source_batch: biz-P19r
 category: finance
-name: chedai-banli-yaojian
+name: 车贷申请与征信：材料清单、流水算例与首付比例
 description: 车贷申请与征信：流水要求/首付比例算例，包装流水红线
 ---
 

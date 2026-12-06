@@ -1,5 +1,5 @@
 ---
-name: hangban-yanwu-suohei
+name: 航班延误/取消赔偿实操：险能赔、航司要补、退改不吃亏
 category: finance
 tier: quality
 version: 2.0.0

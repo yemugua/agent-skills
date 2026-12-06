@@ -1,5 +1,5 @@
 ---
-name: shubao-tiaoxuan-fenji-guizhe-jiangju-fenceng-ceyue-shixin
+name: 书包挑选：分级规则与讲究
 description: 书包挑选分级规则讲究分层策略：背负系统/自重限制/反光条，小学背大包压弯腰红线
 tier: quality
 version: 2.0.0

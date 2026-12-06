@@ -1,5 +1,5 @@
 ---
-name: licaichanpin-fengxian-dengji
+name: 银行理财按风险分五级，买之前先对自己的风险测评等级，再对产品
 tier: quality
 version: 2.0.0
 category: finance

@@ -1,5 +1,5 @@
 ---
-name: naozhong-duochong-shezhi-shijianbiao-guizhe
+name: 闹钟多重设置时间表规则
 description: 闹钟多重设置时间表规则
 tier: quality
 version: 2.0.0

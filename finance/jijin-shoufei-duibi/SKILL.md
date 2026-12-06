@@ -1,5 +1,5 @@
 ---
-name: jijin-shoufei-duibi
+name: 基金的真实成本由四块构成：管理费、托管费、申购费、赎回费
 tier: quality
 version: 2.0.0
 category: finance

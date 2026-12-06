@@ -1,5 +1,5 @@
 ---
-name: kuandai-bijia-zhuangji
+name: 宽带新装比价：融合套餐 vs 单宽带，一次算清两年总支出
 tier: quality
 version: 2.0.0
 category: tech

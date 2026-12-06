@@ -1,5 +1,5 @@
 ---
-name: kaoyan-daoshi-lianxi
+name: 考研联系导师邮件模板与套磁技巧
 category: education
 description: 考研联系导师邮件模板与套磁技巧，含论文引用式自我介绍与红线清单。
 tier: quality

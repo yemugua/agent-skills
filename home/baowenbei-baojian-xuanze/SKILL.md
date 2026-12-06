@@ -1,5 +1,5 @@
 ---
-name: baowenbei-baojian-xuanze
+name: 保温杯挑选：内胆材质、保温时长、禁忌饮品
 tier: quality
 version: 2.0.0
 category: home

@@ -1,5 +1,5 @@
 ---
-name: shipin-huiyuan-pubuche
+name: 视频会员拼车
 description: 视频会员拼车：主副号权益分配、拼车渠道风险对比，账号倒卖红线
 tier: quality
 version: 2.0.0

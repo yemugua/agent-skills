@@ -1,5 +1,5 @@
 ---
-name: kouqiang-jiancha-pinlv
+name: 口腔检查频率与洗牙
 description: 半年一次口腔检查与洗牙的必要性、洗牙谣言辟谣、低价洗牙套路与忍痛拖成重病的红线。
 tier: quality
 version: 2.0.0

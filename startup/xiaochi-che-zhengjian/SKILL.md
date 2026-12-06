@@ -1,5 +1,5 @@
 ---
-name: xiaochi-che-zhengjian
+name: 小吃车流动摊办证合规：备案+健康证一次办对，摆摊区域不踩雷
 description: 小吃车与流动摊合规指南：食品摊贩备案、健康证办理、摆摊区域与时间规定，含办证顺序清单与城管区域红线
 tier: quality
 version: 2.0.0

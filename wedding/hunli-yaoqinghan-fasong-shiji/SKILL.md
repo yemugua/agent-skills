@@ -1,5 +1,5 @@
 ---
-name: hunli-yaoqinghan-fasong-shiji
+name: 婚礼邀请函发送时机
 description: 婚礼邀请函发送时机：名单/电子vs纸质/回收统计，漏发重要宾客红线
 tier: quality
 version: 2.0.0

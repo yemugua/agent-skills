@@ -1,5 +1,5 @@
 ---
-name: chongwu-yiyuan-24h
+name: 宠物医院选择与夜间急诊：资质核查、费用算例与误诊维权
 description: 宠物医院选择与夜间急诊：含可执行步骤、精确金额算例与可复制话术，附红线合规提醒。
 tier: quality
 version: 2.0.0

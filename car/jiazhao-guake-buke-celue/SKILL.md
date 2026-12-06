@@ -1,5 +1,5 @@
 ---
-name: jiazhao-guake-buke-celue
+name: 驾考挂科补考策略
 description: 驾考挂科后的补考策略：次数限制、间隔期安排与心态调整，警惕重金买过骗局。
 tier: quality
 version: 2.0.0

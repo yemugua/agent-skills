@@ -1,5 +1,5 @@
 ---
-name: laoren-yiyu-shibie-jiuji
+name: 老人抑郁识别就醫
 description: 老人抑郁识别就醫：情绪信号/自杀风险识别
 tier: quality
 version: 2.0.0

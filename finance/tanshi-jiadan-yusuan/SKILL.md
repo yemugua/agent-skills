@@ -1,5 +1,5 @@
 ---
-name: tanshi-jiadan-yusuan
+name: 探店达人起步与接单账
 description: 探店达人起步与接单账：素人探店报价表、免费换vs收费算例、平台规则红线与合同要点
 category: finance
 tier: quality

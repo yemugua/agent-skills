@@ -1,5 +1,5 @@
 ---
-name: weizhang-chaxun-pinlv-guizhe-jiangju-fenceng-ceyue-jiangju
+name: 违章查询频率分层守信
 description: 违章查询频率规则讲究分层守信：周期自查/借车后查/短信提醒
 tier: quality
 version: 2.0.0

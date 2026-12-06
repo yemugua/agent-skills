@@ -1,5 +1,5 @@
 ---
-name: zhaoshang-bank-yueqi-kuanrong-celue
+name: 银行逾期宽容策略
 description: 银行逾期宽容策略：容时容差/主动沟通/停息挂账申请，失联等催收上门红线
 tier: quality
 version: 2.0.0

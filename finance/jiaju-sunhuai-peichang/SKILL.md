@@ -1,5 +1,5 @@
 ---
-name: jiaju-sunhuai-peichang
+name: 家具电器损坏赔偿与自然损耗边界
 title: 家具电器损坏赔偿与自然损耗边界
 category: legal
 tier: quality

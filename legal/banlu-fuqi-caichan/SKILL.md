@@ -1,5 +1,5 @@
 ---
-name: banlu-fuqi-caichan
+name: 半路夫妻财产与继承安排
 description: 半路夫妻财产与继承安排：再婚婚前公证、继子女继承权边界、遗嘱建议
 category: legal
 tier: quality

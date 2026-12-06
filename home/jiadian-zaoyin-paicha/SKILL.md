@@ -1,5 +1,5 @@
 ---
-name: jiadian-zaoyin-paicha
+name: 家电噪音排查
 description: 家电噪音排查：要点、费用算例与避坑红线。
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: gaotie-shangwuzuo-xuanzou-shiji
+name: 高铁商务座选座时机
 description: 高铁商务座选座时机：性价比判断、长途超值选座策略，警惕头价格虚高抢购。
 tier: quality
 version: 2.0.0

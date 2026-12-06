@@ -1,5 +1,5 @@
 ---
-name: guzhang-fanhua-jiangju-baoliu-pengwo
+name: 装修返华讲究保留把握
 description: 装修返华讲究保留把握：隐蔽工程照片/水电路图/材料小票，竣工不索要图纸红线
 tier: quality
 version: 2.0.0

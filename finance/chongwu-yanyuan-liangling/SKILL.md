@@ -1,5 +1,5 @@
 ---
-name: chongwu-yanyuan-liangling
+name: 宠物走失寻回与芯片：黄金72小时找回路线图
 description: 宠物走失寻回与芯片：含可执行步骤、精确金额算例与可复制话术，附红线合规提醒。
 tier: quality
 version: 2.0.0

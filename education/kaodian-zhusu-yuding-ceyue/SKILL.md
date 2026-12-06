@@ -1,5 +1,5 @@
 ---
-name: kaodian-zhusu-yuding-ceyue
+name: 考点住宿预订策略：考位周边与隔音要求
 description: 按考点位置规划住宿半径、比价预订时机与房间筛选标准（隔音/步行时长），避免临考远距离奔波。
 tier: quality
 version: 2.0.0

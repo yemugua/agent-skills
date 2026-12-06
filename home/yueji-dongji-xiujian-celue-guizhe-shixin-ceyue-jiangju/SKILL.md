@@ -1,5 +1,5 @@
 ---
-name: yueji-dongji-xiujian-celue-guizhe-shixin-ceyue-jiangju
+name: 月季冬季修剪策略规则守信策略讲究
 description: 月季冬季修剪策略规则守信策略讲究：修剪时机/芽位选择/伤口保护，入冬不剪来年花少红线
 tier: quality
 version: 2.0.0

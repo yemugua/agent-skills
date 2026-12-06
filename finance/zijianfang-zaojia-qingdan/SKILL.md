@@ -1,5 +1,5 @@
 ---
-name: zijianfang-zaojia-qingdan
+name: 自建房造价清单与包工头合同
 category: finance
 title: 自建房造价清单与包工头合同
 description: 自建房造价清单与包工头合同：每平米造价算例、包工包料vs清工对比、合同必备条款与付款节点。

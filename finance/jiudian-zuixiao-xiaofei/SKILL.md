@@ -1,5 +1,5 @@
 ---
-name: jiudian-zuixiao-xiaofei
+name: 婚宴酒店最低消费与酒水自带
 description: 婚宴酒店最低消费与酒水自带：档期谈判话术、服务费/开瓶费算例、菜单升级套路、退桌规则红线
 category: finance
 tier: quality

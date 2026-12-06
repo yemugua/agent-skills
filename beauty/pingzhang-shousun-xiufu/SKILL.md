@@ -1,5 +1,5 @@
 ---
-name: pingzhang-shousun-xiufu
+name: 屏障受损修复与烂脸急救
 category: 护肤修复
 description: 屏障受损修复与烂脸急救：脸突然刺痛、泛红、爆皮、涂什么都疼，90%是屏障受损而不是"该换更贵的护肤品"。本技能讲清怎么识别过度清洁、用成分算例选…
 tier: quality

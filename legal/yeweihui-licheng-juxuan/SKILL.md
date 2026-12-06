@@ -1,5 +1,5 @@
 ---
-name: yeweihui-licheng-juxuan
+name: 业委会成立与解聘物业：双过半怎么算，交接怎么卡
 description: 业委会成立与解聘物业：双过半算例、换届流程、物业交接、拒绝撤场红线
 tier: quality
 version: 2.0.0

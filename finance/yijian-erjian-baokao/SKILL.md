@@ -1,5 +1,5 @@
 ---
-name: yijian-erjian-baokao
+name: 一建二建报考条件与挂靠风险账（报考年限表+培训费算例+挂靠法律红线）
 description: 一建二建报考条件与挂靠风险账（报考年限表+培训费算例+挂靠法律红线）
 tier: quality
 version: 2.0.0

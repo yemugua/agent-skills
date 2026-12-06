@@ -1,5 +1,5 @@
 ---
-name: fanxiang-lvyou-lengmen
+name: 反向旅游与冷门小城省钱攻略
 description: 反向旅游与冷门小城省钱：错峰算例、小交通/门票成本对比、县域住宿性价比、踩雷风险红线
 tier: quality
 version: 2.0.0

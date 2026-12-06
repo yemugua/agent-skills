@@ -1,5 +1,5 @@
 ---
-name: ershou-bao-jianding
+name: 二手奢侈品包鉴定与估价
 description: 二手奢侈品包鉴定与估价：鉴定渠道费用表+得物/红布林抽成算例+假包风险+回收vs寄卖比价
 tier: quality
 version: 2.0.0

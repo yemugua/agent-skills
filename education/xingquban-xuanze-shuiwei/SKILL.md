@@ -1,5 +1,5 @@
 ---
-name: xingquban-xuanze-shuiwei
+name: 兴趣班怎么选不踩坑
 category: education
 tier: quality
 version: 2.0.0

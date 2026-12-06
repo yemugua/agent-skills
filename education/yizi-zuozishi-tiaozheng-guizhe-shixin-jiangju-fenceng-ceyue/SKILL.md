@@ -1,5 +1,5 @@
 ---
-name: yizi-zuozishi-tiaozheng-guizhe-shixin-jiangju-fenceng-ceyue
+name: 椅子坐姿调整规则守信讲究分层
 description: 椅子坐姿调整规则守信讲究分层：坐深支撑/高度匹配/护腰靠背，驼背写字不管坐姿红线
 tier: quality
 version: 2.0.0

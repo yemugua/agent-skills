@@ -1,5 +1,5 @@
 ---
-name: gou-jiaoliu-xinsheng-celue-guizhe-ceyue-jiangju-shixin
+name: 狗交流新声策略规则策略讲究守信
 description: 狗交流新声策略规则策略讲究守信：吠声含义/肢体语言/安抚方法，打骂训练加深恐惧红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: gongxiang-danche-jifei
+name: 共享单车计费争议：还车确认/定位漂移，久停不还车红线
 description: 共享单车计费争议：还车确认/定位漂移，久停不还车红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: ranqi-reshuiqi-paiyan-anquan-shixin
+name: 燃气热水器排烟安全守信：烟管通室外、检漏、通风三守则
 description: 燃气热水器排烟安全守信规则：烟管必须通室外、定期检漏、通风时长要求，含装在浴室内红线，附年检成本算例
 tier: quality
 version: 2.0.0

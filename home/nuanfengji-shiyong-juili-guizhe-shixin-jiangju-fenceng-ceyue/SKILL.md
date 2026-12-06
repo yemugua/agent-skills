@@ -1,5 +1,5 @@
 ---
-name: nuanfengji-shiyong-juili-guizhe-shixin-jiangju-fenceng-ceyue
+name: 暖风机使用距离规则守信讲究分层
 description: 暖风机使用距离规则守信讲究分层：可燃物距离/倾倒断电/浴室防水，对着窗帘烤红线
 tier: quality
 version: 2.0.0

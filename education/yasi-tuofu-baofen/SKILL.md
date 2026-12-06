@@ -1,5 +1,5 @@
 ---
-name: yasi-tuofu-baofen
+name: 雅思托福报班与自学对比决策
 category: education
 description: 雅思托福报班与自学对比决策：分数目标测算、模考差价与保分班红线。
 tier: quality

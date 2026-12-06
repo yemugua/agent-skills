@@ -1,5 +1,5 @@
 ---
-name: anzhuo-mayao-zhenggui
+name: 正规按摩/足疗/采耳选择与消费纠纷
 tier: quality
 version: 2.0.0
 category: finance

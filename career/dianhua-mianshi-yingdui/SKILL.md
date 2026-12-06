@@ -1,5 +1,5 @@
 ---
-name: dianhua-mianshi-yingdui
+name: 电话面试应对
 description: 电话面试应对：接到 HR/用人部门电话面试时的环境准备、常见追问应对与礼貌改期话术。
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: lvju-minsu-yuezu
+name: 旅居长租/月租民宿避坑指南
 description: 旅居长租/月租民宿避坑：月租比价算例、押金条款核查、图片与实物不符维权话术、淡旺季价差表
 tier: quality
 version: 2.0.0

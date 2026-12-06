@@ -1,5 +1,5 @@
 ---
-name: jianfeiying-baojiaoshou
+name: 减肥营与私教减脂课比价
 category: health
 tier: quality
 version: 2.0.0

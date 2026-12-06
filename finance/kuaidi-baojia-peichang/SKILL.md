@@ -1,5 +1,5 @@
 ---
-name: kuaidi-baojia-peichang
+name: 快递保价与丢失损坏理赔
 description: 快递保价与丢失损坏理赔：算例与话术
 category: finance
 tier: quality

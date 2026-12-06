@@ -1,5 +1,5 @@
 ---
-name: chedui-niannjiansheng-lidai-hesuan-guizhe
+name: 车辆年审礼代核算规则
 description: 车辆年审礼代核算规则：代办选择/费用对比/资料清单，黄牛代办红线
 tier: quality
 version: 2.0.0

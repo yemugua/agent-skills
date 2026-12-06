@@ -1,5 +1,5 @@
 ---
-name: nengxiao-biaoshi-bijia
+name: 能效标识与一级三级电费差
 description: 能效标识与一级三级电费差：看贴买电器不踩坑
 category: finance
 tier: quality

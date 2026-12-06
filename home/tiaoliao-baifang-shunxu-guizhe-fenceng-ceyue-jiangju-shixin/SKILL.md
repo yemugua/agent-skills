@@ -1,5 +1,5 @@
 ---
-name: tiaoliao-baifang-shunxu-guizhe-fenceng-ceyue-jiangju-shixin
+name: 调料摆放顺序规则：分层策略与讲究
 description: 调料摆放顺序规则分层策略讲究：炉灶附近避放/开封效期/转台收纳，调料放灶台边受潮变质红线
 tier: quality
 version: 2.0.0

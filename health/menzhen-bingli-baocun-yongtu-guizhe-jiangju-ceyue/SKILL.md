@@ -1,5 +1,5 @@
 ---
-name: menzhen-bingli-baocun-yongtu-guizhe-jiangju-ceyue
+name: 门诊病历保存用途规则讲究策略
 description: 门诊病历保存用途规则讲究策略：复诊参考、报销凭证、检查结果互认三用途，规避看完随手丢红线
 tier: quality
 version: 2.0.0

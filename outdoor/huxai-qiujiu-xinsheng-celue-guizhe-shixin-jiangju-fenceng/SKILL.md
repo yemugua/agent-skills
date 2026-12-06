@@ -1,5 +1,5 @@
 ---
-name: huxai-qiujiu-xinsheng-celue-guizhe-shixin-jiangju-fenceng
+name: 户外求救新声策略规则守信讲究分层
 description: 户外求救新声策略规则守信讲究分层：手机没电预案/求救哨三短/原地等待原则
 tier: quality
 version: 2.0.0

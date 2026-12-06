@@ -1,5 +1,5 @@
 ---
-name: ertong-shangwang-shijian-guizhe-fenceng-ceyue-jiangju-shixin
+name: 儿童上网时间规则分层策略讲究
 description: 儿童上网时间规则分层策略讲究守信：屏幕时间约定/内容过滤/睡前禁用，放任孩子刷短视频红线
 tier: quality
 version: 2.0.0

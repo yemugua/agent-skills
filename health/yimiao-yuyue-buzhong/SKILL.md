@@ -1,5 +1,5 @@
 ---
-name: yimiao-yuyue-buzhong
+name: 成人疫苗预约与补种计划
 description: 成人疫苗预约与补种计划（hpv/流感/乙肝价表+社区vs私立价差算例+接种记录查档）
 tier: quality
 version: 2.0.0

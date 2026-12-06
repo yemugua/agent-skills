@@ -1,5 +1,5 @@
 ---
-name: niangu-weiqi-xiangmu
+name: 年检项目自查与代办比价
 category: tool
 title: 年检项目自查与代办比价
 tier: quality

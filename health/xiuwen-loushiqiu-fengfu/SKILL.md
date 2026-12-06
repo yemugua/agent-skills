@@ -1,5 +1,5 @@
 ---
-name: xiwen-loushiqiu-fengfu
+name: 嗅闻游戏与漏食球丰富化
 category: health
 tier: quality
 version: 2.0.0

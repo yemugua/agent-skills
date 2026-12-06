@@ -1,5 +1,5 @@
 ---
-name: kuandai-xiaohu-weiyuejin
+name: 宽带销户违约金：算清拆约成本，拿回光猫押金
 tier: quality
 version: 2.0.0
 category: tech

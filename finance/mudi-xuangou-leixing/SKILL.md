@@ -1,5 +1,5 @@
 ---
-name: mudi-xuangou-leixing
+name: 墓地类型与选墓预算
 category: finance
 description: 墓地类型与选墓预算：墓地/塔葬/壁葬/生态葬价格算例、管理费与续期规则、迁坟成本、炒墓与违规销售红线。
 tier: quality

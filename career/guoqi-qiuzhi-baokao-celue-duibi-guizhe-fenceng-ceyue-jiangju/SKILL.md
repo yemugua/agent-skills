@@ -1,5 +1,5 @@
 ---
-name: guoqi-qiuzhi-baokao-celue-duibi-guizhe-fenceng-ceyue-jiangju
+name: 国企求职报考策略对比规则分层策略讲究：校招社招/岗位匹配/简历投递，一份简历投所有岗红线
 description: 国企求职报考策略对比规则分层策略讲究：校招社招/岗位匹配/简历投递，一份简历投所有岗红线
 tier: quality
 version: 2.0.0

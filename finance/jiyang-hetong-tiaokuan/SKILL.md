@@ -1,5 +1,5 @@
 ---
-name: jiyang-hetong-tiaokuan
+name: 寄养合同条款与事故责任：必备条款、赔偿算例与押金红线
 description: 寄养合同条款与事故责任：含可执行步骤、精确金额算例与可复制话术，附红线合规提醒。
 tier: quality
 version: 2.0.0

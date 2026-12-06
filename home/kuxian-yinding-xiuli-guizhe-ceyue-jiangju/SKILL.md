@@ -1,5 +1,5 @@
 ---
-name: kuxian-yinding-xiuli-guizhe-ceyue-jiangju
+name: 裤线压定修理规则策略讲究
 description: 裤线压定修理规则策略讲究：对齐褶线/蒸汽压烫/裤脚处理，裤线歪斜重烫红线
 tier: quality
 version: 2.0.0

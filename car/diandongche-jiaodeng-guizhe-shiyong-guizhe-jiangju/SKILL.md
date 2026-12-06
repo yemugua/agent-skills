@@ -1,5 +1,5 @@
 ---
-name: diandongche-jiaodeng-guizhe-shiyong-guizhe-jiangju
+name: 电动车脚蹬规则使用讲究
 description: 电动车脚蹬规则使用讲究：助力辨别/脚蹬回位/链条保养，脚蹬不收刮蹭行人红线
 tier: quality
 version: 2.0.0

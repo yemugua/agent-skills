@@ -1,5 +1,5 @@
 ---
-name: huxing-youxiaoqi-jiancha-chufa-ceyue
+name: 护照有效期检查出发策略
 description: 护照有效期检查出发策略：六个月规则、换发时机、签证页余量判断
 tier: quality
 version: 2.0.0

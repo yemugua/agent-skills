@@ -1,5 +1,5 @@
 ---
-name: weijing-jiancha-zhunbei-shiji
+name: 胃镜检查准备时机
 description: 胃镜检查准备时机：禁食禁水时间、麻醉评估流程、病史告知要点，避免因准备不当白跑或麻醉风险。
 tier: quality
 version: 2.0.0

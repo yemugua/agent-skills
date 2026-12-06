@@ -1,5 +1,5 @@
 ---
-name: peijing-baofei-chaika
+name: 配镜费用拆解与防坑
 description: 配镜费用拆解与防坑：镜片折射率/镜框加价/验光方式与网上配镜，含算例与红线
 tier: quality
 version: 2.0.0

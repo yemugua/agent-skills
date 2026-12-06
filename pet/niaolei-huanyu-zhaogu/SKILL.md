@@ -1,5 +1,5 @@
 ---
-name: niaolei-huanyu-zhaogu
+name: 鸟类换羽期营养补充/环境安静管理
 tier: quality
 version: 2.0.0
 source_batch: biz-P19z

@@ -1,5 +1,5 @@
 ---
-name: liana-zhuanzhang-jiufan-chuli
+name: 恋爱转账纠纷处理
 description: 恋爱转账纠纷处理：借款与赠与的司法认定标准、证据保留与追回路径
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: dianti-kunren-qiujux-liucheng-shixin-guizhe
+name: 电梯困人求救流程守信规则
 description: 电梯困人求救流程守信规则：按警铃、报位置、等待救援与扒门自救红线
 tier: quality
 version: 2.0.0

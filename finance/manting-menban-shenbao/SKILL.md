@@ -1,5 +1,5 @@
 ---
-name: manting-menban-shenbao
+name: 门诊慢病与门特待遇申请
 category: finance
 title: 门诊慢病与门特待遇申请
 tier: quality

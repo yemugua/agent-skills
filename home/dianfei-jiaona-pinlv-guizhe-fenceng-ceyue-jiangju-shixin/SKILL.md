@@ -1,5 +1,5 @@
 ---
-name: dianfei-jiaona-pinlv-guizhe-fenceng-ceyue-jiangju-shixin
+name: 电费缴纳频率规则分层策略：峰谷电价 / 自动代扣 / 异常排查
 description: 电费缴纳频率规则分层策略讲究：峰谷电价/自动代扣余额/异常电费排查，欠费停电才去交红线
 tier: quality
 version: 2.0.0

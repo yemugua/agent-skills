@@ -1,5 +1,5 @@
 ---
-name: waimai-daiyunyun-tao
+name: 外卖代运营合同坑与自运营对比
 description: 外卖代运营合同坑与自运营对比：抽成算例+合同条款红线+差评应对模板，签约前算清这笔账
 category: finance
 tier: quality

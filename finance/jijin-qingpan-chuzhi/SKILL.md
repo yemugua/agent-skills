@@ -1,5 +1,5 @@
 ---
-name: jijin-qingpan-chuzhi
+name: 基金清盘不是亏光跑路，而是按净值把资产变卖后把钱退给你
 tier: quality
 version: 2.0.0
 category: finance

@@ -1,5 +1,5 @@
 ---
-name: shoutan-shijian-paihang
+name: 收摊时间与客流
 description: 收摊时间选择与客流黄金时段/收尾折扣，含滞销压货红线。
 tier: quality
 version: 2.0.0

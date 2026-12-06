@@ -1,5 +1,5 @@
 ---
-name: zhdiang-jiaomoxie-dian
+name: 鸡眼/老茧与磨脚处理
 description: 鸡眼/老茧与磨脚处理：贴敷vs冷冻费用算例+鞋垫选择+糖尿病足红线+自行削剪风险
 tier: quality
 version: 2.0.0

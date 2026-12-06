@@ -1,5 +1,5 @@
 ---
-name: sudong-shipin-xuanguo-jisuan
+name: 速冻食品选购核算
 description: 速冻食品选购核算：克重/钠含量/单份成本，识破只看促销价陷阱
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: zaocan-kuaishou-dapei
+name: 早餐快手搭配
 description: 早餐快手搭配：三分钟主食+蛋白质补齐，告别空腹只喝咖啡
 tier: quality
 version: 2.0.0

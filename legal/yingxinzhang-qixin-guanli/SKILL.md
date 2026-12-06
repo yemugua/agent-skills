@@ -1,5 +1,5 @@
 ---
-name: yingxinzhang-qixin-guanli
+name: 账期管理与商票拒付应对
 category: legal
 description: 账期管理与商票拒付应对：账期谈判算例、票据追索权时限、贴现成本测算、空头支票红线
 tier: quality

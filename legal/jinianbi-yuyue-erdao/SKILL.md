@@ -1,5 +1,5 @@
 ---
-name: jinianbi-yuyue-erdao
+name: 纪念币预约与二级市场行情账
 category: legal
 description: 纪念币预约：渠道流程、面值vs市价算例、纪念钞风险与卷币盒币溢价拆解。
 tier: quality

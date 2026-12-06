@@ -1,5 +1,5 @@
 ---
-name: wuzhudeng-sheji-yusuan
+name: 无主灯设计与灯光预算
 category: tool
 description: 无主灯设计与灯光预算：射灯/灯带数量照度算例、色温分区表、电路改造与吊顶增项预算清单。
 tier: quality

@@ -1,5 +1,5 @@
 ---
-name: gongxiangqiche-yajin-kuaisun
+name: 共享汽车押金：违章扣款/保险免赔，事故瞒报红线
 description: 共享汽车押金：违章扣款/保险免赔，事故瞒报红线
 tier: quality
 version: 2.0.0

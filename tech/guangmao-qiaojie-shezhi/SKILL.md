@@ -1,5 +1,5 @@
 ---
-name: guangmao-qiaojie-shezhi
+name: 光猫桥接 + 路由器拨号：性能提升一档，但要守住售后红线
 tier: quality
 version: 2.0.0
 category: tech

@@ -1,5 +1,5 @@
 ---
-name: xuedi-jiashi-taolian
+name: 雪地驾驶技巧
 description: 雪地驾驶技巧：雪地胎/胎压/缓刹缓油操作与坡道冰雪路段通过法，含急刹急转红线。
 tier: quality
 version: 2.0.0

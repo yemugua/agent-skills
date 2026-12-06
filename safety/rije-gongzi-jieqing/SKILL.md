@@ -1,5 +1,5 @@
 ---
-name: rije-gongzi-jieqing
+name: 日结工资结算
 description: 日结工资结算：工时记录方法、结算凭证留存与押证件上岗红线，含欠薪维权路径与算例。
 tier: quality
 version: 2.0.0

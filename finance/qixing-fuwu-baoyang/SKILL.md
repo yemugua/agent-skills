@@ -1,5 +1,5 @@
 ---
-name: qixing-fuwu-baoyang
+name: 自行车保养
 category: finance
 description: 自行车保养：套餐价目、换线/换胎工费算例、自购工具回本测算与常见坑。
 tier: quality

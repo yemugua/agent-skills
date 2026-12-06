@@ -1,5 +1,5 @@
 ---
-name: xinmao-daojia-yingji
+name: 新猫到家应激与多猫引入
 category: health
 description: 新猫到家应激与多猫引入：隔离期天数表、费洛蒙费用算例、打架止损信号与应激红线
 tier: quality

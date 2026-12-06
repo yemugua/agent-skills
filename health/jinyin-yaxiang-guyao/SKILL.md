@@ -1,5 +1,5 @@
 ---
-name: jinyin-yaxiang-guyao
+name: 金毓婷亚向假药辨药
 description: 紧急避孕药等常见药正规渠道与批准文号查询方法，价格异常与代购假药红线，避免买到假药。
 tier: quality
 version: 2.0.0

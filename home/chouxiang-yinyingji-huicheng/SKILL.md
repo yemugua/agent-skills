@@ -1,5 +1,5 @@
 ---
-name: chouxiang-yinyingji-huicheng
+name: 抽湿机与除湿模式使用
 description: 抽湿机与空调除湿模式使用：湿度设定、水箱清理，回南天连续除湿红线。
 category: home
 tier: quality

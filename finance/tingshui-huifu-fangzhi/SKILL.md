@@ -1,5 +1,5 @@
 ---
-name: tingshui-huifu-fangzhi
+name: 停水恢复与家庭储水
 category: finance
 description: 停水恢复与家庭储水：精品实操指南，含算例、话术与红线。
 tier: quality

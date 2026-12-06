@@ -1,5 +1,5 @@
 ---
-name: dumaoyu-fumao-chuli
+name: 掉毛季梳毛与化毛：频率算例、化毛方案与毛球症预警
 category: home
 tier: quality
 version: 2.0.0

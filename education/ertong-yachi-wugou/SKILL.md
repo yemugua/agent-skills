@@ -1,5 +1,5 @@
 ---
-name: ertong-yachi-wugou
+name: 儿童窝沟封闭与涂氟
 category: education
 tier: quality
 version: 2.0.0

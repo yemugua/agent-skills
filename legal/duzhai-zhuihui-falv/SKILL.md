@@ -1,5 +1,5 @@
 ---
-name: duzhai-zhuihui-falv
+name: 赌债不受法律保护与追回路径
 description: 赌债不受法律保护与追回路径：相关条款、被设局出千追回算例、报案流程与反催收红线。
 category: legal
 tier: quality

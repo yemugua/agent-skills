@@ -1,5 +1,5 @@
 ---
-name: touxu-touban-banktu
+name: 头屑/脱发/斑秃区分
 description: 头屑/脱发/斑秃区分：三因对照表+去屑洗发水成分算例+斑秃就医时机+生发产品避坑
 tier: quality
 version: 2.0.0

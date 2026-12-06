@@ -1,5 +1,5 @@
 ---
-name: fangxingqin-jiaoyu
+name: 儿童防性侵教育
 description: 儿童防性侵教育：身体界限算例、隐私部位认知、坏接触识别与强制报告制度红线
 tier: quality
 version: 2.0.0

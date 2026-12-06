@@ -1,5 +1,5 @@
 ---
-name: yiyuan-peihu-shijian-jiangju-guizhe-ceyue-fenceng
+name: 医院陪护时间讲究规则策略分层
 description: 医院陪护时间讲究规则策略分层：轮班制、陪护证、夜间看护按班表分工，规避一人硬撑红线
 tier: quality
 version: 2.0.0

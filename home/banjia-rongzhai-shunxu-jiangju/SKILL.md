@@ -1,5 +1,5 @@
 ---
-name: banjia-rongzhai-shunxu-jiangju
+name: 搬家入宅顺序讲究：大件先行/水电先通，当天乱翻箱累全场
 description: 搬家入宅顺序讲究：大件先行/水电先通，当天再乱翻箱红线
 tier: quality
 version: 2.0.0

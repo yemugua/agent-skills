@@ -1,5 +1,5 @@
 ---
-name: ertong-nishui-jiuhu
+name: 儿童溺水急救与预防
 description: 岸上救援优先/心肺复苏要点，倒挂控水红线与看护规则。
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: youmao-shiying-huanjing-buzhi-guizhe
+name: 幼猫适应环境布置规则（宠物饲养）
 description: 幼猫适应环境布置规则（宠物饲养）
 tier: quality
 version: 2.0.0

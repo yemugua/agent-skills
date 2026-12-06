@@ -1,5 +1,5 @@
 ---
-name: wuoli-xunlian-guizhe-shixin-jiangju-fenceng-ceyue-jiangju
+name: 握力训练规则守信讲究分层
 description: 握力训练规则守信讲究分层：握力器档位/频次休息/双手均衡，天天练到手抖红线
 tier: quality
 version: 2.0.0

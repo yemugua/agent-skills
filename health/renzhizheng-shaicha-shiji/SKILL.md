@@ -1,5 +1,5 @@
 ---
-name: renzhizheng-shaicha-shiji
+name: 认知症筛查时机
 description: 认知症筛查时机：记忆力下降信号/就诊科室
 tier: quality
 version: 2.0.0

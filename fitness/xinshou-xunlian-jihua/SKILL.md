@@ -1,5 +1,5 @@
 ---
-name: xinshou-xunlian-jihua
+name: 新手训练计划与重量选择
 tier: quality
 version: 2.0.0
 source_batch: biz-P17i

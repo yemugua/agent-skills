@@ -1,5 +1,5 @@
 ---
-name: qinqi-jieqian-dangqian-jihsuan
+name: 亲戚借钱当钱核算
 description: 亲戚借钱当钱核算：借据/金额上限/还款期限，碍于面子不打借条红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: shoujin-huchou-zhihan
+name: 手汗/狐臭/多汗应对
 description: 手汗/狐臭/多汗应对：止汗剂选择算例+肉毒注射费用+微创手术决策+体味护理红线
 tier: quality
 version: 2.0.0

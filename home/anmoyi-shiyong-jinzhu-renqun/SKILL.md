@@ -1,5 +1,5 @@
 ---
-name: anmoyi-shiyong-jinzhu-renqun
+name: 按摩椅使用禁忌人群
 description: 按摩椅使用禁忌人群：骨质疏松/孕妇/心脏起搏器，当治疗仪器红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: dadiji-quanliang-yanshou
+name: 自建房打地基与圈梁验收
 category: tool
 title: 自建房打地基与圈梁验收
 description: 自建房打地基与圈梁验收：地质勘查要点、基础选型对照、钢筋验收清单与裂缝鉴定方法。

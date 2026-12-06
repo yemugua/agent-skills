@@ -1,5 +1,5 @@
 ---
-name: teyao-waigou-baoxiao
+name: 特药/外购药报销实操
 category: finance
 tier: quality
 version: 2.0.0

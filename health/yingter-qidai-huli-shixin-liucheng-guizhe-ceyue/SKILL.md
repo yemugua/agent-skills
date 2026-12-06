@@ -1,5 +1,5 @@
 ---
-name: yingter-qidai-huli-shixin-liucheng-guizhe-ceyue
+name: 婴儿脐带护理守信流程规则策略
 description: 婴儿脐带护理守信流程规则策略：干燥原则/消毒方法/脱落时间，严禁捂肚脐布
 tier: quality
 version: 2.0.0

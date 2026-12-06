@@ -1,5 +1,5 @@
 ---
-name: quchongyao-pinpai-pindao
+name: 宠物驱虫药品牌与渠道
 description: 宠物驱虫药品牌与渠道：体内外驱虫频率算例、真假药辨别、网上买药红线
 tier: quality
 version: 2.0.0

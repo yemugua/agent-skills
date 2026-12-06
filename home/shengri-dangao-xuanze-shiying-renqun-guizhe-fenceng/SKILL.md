@@ -1,5 +1,5 @@
 ---
-name: shengri-dangao-xuanze-shiying-renqun-guizhe-fenceng
+name: 生日蛋糕选择适宜人群规则分层
 description: 生日蛋糕选择适宜人群规则分层：奶油类型/人数尺寸/忌口确认，含糖过敏不问红线
 tier: quality
 version: 2.0.0

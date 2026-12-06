@@ -1,5 +1,5 @@
 ---
-name: shangujin-jianding-biaozhun
+name: 伤残鉴定标准与身故金理赔
 category: legal
 tier: quality
 version: 2.0.0

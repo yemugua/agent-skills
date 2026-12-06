@@ -1,5 +1,5 @@
 ---
-name: chufang-dongxian-guiluo
+name: 厨房动线与水电点位：洗切炒三角/嵌入式电器预留，改水电一次到位
 description: 厨房动线与水电点位：洗切炒三角/嵌入式电器预留，改水电一次到位
 tier: quality
 version: 2.0.0

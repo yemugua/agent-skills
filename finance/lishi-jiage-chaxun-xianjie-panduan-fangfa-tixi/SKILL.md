@@ -1,5 +1,5 @@
 ---
-name: lishi-jiage-chaxun-xianjie-panduan-fangfa-tixi
+name: 历史价格查询界限判断方法体系
 description: 历史价格查询界限判断方法体系
 tier: quality
 version: 2.0.0

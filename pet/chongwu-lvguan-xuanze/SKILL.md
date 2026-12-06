@@ -1,5 +1,5 @@
 ---
-name: chongwu-lvguan-xuanze
+name: 宠物旅馆选择
 description: 宠物旅馆选择：资质/监控/保险，口头寄养约定红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: hunli-caipai-zouwei-jiezhou
+name: 婚礼彩排走位节奏
 description: 婚礼彩排走位节奏：入场/转身/退场位置，当天现学红线
 tier: quality
 version: 2.0.0

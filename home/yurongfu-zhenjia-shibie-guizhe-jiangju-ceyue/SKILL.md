@@ -1,5 +1,5 @@
 ---
-name: yurongfu-zhenjia-shibie-guizhe-jiangju-ceyue
+name: 羽绒服真假识别规则讲究策略
 description: 羽绒服真假识别规则讲究策略：用吊牌执行标准号、按压回弹测试、钻绒检查三步在 3 分钟内辨别真假羽绒服与劣质填充，附砍价与退换话术。
 tier: quality
 version: 2.0.0

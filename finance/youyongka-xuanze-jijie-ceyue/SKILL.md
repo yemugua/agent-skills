@@ -1,5 +1,5 @@
 ---
-name: youyongka-xuanze-jijie-ceyue
+name: 游泳卡选择季节策略
 description: 游泳卡选择季节策略：恒温/开放期/限次，冬天无法用年卡红线
 tier: quality
 version: 2.0.0

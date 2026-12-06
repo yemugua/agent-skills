@@ -1,5 +1,5 @@
 ---
-name: liliang-xunlian-jianjin-jihsuan
+name: 力量训练渐进核算
 description: 力量训练渐进核算：加重节奏、组间休息、力竭控制的量化公式与算例，规避天天大重量导致过劳受伤的红线。
 tier: quality
 version: 2.0.0

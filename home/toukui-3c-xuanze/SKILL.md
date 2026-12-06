@@ -1,5 +1,5 @@
 ---
-name: toukui-3c-xuanze
+name: 头盔3C认证与佩戴
 tier: quality
 version: 2.0.0
 category: home

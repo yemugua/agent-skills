@@ -1,5 +1,5 @@
 ---
-name: diaoyu-yuer-dapei-duibi-guizhe-fenceng-ceyue-jiangju
+name: 钓鱼鱼饵搭配对比规则分层策略讲究
 description: 钓鱼鱼饵搭配对比规则分层策略讲究：荤素季节/商品饵开饵/状态调整，饵硬过黏不入口红线
 tier: quality
 version: 2.0.0

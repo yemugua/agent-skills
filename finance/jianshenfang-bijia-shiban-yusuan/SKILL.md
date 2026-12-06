@@ -1,5 +1,5 @@
 ---
-name: jianshenfang-bijia-shiban-yusuan
+name: 健身房比价试办预算
 description: 健身房比价试办预算：距离/器械/淋浴/时段，冲办卡送课红线
 tier: quality
 version: 2.0.0

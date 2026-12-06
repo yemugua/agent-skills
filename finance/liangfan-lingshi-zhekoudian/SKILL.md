@@ -1,5 +1,5 @@
 ---
-name: liangfan-lingshi-zhekoudian
+name: 量贩零食折扣店省钱账
 description: 量贩零食折扣店省钱账：单价对比算例、称重陷阱、临期品挑选与 vs 电商囤货比价
 category: finance
 tier: quality

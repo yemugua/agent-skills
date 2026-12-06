@@ -1,5 +1,5 @@
 ---
-name: jicheng-fangqi-shengming
+name: 继承权放弃声明书
 category: legal
 tier: quality
 version: 2.0.0

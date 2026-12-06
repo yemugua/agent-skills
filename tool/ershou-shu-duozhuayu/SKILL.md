@@ -1,5 +1,5 @@
 ---
-name: ershou-shu-duozhuayu
+name: 二手书出手与收书比价
 description: 二手书出手与收书比价：多抓鱼/孔夫子/闲鱼收盗价差算例+品相定级+包邮成本
 tier: quality
 version: 2.0.0

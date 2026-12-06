@@ -1,5 +1,5 @@
 ---
-name: jiaoluzheng-yundong-ganyu
+name: 焦虑的运动与正念干预
 description: 焦虑的运动与正念干预：有氧运动频率强度、正念练习的具体做法，及过量咖啡因加重焦虑的红线提醒。
 tier: quality
 version: 2.0.0

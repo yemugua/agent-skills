@@ -1,5 +1,5 @@
 ---
-name: zhengxin-yueqi-huifu-shijianbiao
+name: 征信逾期恢复时间表
 description: 征信逾期恢复时间表：结清后5年/异议申诉/呆账处理，相信花钱洗白红线
 tier: quality
 version: 2.0.0

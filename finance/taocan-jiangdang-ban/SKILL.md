@@ -1,5 +1,5 @@
 ---
-name: taocan-jiangdang-ban
+name: 套餐降档与老用户权益
 description: 套餐降档与老用户权益：降档话术、客服推诿应对、保底消费算例与新老套餐差异
 tier: quality
 version: 2.0.0

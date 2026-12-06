@@ -1,5 +1,5 @@
 ---
-name: gongjiao-rangzuo-shiyong-guizhe-shixin-jiangju-fenceng-ceyue
+name: 公交让座使用规则：分层守信与讲究
 description: 观察需求、婉拒回应、孕妇老幼识别的让座分层策略
 tier: quality
 version: 2.0.0

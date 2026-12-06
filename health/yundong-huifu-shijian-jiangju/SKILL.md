@@ -1,5 +1,5 @@
 ---
-name: yundong-huifu-shijian-jiangju
+name: 运动恢复时间讲究
 description: 运动恢复时间讲究：同肌群48小时法则、睡眠与补水量的量化标准，规避天天练同一部位的红线。
 tier: quality
 version: 2.0.0

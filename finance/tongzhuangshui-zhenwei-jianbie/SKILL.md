@@ -1,5 +1,5 @@
 ---
-name: tongzhuangshui-zhenwei-jianbie
+name: 桶装水真伪与水站选择
 category: finance
 description: 桶装水真伪与水站选择：精品实操指南，含算例、话术与红线。
 tier: quality

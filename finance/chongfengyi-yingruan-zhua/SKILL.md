@@ -1,5 +1,5 @@
 ---
-name: chongfengyi-yingruan-zhua
+name: 冲锋衣/软壳/抓绒：三层穿衣法，别为一件"万能外套"付智商税
 description: 冲锋衣/软壳/硬壳/抓绒三层穿衣法搭配：各层价位算例、假冲锋衣识别与洗护涂层红线
 tier: quality
 version: 2.0.0

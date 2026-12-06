@@ -1,5 +1,5 @@
 ---
-name: mesh-zuwang-buju
+name: 全屋 WiFi Mesh 组网：选型、摆放与实测，告别角落没信号
 tier: quality
 version: 2.0.0
 category: tech

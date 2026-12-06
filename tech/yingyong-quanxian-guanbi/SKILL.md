@@ -1,5 +1,5 @@
 ---
-name: yingyong-quanxian-guanbi
+name: 应用权限管理
 description: 应用权限管理：定位/相册/通讯录，默认全开红线
 tier: quality
 version: 2.0.0

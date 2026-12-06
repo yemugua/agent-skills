@@ -1,5 +1,5 @@
 ---
-name: kaoyan-yingyu-zhenli-gonglue-guizhe-fenceng-ceyue-jiangju
+name: 考研英语真题攻略规则分层策略讲究
 description: 考研英语真题使用攻略，按阅读精读、作文模板、单词循环分层执行，只刷题不订正视为无效学习。
 tier: quality
 version: 2.0.0

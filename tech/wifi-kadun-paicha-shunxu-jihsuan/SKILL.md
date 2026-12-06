@@ -1,5 +1,5 @@
 ---
-name: wifi-kadun-paicha-shunxu-jihsuan
+name: WiFi卡顿排查顺序核算
 description: WiFi卡顿排查顺序核算：测速定位/重启路由/信道干扰，直接投诉运营商红线
 tier: quality
 version: 2.0.0

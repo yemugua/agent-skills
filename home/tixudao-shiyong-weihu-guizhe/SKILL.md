@@ -1,5 +1,5 @@
 ---
-name: tixudao-shiyong-weihu-guizhe
+name: 剃须刀使用维护规则
 description: 剃须刀使用维护规则：刀头更换/清洁润滑，共用他人剃须刀红线
 tier: quality
 version: 2.0.0

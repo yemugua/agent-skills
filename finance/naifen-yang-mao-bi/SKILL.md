@@ -1,5 +1,5 @@
 ---
-name: naifen-yang-mao-bi
+name: 奶粉段位与羊奶/有机真相
 description: 奶粉段位与羊奶/有机真相：各段位价格算例、羊奶粉溢价拆解、海淘风险、转奶红线
 category: finance
 tier: quality

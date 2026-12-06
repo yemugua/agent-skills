@@ -3,7 +3,7 @@ tier: quality
 version: 2.0.0
 source_batch: biz-P15c
 category: health
-name: niaodanyin-xueyin-chaxun
+name: 尿蛋白/尿隐血异常追踪
 description: 尿蛋白/尿隐血异常追踪：尿检异常分级表、复查间隔、肾病筛查路径与肾穿刺决策红线。
 ---
 

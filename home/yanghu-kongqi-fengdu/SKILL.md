@@ -1,5 +1,5 @@
 ---
-name: yanghu-kongqi-fengdu
+name: 兰花通风与植料
 description: 兰花通风与植料配比：水苔/树皮方案与深栽烂心红线。
 tier: quality
 version: 2.0.0

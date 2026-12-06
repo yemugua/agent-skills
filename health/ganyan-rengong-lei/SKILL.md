@@ -1,5 +1,5 @@
 ---
-name: ganyan-rengong-lei
+name: 干眼症分级与人工泪液选择
 description: 干眼症分级与人工泪液选择：自查表、品类价差算例与就医信号
 tier: quality
 version: 2.0.0

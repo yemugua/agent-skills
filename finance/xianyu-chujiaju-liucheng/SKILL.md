@@ -1,5 +1,5 @@
 ---
-name: xianyu-chujiaju-liucheng
+name: 二手家具出手与回收比价
 description: 二手家具出手与回收比价：平台抽成算例、拍品文案模板、回收商压价应对与搬家甩卖定价
 category: finance
 tier: quality

@@ -1,5 +1,5 @@
 ---
-name: jianshenfang-huiyuan-zhuanrang-liucheng-guizhe
+name: 健身房会员转让流程规则
 description: 健身房会员转让流程规则：转卡手续费、剩余课时确认、受让人资质与私下转账红线
 tier: quality
 version: 2.0.0

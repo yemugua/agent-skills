@@ -1,5 +1,5 @@
 ---
-name: xinli-zixun-shoufei-qudao
+name: 心理咨询收费渠道全对比
 description: 心理咨询收费渠道全对比：医院心理科、社会机构、线上平台价差与选择方法，及天价套餐红线。
 tier: quality
 version: 2.0.0

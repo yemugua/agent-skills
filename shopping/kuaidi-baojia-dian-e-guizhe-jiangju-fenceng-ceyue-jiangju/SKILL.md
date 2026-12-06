@@ -1,5 +1,5 @@
 ---
-name: kuaidi-baojia-dian-e-guizhe-jiangju-fenceng-ceyue-jiangju
+name: 快递保价额度规则讲究分层守信
 description: 快递保价额度规则讲究分层守信：按实际价值申报/发票留存/理赔时效，贵重品不保价丢了只赔三倍运费红线
 tier: quality
 version: 2.0.0

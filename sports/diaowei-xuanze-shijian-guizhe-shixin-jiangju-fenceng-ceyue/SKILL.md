@@ -1,5 +1,5 @@
 ---
-name: diaowei-xuanze-shijian-guizhe-shixin-jiangju-fenceng-ceyue
+name: 钓位选择时间规则守信讲究分层
 description: 钓位选择时间规则守信讲究分层：铧尖深浅/早晚阳面/天气风向，大风天钓下风口红线
 tier: quality
 version: 2.0.0

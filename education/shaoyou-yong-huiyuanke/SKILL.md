@@ -1,5 +1,5 @@
 ---
-name: shaoyou-yong-huiyuanke
+name: 少儿游泳班选择
 category: education
 tier: quality
 version: 2.0.0

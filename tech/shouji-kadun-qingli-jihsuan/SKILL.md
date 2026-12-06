@@ -1,5 +1,5 @@
 ---
-name: shouji-kadun-qingli-jihsuan
+name: 手机卡顿先算收益再动手
 description: 手机卡顿先算收益再动手：按「查存储→清后台→重启」顺序，三步0元通常能恢复八成流畅度，别急着花钱清内存或换机
 tier: quality
 version: 2.0.0

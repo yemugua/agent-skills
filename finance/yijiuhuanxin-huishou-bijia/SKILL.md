@@ -1,5 +1,5 @@
 ---
-name: yijiuhuanxin-huishou-bijia
+name: 家电以旧换新与回收比价
 category: finance
 title: 家电以旧换新与回收比价
 tier: quality

@@ -1,5 +1,5 @@
 ---
-name: zhuanyong-fapiao-kaipu
+name: 开票与专票普票选择攻略
 category: finance
 tier: quality
 version: 2.0.0

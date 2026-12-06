@@ -1,5 +1,5 @@
 ---
-name: haigou-zhengpin-yanzheng-guizhe-fenceng-ceyue-jiangju-shixin
+name: 海购正品验证：规则分层与溯源码策略讲究
 description: 海购正品验证：规则分层与溯源码策略讲究，溯源码/官方比价/小票凭证三层验货流程
 tier: quality
 version: 2.0.0

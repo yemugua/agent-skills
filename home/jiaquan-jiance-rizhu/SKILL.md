@@ -1,5 +1,5 @@
 ---
-name: jiaquan-jiance-rizhu
+name: 甲醛检测与入住
 description: 甲醛检测与入住：CMA检测算例、自测盒局限、治理合同、儿童孕妇入住标准、治理骗局红线
 category: home
 tier: quality

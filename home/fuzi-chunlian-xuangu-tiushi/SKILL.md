@@ -1,5 +1,5 @@
 ---
-name: fuzi-chunlian-xuangu-tiushi
+name: 福字春联选贴提示
 description: 福字春联选贴提示：福字与春联的正确贴法、取下时间与倒贴误区红线
 tier: quality
 version: 2.0.0

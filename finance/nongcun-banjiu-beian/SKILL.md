@@ -1,5 +1,5 @@
 ---
-name: nongcun-banjiu-beian
+name: 农村坝坝宴报备与食品安全
 category: finance
 description: 农村坝坝宴报备与食品安全：聚餐报备流程、农村厨师资质、食材留样算例与宴席中毒责任红线
 tier: quality

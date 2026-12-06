@@ -1,5 +1,5 @@
 ---
-name: jiare-yigang-qingxi
+name: 即热饮水机水垢清理
 description: 即热饮水机水垢清理：柠檬酸浓度配比与冲洗遍数，劣质滤芯红线。
 category: home
 tier: quality

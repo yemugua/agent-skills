@@ -1,5 +1,5 @@
 ---
-name: qishou-baoxian-yuweiquan
+name: 骑手保险与事故维权
 tier: quality
 version: 2.0.0
 category: side-hustle

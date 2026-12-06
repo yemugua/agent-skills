@@ -1,5 +1,5 @@
 ---
-name: niannjian-liucheng-xingui
+name: 年检流程与新规：算清楚你的车几年免检，别花冤枉钱
 category: finance
 description: 年检流程与新规：免检算例、上线检测、异地年检、脱审处罚与黄牛代办红线
 tier: quality

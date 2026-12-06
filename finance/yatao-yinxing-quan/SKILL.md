@@ -1,5 +1,5 @@
 ---
-name: yatao-yinxing-quan
+name: 隐形牙套 vs 金属托槽全周期账
 description: 隐形牙套 vs 金属托槽全周期账：含总价算例、可复制话术与红线提醒
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: renqing-liji-biaozhun
+name: 人情往来礼金随礼标准
 tier: quality
 version: 2.0.0
 source_batch: biz-P18h

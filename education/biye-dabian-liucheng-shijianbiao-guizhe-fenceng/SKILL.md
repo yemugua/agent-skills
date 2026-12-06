@@ -1,5 +1,5 @@
 ---
-name: biye-dabian-liucheng-shijianbiao-guizhe-fenceng
+name: 毕业答辩流程时间表规则分层（PPT节奏 / 预演计时 / 问答应对）
 description: 毕业答辩流程时间表规则分层
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: dingzhigui-bancai-huanbao-dengji-shixin
+name: 定制柜板材环保等级守信
 description: 定制柜板材环保等级守信：ENF/E0/E1区分/证书查验/数量控制，只看商家自标红线
 tier: quality
 version: 2.0.0

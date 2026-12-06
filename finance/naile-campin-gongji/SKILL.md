@@ -1,5 +1,5 @@
 ---
-name: naile-campin-gongji
+name: 奶茶咖啡月度消费攻略
 category: finance
 tier: quality
 version: 2.0.0

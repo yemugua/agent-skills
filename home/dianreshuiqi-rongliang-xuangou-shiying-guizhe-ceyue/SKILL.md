@@ -1,5 +1,5 @@
 ---
-name: dianreshuiqi-rongliang-xuangou-shiying-guizhe-ceyue
+name: 电热水器容量选购适应规则策略
 description: 电热水器容量选购适应规则策略：人数/洗澡习惯/冬季衰减，小容量全家排队洗红线
 tier: quality
 version: 2.0.0

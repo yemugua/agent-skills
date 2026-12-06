@@ -1,5 +1,5 @@
 ---
-name: yinhxing-jifen-duihuan
+name: 银行积分兑换
 description: 信用卡/银行积分兑换：积分价值估算与礼品折算，积分清零红线
 tier: quality
 version: 2.0.0

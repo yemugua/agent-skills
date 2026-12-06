@@ -1,5 +1,5 @@
 ---
-name: taohuojian-lou-xianshi-guizhe-jiangju-fenceng-ceyue-jiangju
+name: 淘宝捡漏限时规则
 description: 淘宝捡漏限时规则：讲究分层与秒杀守信策略，前N名半价/限量秒杀/售后差异与止损红线
 tier: quality
 version: 2.0.0

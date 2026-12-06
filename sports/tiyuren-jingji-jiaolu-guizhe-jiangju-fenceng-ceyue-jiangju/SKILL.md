@@ -1,5 +1,5 @@
 ---
-name: tiyuren-jingji-jiaolu-guizhe-jiangju-fenceng-ceyue-jiangju
+name: 体育人阶段交流规则讲究分层策略
 description: 体育人阶段交流规则讲究分层策略：新手老手话题/场合分寸/战绩炫耀，暗讽别人装备红线
 tier: quality
 version: 2.0.0

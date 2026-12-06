@@ -1,5 +1,5 @@
 ---
-name: diandongche-toukui-peidai-guizhe-shixin-jiangju-fenceng
+name: 电动车头盔佩戴
 description: 电动车头盔佩戴规则守信讲究分层：扣带松紧/位置/镜片清洁，不扣带等于没戴红线
 tier: quality
 version: 2.0.0

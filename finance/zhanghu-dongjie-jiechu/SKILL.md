@@ -1,5 +1,5 @@
 ---
-name: zhanghu-dongjie-jiechu
+name: 账户冻结解除
 description: 银行账户冻结解除：司法冻结/风控冻结流程，找中介解冻红线
 tier: quality
 version: 2.0.0

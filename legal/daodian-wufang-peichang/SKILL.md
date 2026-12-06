@@ -1,5 +1,5 @@
 ---
-name: daodian-wufang-peichang
+name: 到店无房与预订被砍单
 description: 到店无房与预订被砍单：可执行的规则表、金额算例与话术模板，一次使用即见效。
 tier: quality
 version: 2.0.0

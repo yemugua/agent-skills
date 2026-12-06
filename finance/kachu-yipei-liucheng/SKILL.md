@@ -1,5 +1,5 @@
 ---
-name: kachu-yipei-liucheng
+name: 轻微事故快处快赔与私了边界
 description: 轻微事故快处快赔与私了边界：快处流程、私了协议模板、私了后追偿风险、理赔时效
 tier: quality
 version: 2.0.0

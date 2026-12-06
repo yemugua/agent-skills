@@ -1,5 +1,5 @@
 ---
-name: yundong-huju-xuanze-shiuyong-guizhe
+name: 运动护具选择使用规则
 description: 运动护具选择使用规则：护膝/护腕/护腰的适应症、佩戴时机与等级选择，规避全程戴护具当依赖的红线。
 tier: quality
 version: 2.0.0

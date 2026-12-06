@@ -1,5 +1,5 @@
 ---
-name: diandongche-nianjian-liucheng-shiji
+name: 电动车年检流程时机
 description: 电动车年检流程时机：牌照/超标车过渡期/材料清单，含过期不检被扣红线
 tier: quality
 version: 2.0.0

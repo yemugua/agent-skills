@@ -1,5 +1,5 @@
 ---
-name: yinxing-yanjing-huli
+name: 隐形眼镜美瞳安全佩戴
 description: 隐形眼镜/美瞳安全佩戴：周期选择、硅水凝胶对比、护理成本与角膜感染信号
 tier: quality
 version: 2.0.0

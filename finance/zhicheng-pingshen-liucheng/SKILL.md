@@ -1,5 +1,5 @@
 ---
-name: zhicheng-pingshen-liucheng
+name: 中级职称评审全流程账（论文课题学分条件表+代评机构费用坑+职称补贴算例）
 description: 中级职称评审全流程账（论文课题学分条件表+代评机构费用坑+职称补贴算例）
 tier: quality
 version: 2.0.0

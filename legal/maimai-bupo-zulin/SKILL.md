@@ -1,5 +1,5 @@
 ---
-name: maimai-bupo-zulin
+name: 卖房不破租赁与房东带人看房
 title: 卖房不破租赁与房东带人看房
 category: legal
 tier: quality

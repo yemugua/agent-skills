@@ -1,5 +1,5 @@
 ---
-name: yuzhicai-zhiqing-quan
+name: 预制菜知情权与溢价争议应对
 category: finance
 tier: quality
 version: 2.0.0

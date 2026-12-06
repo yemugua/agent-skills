@@ -1,5 +1,5 @@
 ---
-name: shaishang-chuli-xiufu
+name: 晒伤处理与晒黑修复
 category: 晒后修复
 description: 晒伤处理与晒黑修复：晒伤不是小事：二级晒伤（起水疱）处理不当会留疤感染，晒后修复做错时间线会加速变黑。本技能给出晒伤分级、修复时间线算例和色…
 tier: quality

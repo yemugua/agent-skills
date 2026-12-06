@@ -1,5 +1,5 @@
 ---
-name: paobu-couzi-luodi-jiuzheng-guizhe
+name: 跑步落地姿势纠正规则
 description: 跑步落地姿势纠正规则：步频、重心、触地方式的量化标准与自查方法，规避后跟着地猛踩的损伤红线。
 tier: quality
 version: 2.0.0

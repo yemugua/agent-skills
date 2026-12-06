@@ -1,5 +1,5 @@
 ---
-name: bingxiang-fengmen-mifengjiao
+name: 冰箱门封条更换
 description: 冰箱门封条更换：要点、费用算例与避坑红线。
 tier: quality
 version: 2.0.0

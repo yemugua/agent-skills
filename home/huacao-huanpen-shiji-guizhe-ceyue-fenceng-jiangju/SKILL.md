@@ -1,5 +1,5 @@
 ---
-name: huacao-huanpen-shiji-guizhe-ceyue-fenceng-jiangju
+name: 花草换盆时机规则策略分层讲究：春秋换盆·脱盆手法·操作红线
 description: 花草换盆时机规则策略分层讲究：春秋换盆/脱盆手法/缓苗养护，大热天换盆蔫死红线
 tier: quality
 version: 2.0.0

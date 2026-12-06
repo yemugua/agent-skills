@@ -1,5 +1,5 @@
 ---
-name: shuigu-zijiu-jiucuo
+name: 溺水自救与施救实操
 category: health
 tier: quality
 version: 2.0.0

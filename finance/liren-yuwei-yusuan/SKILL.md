@@ -1,5 +1,5 @@
 ---
-name: liren-yuwei-yusuan
+name: 伴手礼预算表
 tier: quality
 version: 2.0.0
 source_batch: biz-P18h

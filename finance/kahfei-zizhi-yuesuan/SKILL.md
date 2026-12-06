@@ -1,5 +1,5 @@
 ---
-name: kahfei-zizhi-yuesuan
+name: 自制咖啡设备与豆子月账
 description: 自制咖啡设备与豆子月账：手冲/胶囊/半自动价差算例、豆子消耗公式与 vs 咖啡店年省金额
 category: finance
 tier: quality

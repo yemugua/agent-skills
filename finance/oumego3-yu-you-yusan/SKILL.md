@@ -1,5 +1,5 @@
 ---
-name: oumego3-yu-you-yusan
+name: 猫犬鱼油/卵磷脂/牛磺酸补充账
 category: finance
 tier: quality
 version: 2.0.0

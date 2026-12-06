@@ -1,5 +1,5 @@
 ---
-name: huanchuang-yusuan-duibi
+name: 换窗预算对比
 description: 换窗预算对比：断桥铝/塑钢价差与型材算例，非标尺寸加价红线
 tier: quality
 version: 2.0.0

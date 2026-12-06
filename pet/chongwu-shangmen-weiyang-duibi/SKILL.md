@@ -1,5 +1,5 @@
 ---
-name: chongwu-shangmen-weiyang-duibi
+name: 宠物上门喂养对比
 description: 宠物上门喂养对比：上门喂养vs寄养/钥匙交管，陌生人单独进家红线
 tier: quality
 version: 2.0.0

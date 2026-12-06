@@ -1,5 +1,5 @@
 ---
-name: shengcai-gaizao-shijianbiao
+name: 剩菜改造时间表
 description: 剩菜改造时间表：冷藏时限与改造菜式，隔夜绿叶菜不复热
 tier: quality
 version: 2.0.0

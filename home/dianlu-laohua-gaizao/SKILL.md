@@ -1,5 +1,5 @@
 ---
-name: dianlu-laohua-gaizao
+name: 电路老化改造
 description: 电路老化改造：回路规划/空开选型/换线算例，铝线不换红线
 tier: quality
 version: 2.0.0

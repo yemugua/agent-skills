@@ -1,5 +1,5 @@
 ---
-name: changtu-jiashi-pilao
+name: 长途疲劳驾驶管理
 description: 长途疲劳驾驶管理：4小时强制休息规则、服务区节点规划与困意识别，含硬撑赶路红线。
 tier: quality
 version: 2.0.0

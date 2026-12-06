@@ -1,5 +1,5 @@
 ---
-name: zhengmian-guanjiao-fa
+name: 正面管教与奖惩实操
 category: health
 tier: quality
 version: 2.0.0

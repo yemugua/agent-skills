@@ -1,5 +1,5 @@
 ---
-name: jiaren-zhanghu-shouquan-types
+name: 家人账户授权分级
 description: 家庭账户授权分三级管理：查看/支付/管理各归其位，杜绝共享支付密码。
 tier: quality
 version: 2.0.0

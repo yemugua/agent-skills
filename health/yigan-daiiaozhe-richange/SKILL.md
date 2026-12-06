@@ -3,7 +3,7 @@ tier: quality
 version: 2.0.0
 source_batch: biz-P15c
 category: health
-name: yigan-daiiaozhe-richange
+name: 乙肝携带者日常管理与入职
 description: 乙肝携带者日常管理与入职：两对半解读表、入职体检限制、抗病毒治疗费用算例与传染性误区红线。
 ---
 

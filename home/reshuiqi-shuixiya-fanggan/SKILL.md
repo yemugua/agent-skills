@@ -1,5 +1,5 @@
 ---
-name: reshuiqi-shuixiya-fanggan
+name: 电热水器水垢清理与排空冲洗
 description: 电热水器水垢清理与排空冲洗周期：加热变慢判断法、冲洗步骤，干烧红线。
 category: home
 tier: quality

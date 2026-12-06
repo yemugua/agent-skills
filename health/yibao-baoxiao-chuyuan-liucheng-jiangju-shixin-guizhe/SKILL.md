@@ -1,5 +1,5 @@
 ---
-name: yibao-baoxiao-chuyuan-liucheng-jiangju-shixin-guizhe
+name: 医保报销出院流程讲究守信规则
 description: 医保报销出院流程讲究守信规则：实时结算确认、自费项目确认、发票留存三关把守，规避出院不核对清单红线
 tier: quality
 version: 2.0.0

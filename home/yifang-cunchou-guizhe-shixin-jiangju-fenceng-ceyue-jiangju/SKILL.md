@@ -1,5 +1,5 @@
 ---
-name: yifang-cunchou-guizhe-shixin-jiangju-fenceng-ceyue-jiangju
+name: 衣橱除潮规则守信分层讲究
 description: 衣橱除潮规则守信分层讲究：除湿袋悬挂/密封收纳/定期通风，阴雨天收进柜子闷霉红线
 tier: quality
 version: 2.0.0

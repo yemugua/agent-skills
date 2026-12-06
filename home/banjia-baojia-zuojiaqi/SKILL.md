@@ -1,5 +1,5 @@
 ---
-name: banjia-baojia-zuojiaqi
+name: 搬家公司报价与坐地起价
 description: 搬家公司报价与坐地起价：楼层费/拆装费算例、货拉拉议价、合同保价条款、中途加价红线
 category: home
 tier: quality

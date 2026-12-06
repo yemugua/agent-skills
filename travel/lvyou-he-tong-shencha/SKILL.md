@@ -1,5 +1,5 @@
 ---
-name: lvyou-he-tong-shencha
+name: 跟团游合同审查
 description: 购物点、自费项目、退团费条款逐条审，地接社和出境社资质红线
 tier: quality
 category: travel

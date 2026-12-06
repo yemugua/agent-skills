@@ -1,5 +1,5 @@
 ---
-name: weiaoliao-dapei-jichu
+name: 味料搭配基础
 description: 味料搭配基础：咸鲜/糖醋/香辣万能公式，忌多种重口味叠加
 tier: quality
 version: 2.0.0

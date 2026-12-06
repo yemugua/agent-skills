@@ -1,5 +1,5 @@
 ---
-name: bingxiang-haodian-sheng
+name: 冰箱耗电与省电使用：耗电估算、温度设定与除霜成本算例
 category: finance
 tier: quality
 version: 2.0.0

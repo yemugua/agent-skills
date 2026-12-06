@@ -1,5 +1,5 @@
 ---
-name: maiji-liangjia-qudao
+name: 卖粮渠道与粮价行情
 category: finance
 title: 卖粮渠道与粮价行情
 description: 卖粮渠道与粮价行情：收购价与市场价差、水分扣重规则、储粮损失测算与卖粮时点。

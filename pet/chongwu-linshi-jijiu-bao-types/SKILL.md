@@ -1,5 +1,5 @@
 ---
-name: chongwu-linshi-jijiu-bao-types
+name: 宠物临时急救包类型
 description: 宠物临时急救包类型：止血/碘伏/体温计，用人药给宠红线
 tier: quality
 version: 2.0.0

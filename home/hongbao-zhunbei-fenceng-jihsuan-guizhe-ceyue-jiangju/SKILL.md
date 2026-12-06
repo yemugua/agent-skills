@@ -1,5 +1,5 @@
 ---
-name: hongbao-zhunbei-fenceng-jihsuan-guizhe-ceyue-jiangju
+name: 红包准备分层核算规则策略讲究
 description: 红包准备分层核算规则策略讲究：长辈晚辈金额梯度、电子红包备注、新钞预约，避免金额包错引发尴尬
 tier: quality
 version: 2.0.0

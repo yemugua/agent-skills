@@ -1,5 +1,5 @@
 ---
-name: jingwai-liuliang-esim
+name: 境外流量与国际漫游
 description: 境外流量与国际漫游：eSIM 算例、当地卡与漫游对比、双卡方案与失联风险红线。
 tier: quality
 version: 2.0.0

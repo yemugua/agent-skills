@@ -1,5 +1,5 @@
 ---
-name: lunwen-dachong-jianyanshi-liucheng-shixin-guizhe
+name: 论文大盲审验收时流程守信规则（盲审格式 / 匿名规范 / 修改响应）
 description: 论文大盲审验收时流程守信规则
 tier: quality
 version: 2.0.0

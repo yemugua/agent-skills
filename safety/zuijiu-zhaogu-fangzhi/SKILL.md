@@ -1,5 +1,5 @@
 ---
-name: zuijiu-zhaogu-fangzhi
+name: 醉酒照看与呕吐窒息防范
 description: 醉酒照看与呕吐窒息防范：侧卧位摆放算例、摔伤处理、送医判断标准、独留醉酒红线
 tier: quality
 version: 2.0.0

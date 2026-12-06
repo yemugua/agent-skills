@@ -1,5 +1,5 @@
 ---
-name: gufajin-gongfei-bijia
+name: 古法金与工艺费比价
 description: 古法金与工艺费比价：古法金工费算例、硬金空心识别、实心手镯选择与克重虚标红线提醒。
 category: finance
 tier: quality

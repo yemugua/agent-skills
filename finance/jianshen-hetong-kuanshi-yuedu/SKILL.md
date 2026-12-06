@@ -1,5 +1,5 @@
 ---
-name: jianshen-hetong-kuanshi-yuedu
+name: 健身合同款式阅读
 description: 健身合同款式阅读：退卡条款/转卡费/自动续费，口头承诺不落纸红线
 tier: quality
 version: 2.0.0

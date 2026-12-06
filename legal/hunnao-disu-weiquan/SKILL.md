@@ -1,5 +1,5 @@
 ---
-name: hunnao-disu-weiquan
+name: 婚闹低俗环节拒绝与维权
 description: 婚闹低俗环节拒绝与维权：伴娘保护话术、酒店取消环节条款、婚闹侵权算例、报警边界
 category: legal
 tier: quality

@@ -1,5 +1,5 @@
 ---
-name: qiquan-jili-xianjing
+name: 期权股权激励价值与陷阱
 tier: quality
 version: 2.0.0
 category: career

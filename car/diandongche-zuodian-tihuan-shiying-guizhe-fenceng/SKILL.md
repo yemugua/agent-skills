@@ -1,5 +1,5 @@
 ---
-name: diandongche-zuodian-tihuan-shiying-guizhe-fenceng
+name: 电动车坐垫替换适应规则分层
 description: 电动车坐垫替换适应规则分层：冬夏垫/海绵塌陷/防滑固定，垫子松动不处理红线
 tier: quality
 version: 2.0.0

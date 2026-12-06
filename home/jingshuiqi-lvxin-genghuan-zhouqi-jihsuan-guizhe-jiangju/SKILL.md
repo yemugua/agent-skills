@@ -1,5 +1,5 @@
 ---
-name: jingshuiqi-lvxin-genghuan-zhouqi-jihsuan-guizhe-jiangju
+name: 净水器滤芯更换周期讲究
 description: 净水器滤芯更换周期核算规则讲究：RO膜寿命/前置滤芯/水质影响，超期使用红线
 tier: quality
 version: 2.0.0

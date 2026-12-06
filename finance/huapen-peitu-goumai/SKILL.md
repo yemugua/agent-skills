@@ -1,5 +1,5 @@
 ---
-name: huapen-peitu-goumai
+name: 花盆/土壤/工具网购避坑
 description: 花盆土壤工具网购避坑：陶盆加仑盆控根价差算例、配土材料成本、劣质盆红线与运费拆解。
 tier: quality
 version: 2.0.0

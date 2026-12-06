@@ -1,5 +1,5 @@
 ---
-name: manjian-suanfa-chaijie-shijian-ceyue-guizhe
+name: 满减算法拆解时间策略规则
 description: 满减算法拆解时间策略规则
 tier: quality
 version: 2.0.0

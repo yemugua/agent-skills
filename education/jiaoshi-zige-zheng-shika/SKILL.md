@@ -1,5 +1,5 @@
 ---
-name: jiaoshi-zige-zheng-shika
+name: 教师资格证笔试
 description: 教师资格证笔试：科目搭配/面试流程，裸考侥幸红线
 tier: quality
 version: 2.0.0

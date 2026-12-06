@@ -1,5 +1,5 @@
 ---
-name: ziyouzhiye-baoshu-shenbao
+name: 自由职业报税：经营所得/劳务分类，隐匿收入红线
 description: 自由职业者报税：经营所得与劳务报酬分类判定、税率表算例、季度预缴申报流程，规避隐匿收入红线。
 tier: quality
 version: 2.0.0

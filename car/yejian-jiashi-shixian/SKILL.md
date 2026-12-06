@@ -1,5 +1,5 @@
 ---
-name: yejian-jiashi-shixian
+name: 夜间驾驶视线管理
 description: 夜间驾驶视线管理：远近光切换时机、会车礼让与跟车距离控制，含跟车过近红线。
 tier: quality
 version: 2.0.0

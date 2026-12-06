@@ -1,5 +1,5 @@
 ---
-name: gonggong-shouyi-gongshi
+name: 小区公共收益与物业费公示：电梯广告的钱去哪了
 description: 小区公共收益与物业费公示：广告收益算例、停车收益、公示要求、挪用红线
 tier: quality
 version: 2.0.0

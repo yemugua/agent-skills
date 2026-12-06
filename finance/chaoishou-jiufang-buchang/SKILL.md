@@ -1,5 +1,5 @@
 ---
-name: chaoishou-jiufang-buchang
+name: 酒店超售与到店无房应对
 category: finance
 description: 酒店超售与被拒房应对：现场谈判话术、安置酒店算例、补偿标准与签字红线。
 tier: quality

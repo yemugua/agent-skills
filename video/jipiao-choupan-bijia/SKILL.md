@@ -1,5 +1,5 @@
 ---
-name: jipiao-choupan-bijia
+name: 集邮与纪念币预约比价
 category: video
 description: 银行预约流程、市场溢价、发行量与炒作红线
 tier: quality

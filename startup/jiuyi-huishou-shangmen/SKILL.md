@@ -1,5 +1,5 @@
 ---
-name: jiuyi-huishou-shangmen
+name: 旧衣回收上门
 description: 旧衣回收上门：称重水分/环保骗局
 tier: quality
 version: 2.0.0

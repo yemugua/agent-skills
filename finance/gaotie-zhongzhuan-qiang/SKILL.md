@@ -1,5 +1,5 @@
 ---
-name: gaotie-zhongzhuan-qiang
+name: 中转换乘与抢票技巧：候补排位、中转比价、加速包真相、退改费用表
 category: finance
 tier: quality
 version: 2.0.0

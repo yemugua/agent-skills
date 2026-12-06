@@ -1,5 +1,5 @@
 ---
-name: jubensha-xuanben-yusuan
+name: 剧本杀选本与预算
 description: 剧本杀选本与预算：盒装/实景/换装价差算例、恐怖本情感本机制本避雷、拼场社交风险与退款话术。
 category: finance
 tier: quality

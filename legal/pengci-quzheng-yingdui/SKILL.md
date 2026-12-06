@@ -1,5 +1,5 @@
 ---
-name: pengci-quzheng-yingdui
+name: 碰瓷识别与行车记录仪取证
 description: 碰瓷识别与行车记录仪取证：碰瓷常见套路表、报警流程、记录仪保存要点、免赔情景
 tier: quality
 version: 2.0.0

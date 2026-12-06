@@ -1,5 +1,5 @@
 ---
-name: kanyidao-guanggao-lanjie
+name: 开屏广告摇一摇与广告拦截
 category: finance
 tier: quality
 version: 2.0.0

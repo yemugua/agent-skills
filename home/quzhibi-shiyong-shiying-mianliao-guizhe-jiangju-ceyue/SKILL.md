@@ -1,5 +1,5 @@
 ---
-name: quzhibi-shiyong-shiying-mianliao-guizhe-jiangju-ceyue
+name: 去渍笔使用适宜面料规则讲究策略
 description: 去渍笔使用适宜面料规则讲究策略：先测隐蔽处/油渍适用/漂白禁忌，彩色布料直接涂红线
 tier: quality
 version: 2.0.0

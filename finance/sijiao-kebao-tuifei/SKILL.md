@@ -1,5 +1,5 @@
 ---
-name: sijiao-kebao-tuifei
+name: 私教课包购买与退费
 category: finance
 description: 私教课包购买与退费：课时单价算例、逼单话术拆解、停课条款、教练离职追回路径与大额课包红线。
 tier: quality

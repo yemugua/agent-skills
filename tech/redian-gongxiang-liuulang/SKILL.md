@@ -1,5 +1,5 @@
 ---
-name: redian-gongxiang-liuulang
+name: 热点共享流量
 description: 热点共享流量：限额设置/蹭网风险，无限量套餐误解红线
 tier: quality
 version: 2.0.0

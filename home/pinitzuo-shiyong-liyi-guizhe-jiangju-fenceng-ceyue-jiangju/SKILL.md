@@ -1,5 +1,5 @@
 ---
-name: pinitzuo-shiyong-liyi-guizhe-jiangju-fenceng-ceyue-jiangju
+name: 拼桌使用礼仪规则：分层守信与讲究
 description: 先询问、物品收纳、餐位让渡的拼桌分层礼仪
 tier: quality
 version: 2.0.0

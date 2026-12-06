@@ -1,5 +1,5 @@
 ---
-name: huxai-shenghuo-anquan-guizhe-fenceng-ceyue-jiangju-shixin
+name: 户外生火安全规则分层策略讲究守信：生火区选择/灭火水源/离场熄灭
 description: 户外生火安全规则分层策略讲究守信：生火区选择/灭火水源/离场熄灭
 tier: quality
 version: 2.0.0

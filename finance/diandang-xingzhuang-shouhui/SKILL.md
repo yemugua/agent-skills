@@ -1,5 +1,5 @@
 ---
-name: diandang-xingzhuang-shouhui
+name: 典当金饰与折价
 description: 典当金饰与折价：典当价算例、续当绝当规则、典当行常见套路与民品典当红线提醒。
 category: finance
 tier: quality

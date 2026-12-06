@@ -1,5 +1,5 @@
 ---
-name: jiudian-yajin-dongjie
+name: 酒店押金冻结与免押攻略
 category: finance
 description: 酒店押金冻结与免押：预授权解冻周期算例、免押信用分通道、扣押金申诉与投诉红线。
 tier: quality

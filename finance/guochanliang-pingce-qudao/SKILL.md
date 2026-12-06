@@ -1,5 +1,5 @@
 ---
-name: guochanliang-pingce-qudao
+name: 国产粮评测信息源与渠道真伪
 category: finance
 tier: quality
 version: 2.0.0

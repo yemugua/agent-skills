@@ -1,5 +1,5 @@
 ---
-name: xueyang-yi-shiyong-duibi-fangfa-guizhe
+name: 血氧仪使用对比方法规则
 description: 血氧仪使用对比方法规则
 tier: quality
 version: 2.0.0

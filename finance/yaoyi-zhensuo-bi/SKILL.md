@@ -1,5 +1,5 @@
 ---
-name: yaoyi-zhensuo-bi
+name: 口腔诊所 vs 公立口腔医院比价
 description: 口腔诊所 vs 公立口腔医院比价：含总价算例、可复制话术与红线提醒
 tier: quality
 version: 2.0.0

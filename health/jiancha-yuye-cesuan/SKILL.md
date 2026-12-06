@@ -1,5 +1,5 @@
 ---
-name: jiancha-yuye-cesuan
+name: 检查预约与加号技巧
 description: 检查预约与加号技巧：B超核磁预约排队测算、加号话术模板、过号处理流程与插队红线。
 category: health
 tier: quality

@@ -1,5 +1,5 @@
 ---
-name: laohe-xieyi-bikeng
+name: 劳动合同与竞业协议避坑
 tier: quality
 version: 2.0.0
 category: career

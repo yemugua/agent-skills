@@ -1,5 +1,5 @@
 ---
-name: laoniaomao-huli-shijianbiao-guizhe-shixin-jiangju-fenceng
+name: 老年猫护理时间表
 description: 老年猫护理时间表规则守信讲究分层：饮水监控/猫砂盆低位/保暖窝点，换了家具位置应激红线
 tier: quality
 version: 2.0.0

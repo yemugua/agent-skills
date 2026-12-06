@@ -1,5 +1,5 @@
 ---
-name: diandongche-dongji-xuhang-celue-guizhe-ceyue-jiangju
+name: 电动车冬季续航策略规则策略讲究
 description: 电动车冬季续航策略规则策略讲究：低温衰减/充电时机/缓启动，室外冻一晚红线
 tier: quality
 version: 2.0.0

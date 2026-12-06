@@ -1,5 +1,5 @@
 ---
-name: xianxia-yijia-shouhuo
+name: 线下验货收货
 description: 摆摊进货线下验货收货要点，含尾货陷阱红线。
 tier: quality
 version: 2.0.0

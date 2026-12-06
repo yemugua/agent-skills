@@ -1,5 +1,5 @@
 ---
-name: chenyi-lingkou-xi-tang-shijianbiao-guizhe-fenceng
+name: 衬衣领口洗烫时间表规则分层
 description: 衬衣领口洗烫时间表规则分层：领口预处理/定型熨烫/领尖保护，领口发黄硬搓红线
 tier: quality
 version: 2.0.0

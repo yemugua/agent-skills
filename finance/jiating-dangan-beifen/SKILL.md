@@ -1,5 +1,5 @@
 ---
-name: jiating-dangan-beifen
+name: 家庭重要文件与保险单备份
 category: finance
 tier: quality
 version: 2.0.0

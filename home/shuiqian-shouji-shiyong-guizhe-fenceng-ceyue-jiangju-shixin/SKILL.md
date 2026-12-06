@@ -1,5 +1,5 @@
 ---
-name: shuiqian-shouji-shiyong-guizhe-fenceng-ceyue-jiangju-shixin
+name: 蓝光影响、定时模式、替代活动的睡前手机分层管理方法，躺着刷到凌晨红线
 title: 睡前手机使用规则：分层策略与守信讲究
 description: 蓝光影响、定时模式、替代活动的睡前手机分层管理方法，躺着刷到凌晨红线
 tier: quality

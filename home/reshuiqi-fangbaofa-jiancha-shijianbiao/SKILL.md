@@ -1,5 +1,5 @@
 ---
-name: reshuiqi-fangbaofa-jiancha-shijianbiao
+name: 热水器防气阀检查时间表：小阀门保大安全
 description: 热水器防气阀（泄压阀）检查时间表：月测泄压柄、判滴水性质、年检换件，含拧死泄压阀红线，防超压爆炸隐患
 tier: quality
 version: 2.0.0

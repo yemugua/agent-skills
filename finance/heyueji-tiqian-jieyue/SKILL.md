@@ -1,5 +1,5 @@
 ---
-name: heyueji-tiqian-jieyue
+name: 合约机提前解约与分期买机
 description: 合约机提前解约与分期买机：残值算例、解约金公式、分期真实利率与二手出止损
 tier: quality
 version: 2.0.0

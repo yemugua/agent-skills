@@ -1,5 +1,5 @@
 ---
-name: xuexin-wangluo-yanzheng
+name: 学信网学历认证与在线验证报告
 category: tool
 description: 学信网学历认证与在线验证报告：申请步骤、有效期、费用算例与留学用途。
 tier: quality

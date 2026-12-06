@@ -1,5 +1,5 @@
 ---
-name: jianshenfang-paolu-yufang
+name: 健身房跑路预防与卡转让
 tier: quality
 version: 2.0.0
 source_batch: biz-P17i

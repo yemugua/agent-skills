@@ -1,5 +1,5 @@
 ---
-name: tixu-dianrenshi-xuanze
+name: 剃须刀选择与剃须步骤
 description: 剃须刀选择与剃须步骤：往复式vs旋转式算例、刀头更换周期、剃须泡用法与刮伤处理，附红线提醒
 tier: quality
 version: 2.0.0

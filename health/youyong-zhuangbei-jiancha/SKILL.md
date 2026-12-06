@@ -1,5 +1,5 @@
 ---
-name: youyong-zhuangbei-jiancha
+name: 游泳装备检查
 description: 游泳装备检查清单：泳镜防雾/浮具选择/下水前逐项核验，附红线。
 tier: quality
 version: 2.0.0

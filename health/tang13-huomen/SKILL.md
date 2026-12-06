@@ -1,5 +1,5 @@
 ---
-name: tang13-huomen
+name: 碳13碳14呼气试验选择与治疗账
 category: health
 description: 碳13碳14呼气试验选择与治疗账：阳性四联治疗算例、复查周期与家庭防护。
 tier: quality

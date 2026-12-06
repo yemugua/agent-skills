@@ -1,5 +1,5 @@
 ---
-name: hunqing-paolu-weiquan
+name: 婚庆公司跑路与烂尾维权
 category: finance
 description: 婚庆公司跑路与烂尾维权：定金/全款风险表、履约证据清单、追偿算例与就近换供应商应急方案。
 tier: quality

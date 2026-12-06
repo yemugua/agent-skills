@@ -1,5 +1,5 @@
 ---
-name: rexhen-shenchao-shijianbiao-ceyue
+name: 热身拉伸时间表策略
 description: 热身拉伸时间表策略：按运动类型排动态热身与静态拉伸的先后与时长配比，规避上来就压腿的受伤红线。
 tier: quality
 version: 2.0.0

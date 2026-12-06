@@ -1,5 +1,5 @@
 ---
-name: toukui-anquan-biaozhun
+name: 头盔的差价不在"更硬"，在"吸能+贴合+认证"——看懂标准和
 category: tool
 description: 骑行头盔：3C/CPSC认证识别、摔过后必换原则、价差拆解与佩戴松紧校准。
 tier: quality

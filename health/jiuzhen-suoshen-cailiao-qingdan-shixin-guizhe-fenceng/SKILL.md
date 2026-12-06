@@ -1,5 +1,5 @@
 ---
-name: jiuzhen-suoshen-cailiao-qingdan-shixin-guizhe-fenceng
+name: 就诊所需材料清单守信规则分层
 description: 就诊所需材料清单守信规则分层：身份证医保卡、既往报告、用药记录三层备齐，规避白跑一趟红线
 tier: quality
 version: 2.0.0

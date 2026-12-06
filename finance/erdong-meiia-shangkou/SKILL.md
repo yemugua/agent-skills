@@ -1,5 +1,5 @@
 ---
-name: erdong-meiia-shangkou
+name: 耳洞/美甲伤口感染处理
 description: 耳洞/美甲伤口感染处理：护理液成本算例+增生识别+工具消毒红线+甲床损伤就医
 tier: quality
 version: 2.0.0

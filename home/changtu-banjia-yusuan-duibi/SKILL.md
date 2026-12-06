@@ -1,5 +1,5 @@
 ---
-name: changtu-banjia-yusuan-duibi
+name: 长途搬家预算对比：物流vs专车vs拼车，低价模糊报价坑最多
 description: 长途搬家预算对比：物流vs专车vs拼车，低价模糊报价红线
 tier: quality
 version: 2.0.0

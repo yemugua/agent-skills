@@ -1,5 +1,5 @@
 ---
-name: shouji-shengdian-shezhi-shijianbiao-ceyue-guizhe
+name: 手机省电设置时间表策略规则
 description: 手机省电设置时间表策略规则
 tier: quality
 version: 2.0.0

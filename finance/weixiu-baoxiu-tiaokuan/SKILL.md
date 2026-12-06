@@ -1,5 +1,5 @@
 ---
-name: weixiu-baoxiu-tiaokuan
+name: 维修后保修条款与凭证
 category: finance
 title: 维修后保修条款与凭证
 tier: quality

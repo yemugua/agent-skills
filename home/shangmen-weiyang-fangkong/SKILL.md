@@ -1,5 +1,5 @@
 ---
-name: shangmen-weiyang-fangkong
+name: 上门喂养与钥匙托管：选人、定价、风控与意外责任
 category: home
 tier: quality
 version: 2.0.0

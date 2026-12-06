@@ -1,5 +1,5 @@
 ---
-name: tiaoliaoliao-shouna-fenqu-guizhe-jiangju-ceyue
+name: 调味料收纳分区规则讲究策略
 description: 调味料收纳分区规则讲究策略：常用位/重物下置/开封日期三区管理，灶台不再瓶瓶罐罐堆成山。
 tier: quality
 version: 2.0.0

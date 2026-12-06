@@ -1,5 +1,5 @@
 ---
-name: kuahang-zhuanzhang-shouxu
+name: 跨行转账手续费
 description: 跨行转账手续费与到账时间：大额时段选择/手机银行免费，陌生账户转账红线
 tier: quality
 version: 2.0.0

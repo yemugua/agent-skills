@@ -1,5 +1,5 @@
 ---
-name: huayandan-jiantou-jiedu
+name: 化验单箭头指标解读
 category: health
 tier: quality
 version: 2.0.0

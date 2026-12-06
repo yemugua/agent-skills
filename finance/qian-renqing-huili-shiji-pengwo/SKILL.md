@@ -1,5 +1,5 @@
 ---
-name: qian-renqing-huili-shiji-pengwo
+name: 欠人情回礼时机把握
 description: 欠人情回礼时机把握：对等回礼/及时兑现，一直拖欠人情红线
 tier: quality
 version: 2.0.0

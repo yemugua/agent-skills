@@ -3,7 +3,7 @@ tier: quality
 version: 2.0.0
 source_batch: biz-P19r
 category: finance
-name: chedai-tiqian-jiesuan
+name: 车贷提前结算：算清违约金与剩余利息再决定
 description: 车贷提前结清算例：违约金/剩余利息，退保与GPS拆除
 ---
 

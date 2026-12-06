@@ -1,5 +1,5 @@
 ---
-name: eyi-chaping-yingdui
+name: 恶意差评与职业打假应对
 description: 恶意差评与职业打假应对：差评举证流程+平台申诉话术+反诉路径+和解金额算例
 category: legal
 tier: quality

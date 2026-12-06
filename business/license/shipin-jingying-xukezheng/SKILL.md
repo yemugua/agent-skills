@@ -1,5 +1,5 @@
 ---
-name: shipin-jingying-xukezheng
+name: 食品经营许可证与健康证办理
 description: 食品经营许可证与健康证办理：办理流程+费用+外卖平台入驻要求，含材料清单与算例
 category: business/license
 tier: quality

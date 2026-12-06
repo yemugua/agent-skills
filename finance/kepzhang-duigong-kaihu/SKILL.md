@@ -1,5 +1,5 @@
 ---
-name: kepzhang-duigong-kaihu
+name: 刻章/对公账户/税务报到流程攻略
 category: finance
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: tuihuan-yunfei-guizhe-fenceng-ceyue-jiangju-shixin
+name: 退换货运费规则分层策略讲究
 description: 退换货运费规则分层策略讲究：质量问题卖家出/七天无理由自担/运费险，自认为质量问题扯皮红线
 tier: quality
 version: 2.0.0

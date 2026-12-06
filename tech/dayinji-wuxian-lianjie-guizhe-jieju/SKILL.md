@@ -1,5 +1,5 @@
 ---
-name: dayinji-wuxian-lianjie-guizhe-jieju
+name: 打印机无线连接规则结局
 description: 打印机无线连接规则结局：同一局域网/驱动安装/IP固定，反复重装驱动红线
 tier: quality
 version: 2.0.0

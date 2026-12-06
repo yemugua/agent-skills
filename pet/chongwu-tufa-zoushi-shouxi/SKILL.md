@@ -1,5 +1,5 @@
 ---
-name: chongwu-tufa-zoushi-shouxi
+name: 宠物突发走失手绪
 description: 宠物突发走失手绪：黄金72小时/搜索半径，盲目全城张贴红线
 tier: quality
 version: 2.0.0

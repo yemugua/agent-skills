@@ -1,5 +1,5 @@
 ---
-name: ertong-shuishian-guilty
+name: 儿童睡眠时长分龄对照表
 description: 儿童睡眠时长分龄对照表：各年龄段睡多久够、入睡时间安排、"晚睡再补觉"误区纠正
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: hangcheng-licheng-duihuan
+name: 航空里程兑换入门
 category: finance
 description: 航空里程兑换入门：里程票价值算例、淡季兑换时机、代购里程风险与账号被盗红线。
 tier: quality

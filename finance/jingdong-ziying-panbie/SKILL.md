@@ -1,5 +1,5 @@
 ---
-name: jingdong-ziying-panbie
+name: 自营与POP店铺判别
 description: 自营与POP店铺判别：自营标识算例、售后差异、假货渠道与店铺评分红线，买前10秒判清发货主体。
 category: finance
 tier: quality

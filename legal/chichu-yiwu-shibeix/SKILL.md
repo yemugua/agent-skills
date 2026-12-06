@@ -1,5 +1,5 @@
 ---
-name: chichu-yiwu-shibeix
+name: 外卖吃出异物时立即拍照留样取证
 category: legal
 tier: quality
 version: 2.0.0

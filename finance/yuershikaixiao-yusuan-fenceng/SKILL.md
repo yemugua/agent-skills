@@ -1,5 +1,5 @@
 ---
-name: yuershikaixiao-yusuan-fenceng
+name: 育儿开销预算分层
 description: 育儿开销预算分层：奶粉尿布/教育大项/意外预留三层账户，报班攀比红线
 tier: quality
 version: 2.0.0

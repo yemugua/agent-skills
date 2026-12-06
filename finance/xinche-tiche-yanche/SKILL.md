@@ -1,5 +1,5 @@
 ---
-name: xinche-tiche-yanche
+name: 新车提车验车：一张核对清单，10分钟看出库存车与问题车
 category: finance
 description: 新车提车验车：生产日期算例、漆面检查、随车资料与PDI红线
 tier: quality

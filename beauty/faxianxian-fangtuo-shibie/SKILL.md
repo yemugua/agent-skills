@@ -1,5 +1,5 @@
 ---
-name: faxianxian-fangtuo-shibie
+name: 发际线与防脱产品辨别
 description: 发际线与防脱产品辨别：M型发际线算例、非那雄胺/米诺地尔用法、生发液骗局与植发合同红线
 tier: quality
 version: 2.0.0

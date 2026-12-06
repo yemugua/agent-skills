@@ -1,5 +1,5 @@
 ---
-name: panchuan-shihua-buji
+name: 文玩手串盘玩与避坑账
 category: finance
 description: 文玩手串：材质价段表、假货高发品类、盘玩方法与收藏贬值陷阱算例。
 tier: quality

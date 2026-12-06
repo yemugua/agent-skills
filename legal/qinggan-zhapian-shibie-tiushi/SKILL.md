@@ -1,5 +1,5 @@
 ---
-name: qinggan-zhapian-shibie-tiushi
+name: 情感诈骗识别提示
 description: 情感诈骗识别提示：杀猪盘阶段特征、借钱信号识别与应急止损步骤
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: shengri-buzhi-jiandan-jihsuan-duibi-guizhe-ceyue
+name: 生日布置简单核算对比规则策略
 description: 生日布置简单核算对比规则策略：气球/拉旗/灯光成本，铺张浪费红线
 tier: quality
 version: 2.0.0

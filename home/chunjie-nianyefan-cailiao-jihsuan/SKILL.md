@@ -1,5 +1,5 @@
 ---
-name: chunjie-nianyefan-cailiao-jihsuan
+name: 春节年夜饭材料核算
 description: 春节年夜饭材料核算：菜单确定、采购量估算、剩菜处理方案，铺张浪费红线
 tier: quality
 version: 2.0.0

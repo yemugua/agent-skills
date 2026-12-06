@@ -1,5 +1,5 @@
 ---
-name: qiangmian-fanxin-shigong
+name: 墙面翻新施工
 description: 墙面翻新：铲墙/挂网/乳胶漆工序与报价核对，跳过基层处理红线
 tier: quality
 version: 2.0.0

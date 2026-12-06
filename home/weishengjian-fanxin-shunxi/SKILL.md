@@ -1,5 +1,5 @@
 ---
-name: weishengjian-fanxin-shunxi
+name: 卫生间翻新顺序
 description: 卫生间翻新顺序：水电/防水/瓦工工序与工期表，先贴砖后防水红线
 tier: quality
 version: 2.0.0

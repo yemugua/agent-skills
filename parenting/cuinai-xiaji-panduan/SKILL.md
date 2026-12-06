@@ -1,5 +1,5 @@
 ---
-name: cuinai-xiaji-panduan
+name: 催奶下级判断（奶量不足的科学追奶）
 description: 催奶下级判断：亲吖频率/追奶方法，盲目催乳师暴力按摩红线
 tier: quality
 version: 2.0.0

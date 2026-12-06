@@ -1,5 +1,5 @@
 ---
-name: chongwu-jiri-chuhang-celue-guizhe-ceyue-fenceng-jiangju
+name: 宠物假日出行策略规则策略分层讲究
 description: 宠物假日出行策略规则策略分层讲究：车程适应/服务区休整/晕车应对，密闭车厢暴晒红线
 tier: quality
 version: 2.0.0

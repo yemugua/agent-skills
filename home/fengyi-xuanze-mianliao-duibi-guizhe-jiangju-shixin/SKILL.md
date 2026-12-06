@@ -1,5 +1,5 @@
 ---
-name: fengyi-xuanze-mianliao-duibi-guizhe-jiangju-shixin
+name: 风衣选择面料对比规则讲究守信
 description: 风衣选择面料对比规则讲究守信
 tier: quality
 version: 2.0.0

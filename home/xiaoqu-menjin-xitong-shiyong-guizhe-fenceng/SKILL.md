@@ -1,5 +1,5 @@
 ---
-name: xiaoqu-menjin-xitong-shiyong-guizhe-fenceng
+name: 小区门禁系统使用规则分层
 description: 小区门禁系统使用规则分层：访客授权、门禁卡保管、备用方案与外借红线
 tier: quality
 version: 2.0.0

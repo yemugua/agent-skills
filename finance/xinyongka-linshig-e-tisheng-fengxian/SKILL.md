@@ -1,5 +1,5 @@
 ---
-name: xinyongka-linshig-e-tisheng-fengxian
+name: 信用卡临时额度提升风险
 description: 信用卡临时额度提升风险：超限费/还款一次结清/影响提额，把临时额当固定额红线
 tier: quality
 version: 2.0.0

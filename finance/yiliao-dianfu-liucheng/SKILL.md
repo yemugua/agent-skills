@@ -1,5 +1,5 @@
 ---
-name: yiliao-dianfu-liucheng
+name: 医疗垫付与绿通服务实操
 category: finance
 tier: quality
 version: 2.0.0

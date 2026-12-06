@@ -1,5 +1,5 @@
 ---
-name: mucchan-chanhou-huli
+name: 母猫产后奶水检查/保温/营养管理
 tier: quality
 version: 2.0.0
 source_batch: biz-P19z

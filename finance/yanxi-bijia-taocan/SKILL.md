@@ -1,5 +1,5 @@
 ---
-name: yanxi-bijia-taocan
+name: 酒店宴席比价与桌数调整
 category: finance
 description: 酒店宴席比价与桌数调整：各档酒店每桌算例、酒水自带谈判话术、临时加桌退桌规则与定金红线
 tier: quality

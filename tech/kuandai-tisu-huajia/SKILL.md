@@ -1,5 +1,5 @@
 ---
-name: kuandai-tisu-huajia
+name: 宽带提速值不值：先测速定位瓶颈，再决定掏不掏钱
 tier: quality
 version: 2.0.0
 category: tech

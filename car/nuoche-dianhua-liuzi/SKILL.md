@@ -1,5 +1,5 @@
 ---
-name: nuoche-dianhua-liuzi
+name: 挪车电话留置
 description: 挪车电话留置：临时停车如何留联系方式的规范做法，含号码保护、话术模板与堵他人车位红线。
 tier: quality
 version: 2.0.0

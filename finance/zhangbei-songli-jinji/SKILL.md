@@ -1,5 +1,5 @@
 ---
-name: zhangbei-songli-jinji
+name: 给长辈送礼禁忌与替代方案
 tier: quality
 version: 2.0.0
 source_batch: biz-P18h

@@ -1,5 +1,5 @@
 ---
-name: ranqi-jiaofei-shijian-guizhe-jiangju-fenceng-ceyue-jiangju
+name: 燃气缴费时间规则讲究分层守信
 description: 燃气缴费时间规则讲究分层守信：预充值余额/安检预约/欠费停气，做饭才发现没气红线
 tier: quality
 version: 2.0.0

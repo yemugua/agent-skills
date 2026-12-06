@@ -1,5 +1,5 @@
 ---
-name: youliang-jingao-shiyong
+name: 机油标号解读：粘度含义/换油周期
 description: 解读机油标号粘度含义，按里程与工况定换油周期，混用不同品牌机油红线。
 tier: quality
 version: 2.0.0

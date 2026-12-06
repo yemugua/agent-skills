@@ -1,5 +1,5 @@
 ---
-name: shouji-wuru-moshen-shiyong-shijian-jiangju
+name: 手机勿扰模式使用时间讲究
 description: 手机勿扰模式使用时间讲究
 tier: quality
 version: 2.0.0

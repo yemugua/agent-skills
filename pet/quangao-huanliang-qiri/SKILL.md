@@ -1,5 +1,5 @@
 ---
-name: quangao-huanliang-qiri
+name: 换粮七日与软便
 description: 换粮七日与软便：换粮比例算例、便便评分、腹泻处理、骤换粮红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: huobi-duihuan-shijian-diandian-hesuan-ceyue
+name: 货币兑换时点点评核算策略
 description: 货币兑换时点点评核算策略：机场汇率差、银行预约、当地ATM取现的成本核算
 tier: quality
 version: 2.0.0

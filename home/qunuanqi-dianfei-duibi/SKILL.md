@@ -1,5 +1,5 @@
 ---
-name: qunuanqi-dianfei-duibi
+name: 取暖器电费对比：先算账再买
 tier: quality
 version: 2.0.0
 category: home

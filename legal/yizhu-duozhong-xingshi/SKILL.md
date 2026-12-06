@@ -1,5 +1,5 @@
 ---
-name: yizhu-duozhong-xingshi
+name: 遗嘱形式与效力要件
 category: legal
 tier: quality
 version: 2.0.0

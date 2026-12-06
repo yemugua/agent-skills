@@ -1,5 +1,5 @@
 ---
-name: fushi-tianjia-shunxu
+name: 婴儿辅食添加顺序全表
 description: 婴儿辅食添加顺序全表：6月龄高铁米粉起步、逐类引入节奏、过敏观察法与盐糖提前加红线
 tier: quality
 version: 2.0.0

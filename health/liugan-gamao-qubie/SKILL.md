@@ -1,5 +1,5 @@
 ---
-name: liugan-gamao-qubie
+name: 流感与感冒区别
 description: 流感症状重、突发高热全身酸痛，感冒轻、以鼻塞流涕为主，甲流需48小时内用奥司他韦，把握疫苗与隔离时机。
 tier: quality
 version: 2.0.0

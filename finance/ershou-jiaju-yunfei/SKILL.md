@@ -1,5 +1,5 @@
 ---
-name: ershou-jiaju-yunfei
+name: 二手家具家电运费与拆装成本
 description: 二手家具家电运费与拆装成本：大件物流比价算例+拆装费谈个话术+同城面交安全清单
 tier: quality
 version: 2.0.0

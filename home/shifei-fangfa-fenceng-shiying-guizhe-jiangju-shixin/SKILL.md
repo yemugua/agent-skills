@@ -1,5 +1,5 @@
 ---
-name: shifei-fangfa-fenceng-shiying-guizhe-jiangju-shixin
+name: 施肥方法分层适宜规则讲究守信：薄肥勤施·肥种选择·操作红线
 description: 施肥方法分层适宜规则讲究守信：薄肥勤施/肥种选择/休眠期停肥，浓肥烧根红线
 tier: quality
 version: 2.0.0

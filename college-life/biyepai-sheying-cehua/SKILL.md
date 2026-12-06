@@ -1,5 +1,5 @@
 ---
-name: biyepai-sheying-cehua
+name: 毕业照拍摄与跟拍预算
 description: 毕业照拍摄与跟拍预算：学士服拍摄算例、全班合影、无人机与跟拍加价红线
 tier: quality
 version: 2.0.0

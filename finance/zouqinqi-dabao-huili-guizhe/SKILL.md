@@ -1,5 +1,5 @@
 ---
-name: zouqinqi-dabao-huili-guizhe
+name: 走亲戚打包回礼规则
 description: 走亲戚打包回礼规则：回礼对等/临别赠予，嫌回礼轻伤和气红线
 tier: quality
 version: 2.0.0

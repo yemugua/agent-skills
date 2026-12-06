@@ -1,5 +1,5 @@
 ---
-name: fangwu-jiaoge-qingdan-shixin-guizhe-jiangju-fenceng-ceyue
+name: 房屋交割清单守信分层
 description: 房屋交割清单守信规则讲究分层
 tier: quality
 version: 2.0.0

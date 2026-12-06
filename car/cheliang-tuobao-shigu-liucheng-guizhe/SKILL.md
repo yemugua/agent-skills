@@ -1,5 +1,5 @@
 ---
-name: cheliang-tuobao-shigu-liucheng-guizhe
+name: 车辆拖车事故流程规则
 description: 车辆拖车事故流程规则：保险报案顺序、拖车费界定、现场拍照清单，私了不留证据的红线。
 tier: quality
 version: 2.0.0

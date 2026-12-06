@@ -1,5 +1,5 @@
 ---
-name: jia-yong-xuetangyi-shizhi-baocun-guizhe-fenceng
+name: 家用血糖仪试纸保存规则分层
 description: 家用血糖仪试纸保存规则分层
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: qingjia-shenqing-liucheng-shixin-guizhe
+name: 请假申请流程守信规则：提前报备 / 工作交接 / 审批留痕
 description: 请假申请流程守信规则：提前报备/工作交接/审批留痕，先斩后奏红线
 tier: quality
 version: 2.0.0

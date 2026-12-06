@@ -1,5 +1,5 @@
 ---
-name: laoren-jiaofei-daiban-types
+name: 老人缴费代办清单
 description: 子女远程代缴水电燃气/电视费的操作清单与提醒节奏，别再让老人跑营业厅。
 tier: quality
 version: 2.0.0

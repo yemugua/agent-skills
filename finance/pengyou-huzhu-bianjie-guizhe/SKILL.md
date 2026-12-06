@@ -1,5 +1,5 @@
 ---
-name: pengyou-huzhu-bianjie-guizhe
+name: 朋友互助边界规则
 description: 朋友互助边界规则：能力范围/现金帮忙/随份子，替人担保红线
 tier: quality
 version: 2.0.0

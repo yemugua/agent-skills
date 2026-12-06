@@ -1,5 +1,5 @@
 ---
-name: chufang-shizhipin-cunchang-qixian-jihsuan-guizhe
+name: 厨房纸巾品存长限期核算规则
 description: 厨房纸巾品存长限期核算规则：避水存放/单张抽取/保质期核算三原则，用纸省一半不浪费。
 tier: quality
 version: 2.0.0

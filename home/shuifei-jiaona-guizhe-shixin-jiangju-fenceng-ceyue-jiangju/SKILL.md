@@ -1,5 +1,5 @@
 ---
-name: shuifei-jiaona-guizhe-shixin-jiangju-fenceng-ceyue-jiangju
+name: 水费缴纳规则守信讲究分层
 description: 水费缴纳规则守信讲究分层：抄表周期/阶梯水价/缴费凭证，不看账单重复缴红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: kongtiao-tianjia-rongliang-duibi-guizhe
+name: 空调添加容量对比规则
 description: 空调添加容量对比规则：氟量压力判断/清洗剂用量/维修报价三方对比，加氟当万能修复红线
 tier: quality
 version: 2.0.0

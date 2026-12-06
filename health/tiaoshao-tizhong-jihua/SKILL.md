@@ -1,5 +1,5 @@
 ---
-name: tiaoshao-tizhong-jihua
+name: 跳绳减重计划
 description: 跳绳减重计划：按体重与体能定个数与间歇，附算例与红线。
 tier: quality
 version: 2.0.0

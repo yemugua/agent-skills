@@ -1,5 +1,5 @@
 ---
-name: jiaren-yiliao-zhengjian-yubei-types
+name: 家人医疗证件预备类型
 description: 家人医疗证件预备类型：病历归档/保险单扫描/急救卡，用时找不到红线
 tier: quality
 version: 2.0.0

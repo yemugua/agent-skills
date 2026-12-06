@@ -1,5 +1,5 @@
 ---
-name: xihong-yitiji-xuangou-duibi-guizhe-ceyue
+name: 洗烘一体机选购对比规则策略
 description: 洗烘一体机选购对比规则策略：热泵vs冷凝/容量差异/烘干效果，鼓吹烘洗全能红线
 tier: quality
 version: 2.0.0

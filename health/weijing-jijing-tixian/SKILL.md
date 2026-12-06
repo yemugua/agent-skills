@@ -3,7 +3,7 @@ tier: quality
 version: 2.0.0
 source_batch: biz-P15p
 category: health
-name: weijing-jijing-tixian
+name: 味精/鸡精/提鲜真相与用量
 title: 味精/鸡精/提鲜真相与用量
 ---
 

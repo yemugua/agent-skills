@@ -1,5 +1,5 @@
 ---
-name: kuandai-guzhang-paicha
+name: 宽带断网排障五步法：光猫红灯、WiFi 满格没网一次搞清
 tier: quality
 version: 2.0.0
 category: tech

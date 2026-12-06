@@ -1,5 +1,5 @@
 ---
-name: chongwu-laohua-qianzhao-guizhe
+name: 宠物老化前兆规则
 description: 宠物老化前兆规则：关节/食欲/睡眠变化，老年不看医红线
 tier: quality
 version: 2.0.0

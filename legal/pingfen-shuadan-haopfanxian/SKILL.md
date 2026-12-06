@@ -1,5 +1,5 @@
 ---
-name: pingfen-shuadan-haopfanxian
+name: 酒店评分刷单与好评返现陷阱
 description: 酒店评分刷单与好评返现陷阱：可执行的规则表、金额算例与话术模板，一次使用即见效。
 tier: quality
 version: 2.0.0

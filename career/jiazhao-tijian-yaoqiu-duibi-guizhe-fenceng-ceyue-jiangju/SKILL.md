@@ -1,5 +1,5 @@
 ---
-name: jiazhao-tijian-yaoqiu-duibi-guizhe-fenceng-ceyue-jiangju
+name: 驾照体检要求对比规则分层策略讲究
 description: 体检项目/指定医院/换证时限，体检报告过期红线
 tier: quality
 version: 2.0.0

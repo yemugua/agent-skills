@@ -1,5 +1,5 @@
 ---
-name: mianshi-fupan-jilu-shijianbiao
+name: 面试复盘记录时间表
 description: 面试复盘记录时间表：当天记录/问题归类/话术更新，面完不复盘红线
 tier: quality
 version: 2.0.0

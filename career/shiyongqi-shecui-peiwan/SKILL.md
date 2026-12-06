@@ -1,5 +1,5 @@
 ---
-name: shiyongqi-shecui-peiwan
+name: 试用期权益与被辞赔偿
 tier: quality
 version: 2.0.0
 category: career

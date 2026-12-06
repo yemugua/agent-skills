@@ -1,5 +1,5 @@
 ---
-name: xueji-dangan-yizhuan
+name: 学籍档案转递
 description: 学籍档案转递：机要通道/存档单位，个人自带档案红线
 tier: quality
 version: 2.0.0

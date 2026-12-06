@@ -1,5 +1,5 @@
 ---
-name: niuzai-waitao-xi-shui-guizhe
+name: 牛仔外套洗水规则
 description: 牛仔外套洗水规则：冷水翻面/少洗为佳/晾干方式，热水机洗掉色变形红线
 tier: quality
 version: 2.0.0

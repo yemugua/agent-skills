@@ -1,5 +1,5 @@
 ---
-name: xianyu-shouhou-kefu-huashu
+name: 二手售后话术
 description: 二手售后话术：到手刀应对/退款流程
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: yushou-dingjin-tuihai
+name: 电商预售定金
 description: 电商预售定金：定金与订金区别、尾款时间轴管理、过期不退红线
 tier: quality
 version: 2.0.0

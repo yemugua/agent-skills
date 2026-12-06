@@ -1,5 +1,5 @@
 ---
-name: jingdong-baitiao-fenqi
+name: 京东白条分期与利息
 description: 京东白条分期与利息：分期费率算例、免息期、金条利率对比与上征信红线，算清每期真实成本再决定是否分期。
 category: finance
 tier: quality

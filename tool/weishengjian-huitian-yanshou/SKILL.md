@@ -1,5 +1,5 @@
 ---
-name: weishengjian-huitian-yanshou
+name: 下沉式卫生间回填与闭水验收
 category: tool
 description: 下沉式卫生间回填与闭水验收：回填材料价差对照、二次排水要点、48小时闭水流程与楼下渗漏追责路径。
 tier: quality

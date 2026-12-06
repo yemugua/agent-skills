@@ -1,5 +1,5 @@
 ---
-name: jiudian-shexiangtou-jiance
+name: 酒店针孔摄像头检测
 description: 酒店针孔摄像头检测：可执行的规则表、金额算例与话术模板，一次使用即见效。
 tier: quality
 version: 2.0.0

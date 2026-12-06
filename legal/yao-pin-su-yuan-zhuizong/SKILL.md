@@ -1,5 +1,5 @@
 ---
-name: yao-pin-su-yuan-zhuizong
+name: 网售药追溯码与网售处方药红线（追溯码查验步骤+网售药监管案例+维权路径）
 description: 网售药追溯码与网售处方药红线（追溯码查验步骤+网售药监管案例+维权路径）
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: shengri-liwu-xuanze-shiying-duixiang-shixin-guizhe
+name: 生日礼物选择适宜对象守信规则
 description: 生日礼物选择适宜对象守信规则：年龄层/实用度/心意成本，送不实用摆件红线
 tier: quality
 version: 2.0.0

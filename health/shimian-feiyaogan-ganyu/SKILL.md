@@ -1,5 +1,5 @@
 ---
-name: shimian-feiyaogan-ganyu
+name: 失眠非药物干预
 description: 失眠非药物干预：睡眠卫生与刺激控制法的具体做法与四周执行表，长期依赖安眠药的红线提醒。
 tier: quality
 version: 2.0.0

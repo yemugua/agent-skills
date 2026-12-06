@@ -1,5 +1,5 @@
 ---
-name: aolisita-wanggou-jieshu
+name: 奥利司他与网购减肥药合规指南
 category: finance
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: jianli-toudi-shiji
+name: 简历投递时机
 description: 简历投递时机：把握 HR 筛简历节奏与周内时段，定向投递替代海投，含投递跟踪表与算例。
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: che-nei-baiwu-yinhsi
+name: 车内物品隐私：贵重物不露/后备箱收纳
 description: 车内物品摆放隐私清单：贵重物不外露、后备箱收纳、离开前检查口诀，留物招贼红线。
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: yijushi-shouna-guihua
+name: 一居室/合租收纳规划
 category: health
 tier: quality
 version: 2.0.0

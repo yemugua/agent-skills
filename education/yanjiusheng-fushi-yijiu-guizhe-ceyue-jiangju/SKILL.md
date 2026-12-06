@@ -1,5 +1,5 @@
 ---
-name: yanjiusheng-fushi-yijiu-guizhe-ceyue-jiangju
+name: 研究生复试一语规则策略讲究（自我介绍 / 专业问答 / 英语环节）
 description: 研究生复试一语规则策略讲究
 tier: quality
 version: 2.0.0

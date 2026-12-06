@@ -1,5 +1,5 @@
 ---
-name: gongqi-tiaokuan-shixin-pengwo-ceyue
+name: 装修工期条款守信把握策略
 description: 装修工期条款守信把握策略：开工日期/延期赔偿/停工约定，口头承诺工期红线
 tier: quality
 version: 2.0.0

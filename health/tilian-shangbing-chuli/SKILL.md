@@ -1,5 +1,5 @@
 ---
-name: tilian-shangbing-chuli
+name: 训练伤病与延迟性酸痛处理
 category: health
 description: 训练伤病与延迟性酸痛处理：DOMS 应对、腰膝疼痛就医信号、护具选择算例与带伤训练红线。
 tier: quality

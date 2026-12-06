@@ -1,5 +1,5 @@
 ---
-name: kongchao-peiban-fangshi
+name: 空巢陪伴方式
 description: 空巢陪伴方式：视频通话频率/走访节奏
 tier: quality
 version: 2.0.0

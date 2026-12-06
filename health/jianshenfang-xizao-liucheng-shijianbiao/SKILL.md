@@ -1,5 +1,5 @@
 ---
-name: jianshenfang-xizao-liucheng-shijianbiao
+name: 健身房洗澡流程时间表
 description: 健身房洗澡流程时间表：高峰避让、自带洗漱、吹风机使用与占用淋浴间久留红线
 tier: quality
 version: 2.0.0

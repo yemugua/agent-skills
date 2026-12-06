@@ -1,5 +1,5 @@
 ---
-name: yichan-zhaiwu-qingchang
+name: 遗产债务清偿顺序
 category: legal
 tier: quality
 version: 2.0.0

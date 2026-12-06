@@ -1,5 +1,5 @@
 ---
-name: tanwei-dingjia-celue
+name: 摊位定价策略
 description: 摊位定价：成本加成与试价区间，含亏本引流红线。
 tier: quality
 version: 2.0.0

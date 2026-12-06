@@ -1,5 +1,5 @@
 ---
-name: dabing-yibao-ercl-baoxiao
+name: 大额二次报销：起付线/封顶线算例，发票遗失红线
 description: 大病医疗二次报销：起付线/封顶线分段计算算例、申请材料清单、办理话术模板，规避发票遗失红线。
 tier: quality
 version: 2.0.0

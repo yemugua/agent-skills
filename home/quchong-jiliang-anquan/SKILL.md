@@ -1,5 +1,5 @@
 ---
-name: quchong-jiliang-anquan
+name: 体内外驱虫与剂量安全：按体重给药，不靠感觉
 category: home
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: jiaoshiji-shiyong-anquan-guizhe-fenceng-ceyue-jiangju-shixin
+name: 绞肉机使用安全规则分层策略讲究：手远离刀口/骨头硬物禁入/清洗断电，运转时伸手掏肉红线
 description: 绞肉机使用安全规则分层策略讲究：手远离刀口/骨头硬物禁入/清洗断电，运转时伸手掏肉红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: qixing-shigu-zeren
+name: 骑行出事故，先取证再定责再谈钱——责任划分规则、保险怎么买、
 category: legal
 description: 骑行事故：机动车/非机动车责任划分、骑行险种对比、保费算例与事故取证步骤。
 tier: quality

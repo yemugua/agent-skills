@@ -1,5 +1,5 @@
 ---
-name: dibao-shenqing-ceh
+name: 低保申请策略
 category: finance
 tier: quality
 version: 2.0.0

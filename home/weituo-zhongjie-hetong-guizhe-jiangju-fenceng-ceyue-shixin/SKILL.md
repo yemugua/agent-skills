@@ -1,5 +1,5 @@
 ---
-name: weituo-zhongjie-hetong-guizhe-jiangju-fenceng-ceyue-shixin
+name: 委托中介合同分层守信
 description: 委托中介合同规则讲究分层守信
 tier: quality
 version: 2.0.0

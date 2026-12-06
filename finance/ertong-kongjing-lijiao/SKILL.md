@@ -1,5 +1,5 @@
 ---
-name: ertong-kongjing-lijiao
+name: 儿童近视防控手段比价
 description: 儿童近视防控手段比价：OK镜/离焦镜片/低浓度阿托品年费算例、适应症与智商税识别
 tier: quality
 version: 2.0.0

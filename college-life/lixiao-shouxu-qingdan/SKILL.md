@@ -1,5 +1,5 @@
 ---
-name: lixiao-shouxu-qingdan
+name: 离校手续与档案去向
 description: 离校手续与档案去向：离校清单算例、档案转出、党组织转接与档案自持红线
 tier: quality
 version: 2.0.0

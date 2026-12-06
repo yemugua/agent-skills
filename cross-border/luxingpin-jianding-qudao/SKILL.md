@@ -1,5 +1,5 @@
 ---
-name: luxingpin-jianding-qudao
+name: 奢侈品鉴定与中古购买
 description: 奢侈品鉴定与中古购买：中检鉴定算例、中古店渠道选择、高仿识别要点与个人交易红线。
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: laoren-tijian-xiangmu-qingdan-hesuan
+name: 老人体检项目清单核算
 description: 老人体检项目清单核算：必查项清单、套餐避坑、报告怎么解读，一次算清，并守住"只查常规套餐"的红线。
 tier: quality
 version: 2.0.0

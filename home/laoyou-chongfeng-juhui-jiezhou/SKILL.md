@@ -1,5 +1,5 @@
 ---
-name: laoyou-chongfeng-juhui-jiezhou
+name: 老友重逢聚会节奏
 description: 地点/话题/边界感把握，逼问隐私红线
 tier: quality
 version: 2.0.0

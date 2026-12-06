@@ -1,5 +1,5 @@
 ---
-name: shouji-fangdiu-shezhi
+name: 手机防丢设置
 description: 手机防丢设置：查找设备/锁屏密码，捡到手机返红红线
 tier: quality
 version: 2.0.0

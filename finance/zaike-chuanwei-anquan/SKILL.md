@@ -1,5 +1,5 @@
 ---
-name: zaike-chuanwei-anquan
+name: 出海/海岛/漂流项目安全与维权
 description: 出海/海岛/漂流项目安全与维权：资质核查清单、安全装备红线、事故责任划分、保险覆盖算例
 tier: quality
 version: 2.0.0

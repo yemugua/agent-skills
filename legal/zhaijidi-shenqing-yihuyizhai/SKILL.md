@@ -1,5 +1,5 @@
 ---
-name: zhaijidi-shenqing-yihuyizhai
+name: 宅基地申请与一户一宅认定
 category: legal
 title: 宅基地申请与一户一宅认定
 description: 宅基地申请与一户一宅认定：申请条件对照表、各地面积标准、审批全流程与继承/确权边界。

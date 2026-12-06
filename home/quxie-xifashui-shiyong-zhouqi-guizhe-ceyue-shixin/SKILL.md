@@ -1,5 +1,5 @@
 ---
-name: quxie-xifashui-shiyong-zhouqi-guizhe-ceyue-shixin
+name: 去屑洗发水使用周期规则
 description: 去屑洗发水使用周期规则策略守信：换用节奏/停留时间/症状持续就医，天天用强效款头皮受损红线
 tier: quality
 version: 2.0.0

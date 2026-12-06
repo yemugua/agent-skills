@@ -1,5 +1,5 @@
 ---
-name: shengyu-chengben-hesuan-types
+name: 生育成本核算类型
 description: 生育成本核算类型：产检/分娩/月嫂/第一年四笔账，盲目追求高端产科红线
 tier: quality
 version: 2.0.0

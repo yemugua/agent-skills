@@ -1,5 +1,5 @@
 ---
-name: xifuzhuang-dingzhi-bikeng
+name: 西装定制与婚礼西装避坑
 description: 西装定制与婚礼西装避坑：定制价格算例、量体试身流程、面料选择与定制跑路红线
 tier: quality
 version: 2.0.0

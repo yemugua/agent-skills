@@ -1,5 +1,5 @@
 ---
-name: yichan-chengren-xianzhi
+name: 遗产继承人范围与顺序
 category: legal
 tier: quality
 version: 2.0.0

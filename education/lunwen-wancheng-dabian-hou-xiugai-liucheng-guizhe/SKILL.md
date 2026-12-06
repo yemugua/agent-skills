@@ -1,5 +1,5 @@
 ---
-name: lunwen-wancheng-dabian-hou-xiugai-liucheng-guizhe
+name: 论文答辩后修改流程规则（意见归类 / 修改说明 / 导师确认）
 description: 论文答辩后修改流程规则
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: shuiyu-kaigang-chengben
+name: 鱼缸开缸全周期成本
 description: 鱼缸开缸全周期成本：设备清单算例、困水与硝化细菌时间表、开缸死鱼原因排查与换水红线。
 tier: quality
 version: 2.0.0

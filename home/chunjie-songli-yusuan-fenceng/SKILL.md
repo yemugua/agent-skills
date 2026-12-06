@@ -1,5 +1,5 @@
 ---
-name: chunjie-songli-yusuan-fenceng
+name: 春节送礼预算分层
 description: 春节送礼预算分层：按亲友/同事/领导三级设定预算档位，含金额算例、话术模板与攀比送礼红线
 tier: quality
 version: 2.0.0

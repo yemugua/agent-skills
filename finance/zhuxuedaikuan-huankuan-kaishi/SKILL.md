@@ -1,5 +1,5 @@
 ---
-name: zhuxuedaikuan-huankuan-kaishi
+name: 助学贷款还款开始
 description: 助学贷款还款开始：还款计划算例、提前还款、逾期影响与宽限期红线
 tier: quality
 version: 2.0.0

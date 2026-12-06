@@ -1,5 +1,5 @@
 ---
-name: shouji-fangshui-dengji-jihsuan
+name: 手机防水等级核算
 description: 手机防水等级核算：IP67/IP68含义/泡水后处理，进水后立即开机测试红线
 tier: quality
 version: 2.0.0

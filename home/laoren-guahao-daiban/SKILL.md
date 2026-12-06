@@ -1,5 +1,5 @@
 ---
-name: laoren-guahao-daiban
+name: 老人挂号代办
 description: 帮老人挂号：公众号代约优先级、现场窗口兜底策略，识别号贩子加价。
 tier: quality
 version: 2.0.0

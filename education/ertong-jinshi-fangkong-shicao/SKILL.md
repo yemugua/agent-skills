@@ -1,5 +1,5 @@
 ---
-name: ertong-jinshi-fangkong-shicao
+name: 儿童近视防控实操
 category: education
 tier: quality
 version: 2.0.0

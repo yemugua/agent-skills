@@ -1,5 +1,5 @@
 ---
-name: chunjie-dasao-chuji-shunxu
+name: 春节大扫除顺序
 description: 春节大扫除顺序：先收纳后擦拭、分区分日推进计划与清洁剂混用红线
 tier: quality
 version: 2.0.0

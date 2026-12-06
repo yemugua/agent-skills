@@ -1,5 +1,5 @@
 ---
-name: ershouche-zhihuan-pingu
+name: 二手车置换评估与残值谈判
 description: 二手车置换评估与残值谈判：残值公式、车商压价话术、置换补贴叠加算例
 tier: quality
 version: 2.0.0

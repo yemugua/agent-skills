@@ -1,5 +1,5 @@
 ---
-name: anquanyuan-zheng-shenbao
+name: 注册安全工程师报考与继续教育（报名流程+培训费算例+兼职行情）
 description: 注册安全工程师报考与继续教育（报名流程+培训费算例+兼职行情）
 tier: quality
 version: 2.0.0

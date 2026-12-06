@@ -1,5 +1,5 @@
 ---
-name: banyun-sunhuai-suoquan-liucheng
+name: 搬运损坏索赔流程：当场验收/拍照留证，签收后才发现维权难
 description: 搬运损坏索赔流程：当场验收/拍照留证，签收后才发现维权难红线
 tier: quality
 version: 2.0.0

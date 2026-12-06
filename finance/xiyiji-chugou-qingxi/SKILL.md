@@ -1,5 +1,5 @@
 ---
-name: xiyiji-chugou-qingxi
+name: 洗衣机清洗与除垢：拆洗vs泡腾片成本算例、胶圈发霉处理与上门比价
 category: finance
 tier: quality
 version: 2.0.0

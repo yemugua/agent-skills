@@ -1,5 +1,5 @@
 ---
-name: fandan-chuli-liucheng-shijianbiao-guizhe
+name: 罚单处理流程时间表规则
 description: 罚单处理流程时间表规则：15日缴费窗口、滞纳金计算、线上处理渠道一览，拖到年检才处理的红线。
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: hongbao-anpai-qinshu-guizhe
+name: 红包安排亲属规则
 description: 红包安排亲属规则：压岁钱与家人红包金额档位、家庭内部协商方法，打肿脸充胖子红线
 tier: quality
 version: 2.0.0

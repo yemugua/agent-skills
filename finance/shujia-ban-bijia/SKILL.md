@@ -1,5 +1,5 @@
 ---
-name: shujia-ban-bijia
+name: 暑假班/兴趣班比价防坑
 category: finance
 tier: quality
 version: 2.0.0

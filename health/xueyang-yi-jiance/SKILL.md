@@ -1,5 +1,5 @@
 ---
-name: xueyang-yi-jiance
+name: 血氧仪使用与缺氧识别
 description: 血氧仪正确使用与缺氧识别：血氧标准、呼吸频率、俯卧位呼吸、沉默性缺氧与拖延就医红线。
 tier: quality
 version: 2.0.0

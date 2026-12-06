@@ -1,5 +1,5 @@
 ---
-name: duboyu-xiaoyi-bianjie
+name: 娱乐小怡与赌博的法律边界
 description: 娱乐小怡与赌博的法律边界：各地赌资认定标准表、治安处罚算例、亲戚打牌被抓案例与取证红线。
 category: legal
 tier: quality

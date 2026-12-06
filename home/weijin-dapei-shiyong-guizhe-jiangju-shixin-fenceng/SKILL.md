@@ -1,5 +1,5 @@
 ---
-name: weijin-dapei-shiyong-guizhe-jiangju-shixin-fenceng
+name: 围巾搭配使用规则讲究守信分层
 description: 围巾搭配使用规则讲究守信分层
 tier: quality
 version: 2.0.0

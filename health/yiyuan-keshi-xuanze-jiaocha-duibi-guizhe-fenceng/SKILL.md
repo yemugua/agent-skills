@@ -1,5 +1,5 @@
 ---
-name: yiyuan-keshi-xuanze-jiaocha-duibi-guizhe-fenceng
+name: 医院科室选择交叉对比规则分层
 description: 医院科室选择交叉对比规则分层：症状对应、挂错号转诊、多科室纠结一次理清，规避头疼医头挂错科红线
 tier: quality
 version: 2.0.0

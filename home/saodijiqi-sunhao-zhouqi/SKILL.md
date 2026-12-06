@@ -1,5 +1,5 @@
 ---
-name: saodijiqi-sunhao-zhouqi
+name: 扫地机耗材更换周期
 description: 扫地机耗材更换周期：要点、费用算例与避坑红线。
 tier: quality
 version: 2.0.0

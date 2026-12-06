@@ -1,5 +1,5 @@
 ---
-name: chongwu-yumao-liangshe-panduan-shunxu
+name: 宠物粮粮量判断顺序（宠物饲养）
 description: 宠物粮粮量判断顺序（宠物饲养）
 tier: quality
 version: 2.0.0

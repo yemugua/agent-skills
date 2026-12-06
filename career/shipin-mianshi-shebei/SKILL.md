@@ -1,5 +1,5 @@
 ---
-name: shipin-mianshi-shebei
+name: 视频面试设备
 description: 视频面试设备：光线、背景、摄像头与网络的完整检查清单，含网卡断连应急预案与开场话术。
 tier: quality
 version: 2.0.0

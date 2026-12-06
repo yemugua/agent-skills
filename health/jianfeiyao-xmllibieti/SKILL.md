@@ -1,5 +1,5 @@
 ---
-name: jianfeiyao-xmllibieti
+name: 减肥药与司美格鲁肽适应症科普
 category: health
 tier: quality
 version: 2.0.0

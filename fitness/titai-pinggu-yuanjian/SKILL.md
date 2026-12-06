@@ -1,5 +1,5 @@
 ---
-name: titai-pinggu-yuanjian
+name: 体态评估与矫正训练
 tier: quality
 version: 2.0.0
 source_batch: biz-P17i

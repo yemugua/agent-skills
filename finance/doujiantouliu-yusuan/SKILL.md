@@ -1,5 +1,5 @@
 ---
-name: doujiantouliu-yusuan
+name: 短视频投流与自然流
 description: 短视频投流与自然流：DO+/千川预算算例、ROI计算公式、止损线与坑位陷阱
 category: finance
 tier: quality

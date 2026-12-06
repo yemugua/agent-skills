@@ -1,5 +1,5 @@
 ---
-name: chuangdian-zhenou-gaodu
+name: 床垫硬度与枕头高度的科学选择
 tier: quality
 version: 2.0.0
 source_batch: biz-P15h

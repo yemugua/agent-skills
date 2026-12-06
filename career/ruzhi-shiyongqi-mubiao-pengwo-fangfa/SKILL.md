@@ -1,5 +1,5 @@
 ---
-name: ruzhi-shiyongqi-mubiao-pengwo-fangfa
+name: 入职试用期目标把握方法
 description: 入职试用期目标把握方法：30/60/90节点/导师沟通/留痕，闷头干活不汇报红线
 tier: quality
 version: 2.0.0

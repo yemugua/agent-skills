@@ -1,5 +1,5 @@
 ---
-name: jingyingdai-choufei-xuwei
+name: 经营贷抽贷与续贷应对
 category: finance
 description: 经营贷抽贷与续贷应对：无还本续贷算例、过桥资金成本测算、贷后用途监控要点、炒房挪用红线
 tier: quality

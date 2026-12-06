@@ -1,5 +1,5 @@
 ---
-name: wufanzui-zhengming-shenqing
+name: 无犯罪记录证明申请
 category: legal
 description: 无犯罪记录证明申请：线上/线下路径、有效期限、涉外用途附加公证费用。
 tier: quality

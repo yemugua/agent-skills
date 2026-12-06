@@ -1,5 +1,5 @@
 ---
-name: gongwen-xiezuos-shixin-jiegou-fenceng
+name: 公文协作守信结构分层：抄送规则 / 回复时效 / 附件命名
 description: 公文协作守信结构分层：抄送规则/回复时效/附件命名，全部回复红线
 tier: quality
 version: 2.0.0

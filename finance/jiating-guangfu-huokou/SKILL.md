@@ -1,5 +1,5 @@
 ---
-name: jiating-guangfu-huokou
+name: 家庭屋顶光伏投资回本账
 description: 家庭屋顶光伏投资回本账：装机容量算例、卖电收益、并网申请流程、回本年限公式
 tier: quality
 version: 2.0.0

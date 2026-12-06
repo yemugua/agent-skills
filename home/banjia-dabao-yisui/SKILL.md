@@ -1,5 +1,5 @@
 ---
-name: banjia-dabao-yisui
+name: 搬家打包与易碎品
 description: 搬家打包与易碎品：纸箱用量算例、易碎品打包材料、家具拆装顺序、丢失损坏理赔红线
 category: home
 tier: quality

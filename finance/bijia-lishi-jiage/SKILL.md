@@ -1,5 +1,5 @@
 ---
-name: bijia-lishi-jiage
+name: 历史价格查询
 description: 历史价格查询：比价工具用法、识别双11先涨后降、假促销红线
 tier: quality
 version: 2.0.0

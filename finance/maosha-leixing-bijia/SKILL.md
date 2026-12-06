@@ -1,5 +1,5 @@
 ---
-name: maosha-leixing-bijia
+name: 猫砂类型与月度消耗账
 category: finance
 description: 猫砂类型与月度消耗账：豆腐/膨润土/混合价差算例、月用量公式、除臭神器智商税清单
 tier: quality

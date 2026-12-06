@@ -3,7 +3,7 @@ tier: quality
 version: 2.0.0
 source_batch: biz-P15c
 category: finance
-name: gongli-vs-shangye-tijian
+name: 公立医院体检科 vs 美年爱康商业体检机构比价
 description: 公立医院体检科 vs 美年爱康商业体检机构比价：同项目价差算例、设备医生差异、加项推销话术拆解与报告可信度。
 ---
 

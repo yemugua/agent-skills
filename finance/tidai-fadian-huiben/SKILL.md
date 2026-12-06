@@ -1,5 +1,5 @@
 ---
-name: tidai-fadian-huiben
+name: 屋顶光伏与空气能回本细算
 description: 屋顶光伏与空气能回本细算：发电量与余电上网
 category: finance
 tier: quality

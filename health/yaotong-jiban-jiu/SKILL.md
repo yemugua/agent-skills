@@ -1,5 +1,5 @@
 ---
-name: yaotong-jiban-jiu
+name: 腰突与腰肌劳损急性期应对
 tier: quality
 version: 2.0.0
 category: health

@@ -1,5 +1,5 @@
 ---
-name: hetianyu-zhengshu-bianwei
+name: 和田玉翡翠证书核验与真假辨别
 category: finance
 description: 和田玉/翡翠证书真伪核验步骤、A/B/C货价差算例、直播间赌石红线与退换维权。
 tier: quality

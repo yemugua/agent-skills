@@ -1,5 +1,5 @@
 ---
-name: tingche-guaceng-chuli
+name: 停车刮蹭处理
 description: 停车刮蹭处理：停车后/开车时发现刮蹭的拍照取证、报险时限与私了判断，含逃逸责任红线。
 tier: quality
 version: 2.0.0

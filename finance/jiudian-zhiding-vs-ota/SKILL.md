@@ -1,5 +1,5 @@
 ---
-name: jiudian-zhiding-vs-ota
+name: 酒店直订与OTA比价
 category: finance
 description: 酒店直订与OTA比价：价差算例、会员礼遇价值、直订礼遇与取消政策差异红线。
 tier: quality

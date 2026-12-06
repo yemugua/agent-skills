@@ -1,5 +1,5 @@
 ---
-name: kuabeng-siya-liucheng
+name: 小剐蹭私了与报险决策
 description: 小剐蹭私了与报险决策：私了金额算例、报险保费上浮测算、逃逸后果认定、私了后患红线。
 tier: quality
 version: 2.0.0

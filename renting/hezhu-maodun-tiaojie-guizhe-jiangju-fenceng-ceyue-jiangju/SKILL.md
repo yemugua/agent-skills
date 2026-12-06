@@ -1,5 +1,5 @@
 ---
-name: hezhu-maodun-tiaojie-guizhe-jiangju-fenceng-ceyue-jiangju
+name: 合租矛盾调解规则讲究分层守信
 description: 合租矛盾调解规则讲究分层守信：公共区域分工、账单分摊、噪音时段，忍到爆发才提是红线。
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: gaore-jingjue-ertong
+name: 儿童高热惊厥与抽搐应对
 category: health
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: dianzi-fapiao-banshi-guizhe-shixin-jiangju-fenceng-ceyue
+name: 电子发票办事规则：守信分层与抬头税号讲究
 description: 电子发票办事规则：守信分层与抬头税号讲究，抬头税号校验/重开流程/报销时效红线
 tier: quality
 version: 2.0.0

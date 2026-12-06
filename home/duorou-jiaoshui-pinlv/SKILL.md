@@ -1,5 +1,5 @@
 ---
-name: duorou-jiaoshui-pinlv
+name: 多肉浇水频率
 description: 多肉浇水频率：按季节与配土定浇水节奏，干透浇透，盆底积水烂根红线。
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: chujing-liuliangbao-bijiao
+name: 出境流量包比较
 description: 开通国际漫游包、买本地卡、eSIM 三种方案的算例对比和设置步骤
 tier: quality
 category: travel

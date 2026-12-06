@@ -1,5 +1,5 @@
 ---
-name: kaoyan-fushi-daoban
+name: 考研复试英语口语/专业题/模拟面试全流程准备
 category: education
 description: 考研复试英语口语/专业题/模拟面试全流程准备，附联系师兄师姐渠道。
 tier: quality

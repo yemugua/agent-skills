@@ -1,5 +1,5 @@
 ---
-name: xiaoguaceng-siliao
+name: 小刮蹭与私了：分清责任、留好证据，500元以内的事故10分钟处理完
 category: finance
 description: 小刮蹭与私了：责任划分算例、私了协议模板、报案时机与逃逸红线
 tier: quality

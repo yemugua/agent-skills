@@ -1,5 +1,5 @@
 ---
-name: weixian-wanju-qingdan
+name: 危险玩具清单与误吞急救
 description: 危险玩具清单与误吞急救：磁力珠/纽扣电池风险算例、水弹枪危害、误吞就医流程与玩具监管红线
 tier: quality
 version: 2.0.0

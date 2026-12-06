@@ -1,5 +1,5 @@
 ---
-name: lanhua-huakong-shijian-ceyue-guizhe-fenceng-jiangju
+name: 兰花花期调控时间策略规则分层讲究：温差促蕾·控水时机·操作红线
 description: 兰花花期调控时间策略规则分层讲究：温差促蕾/控水时机/翻盆避花期，花期翻盆掉蕾红线
 tier: quality
 version: 2.0.0

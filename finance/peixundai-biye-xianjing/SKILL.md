@@ -1,5 +1,5 @@
 ---
-name: peixundai-biye-xianjing
+name: 培训贷与毕业生入职陷阱
 description: 培训贷与毕业生入职陷阱：培训贷算例、扣押证件、传销招聘与刷单骗局红线
 tier: quality
 version: 2.0.0

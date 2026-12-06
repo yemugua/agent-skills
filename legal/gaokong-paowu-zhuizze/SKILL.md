@@ -1,5 +1,5 @@
 ---
-name: gaokong-paowu-zhuizze
+name: 高空抛物与坠物追责：被砸了怎么办，找谁赔
 description: 高空抛物与坠物追责：抛物追责算例、整楼补偿、监控取证、家长责任红线
 tier: quality
 version: 2.0.0

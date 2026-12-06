@@ -1,5 +1,5 @@
 ---
-name: gongzuo-zhoubao-xiefa-jiegou-guizhe
+name: 工作周报写法结构规则：数据先行 / 问题后附 / 下周计划
 description: 工作周报写法结构规则：数据先行/问题后附/下周计划，只写流水账红线
 tier: quality
 version: 2.0.0

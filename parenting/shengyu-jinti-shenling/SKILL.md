@@ -1,5 +1,5 @@
 ---
-name: shengyu-jinti-shenling
+name: 生育津贴申领全流程
 category: parenting
 description: 生育津贴申领全流程：基数算例、材料清单、到账时间与单位拒发维权红线
 tier: quality

@@ -1,5 +1,5 @@
 ---
-name: yinxue-shizhi-jia-yong-pandu-ceyue-guizhe
+name: 隐血试纸家用判断策略规则
 description: 隐血试纸家用判断策略规则
 tier: quality
 version: 2.0.0

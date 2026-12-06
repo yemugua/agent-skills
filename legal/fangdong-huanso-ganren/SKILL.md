@@ -1,5 +1,5 @@
 ---
-name: fangdong-huanso-ganren
+name: 房东换锁赶人与断水断电
 title: 房东换锁赶人与断水断电
 category: legal
 tier: quality

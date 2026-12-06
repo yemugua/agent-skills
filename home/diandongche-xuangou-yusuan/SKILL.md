@@ -1,5 +1,5 @@
 ---
-name: diandongche-xuangou-yusuan
+name: 电动车选购与电池类型
 tier: quality
 version: 2.0.0
 category: home

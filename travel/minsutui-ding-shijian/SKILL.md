@@ -1,5 +1,5 @@
 ---
-name: minsutui-ding-shijian
+name: 民宿退订时间线
 description: 免费取消窗口、平台代订不可退的坑，以及改期谈判的正确姿势
 tier: quality
 category: travel

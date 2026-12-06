@@ -1,5 +1,5 @@
 ---
-name: diandongche-shigu-zeren
+name: 电动车事故责任与保险
 tier: quality
 version: 2.0.0
 category: legal

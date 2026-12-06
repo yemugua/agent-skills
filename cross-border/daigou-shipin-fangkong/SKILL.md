@@ -1,5 +1,5 @@
 ---
-name: daigou-shipin-fangkong
+name: 代购食品与假代购识别
 description: 代购食品与假代购识别：代购成本算例、小票造假识别、保税仓与直邮区别与追责红线。
 tier: quality
 version: 2.0.0

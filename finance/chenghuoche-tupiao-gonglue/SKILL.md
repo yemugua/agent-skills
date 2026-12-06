@@ -1,5 +1,5 @@
 ---
-name: chenghuoche-tupiao-gonglue
+name: 火车无座/候补/临客抢票策略
 description: 火车无座/候补/临客抢票策略：候补成功率时段表、跨站买票算例、退改签费用表。
 category: finance
 tier: quality

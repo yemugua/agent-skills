@@ -1,5 +1,5 @@
 ---
-name: wutong-weijing-jiage-duibi
+name: 无痛胃镜价格对比
 description: 无痛胃镜价格对比：普通胃镜vs无痛胃镜费用构成、医保报销范围、低价机构避坑要点。
 tier: quality
 version: 2.0.0

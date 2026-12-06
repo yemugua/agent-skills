@@ -1,5 +1,5 @@
 ---
-name: meiqi-kaiguan-jinji-panbie
+name: 煤气开关紧急判别：闻味关阀开窗顺序与开灯查漏红线
 description: 闻味关阀开窗顺序与开灯查漏红线（煤气开关紧急判别，家庭安全检查/应急操作可执行清单）
 tier: quality
 version: 2.0.0

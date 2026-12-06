@@ -1,5 +1,5 @@
 ---
-name: dayashi-yanshui-bijiao
+name: 水管打压验收与漏水排查
 category: tool
 description: 水管打压验收与漏水排查：0.8MPa标准值与保压时长、验收记录表模板、隐蔽工程拍照存证与漏水责任划分。
 tier: quality

@@ -1,5 +1,5 @@
 ---
-name: niuzai-ku-xihuli-guizhe-fenceng-ceyue-jiangju-shixin
+name: 牛仔裤洗护规则分层策略讲究：少洗多晾、翻面冷水、忌机甩
 description: 牛仔裤洗护规则分层策略讲究：少洗多晾/翻面冷水/忌机甩，新裤下水就机洗掉色红线
 tier: quality
 version: 2.0.0

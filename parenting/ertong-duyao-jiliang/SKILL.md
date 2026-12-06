@@ -1,5 +1,5 @@
 ---
-name: ertong-duyao-jiliang
+name: 儿童退烧药与剂量
 description: 体重换算/滴管用法，成人药减半红线与用药记录。
 tier: quality
 version: 2.0.0

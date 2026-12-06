@@ -1,5 +1,5 @@
 ---
-name: kongfu-chouqin-zhunbei
+name: 体检前准备与停药
 category: health
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: matong-shujia-guizhe-shixin-jiangju-fenceng-ceyue-jiangju
+name: 马桶疏通规则守信讲究分层
 description: 马桶疏通规则守信讲究分层：皮搋子用法/管道疏通剂/忌热水倒，乱捅把釉面捅裂红线
 tier: quality
 version: 2.0.0

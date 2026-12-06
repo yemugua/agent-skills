@@ -1,5 +1,5 @@
 ---
-name: haitao-zhuanyun-shui
+name: 海淘转运与关税
 description: 海淘转运与关税：行邮税算例、转运公司选择、被税处理流程与申报价值红线。
 tier: quality
 version: 2.0.0

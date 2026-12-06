@@ -1,5 +1,5 @@
 ---
-name: baowenbei-qingxi-zhouqi-guizhe-ceyue-shixin
+name: 保温杯清洗周期规则策略守信
 description: 保温杯清洗周期规则策略守信
 tier: quality
 version: 2.0.0

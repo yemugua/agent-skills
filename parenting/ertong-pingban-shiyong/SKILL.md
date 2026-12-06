@@ -1,5 +1,5 @@
 ---
-name: ertong-pingban-shiyong
+name: 儿童屏幕时间管理
 description: 儿童屏幕时间管理：20-20-20护眼法则、分龄时长上限、设备设置方法与睡前刷屏红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: dianpu-yingye-shijian-ce
+name: 小店营业时间测算：开多长时间才赚钱，用数据定不要拍脑袋
 description: 小店营业时间测算方法：人流时段观察、人工成本与营业时长匹配，含翻台/单量算例与熬夜班红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: zhizi-zhonglizi-fuwai
+name: 质子重离子治疗与高端医疗覆盖
 category: finance
 tier: quality
 version: 2.0.0

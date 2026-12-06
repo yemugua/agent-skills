@@ -1,5 +1,5 @@
 ---
-name: xueya-zice-taidu-guizhe-jiangju-fenceng-ceyue-jiangju
+name: 血压自测姿势规则讲究分层守信
 description: 血压自测姿势规则讲究分层守信：静坐5分钟/袖带位置/同一时间——主题为血压自测姿势规则讲究分层守信，可执行分层策略，红线：刚爬完楼就量红线。
 tier: quality
 version: 2.0.0

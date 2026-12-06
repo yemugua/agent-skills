@@ -1,5 +1,5 @@
 ---
-name: juandan-zhao-langguang-shuoming
+name: 新生儿黄疸与足底血筛查
 description: 新生儿黄疸与足底血筛查：黄疸值对照表、照蓝光决策逻辑、足底血异常追踪流程、拖延就医红线
 category: health
 tier: quality

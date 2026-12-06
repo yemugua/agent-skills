@@ -1,5 +1,5 @@
 ---
-name: gongyinzhe-zeren
+name: 同饮者责任与酒局安全义务
 description: 同饮者责任与酒局安全义务：共饮赔偿算例、劝阻与护送义务、免责承诺无效红线
 tier: quality
 version: 2.0.0

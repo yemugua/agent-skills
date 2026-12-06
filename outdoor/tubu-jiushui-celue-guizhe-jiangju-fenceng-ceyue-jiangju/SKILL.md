@@ -1,5 +1,5 @@
 ---
-name: tubu-jiushui-celue-guizhe-jiangju-fenceng-ceyue-jiangju
+name: 徒步救水策略规则讲究分层策略
 description: 徒步救水策略规则讲究分层策略：水量规划/补水点标记/净水手段
 tier: quality
 version: 2.0.0

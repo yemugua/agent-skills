@@ -1,5 +1,5 @@
 ---
-name: haizi-duzi-zaijia-guizhe-jiangju-fenceng-ceyue-jiangju
+name: 孩子独自在家规则讲究分层守信
 description: 孩子独自在家规则讲究分层守信：门锁安全/应急联系/访客规则，留低龄儿童独自在家红线
 tier: quality
 version: 2.0.0

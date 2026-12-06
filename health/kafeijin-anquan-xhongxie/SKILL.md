@@ -1,5 +1,5 @@
 ---
-name: kafeijin-anquan-xhongxie
+name: 咖啡因安全摄入与心悸
 category: health
 tier: quality
 version: 2.0.0

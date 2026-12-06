@@ -1,5 +1,5 @@
 ---
-name: beiwanglu-fenlei-biaoqian-guizhe-ceyue
+name: 手机备忘录分类标签规则策略
 description: 手机备忘录分类标签规则策略
 tier: quality
 version: 2.0.0

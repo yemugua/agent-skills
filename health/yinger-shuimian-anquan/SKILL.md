@@ -1,5 +1,5 @@
 ---
-name: yinger-shuimian-anquan
+name: 婴儿睡眠安全红线与夜醒应对
 tier: quality
 version: 2.0.0
 source_batch: biz-P15h

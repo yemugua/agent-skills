@@ -1,5 +1,5 @@
 ---
-name: shafa-kejibu-pi
+name: 沙发材质比价与耐用账
 description: 沙发材质比价与耐用账：科技布/真皮/布艺价差算例、保养成本、二手残值与塌陷维权
 category: finance
 tier: quality

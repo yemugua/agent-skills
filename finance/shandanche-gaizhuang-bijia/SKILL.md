@@ -1,5 +1,5 @@
 ---
-name: shandanche-gaizhuang-bijia
+name: 山地车升级
 category: finance
 description: 山地车升级：变速/刹车/轮组升级价差算例、多少预算值得升级、二手件风险，改装前先算账。
 tier: quality

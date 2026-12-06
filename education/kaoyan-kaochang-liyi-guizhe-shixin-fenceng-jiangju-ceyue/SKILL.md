@@ -1,5 +1,5 @@
 ---
-name: kaoyan-kaochang-liyi-guizhe-shixin-fenceng-jiangju-ceyue
+name: 考研考场规则攻略，覆盖证件文具清单、入场时间与答题规范分层讲究，携带违禁品直接取消资格。
 description: 考研考场规则攻略，覆盖证件文具清单、入场时间与答题规范分层讲究，携带违禁品直接取消资格。
 tier: quality
 version: 2.0.0

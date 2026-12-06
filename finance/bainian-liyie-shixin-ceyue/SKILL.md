@@ -1,5 +1,5 @@
 ---
-name: bainian-liyie-shixin-ceyue
+name: 拜年礼节守信策略
 description: 拜年礼节守信策略：拜访顺序/伴手礼/停留时长，空手上门红线
 tier: quality
 version: 2.0.0

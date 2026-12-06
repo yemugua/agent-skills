@@ -1,5 +1,5 @@
 ---
-name: gouliang-maoliang-peibiaop
+name: 看懂狗粮猫粮配料表与营养成分表
 category: finance
 tier: quality
 version: 2.0.0

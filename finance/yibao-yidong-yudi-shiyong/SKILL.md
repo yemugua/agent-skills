@@ -1,5 +1,5 @@
 ---
-name: yibao-yidong-yudi-shiyong
+name: 异地就医备案：直接结算/垫付报销，未备案降比红线
 description: 异地就医备案：线上备案步骤、直接结算与垫付报销流程、报销比例对比算例，规避未备案降比红线。
 tier: quality
 version: 2.0.0

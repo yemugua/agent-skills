@@ -1,5 +1,5 @@
 ---
-name: weishengjian-huzaopo-duoshui
+name: 卫生间坡度与挡水条：干湿分离坡度验收倒水法，防积水返味
 description: 卫生间坡度与挡水条：干湿分离坡度验收倒水法，防积水返味
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: bingxiang-buzhili-eng-zijian
+name: 冰箱不制冷自查与加氟骗局
 category: tool
 title: 冰箱不制冷自查与加氟骗局
 tier: quality

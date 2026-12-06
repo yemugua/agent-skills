@@ -1,5 +1,5 @@
 ---
-name: shouji-chenmi-jie
+name: 孩子手机沉迷分级干预
 category: health
 tier: quality
 version: 2.0.0

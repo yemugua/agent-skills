@@ -1,5 +1,5 @@
 ---
-name: chedui-shiyong-nianxian-huanjie-jiangju
+name: 车辆使用年限环节讲究
 description: 车辆使用年限环节讲究：6年内免检/10年以上年检频次/报废标准，脱审上路红线
 tier: quality
 version: 2.0.0

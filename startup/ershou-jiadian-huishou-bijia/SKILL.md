@@ -1,5 +1,5 @@
 ---
-name: ershou-jiadian-huishou-bijia
+name: 二手家电回收比价
 description: 二手家电回收比价：拆解价/翻新价
 tier: quality
 version: 2.0.0

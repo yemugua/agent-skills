@@ -1,5 +1,5 @@
 ---
-name: ertong-jiashang-dumen
+name: 儿童夹伤与关门防护
 description: 门挡/防夹手设计与手指挤压伤的正确处理。
 tier: quality
 version: 2.0.0

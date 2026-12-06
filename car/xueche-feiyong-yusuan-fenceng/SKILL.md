@@ -1,5 +1,5 @@
 ---
-name: xueche-feiyong-yusuan-fenceng
+name: 学车费用预算分层
 description: 学车费用预算分层：报名费、补考费、模拟费三层拆解，防中途加项超支。
 tier: quality
 version: 2.0.0

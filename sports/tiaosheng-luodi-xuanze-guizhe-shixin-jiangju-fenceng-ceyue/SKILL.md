@@ -1,5 +1,5 @@
 ---
-name: tiaosheng-luodi-xuanze-guizhe-shixin-jiangju-fenceng-ceyue
+name: 跳绳落地选择规则守信讲究分层
 description: 跳绳落地选择规则守信讲究分层：地面材质/鞋底缓冲/膝盖保护，水泥地硬跳红线
 tier: quality
 version: 2.0.0

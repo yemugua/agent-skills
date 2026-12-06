@@ -1,5 +1,5 @@
 ---
-name: wangyueche-youhuijuan-dieijia
+name: 网约车优惠券叠加
 description: 网约车优惠券叠加：新人券与高峰溢价规则、比价下单，黑车抢单红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: diandongche-xiansu-tiaozheng-guizhe-shixin-fenceng-ceyue
+name: 电动车限速调整
 description: 电动车限速调整规则守信分层策略：国标限速/解限风险/备案要求，私自解限上牌受影响红线
 tier: quality
 version: 2.0.0

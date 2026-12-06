@@ -1,5 +1,5 @@
 ---
-name: hunnei-zengyu-gift
+name: 婚内赠与与共同财产界定
 description: 婚内赠与与共同财产界定：赠与可撤销情形、工资/奖金/股票归属表、离婚分割算例
 category: finance
 tier: quality

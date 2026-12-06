@@ -1,5 +1,5 @@
 ---
-name: lingdao-songli-fencun
+name: 给领导送礼分寸
 tier: quality
 version: 2.0.0
 source_batch: biz-P18h

@@ -1,5 +1,5 @@
 ---
-name: zhuangxiu-shigong-linli-goutong-guizhe-ceyue
+name: 装修施工邻里沟通规则策略
 description: 装修施工邻里沟通规则策略：提前打招呼、时段约定、噪音控制与赔偿算例
 tier: quality
 version: 2.0.0

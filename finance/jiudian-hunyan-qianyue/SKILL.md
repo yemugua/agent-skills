@@ -1,5 +1,5 @@
 ---
-name: jiudian-hunyan-qianyue
+name: 婚宴酒店签约
 category: finance
 description: 婚宴酒店签约：隐形收费拆解（菜单/服务费/开瓶费）、桌数弹性条款、试菜要点与定金比例算例。
 tier: quality

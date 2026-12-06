@@ -1,5 +1,5 @@
 ---
-name: yurongfu-hanrong-peilong
+name: 羽绒服选购：看懂三个参数，不为"厚"买单
 description: 羽绒服含绒量/充绒量/蓬松度三参数对照表、价位算例、假羽绒鉴别与洗后结块红线
 tier: quality
 version: 2.0.0

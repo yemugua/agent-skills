@@ -1,5 +1,5 @@
 ---
-name: famo-jiuneng-fenceng-shiying-guizhe-ceyue-jiangju
+name: 发膜功能分层策略讲究
 description: 发膜功能分层适宜规则策略讲究：受损程度/频率/加热帮助吸收，天天当护发素用假滑红线
 tier: quality
 version: 2.0.0

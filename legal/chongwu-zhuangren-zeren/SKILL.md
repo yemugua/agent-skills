@@ -1,5 +1,5 @@
 ---
-name: chongwu-zhuangren-zeren
+name: 宠物咬人/被撞责任划分：动物致害条款与赔偿算例
 description: 宠物咬人/被撞责任划分：含可执行步骤、精确金额算例与可复制话术，附红线合规提醒。
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: fangtangshang-tongyou-shijian
+name: 防烫伤童龄时间：热水温度热饮摆放与抱孩子端热汤红线
 description: 热水温度热饮摆放与抱孩子端热汤红线（防烫伤童龄时间，家庭安全检查/应急操作可执行清单）
 tier: quality
 version: 2.0.0

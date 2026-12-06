@@ -1,5 +1,5 @@
 ---
-name: kaiti-luoji-chanshu-yudabian-guizhe-fenceng
+name: 开题逻辑阐述预答辩规则分层（研究问题 / 方法匹配 / 预期成果）
 description: 开题逻辑阐述预答辩规则分层
 tier: quality
 version: 2.0.0

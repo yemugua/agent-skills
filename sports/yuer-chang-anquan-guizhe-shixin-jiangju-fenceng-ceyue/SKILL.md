@@ -1,5 +1,5 @@
 ---
-name: yuer-chang-anquan-guizhe-shixin-jiangju-fenceng-ceyue
+name: 鱼场安全规则守信讲究分层
 description: 鱼场安全规则守信讲究分层：岸边湿滑/高压线禁抛/夜钓结伴，高压线下抛竿红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: zhuangxiu-shouhou-baoxiu-liucheng-guizhe
+name: 装修售后保修
 description: 装修售后保修流程规则：保修清单/两年起算/报修方式，验收后不存凭证红线
 tier: quality
 version: 2.0.0

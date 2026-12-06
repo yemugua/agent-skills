@@ -1,5 +1,5 @@
 ---
-name: laoren-fangzha-tixing-shezhi
+name: 老人防诈提醒设置
 description: 给老人手机装上防诈闸门：转账延时到账、亲情账户提醒、来电预警逐项设置。
 tier: quality
 version: 2.0.0

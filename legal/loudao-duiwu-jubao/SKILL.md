@@ -1,5 +1,5 @@
 ---
-name: loudao-duiwu-jubao
+name: 楼道堆物与消防通道堵塞：举报、清理、追责一条龙
 description: 楼道堆物与消防通道：堆物算例、消防举报、清理流程、堵塞红线
 tier: quality
 version: 2.0.0

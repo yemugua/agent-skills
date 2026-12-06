@@ -1,5 +1,5 @@
 ---
-name: fangzou-fanggu-anquan
+name: 防走失防拐与安全演练
 description: 防走失防拐与安全演练：走失应对算例、防拐话术识别、走失装备清单与陌生人套路红线
 tier: quality
 version: 2.0.0

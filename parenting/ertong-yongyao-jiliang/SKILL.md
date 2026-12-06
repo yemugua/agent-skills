@@ -1,5 +1,5 @@
 ---
-name: ertong-yongyao-jiliang
+name: 儿童按体重给药算例、喂药技巧、误服急救处理与催吐/抗生素红线
 category: parenting
 description: 儿童按体重给药算例、喂药技巧、误服急救处理与催吐/抗生素红线
 tier: quality

@@ -1,5 +1,5 @@
 ---
-name: fenjia-xieyi-xiongdi
+name: 兄弟分家协议与宅基地分割
 description: 兄弟分家协议与宅基地分割：协议模板要点、宅基地确权流程、见证人红线
 category: legal
 tier: quality

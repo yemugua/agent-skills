@@ -1,5 +1,5 @@
 ---
-name: kaogang-zeze-duibi-guizhe-fenceng-ceyue-jiangju-shixin
+name: 考岗择择对比规则分层策略讲究：三不限竞争/基层条件/岗位备注，只看名字不看备注报名红线
 description: 考岗择择对比规则分层策略讲究：三不限竞争/基层条件/岗位备注，只看名字不看备注报名红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: nianhuo-songyang-qingdan
+name: 年货送礼清单
 tier: quality
 version: 2.0.0
 source_batch: biz-P18h

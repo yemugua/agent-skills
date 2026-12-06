@@ -1,5 +1,5 @@
 ---
-name: ertong-sanguang-kuangjing
+name: 儿童散光与配镜
 category: education
 tier: quality
 version: 2.0.0

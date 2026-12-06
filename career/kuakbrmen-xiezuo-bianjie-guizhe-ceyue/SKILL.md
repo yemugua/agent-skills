@@ -1,5 +1,5 @@
 ---
-name: kuakbrmen-xiezuo-bianjie-guizhe-ceyue
+name: 跨部门协作边界规则与策略：需求书面化 / 职责划分 / 升级机制
 description: 跨部门协作边界规则策略：需求书面化/职责划分/升级机制，口头答应活红线
 tier: quality
 version: 2.0.0

@@ -1,5 +1,5 @@
 ---
-name: nanke-jiubian-zhenggui
+name: 正规男科就诊与壮阳骗局避坑
 description: 正规男科就诊与壮阳骗局避坑：莆田男科费用算例、泌尿外科挂号、仿制药选择与壮阳产品红线
 tier: quality
 version: 2.0.0

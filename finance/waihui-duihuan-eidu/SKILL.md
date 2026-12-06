@@ -1,5 +1,5 @@
 ---
-name: waihui-duihuan-eidu
+name: 外汇兑换额度
 description: 个人外汇兑换额度：年度5万美元/现钞现汇区别，私下换汇红线
 tier: quality
 version: 2.0.0

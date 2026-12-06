@@ -1,5 +1,5 @@
 ---
-name: xizao-tongfeng-shijian-ceyue
+name: 洗澡通风时间策略：缝、扇、时三要素
 description: 洗澡通风时间策略：开窗缝隙大小、排风扇时长、冬夏平衡方案，杜绝密闭浴房久洗的一氧化碳与缺氧风险
 tier: quality
 version: 2.0.0

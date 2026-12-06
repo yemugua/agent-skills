@@ -1,5 +1,5 @@
 ---
-name: shengri-yuqing-renshu-jihsuan-fangfa-jiangju-ceyue
+name: 生日宴请人数核算方法讲究策略
 description: 生日宴请人数核算方法讲究策略：场地容量/预算分摊/菜单档次，临时加人手忙脚乱红线
 tier: quality
 version: 2.0.0

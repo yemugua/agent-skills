@@ -1,5 +1,5 @@
 ---
-name: saoshen-jiajing-duanque
+name: 稍审计价与砍价：先把真实底价算出来，再谈
 category: finance
 description: 稍审计价与砍价：预审算例、优惠探底、出库费红线
 tier: quality
