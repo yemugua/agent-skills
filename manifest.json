@@ -292652,5 +292652,59 @@
   "source_batch": "biz-P32e",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-qiang-mian-bao-yang",
+  "category": "home",
+  "name": "冬季家庭墙面保养",
+  "description": "入冬前给全屋墙面做一次保养自查：裂缝三看、霉斑三查、防潮三防，照表逐项打勾，把温差收缩、返潮结露、腻子老化三类冬季墙面风险在集中供暖前处理掉。",
+  "source_batch": "biz-P32f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-qiang-mian-yu-ce-yue",
+  "category": "home",
+  "name": "家庭墙面与预算",
+  "description": "把家庭墙面的保养用品与改造花费算成一张年账：用品年预算表、改造专项拆分，教你会按墙面面积与损耗率估钱，小钱大账一次算清，一次使用即见效。",
+  "source_batch": "biz-P32f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-qiang-mian-yu-ce-yue",
+  "category": "home",
+  "name": "冬季墙面与预算",
+  "description": "把冬季墙面改造的账按材料、用品、人工三本分开拆：教你会核对冬季施工条件（低温成膜、基层含水）、分项报价与人工计价，避免旺季抢工加价，一次使用即见效。",
+  "source_batch": "biz-P32f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "qiang-mian-yu-yu-ce-yue",
+  "category": "home",
+  "name": "墙面燃用与预算",
+  "description": "把墙面保养与取暖季的通风、除湿算成一张燃用账：教你会算换气频次、除湿投入与墙面霉变损失的关系，通风除湿省的钱比想象多，一次使用即见效。",
+  "source_batch": "biz-P32f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-qiang-mian-an-quan",
+  "category": "home",
+  "name": "家庭墙面安全",
+  "description": "入冬前给全屋墙面做一次安全自查：脱落隐患三查、霉变健康三查、报警装置三对照，照表逐项打勾，把块状脱落、霉菌侵扰、报警盲区三类风险在降温前处理掉。",
+  "source_batch": "biz-P32f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-qiang-mian-yu-yu-ce",
+  "category": "home",
+  "name": "冬季墙面与燃用",
+  "description": "入冬前给墙面改造走一遍「改造—缴费—报装」三段手续：教你会拆旧核对、按流程报装备案，避免旺季抢工与手续遗漏，把冬季墙面改造一次办顺。",
+  "source_batch": "biz-P32f",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
