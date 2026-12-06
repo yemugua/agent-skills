@@ -289142,5 +289142,59 @@
   "source_batch": "biz-P29r",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "pao-bu-ji-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "跑步机国补申领与计算",
+  "description": "跑步机国补资格申领、参数避坑与补贴后到手价计算，含精确算例与客服确认话术。",
+  "source_batch": "biz-P29s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-gan-dan-che-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "动感单车国补申领与比价",
+  "description": "动感单车国补资格申领、三平台比价方法与补贴后到手价算例，可直接照抄比价话术。",
+  "source_batch": "biz-P29s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hua-chuan-ji-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "划船机国补申领与流程",
+  "description": "划船机国补资格申领、阻力类型选购与全流程操作，含补贴算例与验收清单。",
+  "source_batch": "biz-P29s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "tuo-yuan-ji-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "椭圆机国补申领与计算",
+  "description": "椭圆机国补资格申领、参数选购与补贴后到手价计算，含精确算例与客服确认话术。",
+  "source_batch": "biz-P29s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ji-xing-fei-ji-li-cai-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "厨余垃圾处理器国补申领与流程",
+  "description": "厨余垃圾处理器国补资格申领、安装条件与全流程操作，含补贴算例与验收清单。",
+  "source_batch": "biz-P29s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-la-ji-tong-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能垃圾桶国补申领与比价",
+  "description": "智能垃圾桶国补资格申领、三平台比价方法与补贴后到手价算例，可直接照抄比价话术。",
+  "source_batch": "biz-P29s",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
