@@ -292382,5 +292382,59 @@
   "source_batch": "biz-P31z",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-wang-luo-an-quan",
+  "category": "home",
+  "name": "冬季家庭网络安全",
+  "description": "入冬前给家庭网络做一次自查：设备盘点、路由器体检、密码三查三改，按官方安全口径逐项排查，把冬季在线隐患在供暖季开始前清掉。",
+  "source_batch": "biz-P32a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-wang-luo-yu-ce-yue",
+  "category": "home",
+  "name": "家庭网络与预算",
+  "description": "把家庭网络安全做成一张可执行的预算表：安全设备单价×数量算出安全改造花费，再对比裸奔与加固两档方案的年度成本，用算例帮你一次把钱花对地方。",
+  "source_batch": "biz-P32a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-wang-luo-yu-ce-yue",
+  "category": "home",
+  "name": "冬季网络与预算",
+  "description": "入冬前给家庭网络做一次改造预算规划：按走线、面板、弱电箱三类改造项目把冬季网络改造的材料、设备、人工分项拆账，一次算清冬天宅家上网的总账。",
+  "source_batch": "biz-P32a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "wang-luo-yu-yu-ce-yue",
+  "category": "home",
+  "name": "网络燃用与预算",
+  "description": "从网络燃用角度做安全预算：带宽流量怎么烧、防火墙怎么选、数据加密怎么做，用一张燃用成本表把安全防护与流量管理的年度账算清楚。",
+  "source_batch": "biz-P32a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-wang-luo-an-quan",
+  "category": "home",
+  "name": "家庭网络安全",
+  "description": "家庭网络安全从隐私保护与应急报警两条线做自查：APP权限、摄像头位置、个人信息泄露三张清单，加账号被盗、诈骗电话两类应急流程，把看不见的风险变成可打钩的清单。",
+  "source_batch": "biz-P32a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-wang-luo-yu-yu-ce",
+  "category": "home",
+  "name": "冬季网络与燃用",
+  "description": "冬季网络改造+缴费+报装一条龙：先改造线路与设备，再算清宽带费、光猫押金与报装流程，入冬前把网络燃用成本与手续一次办妥。",
+  "source_batch": "biz-P32a",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
