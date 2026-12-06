@@ -294302,5 +294302,53 @@
   "description": "暖气片积灰散热损失率估算、清洁步骤，以及自拆清洗 vs 上门清洗成本对比与临界点。",
   "tier": "quality",
   "source_batch": "biz-P34b"
+ },
+ {
+  "slug": "weibolu-fure-shijian-biao",
+  "category": "home",
+  "name": "微波炉复热时间表",
+  "description": "按食物类别给火力/时长速查表，配水分流失口感补偿法，解决复热夹生与干硬两大翻车",
+  "tier": "quality",
+  "source_batch": "biz-P34c"
+ },
+ {
+  "slug": "dianzhengguo-shiyong-hesuan",
+  "category": "home",
+  "name": "电蒸锅使用与核算",
+  "description": "蒸制时长对照表+电蒸锅vs燃气蒸月成本对比，买前算账、用时照表",
+  "tier": "quality",
+  "source_batch": "biz-P34c"
+ },
+ {
+  "slug": "mo-dao-ji-xuangou-shiyong",
+  "category": "home",
+  "name": "磨刀器选购与使用",
+  "description": "粗磨/细磨两段角度法+自磨vs摊主磨刀成本对比，一套方法让菜刀常年锋利",
+  "tier": "quality",
+  "source_batch": "biz-P34c"
+ },
+ {
+  "slug": "zhenban-shengshu-fenge-genghuan",
+  "category": "home",
+  "name": "砧板生熟分色与更换",
+  "description": "发霉划痕判定更换标准+木/塑/竹砧板成本周期表，一套分色法杜绝交叉污染",
+  "tier": "quality",
+  "source_batch": "biz-P34c"
+ },
+ {
+  "slug": "kongqizhaguo-shijian-bijiao",
+  "category": "home",
+  "name": "空气炸锅时间温度对照",
+  "description": "常见食材炸制参数表+预热省时技巧与电费算例，照表出餐不翻车",
+  "tier": "quality",
+  "source_batch": "biz-P34c"
+ },
+ {
+  "slug": "doujiangji-xuangou-shiyong",
+  "category": "home",
+  "name": "豆浆机选购与月账",
+  "description": "干豆/湿豆程序差异+豆渣利用法+自制vs外购豆浆月成本对比，买对机型月省百元",
+  "tier": "quality",
+  "source_batch": "biz-P34c"
  }
 ]
