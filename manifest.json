@@ -297655,5 +297655,53 @@
   "description": "返程带家乡小食：保鲜期对照表 + 密封分装法 + 送礼分量算例，带回去的东西完好不失礼",
   "tier": "quality",
   "source_batch": "biz-P36g"
+ },
+ {
+  "slug": "cpan-qingli-biaozhun-liucheng",
+  "category": "home",
+  "name": "C盘清理标准流程",
+  "description": "C盘清理标准流程：目录占用排查表+大文件迁移法+空间释放量算例，一次操作释放20GB以上。",
+  "tier": "quality",
+  "source_batch": "biz-P36h"
+ },
+ {
+  "slug": "diannao-kaiji-man-jiasu",
+  "category": "home",
+  "name": "电脑开机加速",
+  "description": "电脑开机加速：启动项分级表+自启服务判断+开机时间对比算例，5分钟见效。",
+  "tier": "quality",
+  "source_batch": "biz-P36h"
+ },
+ {
+  "slug": "ruanjian-xiezai-canliu-qingli",
+  "category": "home",
+  "name": "软件卸载残留清理",
+  "description": "软件卸载残留清理：注册表清理边界红线+残留目录清单+工具费用算例，一次清到底。",
+  "tier": "quality",
+  "source_batch": "biz-P36h"
+ },
+ {
+  "slug": "diannao-sanre-huanjing-guizhe",
+  "category": "home",
+  "name": "电脑散热环境规则",
+  "description": "电脑散热环境规则：摆放间距要求+夏季降频红线+散热垫成本算例，降温立竿见影。",
+  "tier": "quality",
+  "source_batch": "biz-P36h"
+ },
+ {
+  "slug": "biiben-dianchi-yanghu",
+  "category": "home",
+  "name": "笔记本电池养护",
+  "description": "笔记本电池养护：充放电策略表+损耗率公式+换电池临界算例，多撑一到两年。",
+  "tier": "quality",
+  "source_batch": "biz-P36h"
+ },
+ {
+  "slug": "diannao-beifen-332-fa",
+  "category": "home",
+  "name": "电脑备份3-3-2法",
+  "description": "电脑备份3-3-2法：三副本两介质一异地规则+云端成本算例+恢复演练节奏，数据不丢。",
+  "tier": "quality",
+  "source_batch": "biz-P36h"
  }
 ]
