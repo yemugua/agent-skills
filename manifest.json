@@ -290438,5 +290438,59 @@
   "source_batch": "biz-P30p",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "nian-ye-fan-yuding-yu-bijia",
+  "category": "home",
+  "name": "年夜饭预订与比价：餐厅包间、酒店宴席与半成品礼盒三渠道对照",
+  "description": "年夜饭预订三渠道比价与包间低消陷阱识别，算例含定金退还条款核对，一次预订即省数百元。",
+  "source_batch": "biz-P30q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "guo-nian-song-gift-yusuan",
+  "category": "home",
+  "name": "春节送礼预算与清单：亲戚圈分层预算与体面不超标",
+  "description": "按亲戚圈分层做春节送礼预算表，算例含长辈平辈晚辈加总与发票留存，一次列单一次买齐不超支。",
+  "source_batch": "biz-P30q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "guo-nian-qian-xing-ji-che-zhuang-bei",
+  "category": "travel",
+  "name": "春节前返乡自驾装备与车况准备",
+  "description": "出发前车检清单与防滑链玻璃水胎压装备采购算例，ETC与春节高速免费时段衔接，一次准备即安心返乡。",
+  "source_batch": "biz-P30q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "guo-nian-xian-jin-yu-xin-chao-zhun-bei",
+  "category": "home",
+  "name": "春节现金与新钞准备：取现预约、新钞预约与零钱兑换",
+  "description": "春节红包现金准备算例，取现预约路径与新钞零钱兑换一次办齐，大额现金携带红线提醒。",
+  "source_batch": "biz-P30q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "guo-nian-zhuang-shi-cai-gou-bi-jia",
+  "category": "home",
+  "name": "春节装饰采购比价：春联福字灯笼套装与安全合规",
+  "description": "春节装饰套装比价算例，阻燃标识核查与高处悬挂防坠要点，一次采购即省一半且避开隐患。",
+  "source_batch": "biz-P30q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chun-jie-kuai-yun-ting-yun-shi-jian-chaxun",
+  "category": "home",
+  "name": "春节快递停运时间表查询与寄件窗口规划",
+  "description": "年前寄件窗口倒推表算例，停运时间官方查询路径与生鲜冷链提前量，教用户按官网核实不踩空窗。",
+  "source_batch": "biz-P30q",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
