@@ -299659,5 +299659,59 @@
   "description": "温湿度要求+原包装保存+误服应急算例",
   "tier": "quality",
   "source_batch": "biz-P37v"
+ },
+ {
+  "slug": "dou-xin-lv-yichang-shiyi",
+  "category": "health",
+  "name": "窦性心律异常释疑",
+  "description": "体检心电图窦性心动过缓/过速判读+需治疗边界+复查建议算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P37w"
+ },
+ {
+  "slug": "xuechang-gui-yichang-shiyi",
+  "category": "health",
+  "name": "血常规异常释疑",
+  "description": "白细胞/血红蛋白/血小板三大指标判读+轻度升高意义+复查时机算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P37w"
+ },
+ {
+  "slug": "zhongliu-zhibiao-qingdu-shenggao",
+  "category": "health",
+  "name": "肿瘤指标轻度升高解读",
+  "description": "常见标志物对照+假阳性因素+随访频率算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P37w"
+ },
+ {
+  "slug": "niao-danbai-yichang-fucha-guizhe",
+  "category": "health",
+  "name": "尿蛋白异常复查规则",
+  "description": "定性/定量区别+复查步骤+肾科就诊线算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P37w"
+ },
+ {
+  "slug": "xueya-maiyabo-yiyi",
+  "category": "health",
+  "name": "血压脉压差释疑",
+  "description": "正常区间+异常提示+测量规范算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P37w"
+ },
+ {
+  "slug": "xueyang-fandu-za-ceduo",
+  "category": "health",
+  "name": "血氧反复测度误区",
+  "description": "正常区间+测量手法+低氧就医线算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P37w"
  }
 ]
