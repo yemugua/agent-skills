@@ -294555,5 +294555,53 @@
   "description": "磁吸vs普通门帘密封效果+装后室温提升与电费省算例",
   "tier": "quality",
   "source_batch": "biz-P34e"
+ },
+ {
+  "slug": "boli-tiemo-baowen",
+  "category": "home",
+  "name": "窗户玻璃贴膜保温",
+  "description": "隔热膜类型对比+贴后热损失下降实测法+自贴成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P34f"
+ },
+ {
+  "slug": "mifeng-maotiao-huanxin",
+  "category": "home",
+  "name": "门窗密封毛条更换",
+  "description": "漏风定位法+毛条规格选型表+更换后电费省算例",
+  "tier": "quality",
+  "source_batch": "biz-P34f"
+ },
+ {
+  "slug": "nuanqizhao-yingxiang-sanre",
+  "category": "home",
+  "name": "暖气罩散热影响",
+  "description": "罩住散热损失率实测法+拆罩 vs 改格栅算例",
+  "tier": "quality",
+  "source_batch": "biz-P34f"
+ },
+ {
+  "slug": "fenqu-nuan-shiyong",
+  "category": "home",
+  "name": "分区取暖策略",
+  "description": "房间使用频次加热排序表+全屋 vs 局部取暖电费差算例",
+  "tier": "quality",
+  "source_batch": "biz-P34f"
+ },
+ {
+  "slug": "cainuan-yuezhang-jisuan",
+  "category": "home",
+  "name": "冬季采暖月账",
+  "description": "电/燃气/集中供暖三种方式月成本公式+超支预警阈值",
+  "tier": "quality",
+  "source_batch": "biz-P34f"
+ },
+ {
+  "slug": "chuangti-baowen-gaizao",
+  "category": "home",
+  "name": "窗体保温低成本改造",
+  "description": "密封条+双层膜+厚帘三件套总投入与室温提升实测表",
+  "tier": "quality",
+  "source_batch": "biz-P34f"
  }
 ]
