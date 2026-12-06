@@ -300355,5 +300355,59 @@
   "source_batch": "biz-P33s",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "xuedixue-baoyang-shaifang-celue",
+  "category": "home",
+  "name": "雪地靴保养晾晒策略",
+  "description": "清洁剂选择、定型晾晒方法与变形损失算例，一次操作即见效的雪地靴养护方案",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38h"
+ },
+ {
+  "slug": "maoyi-shouna-fangchong-celue",
+  "category": "home",
+  "name": "毛衣收纳防虫策略",
+  "description": "叠放方法、防虫剂用量对照与虫蛀损失算例，换季一次执行即见效",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38h"
+ },
+ {
+  "slug": "nuanqi-pian-fangqi-guizhe",
+  "category": "home",
+  "name": "暖气片防气规则",
+  "description": "排气步骤、压力检查方法与供暖费损失算例，冬季暖气不热自查一次见效",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38h"
+ },
+ {
+  "slug": "reshuidai-xuangou-shiyong-hongxian",
+  "category": "home",
+  "name": "热水袋选购使用红线",
+  "description": "注水规范、老化更换周期与烫伤风险算例，一冬一查即见效",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38h"
+ },
+ {
+  "slug": "chufang-fangchao-shiyong-celue",
+  "category": "home",
+  "name": "厨房防潮使用策略",
+  "description": "通风时机、除湿盒布置方法与霉变损失算例，冬季厨房防霉一次布置见效",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38h"
+ },
+ {
+  "slug": "dongji-chuanglian-baowen-celue",
+  "category": "home",
+  "name": "冬季窗帘保暖策略",
+  "description": "厚度选择标准、双层挂法与取暖电费节省算例，一次改装整冬见效",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38h"
  }
 ]
