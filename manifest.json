@@ -296497,5 +296497,53 @@
   "description": "高度匹配公式+护眼灯参数表+千元级vs平价款算例",
   "tier": "quality",
   "source_batch": "biz-P35i"
+ },
+ {
+  "slug": "liangcha-diaopei-jiafang",
+  "category": "home",
+  "name": "凉茶调配家方",
+  "description": "常见上火症状对症配比表+煮制时长+自制凉茶与成品成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P35j"
+ },
+ {
+  "slug": "naixi-zizhi-peibi",
+  "category": "home",
+  "name": "奶昔自制配比",
+  "description": "水果/奶/冰黄金比例公式+常见水果热量表+与奶茶店果昔比价算例",
+  "tier": "quality",
+  "source_batch": "biz-P35j"
+ },
+ {
+  "slug": "bingfen-zizhi-liucheng",
+  "category": "home",
+  "name": "冰粉自制流程",
+  "description": "凝固比例公式+浇头成本算例+失败排查表",
+  "tier": "quality",
+  "source_batch": "biz-P35j"
+ },
+ {
+  "slug": "yiner-geng-dunzhi-shijian",
+  "category": "home",
+  "name": "银耳羹炖煮时长",
+  "description": "出胶时间对照表+泡发时长对照+电炖锅vs明火耗电算例",
+  "tier": "quality",
+  "source_batch": "biz-P35j"
+ },
+ {
+  "slug": "lvdou-tang-bianzhi-hongxian",
+  "category": "home",
+  "name": "绿豆汤变色红线",
+  "description": "煮制时间与汤色氧化关系+冷藏保鲜期红线+铁锅禁忌",
+  "tier": "quality",
+  "source_batch": "biz-P35j"
+ },
+ {
+  "slug": "bingtang-xueli-peibi",
+  "category": "home",
+  "name": "冰糖雪梨配比",
+  "description": "止咳对症分级表+蒸vs炖差异+食材成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P35j"
  }
 ]
