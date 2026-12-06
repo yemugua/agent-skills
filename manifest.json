@@ -294460,19 +294460,13 @@
   "version": "2.0.0"
  },
  {
-  "slug": "dong-ji-jing-hua-yu-yu-ce",
-  "category": "home",
-  "name": "冬季净水器与燃用",
-  "description": "冬季净水器与燃用：报装调试150元+防冻改造210元+水费增量54元=294元起、封顶520元，按改造+缴费+报装三段办妥冬季净水器手续。",
-  "source_batch": "biz-P33g",
-  "tier": "quality",
-  "version": "2.0.0",
   "slug": "pingding-jixue-chuli",
   "category": "home",
   "name": "平台积雪清理与责任划分",
   "description": "自清/物业清责任划分+融雪剂腐蚀伤害+摔伤追责取证",
+  "source_batch": "biz-P34d",
   "tier": "quality",
-  "source_batch": "biz-P34d"
+  "version": "2.0.0"
  },
  {
   "slug": "shuiguan-fangdong-taogci",
@@ -294561,4 +294555,59 @@
   "description": "磁吸vs普通门帘密封效果+装后室温提升与电费省算例",
   "tier": "quality",
   "source_batch": "biz-P34e"
- }]
+ },
+ {
+  "slug": "dong-ji-ruan-shui-bao-yang",
+  "category": "home",
+  "name": "冬季家庭软水机保养",
+  "description": "冬季家庭软水机保养自查：盐箱加盐44元+盐度检测笔25元+防冻保温套28元=97元冬前保养包，教你自查软水机状态，冬前一次保养到位。",
+  "source_batch": "biz-P33h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-ruan-shui-yu-ce-yue",
+  "category": "home",
+  "name": "家庭软水机与预算",
+  "description": "家庭软水机设备预算：主流主机2800元+首年软水盐264元+厨下管路改造350元+防冻保温套28元=3442元首年总账，按档位清单配主机与改造花费，钱花在哪一目了然。",
+  "source_batch": "biz-P33h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-ruan-shui-yu-ce-yue",
+  "category": "home",
+  "name": "冬季软水机与预算",
+  "description": "冬季软水机改造预算：防冻包扎75元+管路改造210元+上门人工135元=420元起、封顶530元，按改造+盐+人工三段拆账，冬前改造不花冤枉钱。",
+  "source_batch": "biz-P33h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ruan-shui-yu-yu-ce-yue",
+  "category": "home",
+  "name": "软水机燃用与预算",
+  "description": "软水机燃用与预算：换盐264元/年+再生废水水费42元/年+盐箱清洁30元/年=336元/年起，按保养+换盐+废水三本账算清日常燃用成本。",
+  "source_batch": "biz-P33h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-ruan-shui-an-quan",
+  "category": "home",
+  "name": "家庭软水机安全",
+  "description": "家庭软水机安全自查：漏水报警器119元+角阀更换55元+防漏托盘45元=219元，按装备+漏水+报警三防线查软水机安装安全。",
+  "source_batch": "biz-P33h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-ruan-shui-yu-yu-ce",
+  "category": "home",
+  "name": "冬季软水机与燃用",
+  "description": "冬季软水机与燃用：改造260元+排水改造180元+报装220元=660元起、封顶980元，按改造+缴费+报装三段办妥冬季软水机手续。",
+  "source_batch": "biz-P33h",
+  "tier": "quality",
+  "version": "2.0.0"
+ }
+]
