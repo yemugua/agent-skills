@@ -294050,5 +294050,59 @@
   "source_batch": "biz-P33c",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-pa-chong-shou-cang",
+  "category": "home",
+  "name": "冬季家庭爬宠箱收纳",
+  "description": "冬季家庭爬宠箱收纳自查：自查85元+保温垫48元+收纳架60元+月度垫材15元=208元总投入，教按自查保温收纳三步把爬宠箱收拾到可过冬状态。",
+  "source_batch": "biz-P33d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-pa-chong-yu-ce-yue",
+  "category": "home",
+  "name": "家庭爬宠箱与预算",
+  "description": "家庭爬宠箱用品预算与改造花费：用品215元+改造288元=503元，教按用品清单和改造项目逐项算钱，避免冬季临时加购超支。",
+  "source_batch": "biz-P33d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-pa-chong-yu-ce-yue",
+  "category": "home",
+  "name": "冬季爬宠箱与预算",
+  "description": "冬季爬宠箱改造预算：改造336元+用品108元+人工160元=604元起、封顶652元，教按改造用品人工三栏算越冬总账。",
+  "source_batch": "biz-P33d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "pa-chong-yu-yu-ce-yue",
+  "category": "home",
+  "name": "爬宠箱燃用与预算",
+  "description": "爬宠箱取暖燃用预算：保养66元+通风44元+保温76元=186元，教按保养通风保温三栏算取暖设备运行账。",
+  "source_batch": "biz-P33d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-pa-chong-an-quan",
+  "category": "home",
+  "name": "家庭爬宠箱安全",
+  "description": "家庭爬宠箱安全自查：稳固156元+报警98元+防逃58元=312元，教按稳固报警防逃三步排查，一次到位。",
+  "source_batch": "biz-P33d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-pa-chong-yu-yu-ce",
+  "category": "home",
+  "name": "冬季爬宠箱与燃用",
+  "description": "冬季爬宠箱改造缴费报装预算：改造352元+缴费135元+报装300至560元=787元起、上限1047元，教按改造缴费报装三步算钱。",
+  "source_batch": "biz-P33d",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
