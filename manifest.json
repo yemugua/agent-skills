@@ -297127,5 +297127,53 @@
   "description": "含水量判定法+阴干vs暴晒品质+发霉报废临界",
   "tier": "quality",
   "source_batch": "biz-P35v"
+ },
+ {
+  "slug": "niandu-mubiao-fenjie-gongshi",
+  "category": "career",
+  "name": "年度目标分解公式",
+  "description": "SMART改写模板+月度里程碑表+进度偏差预警",
+  "tier": "quality",
+  "source_batch": "biz-P35w"
+ },
+ {
+  "slug": "xiguan-yangcheng-daka-jihua",
+  "category": "career",
+  "name": "习惯养成本计划",
+  "description": "21天启动+66天固化阶梯表+打卡工具成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P35w"
+ },
+ {
+  "slug": "zhoubao-kuaisu-xiezuo-muban",
+  "category": "career",
+  "name": "周报快速写作模板",
+  "description": "三段式结构表+量化数据句式+耗时压缩算例",
+  "tier": "quality",
+  "source_batch": "biz-P35w"
+ },
+ {
+  "slug": "shijian-kuaitong-fenpei",
+  "category": "career",
+  "name": "时间块分配法",
+  "description": "精力曲线匹配公式+深度工作时段表+碎片时间利用算例",
+  "tier": "quality",
+  "source_batch": "biz-P35w"
+ },
+ {
+  "slug": "meiri-sanjian-shi-qingdan",
+  "category": "career",
+  "name": "每日三件事清单",
+  "description": "优先级排序法+完成率统计+超载预警红线",
+  "tier": "quality",
+  "source_batch": "biz-P35w"
+ },
+ {
+  "slug": "gongju-gongneng-yusuan",
+  "category": "career",
+  "name": "效率工具选型预算",
+  "description": "免费vs付费功能对比表+年订阅成本算例+工具栈精简法",
+  "tier": "quality",
+  "source_batch": "biz-P35w"
  }
 ]
