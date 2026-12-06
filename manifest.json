@@ -300097,5 +300097,60 @@
   "description": "金领期限+再就业申报+续算规则算例",
   "tier": "quality",
   "source_batch": "biz-P38e"
+
+ },
+ {
+  "slug": "dong-ji-ka-fei-bao-yang",
+  "category": "home",
+  "name": "冬季家庭咖啡机保养",
+  "description": "冬前咖啡机自查：水箱除垢剂35元+冲煮头清洁刷18元+水箱密封圈26元=79元冬前保养包，自查一次搞定水箱与冲煮头",
+  "source_batch": "biz-P33q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-ka-fei-yu-ce-yue",
+  "category": "home",
+  "name": "家庭咖啡机与预算",
+  "description": "家庭咖啡机用品预算：中端主机899元+磨豆机259元+清洁套装89元+插座改造150元=1297元首年总账，预算一表算清",
+  "source_batch": "biz-P33q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-ka-fei-yu-ce-yue",
+  "category": "home",
+  "name": "冬季咖啡机与预算",
+  "description": "冬季咖啡机改造预算：明装专线220元+冬季配件包75元+人工130元=425元起、封顶560元，改造花费一表算清",
+  "source_batch": "biz-P33q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ka-fei-yu-yu-ce-yue",
+  "category": "home",
+  "name": "咖啡机燃用与预算",
+  "description": "咖啡机燃用预算：除垢剂32元/季+电费增量40元/年+清洁滤网15元=87元/季，保养除垢能耗一表算清",
+  "source_batch": "biz-P33q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-ka-fei-an-quan",
+  "category": "home",
+  "name": "家庭咖啡机安全",
+  "description": "家庭咖啡机安全自查：防烫护套39元+防干烧报警器68元+接液托盘24元=131元安全三件套，防烫防干烧防渗漏一次到位",
+  "source_batch": "biz-P33q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-ka-fei-yu-yu-ce",
+  "category": "home",
+  "name": "冬季咖啡机与燃用",
+  "description": "冬季咖啡机改造：电路改造260元+电费预存缴费120元+报装手续70元=450元起、封顶580元，改造缴费报装一表算清",
+  "source_batch": "biz-P33q",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
