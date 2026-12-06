@@ -288980,5 +288980,59 @@
   "source_batch": "biz-P29o",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dian-ya-li-guo-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "电压力锅国补申领与计算",
+  "description": "电压力锅国补申领资质、三档选购、补贴计算要点与客服话术，附算例。",
+  "source_batch": "biz-P29p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "po-bi-ji-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "破壁机国补申领与比价",
+  "description": "破壁机国补申领、三档比价、补贴计算要点与客服话术，附算例。",
+  "source_batch": "biz-P29p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "kong-qi-zha-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "空气炸锅国补申领与流程",
+  "description": "空气炸锅国补申领五步流程、三档选购、补贴算例与客服话术。",
+  "source_batch": "biz-P29p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "mian-bao-ji-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "面包机国补申领与计算",
+  "description": "面包机国补申领资质、三档选购、补贴计算要点与客服话术，附算例。",
+  "source_batch": "biz-P29p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ka-fei-ji-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "咖啡机国补申领与比价",
+  "description": "咖啡机国补申领、三档比价、补贴计算要点与客服话术，附算例。",
+  "source_batch": "biz-P29p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dian-dong-ya-chuang-guobu-shenbao-yu-liucheng",
+  "category": "life",
+  "name": "电动牙刷国补申领与流程",
+  "description": "电动牙刷国补申领五步流程、三档选购、补贴算例与客服话术。",
+  "source_batch": "biz-P29p",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
