@@ -292004,5 +292004,59 @@
   "source_batch": "biz-P31s",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-ran-qi-an-quan",
+  "category": "home",
+  "name": "冬季家庭燃气安全：冬季燃气自查与软管老化报警器排查",
+  "description": "冬季入睡前按燃气自查清单排查软管老化与报警器安装位置，算出更换花费，一次建立家庭燃气安全底线。",
+  "source_batch": "biz-P31t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-ran-qi-yu-ce-yue",
+  "category": "home",
+  "name": "家庭燃气与预算：燃气费账单解读与阶梯节能",
+  "description": "按燃气账单核对阶梯气价与抄表周期，算出月度燃气费预算，一次建立家庭燃气账本。",
+  "source_batch": "biz-P31t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-ran-qi-yu-ce-yue",
+  "category": "home",
+  "name": "冬季燃气与预算：冬季用气账单与阶梯节能账",
+  "description": "冬季取暖用气激增时按账单核对阶梯加价与节能改造，算出冬季燃气预算，一次压降取暖燃气费。",
+  "source_batch": "biz-P31t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ran-qi-yu-ce-yue-yu-ce",
+  "category": "home",
+  "name": "燃气预算与燃用：燃气灶具、软管与灶具安检",
+  "description": "按灶具安全标准核对灶具年限、熄火保护与软管状态，算出换灶与软管花费，一次完成灶具安检。",
+  "source_batch": "biz-P31t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-ran-qi-an-quan",
+  "category": "home",
+  "name": "家庭燃气安全：燃气泄漏应急与报警处置",
+  "description": "燃气泄漏按应急四步处置：关阀、开窗、撤离、报警，算出应急演练与报警器投入，一次建立泄漏自处能力。",
+  "source_batch": "biz-P31t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-ran-qi-yu-yu-ce",
+  "category": "home",
+  "name": "冬季燃气与燃用：燃气表、缴费与报装",
+  "description": "按燃气表类型核对抄表缴费渠道与报装流程，算出报装接驳与预存花费，一次办妥燃气表用管。",
+  "source_batch": "biz-P31t",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
