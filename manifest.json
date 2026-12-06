@@ -295352,4 +295352,59 @@
   "tier": "quality",
   "source_batch": "biz-P34o"
  }
+,
+ {
+  "slug": "dong-ji-mian-bao-bao-yang",
+  "category": "home",
+  "name": "冬季家庭面包机保养",
+  "description": "冬季家庭面包机保养自查：食品级密封圈38元+揉面缸涂层检查布24元+烤管清洁毛刷16元=78元冬前保养包，教你自查揉面缸、烤管与温控，冬前一次保养到位。",
+  "tier": "quality",
+  "source_batch": "biz-P33n",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-mian-bao-yu-ce-yue",
+  "category": "home",
+  "name": "家庭面包机与预算",
+  "description": "家庭面包机用品预算：中端主机329元+备用揉面缸65元+厨房插座改造95元=489元首年总账，教你列面包机用品清单与改造花费，钱花在哪一目了然。",
+  "tier": "quality",
+  "source_batch": "biz-P33n",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-mian-bao-yu-ce-yue",
+  "category": "home",
+  "name": "冬季面包机与预算",
+  "description": "冬季面包机改造预算：明装专线140元+冬季配件包58元+人工105元=303元起、封顶385元，教你列冬季改造清单与配件人工花费，一笔笔算清。",
+  "tier": "quality",
+  "source_batch": "biz-P33n",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "mian-bao-yu-yu-ce-yue",
+  "category": "home",
+  "name": "面包机燃用与预算",
+  "description": "面包机燃用与预算：换搅拌桨48元+冬春季电费增量52元/年+散热清灰22元=122元/年起，教你算清日常燃用成本，年年不糊涂。",
+  "tier": "quality",
+  "source_batch": "biz-P33n",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-mian-bao-an-quan",
+  "category": "home",
+  "name": "家庭面包机安全",
+  "description": "家庭面包机安全自查：防烫隔热垫36元+防干烧报警器44元+接液托盘21元=101元安全包，教你自查防烫、报警与散热，安全过冬。",
+  "tier": "quality",
+  "source_batch": "biz-P33n",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-mian-bao-yu-yu-ce",
+  "category": "home",
+  "name": "冬季面包机与燃用",
+  "description": "冬季面包机与燃用：电路改造158元+电费预存缴费75元+报装手续50元=283元起、封顶360元，教你列冬季燃用三笔账，改造缴费报装一次办清。",
+  "tier": "quality",
+  "source_batch": "biz-P33n",
+  "version": "2.0.0"
+ }
 ]
