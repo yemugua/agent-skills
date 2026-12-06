@@ -300001,5 +300001,53 @@
   "description": "流程确认+风格沟通+加价陷阱算例",
   "tier": "quality",
   "source_batch": "biz-P38c"
+ },
+ {
+  "slug": "zixingche-tongqin-che-xing-xuangou",
+  "category": "travel",
+  "name": "自行车通勤车型选购",
+  "description": "通勤车型对比+防盗配置+购车回本算例",
+  "tier": "quality",
+  "source_batch": "biz-P38d"
+ },
+ {
+  "slug": "dianche-tongqin-hegui-shangpai",
+  "category": "travel",
+  "name": "电瓶车通勤合规上牌",
+  "description": "新国标参数+上牌流程+罚没风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P38d"
+ },
+ {
+  "slug": "tongqin-toukui-dai-yong-hongxian",
+  "category": "travel",
+  "name": "通勤头盔佩戴红线",
+  "description": "3C认证识别+更换周期+事故代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P38d"
+ },
+ {
+  "slug": "gongjiaoka-yueshao-youhui-celue",
+  "category": "travel",
+  "name": "公交卡月烧优惠策略",
+  "description": "月票 vs 单程+换乘优惠+办卡成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P38d"
+ },
+ {
+  "slug": "ditie-huancheng-luxian-guihua",
+  "category": "travel",
+  "name": "地铁换乘路线规划",
+  "description": "换乘最少原则+错峰车厢+通勤时长算例",
+  "tier": "quality",
+  "source_batch": "biz-P38d"
+ },
+ {
+  "slug": "tongqin-fangshi-chengben-bijia",
+  "category": "travel",
+  "name": "通勤方式成本比价",
+  "description": "五种方式对比+时间价值折算+换乘临界点算例",
+  "tier": "quality",
+  "source_batch": "biz-P38d"
  }
 ]
