@@ -290114,5 +290114,59 @@
   "source_batch": "biz-P30j",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-ba-guan-qi-guobu-shenbao-yu-jisuan",
+  "category": "health",
+  "name": "智能拔罐器国补申领与计算",
+  "description": "智能拔罐器国补申领资格核验、15%补贴金额计算与到手价拆解，一单算清省多少。",
+  "source_batch": "biz-P30k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-gua-sha-ban-guobu-shenbao-yu-bijia",
+  "category": "health",
+  "name": "智能刮痧板国补申领与比价",
+  "description": "智能刮痧板国补申领与跨渠道比价，同款三平台价差一表看清再下单。",
+  "source_batch": "biz-P30k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-ai-jiu-tie-guobu-shenbao-yu-liucheng",
+  "category": "health",
+  "name": "智能艾灸贴国补申领与流程",
+  "description": "智能艾灸贴国补申领五步流程，从实名领资格到下单抵扣一次走完。",
+  "source_batch": "biz-P30k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-re-fu-tie-guobu-shenbao-yu-jisuan",
+  "category": "health",
+  "name": "智能热敷贴国补申领与计算",
+  "description": "智能热敷贴国补申领资格自查、补贴金额公式与多档算例，算到元再下单。",
+  "source_batch": "biz-P30k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-ba-huo-guan-guobu-shenbao-yu-bijia",
+  "category": "health",
+  "name": "智能拔火罐国补申领与比价",
+  "description": "智能拔火罐国补申领后四渠道比价，到手价差与避坑清单一次拉齐。",
+  "source_batch": "biz-P30k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-zu-liao-pen-guobu-shenbao-yu-liucheng",
+  "category": "health",
+  "name": "智能足疗盆国补申领与流程",
+  "description": "智能足疗盆国补申领四步流程与到手价算例，老人使用安全清单附后。",
+  "source_batch": "biz-P30k",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
