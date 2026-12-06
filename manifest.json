@@ -295107,5 +295107,45 @@
   "description": "初次滑雪预算核算：可执行表/公式+精确金额算例+合规红线，一次使用即见效。",
   "tier": "quality",
   "source_batch": "biz-P34l"
+ },
+ {
+  "slug": "weishengsu-d-jianche-panduan",
+  "category": "health",
+  "name": "维生素D检测判断",
+  "description": "维生素D缺乏症状自查表、检测必要性分级与补充剂vs晒太阳成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P34m"
+ },
+ {
+  "slug": "fubu-bchao-jiancha-jieguo",
+  "category": "health",
+  "name": "腹部B超结果解读",
+  "description": "腹部B超常见异常术语表、需复检/需就医分级与随访周期表",
+  "tier": "quality",
+  "source_batch": "biz-P34m"
+ },
+ {
+  "slug": "jiazhuangxian-gongneng-jiancha",
+  "category": "health",
+  "name": "甲状腺功能检查解读",
+  "description": "TSH/T3/T4指标含义表、桥本/甲亢甲减处理边界与复查周期",
+  "tier": "quality",
+  "source_batch": "biz-P34m"
+ },
+ {
+  "slug": "youmen-luogan-ceshi-liucheng",
+  "category": "health",
+  "name": "幽门螺杆菌检测流程",
+  "description": "幽门螺杆菌吹气vs粪便抗原对比、阳性处理路径与家庭分餐预防",
+  "tier": "quality",
+  "source_batch": "biz-P34m"
+ },
+ {
+  "slug": "xueya-ji-jiashi-shiyong",
+  "category": "health",
+  "name": "血压计家用测量规范",
+  "description": "血压计家用测量时间/姿势标准表、袖带选型与自测记录模板",
+  "tier": "quality",
+  "source_batch": "biz-P34m"
  }
 ]
