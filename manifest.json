@@ -299167,5 +299167,53 @@
   "description": "密封圈浮球选购、水箱漏水排查与自修成本算例",
   "tier": "quality",
   "source_batch": "biz-P37l"
+ },
+ {
+  "slug": "chunji-guomin-yufang-celue",
+  "category": "health",
+  "name": "春季过敏预防策略",
+  "description": "花粉浓度预报用法+外出防护+症状升级就医线",
+  "tier": "quality",
+  "source_batch": "biz-P37m"
+ },
+ {
+  "slug": "biyan-xibi-biaozhun-shiyong",
+  "category": "health",
+  "name": "鼻炎洗鼻标准使用",
+  "description": "洗鼻器选型+盐水浓度+频次红线",
+  "tier": "quality",
+  "source_batch": "biz-P37m"
+ },
+ {
+  "slug": "shizhen-huanji-baoyang-guizhe",
+  "category": "health",
+  "name": "湿疹换季保养规则",
+  "description": "保湿剂选择+洗澡水温红线+激素药膏边界",
+  "tier": "quality",
+  "source_batch": "biz-P37m"
+ },
+ {
+  "slug": "liuxu-fanghu-shijian-gonglue",
+  "category": "health",
+  "name": "柳絮防护时段攻略",
+  "description": "高峰时段表+口罩选型+归家清洁流程",
+  "tier": "quality",
+  "source_batch": "biz-P37m"
+ },
+ {
+  "slug": "ji-shai-huanji-huli-shijianbiao",
+  "category": "health",
+  "name": "换季皮肤护理时间表",
+  "description": "季节护肤切换节点+产品替换法+省钱算例",
+  "tier": "quality",
+  "source_batch": "biz-P37m"
+ },
+ {
+  "slug": "yao-wu-guomin-yingji-chuli",
+  "category": "health",
+  "name": "药物过敏应急处理",
+  "description": "皮试意义+过敏症状分级+急诊指征",
+  "tier": "quality",
+  "source_batch": "biz-P37m"
  }
 ]
