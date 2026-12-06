@@ -289682,5 +289682,59 @@
   "source_batch": "biz-P30b",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-ran-qi-reshui-qi-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能燃气热水器国补申领与计算",
+  "description": "智能燃气热水器国补申领条件、补贴公式与到手价算例，帮你算清能省多少钱、怎么申领不被坑",
+  "source_batch": "biz-P30c",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-kong-qi-neng-reshui-qi-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能空气能热水器国补申领与比价",
+  "description": "智能空气能热水器国补申领规则、10年电费比价表与补贴算例，帮你选对容量、算准到手价",
+  "source_batch": "biz-P30c",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-tai-shang-xiao-chu-bao-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能台上小厨宝国补申领与流程",
+  "description": "智能台上小厨宝国补申领条件、补贴算例与五步流程，租房与老厨房一次搞定冬日热水",
+  "source_batch": "biz-P30c",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-tai-xia-xiao-chu-bao-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能台下小厨宝国补申领与计算",
+  "description": "智能台下小厨宝国补申领条件、补贴公式与逐元算例，帮你算清容量、功率和到手价",
+  "source_batch": "biz-P30c",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-ji-re-yin-shui-ji-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能即热饮水机国补申领与比价",
+  "description": "智能即热饮水机国补申领规则、三方案比价表与补贴算例，3秒出热水到底值不值",
+  "source_batch": "biz-P30c",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-cha-yi-ji-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能茶艺机国补申领与流程",
+  "description": "智能茶艺机国补申领流程、补贴算例与冲泡参数模板，爱茶人一次配齐全自动茶席",
+  "source_batch": "biz-P30c",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
