@@ -289358,5 +289358,59 @@
   "source_batch": "biz-P29v",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-xie-gui-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能鞋柜国补申领与比价",
+  "description": "智能鞋柜国补申领资格判断、补贴金额计算与跨平台比价实操指南。",
+  "source_batch": "biz-P29w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-chuang-tou-gui-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能床头柜国补申领与流程",
+  "description": "智能床头柜国补申领流程、材料清单与补贴到账核对实操指南。",
+  "source_batch": "biz-P29w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-fen-wei-deng-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能氛围灯国补申领与计算",
+  "description": "智能氛围灯国补申领资格、补贴金额计算与套装搭配实操指南。",
+  "source_batch": "biz-P29w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-xiang-xun-ji-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能香薰机国补申领与比价",
+  "description": "智能香薰机国补申领资格、补贴计算与跨平台比价实操指南。",
+  "source_batch": "biz-P29w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-mei-zhuang-jing-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能美妆镜国补申领与流程",
+  "description": "智能美妆镜国补申领流程、材料清单与补贴到账核对实操指南。",
+  "source_batch": "biz-P29w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "di-song-feng-xi-tong-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "地送风系统国补申领与计算",
+  "description": "地送风系统国补申领资格、补贴金额计算与安装验收实操指南。",
+  "source_batch": "biz-P29w",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
