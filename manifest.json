@@ -293030,5 +293030,59 @@
   "source_batch": "biz-P32l",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-mian-bei-bao-yang",
+  "category": "home",
+  "name": "冬季家庭棉被保养",
+  "description": "入冬前给全屋棉被做一次保养性自查：查被面、查被芯、查被套，防潮防虫一次办齐，全部勾选完成后能看出被芯受潮、螨虫滋生、霉变情况，供暖季前完成检查。",
+  "source_batch": "biz-P32m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-mian-bei-yu-ce-yue",
+  "category": "home",
+  "name": "家庭棉被与预算",
+  "description": "把家庭棉被的用品采购与改造花费拆成两张预算表逐项填数，用品按被套、晾晒网、收纳袋分类，改造按加棉翻新单列，算得出全年投入与单床分摊，供供暖季前一次性备齐。",
+  "source_batch": "biz-P32m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-mian-bei-yu-ce-yue",
+  "category": "home",
+  "name": "冬季棉被与预算",
+  "description": "把冬季棉被的改造、用品、人工三项拆账逐项填数，改造按翻新计、用品按被芯替换计、人工按上门拆洗重装计，算得出冬季总投入与每床分摊，供暖季前一次性备齐。",
+  "source_batch": "biz-P32m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "mian-bei-yu-yu-ce-yue",
+  "category": "home",
+  "name": "棉被燃用与预算",
+  "description": "把棉被的保养、通风、晾晒三项拆账逐项填数，保养按除螨喷剂计、通风按除湿盒计、晾晒按晾晒网计，算得出单次投入与全年频次成本，供暖季前一次备齐。",
+  "source_batch": "biz-P32m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-mian-bei-an-quan",
+  "category": "home",
+  "name": "家庭棉被安全",
+  "description": "把家庭棉被的安全自查拆成阻燃、报警两条线，阻燃按阻燃被套与阻燃处理计、报警按烟雾报警器计，算得出安全改造投入，供暖季前一次备齐。",
+  "source_batch": "biz-P32m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-mian-bei-yu-yu-ce",
+  "category": "home",
+  "name": "冬季棉被与燃用",
+  "description": "把冬季棉被的改造、缴费、报装三段手续拆账逐项填数，改造按翻新计、缴费按报装费预存计、报装按报装费计，算得出手续总账，供暖季前一次办齐。",
+  "source_batch": "biz-P32m",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
