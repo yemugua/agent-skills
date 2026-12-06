@@ -291086,5 +291086,59 @@
   "source_batch": "biz-P31b",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "yuan-dan-jia-qing-an-pai-yu-pin-jia",
+  "category": "travel",
+  "name": "元旦假期安排与拼假攻略",
+  "description": "元旦放假安排官方查询路径、拼假天数公式、请假成本账与审批话术，教用户把官方假期用年假拼成值得出行的长假。",
+  "source_batch": "biz-P31c",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "kua-nian-huo-dong-yu-bao-jia",
+  "category": "entertainment",
+  "name": "跨年活动预订与报价",
+  "description": "跨年活动类型比价、酒店跨年套餐拆解、散场拼车方案与演出票官方核验，教用户订得值、散场回得来、票是真的。",
+  "source_batch": "biz-P31c",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yuan-dan-chu-you-li-xian-xian-lu",
+  "category": "travel",
+  "name": "元旦短途出游线路",
+  "description": "高铁两小时圈选地逻辑、住宿联动比价与返程票衔接，教用户用一张高铁票串起元旦两日游，花钱花在刀刃上。",
+  "source_batch": "biz-P31c",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yuan-dan-ju-can-yu-nian-da-kai-men",
+  "category": "home",
+  "name": "元旦聚餐与年夜饭预备",
+  "description": "元旦家宴订餐厅话术、菜单预算表与年夜饭提前锁位方案，教用户一顿聚餐预算不超支，年夜饭位置先到先得。",
+  "source_batch": "biz-P31c",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yuan-dan-zhi-dang-yu-jia-jian-bao-jiang",
+  "category": "work",
+  "name": "元旦值班与加班费",
+  "description": "法定节假日三倍工资算例、调休选择规则与加班证据留存，教用户元旦加班钱算得清、休得对、证据留得住。",
+  "source_batch": "biz-P31c",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yuan-dan-kuai-di-ting-yun-yu-li-cai",
+  "category": "finance",
+  "name": "元旦快递停运与理财窗口",
+  "description": "快递停运时间倒推、年终奖到账理财窗口安排与大额取现预约，教用户年前寄件不压岁、年终的钱不躺平。",
+  "source_batch": "biz-P31c",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
