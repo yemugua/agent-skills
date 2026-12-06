@@ -291410,5 +291410,59 @@
   "source_batch": "biz-P31h",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "nian-hui-wu-li-yu-wu-lun",
+  "category": "family",
+  "name": "年会礼物与话题",
+  "description": "春节走亲访友的年会礼物预算分层与话题安全清单工具，用预算对照表、话题红绿灯和开场白模板，把送礼变成一次得体的表达。",
+  "source_batch": "biz-P31i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "qin-qi-jie-wai-yu-hui-ji",
+  "category": "family",
+  "name": "亲戚聚会与寒暄",
+  "description": "春节亲戚聚会的寒暄开场、辈分称呼与敬语对照表，用称呼速查表和开场白模板，把陌生变熟络、把冷场变热络。",
+  "source_batch": "biz-P31i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-jiao-li-yu-lun",
+  "category": "family",
+  "name": "家庭交流技巧",
+  "description": "家庭沟通的倾听技巧、分歧处理与家庭会议工具，用倾听三步法、分歧处理四步法和家庭会议模板，把争吵变成商量。",
+  "source_batch": "biz-P31i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "qin-qi-wen-hua-yu-shuo-fa",
+  "category": "family",
+  "name": "亲戚问话应对话术",
+  "description": "亲戚盘问式问话的应对话术、转移技巧与边界设定工具，用三句万能应对、转移话题三招和边界话术模板，把盘问变寒暄。",
+  "source_batch": "biz-P31i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "nian-hui-ji-hua-yu-zhu-ti",
+  "category": "family",
+  "name": "年会策划与主题",
+  "description": "公司年会的主题设计、流程编排与预算控制工具，用主题三要素、流程时间表和预算分块表，把年会办得热闹又不超支。",
+  "source_batch": "biz-P31i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-wen-juan-yu-qin-qi",
+  "category": "family",
+  "name": "家庭问卷与亲戚关系",
+  "description": "家庭问卷设计与亲戚关系图谱整理工具，用问卷设计四原则、关系图谱模板和信息整理表，把散乱亲戚信息变成一张图。",
+  "source_batch": "biz-P31i",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
