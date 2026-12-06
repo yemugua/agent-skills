@@ -292058,5 +292058,59 @@
   "source_batch": "biz-P31t",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-shui-nuan-an-quan",
+  "category": "home",
+  "name": "冬季家庭水暖安全：冬季水暖自查与水管老化漏水排查",
+  "description": "冬季入睡前按水暖自查清单排查分水器、软管老化与接口渗漏，算出更换花费，一次建立家庭水暖安全底线。",
+  "source_batch": "biz-P31u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-shui-nuan-yu-ce-yue",
+  "category": "home",
+  "name": "家庭水暖与预算：水费账单解读与阶梯节水账",
+  "description": "按水费账单核对阶梯水价与抄表周期，算出月度水费预算，一次建立家庭水暖账本。",
+  "source_batch": "biz-P31u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-shui-nuan-yu-ce-yue",
+  "category": "home",
+  "name": "冬季水暖与预算：冬季用水账单与阶梯节水账",
+  "description": "冬季取暖补水激增时按账单核对阶梯加价与节水改造，算出冬季用水预算，一次压降冬季水费。",
+  "source_batch": "biz-P31u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shui-nuan-yu-yu-ce-yue",
+  "category": "home",
+  "name": "水暖燃用与预算：热水器水管阀门与能效算账",
+  "description": "按热水器安检表核对水管、阀门与能效等级，算出换装与运行花费，一次完成热水器燃用安检。",
+  "source_batch": "biz-P31u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-shui-nuan-an-quan",
+  "category": "home",
+  "name": "家庭水暖安全：水暖漏水应急与关阀报警处置",
+  "description": "水暖漏水按应急四步处置：关阀、断电、报警、叫修，算出应急投入，一次建立漏水自处能力。",
+  "source_batch": "biz-P31u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-shui-nuan-yu-yu-ce",
+  "category": "home",
+  "name": "冬季水暖与燃用：水表缴费渠道与报装算账",
+  "description": "按水表类型核对抄表缴费渠道与报装流程，算出报装接驳与预存花费，一次办妥水暖燃用手续。",
+  "source_batch": "biz-P31u",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
