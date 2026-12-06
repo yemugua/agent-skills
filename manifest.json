@@ -294460,19 +294460,13 @@
   "version": "2.0.0"
  },
  {
-  "slug": "dong-ji-jing-hua-yu-yu-ce",
-  "category": "home",
-  "name": "冬季净水器与燃用",
-  "description": "冬季净水器与燃用：报装调试150元+防冻改造210元+水费增量54元=294元起、封顶520元，按改造+缴费+报装三段办妥冬季净水器手续。",
-  "source_batch": "biz-P33g",
-  "tier": "quality",
-  "version": "2.0.0",
   "slug": "pingding-jixue-chuli",
   "category": "home",
   "name": "平台积雪清理与责任划分",
   "description": "自清/物业清责任划分+融雪剂腐蚀伤害+摔伤追责取证",
+  "source_batch": "biz-P34d",
   "tier": "quality",
-  "source_batch": "biz-P34d"
+  "version": "2.0.0"
  },
  {
   "slug": "shuiguan-fangdong-taogci",
@@ -294561,4 +294555,5 @@
   "description": "磁吸vs普通门帘密封效果+装后室温提升与电费省算例",
   "tier": "quality",
   "source_batch": "biz-P34e"
- }]
+ }
+]
