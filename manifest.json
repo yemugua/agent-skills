@@ -300253,5 +300253,59 @@
   "description": "领养宠物首年开支清单+月度常态费+意外储备算例",
   "tier": "quality",
   "source_batch": "biz-P38f"
+ },
+ {
+  "slug": "dong-ji-dian-shui-bao-yang",
+  "category": "home",
+  "name": "冬季家庭电水壶保养",
+  "description": "冬季电水壶保养自查：壶底水垢清理+电源线检查+密封自查，除垢剂20元+除垢刷12元+密封圈8元=40元，一次保养管一冬。",
+  "source_batch": "biz-P33s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-dian-shui-yu-ce-yue",
+  "category": "home",
+  "name": "家庭电水壶与预算",
+  "description": "家庭电水壶用品预算：壶169元+除垢剂20元+收纳架25元=214元，加台面改造80元共294元，教你一次算清落地价。",
+  "source_batch": "biz-P33s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-dian-shui-yu-ce-yue",
+  "category": "home",
+  "name": "冬季电水壶与预算",
+  "description": "冬季电水壶改造预算：保温套38元+加长电源线28元+电工上门120元=186元，改造前先谈一口价。",
+  "source_batch": "biz-P33s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dian-shui-yu-yu-ce-yue",
+  "category": "home",
+  "name": "电水壶燃用与预算",
+  "description": "电水壶燃用成本：年除垢90元+年滤芯180元+年电费110元=380元/年，月均约32元，把能耗与耗材算成明账。",
+  "source_batch": "biz-P33s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-dian-shui-an-quan",
+  "category": "home",
+  "name": "家庭电水壶安全",
+  "description": "家庭电水壶安全配置：漏电保护插座59元+防滑隔热垫18元+备用电源线25元=102元，守住干烧与漏电两道防线。",
+  "source_batch": "biz-P33s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-dian-shui-yu-yu-ce",
+  "category": "home",
+  "name": "冬季电水壶与燃用",
+  "description": "冬季电水壶改造+缴费+报装：电路改造160元+报装工料费80元+材料45元=285元，另电费预存100元，报装前先核一口价。",
+  "source_batch": "biz-P33s",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
