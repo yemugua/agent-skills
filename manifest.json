@@ -292490,5 +292490,59 @@
   "source_batch": "biz-P32b",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-zhi-wu-an-quan",
+  "category": "home",
+  "name": "冬季家庭绿植安全",
+  "description": "入冬前给家里的绿植做一次安全自查：状态自查、防冻三查、防虫三招，照养护常识逐项打勾，把冻伤、烤伤、虫害三类冬季风险在降温前处理掉。",
+  "source_batch": "biz-P32c",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-zhi-wu-yu-ce-yue",
+  "category": "home",
+  "name": "家庭绿植与预算",
+  "description": "把家庭绿植的花销摊成一张可执行的预算表：土、肥、药按用量和单价算得出钱，再给补光灯、花架这类一次性改造花费单独立项，一次填表全年照着买。",
+  "source_batch": "biz-P32c",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-zhi-wu-yu-ce-yue",
+  "category": "home",
+  "name": "冬季绿植与预算",
+  "description": "入冬前给绿植做一次冬季改造预算：补光保温改造、材料用品、人工上门三段各算各的钱，分项拆账后再定总投入，一页表看清冬天要花多少。",
+  "source_batch": "biz-P32c",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-wu-yu-yu-ce-yue",
+  "category": "home",
+  "name": "绿植燃用与预算",
+  "description": "绿植要“用起来”才活得旺：摆放安全、光照、通风是使用绿植的三件燃用事，按安全位置、光照时长、通风频次三张表自查，冬天把绿植养出状态。",
+  "source_batch": "biz-P32c",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-zhi-wu-an-quan",
+  "category": "home",
+  "name": "家庭绿植安全",
+  "description": "家庭绿植安全的核心是防误食：有毒绿植清单核对、儿童宠物隔离摆放、应急处理三步，照清单自查，把误食风险在出事之前处理掉。",
+  "source_batch": "biz-P32c",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-zhi-wu-yu-yu-ce",
+  "category": "home",
+  "name": "冬季绿植与燃用",
+  "description": "冬季绿植燃用的最后一道手续是改造加缴费加报装：补光保温改造、上门养护缴费、智能浇水器报装，三段手续各有一张核对表，入冬前按顺序办完。",
+  "source_batch": "biz-P32c",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
