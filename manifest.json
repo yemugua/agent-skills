@@ -297901,5 +297901,53 @@
   "description": "测量时间点表+波动范围判定+控糖目标算例，含就医边界",
   "tier": "quality",
   "source_batch": "biz-P36l"
+ },
+ {
+  "slug": "yeban-shuimian-buzhu-fa",
+  "category": "career",
+  "name": "夜班睡眠补足法",
+  "description": "夜班后白天睡眠环境改造+分段睡法+补眠时长算例",
+  "tier": "quality",
+  "source_batch": "biz-P36m"
+ },
+ {
+  "slug": "yeban-yinshi-baochang-guizhe",
+  "category": "career",
+  "name": "夜班饮食保障规则",
+  "description": "夜班加餐时间表+提神饮品边界+热量控制算例",
+  "tier": "quality",
+  "source_batch": "biz-P36m"
+ },
+ {
+  "slug": "yeban-anzhi-celue",
+  "category": "career",
+  "name": "夜班安置策略",
+  "description": "凌晨通勤方式比价+紧急联络法+打车成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P36m"
+ },
+ {
+  "slug": "daoban-paiban-goutong-shiyi",
+  "category": "career",
+  "name": "倒班排班沟通事宜",
+  "description": "换班协商话术+排班表核对法+工时红线",
+  "tier": "quality",
+  "source_batch": "biz-P36m"
+ },
+ {
+  "slug": "yeban-gongzuo-gangwei-bijia",
+  "category": "career",
+  "name": "夜班岗位比价",
+  "description": "夜班类型薪资对比+津贴算例+健康代价权衡",
+  "tier": "quality",
+  "source_batch": "biz-P36m"
+ },
+ {
+  "slug": "yeban-jiazheng-baozhang-hongxian",
+  "category": "career",
+  "name": "夜班家政保障红线",
+  "description": "夜班费法规底线+离职赔偿情形+合同审查清单",
+  "tier": "quality",
+  "source_batch": "biz-P36m"
  }
 ]
