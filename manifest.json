@@ -294807,5 +294807,53 @@
   "source_batch": "biz-P33i",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "maoliang-chucun-fangchao",
+  "category": "pet",
+  "name": "猫粮狗粮储藏防潮",
+  "description": "开封后保鲜期对照表、储粮桶vs原袋成本算例、霉变判定红线",
+  "tier": "quality",
+  "source_batch": "biz-P34i"
+ },
+ {
+  "slug": "chongwu-dongji-shiwu-liang",
+  "category": "pet",
+  "name": "宠物冬季食量调整",
+  "description": "按活动量分档喂量调整表、RER×系数热量公式、发胖与胰腺炎风险红线",
+  "tier": "quality",
+  "source_batch": "biz-P34i"
+ },
+ {
+  "slug": "liugou-dongji-shijian",
+  "category": "pet",
+  "name": "冬季遛狗时间窗口",
+  "description": "气温分档出门表、短鼻犬低温临界、爪垫冻伤自查五步",
+  "tier": "quality",
+  "source_batch": "biz-P34i"
+ },
+ {
+  "slug": "chongwu-zhuadian-huzhang",
+  "category": "pet",
+  "name": "宠物爪垫冬季护理",
+  "description": "融雪剂化学灼伤风险对照、遛后洗爪三步流程、护爪膏vs凡士林成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P34i"
+ },
+ {
+  "slug": "chongwu-nuanwo-dianre",
+  "category": "pet",
+  "name": "宠物电热窝使用安全",
+  "description": "功率与低温烫伤临界表、定时插座设置模板、劣质产品起火红线清单",
+  "tier": "quality",
+  "source_batch": "biz-P34i"
+ },
+ {
+  "slug": "mao-he-shui-liang-jisuan",
+  "category": "pet",
+  "name": "猫冬季饮水量核算",
+  "description": "按体重日需水公式、饮水机vs水碗对比、公猫尿闭风险自查红线",
+  "tier": "quality",
+  "source_batch": "biz-P34i"
  }
 ]
