@@ -299563,5 +299563,53 @@
   "description": "尺码留余+鞋底软硬+换鞋频率算例",
   "tier": "quality",
   "source_batch": "biz-P37t"
+ },
+ {
+  "slug": "zhensi-yuntang-wendu-hongxian",
+  "category": "home",
+  "name": "真丝熨烫温度红线",
+  "description": "真丝熨烫温度对照表、垫布手法与烫坏代价算例，一条温度线守住千元衣",
+  "tier": "quality",
+  "source_batch": "biz-P37u"
+ },
+ {
+  "slug": "guadangji-shuigou-qingli-zhouqi",
+  "category": "home",
+  "name": "挂烫机水垢清理周期",
+  "description": "挂烫机除垢剂用法、清洗频次与维修成本算例，按周期清垢比换机划算",
+  "tier": "quality",
+  "source_batch": "biz-P37u"
+ },
+ {
+  "slug": "yuntang-dian-xuangou-bijia",
+  "category": "home",
+  "name": "熨烫垫选购比价",
+  "description": "垫布材质对比、烫衣板稳定度选购与购置算例，一次配齐不超 80 元",
+  "tier": "quality",
+  "source_batch": "biz-P37u"
+ },
+ {
+  "slug": "yiwu-quqiu-gongju-bijia",
+  "category": "home",
+  "name": "衣物去球工具比价",
+  "description": "毛球修剪器与剃刀、胶带对比，面料适应性表与工具成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P37u"
+ },
+ {
+  "slug": "zengsh-shiyao-guizhe",
+  "category": "home",
+  "name": "衬衫熨烫顺序规则",
+  "description": "衬衫熨烫部位顺序图、领口手法与时间效率算例，一件 6 分钟熨完",
+  "tier": "quality",
+  "source_batch": "biz-P37u"
+ },
+ {
+  "slug": "zhenshi-hangzhu-yunshu-guizhe",
+  "category": "home",
+  "name": "真丝晾挂收纳规则",
+  "description": "真丝晾晒方式、收纳折叠红线与变形代价算例，一条晾法守住垂坠版型",
+  "tier": "quality",
+  "source_batch": "biz-P37u"
  }
 ]
