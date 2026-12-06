@@ -298675,5 +298675,53 @@
   "description": "哑铃/弹力带/踏步机投入对照+闲置率考量+组合购置算例",
   "tier": "quality",
   "source_batch": "biz-P37b"
+ },
+ {
+  "slug": "hunyan-shijian-paiwan-liucheng",
+  "category": "family",
+  "name": "婚宴时间排期流程",
+  "description": "吉日选择法+酒店档期锁定+提前量算例",
+  "tier": "quality",
+  "source_batch": "biz-P37c"
+ },
+ {
+  "slug": "jiehun-yusuan-fenxiang-gongshi",
+  "category": "family",
+  "name": "结婚预算分配公式",
+  "description": "大类占比表+超支预警线+砍项优先级算例",
+  "tier": "quality",
+  "source_batch": "biz-P37c"
+ },
+ {
+  "slug": "hunpin-gongying-bijia-qiaomen",
+  "category": "family",
+  "name": "婚品供应商比价窍门",
+  "description": "四金/喜糖/请柬比价法+批量谈价+踩雷红线",
+  "tier": "quality",
+  "source_batch": "biz-P37c"
+ },
+ {
+  "slug": "hunli-siyi-yaoji-hongxian",
+  "category": "family",
+  "name": "婚礼私仪邀寄红线",
+  "description": "宾客名单分级+随礼台账+漏邀风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P37c"
+ },
+ {
+  "slug": "xinren-hunli-dangtian-shijianbiao",
+  "category": "family",
+  "name": "新人婚礼当天时间表",
+  "description": "分钟级流程轴+人员分工表+应急预备算例",
+  "tier": "quality",
+  "source_batch": "biz-P37c"
+ },
+ {
+  "slug": "hunli-huitie-shoufa-guizhe",
+  "category": "family",
+  "name": "婚礼回帖收发规则",
+  "description": "请柬回执统计法+席位确认+爽约临界算例",
+  "tier": "quality",
+  "source_batch": "biz-P37c"
  }
 ]
