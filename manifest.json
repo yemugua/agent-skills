@@ -289466,5 +289466,59 @@
   "source_batch": "biz-P29x",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-ma-tong-gai-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能马桶盖国补申领与计算",
+  "description": "智能马桶盖国补申领资格核对、补贴公式与实付算例，含坑距选型与客服确认话术。",
+  "source_batch": "biz-P29y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-xi-wu-wu-li-hu-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能衣物护理机国补申领与比价",
+  "description": "智能衣物护理机国补申领与三档比价，按到手价公式横向对比选对价位段。",
+  "source_batch": "biz-P29y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-cha-yu-chuang-ro-bot-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能擦窗机器人国补申领与流程",
+  "description": "智能擦窗机器人国补申领五步流程，含目录核查、安全作业与补贴到账要点。",
+  "source_batch": "biz-P29y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-ge-cao-ro-bot-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能割草机器人国补申领与计算",
+  "description": "智能割草机器人国补申领资格核查、补贴计算公式与庭院适配算例。",
+  "source_batch": "biz-P29y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-yong-chi-qing-jie-ro-bot-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能泳池清洁机器人国补申领与比价",
+  "description": "智能泳池清洁机器人国补目录核查与三档价位比价，含防水等级匹配算例。",
+  "source_batch": "biz-P29y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-xi-di-ro-bot-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能洗地机器人国补申领与流程",
+  "description": "智能洗地机器人国补申领五步流程，含补贴公式算例与滚刷耗材长期账。",
+  "source_batch": "biz-P29y",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
