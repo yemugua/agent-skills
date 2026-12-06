@@ -297271,5 +297271,53 @@
   "description": "成人与儿童就医体温阈值表+危险信号清单+夜间就诊安排算例",
   "tier": "quality",
   "source_batch": "biz-P35y"
+ },
+ {
+  "slug": "qingjieji-zizhi-peibi-anquan",
+  "category": "home",
+  "name": "清洁剂自制安全配比",
+  "description": "小苏打/白醋/柠檬酸适用表面速查表+绝对禁止混用组合红线+自制清洁剂月成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P35z"
+ },
+ {
+  "slug": "chufang-youwu-shendu-qingjie",
+  "category": "home",
+  "name": "厨房油污深度清洁",
+  "description": "重油污分型处理步骤表+工具选择对照+请人vs自己成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P35z"
+ },
+ {
+  "slug": "weiyu-shuigou-mo-fangfa",
+  "category": "home",
+  "name": "浴室水垢清除方法",
+  "description": "酸碱除垢剂对照表+密封条损伤红线+分场景耗时算例",
+  "tier": "quality",
+  "source_batch": "biz-P35z"
+ },
+ {
+  "slug": "chumanyi-shiyong-pinlv",
+  "category": "home",
+  "name": "除螨仪使用频次",
+  "description": "床品分区频率表+效果验证法+仪器价位算例",
+  "tier": "quality",
+  "source_batch": "biz-P35z"
+ },
+ {
+  "slug": "xidiji-shiyong-changjing-duibi",
+  "category": "home",
+  "name": "洗地机使用场景对比",
+  "description": "硬质地毯分区适用表+耗材月费+手拖vs洗地机决策算例",
+  "tier": "quality",
+  "source_batch": "biz-P35z"
+ },
+ {
+  "slug": "jiaju-dageng-xunhuan-jihua",
+  "category": "home",
+  "name": "家居大扫除循环计划",
+  "description": "12个月分区月历表+分区验收标准+钟点工vs自己做时薪算例",
+  "tier": "quality",
+  "source_batch": "biz-P35z"
  }
 ]
