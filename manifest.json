@@ -296839,5 +296839,53 @@
   "description": "热量饱腹对照表+单人餐成本算例+备菜时序",
   "tier": "quality",
   "source_batch": "biz-P35p"
+ },
+ {
+  "slug": "maoliang-bijia-danwei-danjia",
+  "category": "pet",
+  "name": "猫粮比价单位单价",
+  "description": "每公斤蛋白成本公式+月喂量算例+进口vs国产临界点，比价先看单位单价再看蛋白成本。",
+  "tier": "quality",
+  "source_batch": "biz-P35q"
+ },
+ {
+  "slug": "gougou-shuaya-qicai",
+  "category": "pet",
+  "name": "狗狗刷牙器具",
+  "description": "牙膏指套频率表+牙结石就医成本算例+两周训练步骤。",
+  "tier": "quality",
+  "source_batch": "biz-P35q"
+ },
+ {
+  "slug": "chongwu-nianjian-xiangmu-yusuan",
+  "category": "pet",
+  "name": "宠物年检项目预算",
+  "description": "分龄体检项目表+价格区间+漏检风险红线算例。",
+  "tier": "quality",
+  "source_batch": "biz-P35q"
+ },
+ {
+  "slug": "gouliang-peibi-liangbiao",
+  "category": "pet",
+  "name": "狗粮配比量表",
+  "description": "按体重喂量公式+活动量修正+月粮费算例。",
+  "tier": "quality",
+  "source_batch": "biz-P35q"
+ },
+ {
+  "slug": "maoyinshuiji-shiyong-bijia",
+  "category": "pet",
+  "name": "猫饮水机使用比价",
+  "description": "流动水vs静态水饮水量对比+滤芯月成本算例+尿路急症红线。",
+  "tier": "quality",
+  "source_batch": "biz-P35q"
+ },
+ {
+  "slug": "chongwu-songyang-shicai-bijia",
+  "category": "pet",
+  "name": "宠物送养寄样比价",
+  "description": "寄养/上门喂养/宠物店价差表+春节寄养溢价算例+考察清单。",
+  "tier": "quality",
+  "source_batch": "biz-P35q"
  }
 ]
