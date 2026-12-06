@@ -290492,5 +290492,59 @@
   "source_batch": "biz-P30q",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chun-jie-fan-cheng-cuo-jian-xian-cheng-yun",
+  "category": "travel",
+  "name": "春节返程错峰出行",
+  "description": "返程高峰日对照表与错峰一天省下的时间与金钱账，自驾与高铁衔接要点，一次规划避开人潮。",
+  "source_batch": "biz-P30r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chun-jie-dian-ying-piao-bijia",
+  "category": "entertainment",
+  "name": "春节档电影票比价",
+  "description": "春节档票价结构拆解（服务费、会员、兑换券）与 IMAX 普通厅价差对照、退改规则，一次比价省下真金白银。",
+  "source_batch": "biz-P30r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chun-jie-yu-le-chang-suo-yu-yuding",
+  "category": "entertainment",
+  "name": "春节娱乐场所预订",
+  "description": "春节密室剧本杀 KTV 溢价幅度与预订定金条款拆解，人数凑单话术模板，一次订对不花冤枉钱。",
+  "source_batch": "biz-P30r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chun-jie-wen-su-biao-yan-zhi-nan",
+  "category": "entertainment",
+  "name": "春节民俗表演观赏指南",
+  "description": "免费与收费场次区分、人流错峰时段与安全站位选择，看一场不挤不踩的民俗表演。",
+  "source_batch": "biz-P30r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chun-jie-gong-jiao-yin-shi-xun-wen",
+  "category": "travel",
+  "name": "春节公交地铁延时查询",
+  "description": "官方查询路径、末班车边界与返程衔接方案，晚会散场也能安全到家。",
+  "source_batch": "biz-P30r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "guo-nian-shang-cai-shou-cang-yu-chu-li",
+  "category": "home",
+  "name": "春节剩菜收纳与处理",
+  "description": "冷藏分层保存表、复热安全温度与分装冷冻账本，年夜饭剩菜不浪费不中毒。",
+  "source_batch": "biz-P30r",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
