@@ -296695,5 +296695,53 @@
   "description": "不同部位禁食憋尿规则表+漏准备重检成本算例",
   "tier": "quality",
   "source_batch": "biz-P35m"
+ },
+ {
+  "slug": "kuaidi-supei-liucheng-shijian",
+  "category": "life",
+  "name": "快递索赔流程时限",
+  "description": "丢件/破损分项受理时限表+举证材料清单+赔付金额公式",
+  "tier": "quality",
+  "source_batch": "biz-P35n"
+ },
+ {
+  "slug": "baojia-e-xuanze-gongshi",
+  "category": "life",
+  "name": "保价额选择公式",
+  "description": "保价费率表+不保价赔付上限红线+高价值物品算例",
+  "tier": "quality",
+  "source_batch": "biz-P35n"
+ },
+ {
+  "slug": "jijian-qudao-shixiao-duibi",
+  "category": "life",
+  "name": "寄件渠道时效对比",
+  "description": "各快递时效价格表+次日达vs隔日达价差+加急费算例",
+  "tier": "quality",
+  "source_batch": "biz-P35n"
+ },
+ {
+  "slug": "cainiao-yizhan-qujian-guize",
+  "category": "life",
+  "name": "菜鸟驿站取件规则",
+  "description": "免费存放天数+超期退回红线+代取件授权流程",
+  "tier": "quality",
+  "source_batch": "biz-P35n"
+ },
+ {
+  "slug": "kuaidigui-shifei-hongxian",
+  "category": "life",
+  "name": "快递柜超费红线",
+  "description": "免费时长表+超时计费规则+拒放入设置步骤",
+  "tier": "quality",
+  "source_batch": "biz-P35n"
+ },
+ {
+  "slug": "daiji-kuaidi-jiangli-celue",
+  "category": "life",
+  "name": "寄快递优惠策略",
+  "description": "平台券/月卡/寄件比价表+单件均省算例+月寄量临界",
+  "tier": "quality",
+  "source_batch": "biz-P35n"
  }
 ]
