@@ -295195,60 +295195,6 @@
   "version": "2.0.0"
  },
  {
-  "slug": "dong-ji-su-nai-bao-yang",
-  "category": "home",
-  "name": "冬季家庭酸奶机保养",
-  "description": "冬季家庭酸奶机保养自查：食品级密封圈32元+内胆清洁刷15元+发酵温度计28元=75元冬前保养包，教你自查内胆、密封圈与恒温温控，冬前一次保养到位。",
-  "tier": "quality",
-  "source_batch": "biz-P33m",
-  "version": "2.0.0"
- },
- {
-  "slug": "jia-ting-su-nai-yu-ce-yue",
-  "category": "home",
-  "name": "家庭酸奶机与预算",
-  "description": "家庭酸奶机用品预算：中端主机199元+备用玻璃胆55元+插座改造86元=340元首年总账，教你列酸奶机用品清单与改造花费，钱花得明白。",
-  "tier": "quality",
-  "source_batch": "biz-P33m",
-  "version": "2.0.0"
- },
- {
-  "slug": "dong-ji-su-nai-yu-ce-yue",
-  "category": "home",
-  "name": "冬季酸奶机与预算",
-  "description": "冬季酸奶机改造预算：明装专线120元+配件包48元+人工90元=258元起、封顶320元，教你列冬季改造清单与配件人工花费，一笔笔算清。",
-  "tier": "quality",
-  "source_batch": "biz-P33m",
-  "version": "2.0.0"
- },
- {
-  "slug": "su-nai-yu-yu-ce-yue",
-  "category": "home",
-  "name": "酸奶机燃用与预算",
-  "description": "酸奶机燃用与预算：换胆62元+电费增量45元/年+废水处理18元=125元/年起，教你算清日常燃用成本，年年不糊涂。",
-  "tier": "quality",
-  "source_batch": "biz-P33m",
-  "version": "2.0.0"
- },
- {
-  "slug": "jia-ting-su-nai-an-quan",
-  "category": "home",
-  "name": "家庭酸奶机安全",
-  "description": "家庭酸奶机安全自查：防干烧报警器42元+温控备件26元+接液托盘19元=87元安全包，教你自查防干烧、报警与温控，安全过冬。",
-  "tier": "quality",
-  "source_batch": "biz-P33m",
-  "version": "2.0.0"
- },
- {
-  "slug": "dong-ji-su-nai-yu-yu-ce",
-  "category": "home",
-  "name": "冬季酸奶机与燃用",
-  "description": "冬季酸奶机与燃用：电路改造135元+电费预存60元+报装手续40元=235元起、封顶310元，教你列冬季燃用三笔账，改造缴费报装一次办清。",
-  "tier": "quality",
-  "source_batch": "biz-P33m",
-  "version": "2.0.0"
- },
- {
   "slug": "xueya-ji-jiashi-shiyong",
   "category": "health",
   "name": "血压计家用测量规范",
@@ -295303,5 +295249,107 @@
   "description": "试纸单价×测量频次年成本公式+测量时间点表，算清一年花多少钱、哪些测一次就够。",
   "tier": "quality",
   "source_batch": "biz-P34n"
+ },
+ {
+  "slug": "dong-ji-su-nai-bao-yang",
+  "category": "home",
+  "name": "冬季家庭酸奶机保养",
+  "description": "冬季家庭酸奶机保养自查：食品级密封圈32元+内胆清洁刷15元+发酵温度计28元=75元冬前保养包，教你自查内胆、密封圈与恒温温控，冬前一次保养到位。",
+  "tier": "quality",
+  "source_batch": "biz-P33m",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-su-nai-yu-ce-yue",
+  "category": "home",
+  "name": "家庭酸奶机与预算",
+  "description": "家庭酸奶机用品预算：中端主机199元+备用玻璃胆55元+插座改造86元=340元首年总账，教你列酸奶机用品清单与改造花费，钱花得明白。",
+  "tier": "quality",
+  "source_batch": "biz-P33m",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-su-nai-yu-ce-yue",
+  "category": "home",
+  "name": "冬季酸奶机与预算",
+  "description": "冬季酸奶机改造预算：明装专线120元+配件包48元+人工90元=258元起、封顶320元，教你列冬季改造清单与配件人工花费，一笔笔算清。",
+  "tier": "quality",
+  "source_batch": "biz-P33m",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "su-nai-yu-yu-ce-yue",
+  "category": "home",
+  "name": "酸奶机燃用与预算",
+  "description": "酸奶机燃用与预算：换胆62元+电费增量45元/年+废水处理18元=125元/年起，教你算清日常燃用成本，年年不糊涂。",
+  "tier": "quality",
+  "source_batch": "biz-P33m",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-su-nai-an-quan",
+  "category": "home",
+  "name": "家庭酸奶机安全",
+  "description": "家庭酸奶机安全自查：防干烧报警器42元+温控备件26元+接液托盘19元=87元安全包，教你自查防干烧、报警与温控，安全过冬。",
+  "tier": "quality",
+  "source_batch": "biz-P33m",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-su-nai-yu-yu-ce",
+  "category": "home",
+  "name": "冬季酸奶机与燃用",
+  "description": "冬季酸奶机与燃用：电路改造135元+电费预存60元+报装手续40元=235元起、封顶310元，教你列冬季燃用三笔账，改造缴费报装一次办清。",
+  "tier": "quality",
+  "source_batch": "biz-P33m",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "pingyou-cailiao-zhengli",
+  "category": "career",
+  "name": "年终评优材料整理",
+  "description": "量化成果公式+证据链归档模板+评委关注点排序",
+  "tier": "quality",
+  "source_batch": "biz-P34o"
+ },
+ {
+  "slug": "jixiao-jiemian-yingdui",
+  "category": "career",
+  "name": "绩效面谈应对",
+  "description": "评级争议申诉话术+改进目标设定模板+低评级影响量算",
+  "tier": "quality",
+  "source_batch": "biz-P34o"
+ },
+ {
+  "slug": "nianhui-jiemuchoubei",
+  "category": "career",
+  "name": "年会节目筹备",
+  "description": "排练时间轴+低成本道具清单+节目时长红线",
+  "tier": "quality",
+  "source_batch": "biz-P34o"
+ },
+ {
+  "slug": "zhichang-nianmo-panwu",
+  "category": "career",
+  "name": "职场年末盘点",
+  "description": "年度成果清单模板+技能缺口评估+明年计划拆解公式",
+  "tier": "quality",
+  "source_batch": "biz-P34o"
+ },
+ {
+  "slug": "nianzhongjiang-jishui-duibi",
+  "category": "career",
+  "name": "年终奖单独计税vs并入综合",
+  "description": "两种计税算式对比+临界点查表+选错多缴算例",
+  "tier": "quality",
+  "source_batch": "biz-P34o"
+ },
+ {
+  "slug": "nianmo-tiaoxin-tanpan",
+  "category": "career",
+  "name": "年末调薪谈判时机",
+  "description": "奖金发放前后谈利弊+证据准备清单+期望值锚定公式",
+  "tier": "quality",
+  "source_batch": "biz-P34o"
  }
 ]
