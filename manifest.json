@@ -295513,5 +295513,53 @@
   "tier": "quality",
   "source_batch": "biz-P33p",
   "version": "2.0.0"
+ },
+ {
+  "slug": "baowenhu-baochi-shijian",
+  "category": "home",
+  "name": "保温壶保温时效实测",
+  "description": "不同档位保温时长表+壶口密封老化判断+更换周期成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P34p"
+ },
+ {
+  "slug": "menshaohu-shiyong-shipu",
+  "category": "home",
+  "name": "焖烧壶使用食谱",
+  "description": "预加热步骤+适合焖煮食材表+带饭 vs 外购热食月成本对比",
+  "tier": "quality",
+  "source_batch": "biz-P34p"
+ },
+ {
+  "slug": "hongzao-jiangcha-peibi",
+  "category": "home",
+  "name": "红枣姜茶配比",
+  "description": "驱寒场景用量公式+糖分控制红线+自制 vs 成品茶包成本对比",
+  "tier": "quality",
+  "source_batch": "biz-P34p"
+ },
+ {
+  "slug": "fengmi-youzi-cha-zizhi",
+  "category": "home",
+  "name": "蜂蜜柚子茶自制",
+  "description": "糖渍比例公式+保存期限表+自制 vs 瓶装成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P34p"
+ },
+ {
+  "slug": "redian-yueshang-jisuan",
+  "category": "home",
+  "name": "养生壶热饮月账",
+  "description": "功率×时长电费公式+多种热饮成本排序表+加糖频次控量",
+  "tier": "quality",
+  "source_batch": "biz-P34p"
+ },
+ {
+  "slug": "chaihu-chabao-baowen",
+  "category": "home",
+  "name": "茶壶茶保保温选择",
+  "description": "材质保温差对比表+焖泡 vs 煮茶风味差异+置办预算组合",
+  "tier": "quality",
+  "source_batch": "biz-P34p"
  }
 ]
