@@ -288926,5 +288926,59 @@
   "source_batch": "biz-P29n",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "xi-wan-ji-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "洗碗机国补申领与计算",
+  "description": "洗碗机国补申领五步流程、补贴计算与下单避坑要点，附算例和客服话术。",
+  "source_batch": "biz-P29o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "gan-yi-ji-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "干衣机国补申领与比价",
+  "description": "干衣机国补申领与三档比价、补贴计算要点，附算例和客服话术。",
+  "source_batch": "biz-P29o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xi-gan-tao-zhuang-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "洗烘套装国补申领与流程",
+  "description": "洗烘套装国补申领五步流程、补贴计算与分单要点，附算例和客服话术。",
+  "source_batch": "biz-P29o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhong-yang-kongtiao-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "中央空调国补申领与计算",
+  "description": "中央空调国补申领计算、分系统补贴与安装避坑要点，附算例和客服话术。",
+  "source_batch": "biz-P29o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xinfeng-xi-tong-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "新风系统国补申领与比价",
+  "description": "新风系统国补申领与壁挂/中央比价、补贴计算要点，附算例和客服话术。",
+  "source_batch": "biz-P29o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ai-jian-shen-qi-cai-guobu-shenbao-yu-liucheng",
+  "category": "life",
+  "name": "健身器材国补申领与流程",
+  "description": "健身器材国补申领五步流程、补贴计算与下单避坑要点，附算例和客服话术。",
+  "source_batch": "biz-P29o",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
