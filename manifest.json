@@ -298525,5 +298525,53 @@
   "description": "燃气热水器安全使用：燃气热水器安全的三个硬指标：通风、年限、检修。通风要求：烟道式/强排式热水器必须安装在通风处，浴室内…",
   "tier": "quality",
   "source_batch": "biz-P36y"
+ },
+ {
+  "slug": "xiwanji-rongliang-bijia-xuangou",
+  "category": "home",
+  "name": "洗碗机容量比价选购",
+  "description": "套数-家庭人数对照+安装条件+耗水电成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P36z"
+ },
+ {
+  "slug": "xiwanji-lanjia-baifang-guizhe",
+  "category": "home",
+  "name": "洗碗机篮架摆放规则",
+  "description": "上下篮分区图+朝向要求+洗不净排查法",
+  "tier": "quality",
+  "source_batch": "biz-P36z"
+ },
+ {
+  "slug": "xiwanji-haocai-taocan-bijia",
+  "category": "home",
+  "name": "洗碗机耗材套餐比价",
+  "description": "洗碗块/粉/凝珠单价表+软水盐用量+耗材年成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P36z"
+ },
+ {
+  "slug": "xiwanji-lvwang-qingxi-zhouqi",
+  "category": "home",
+  "name": "洗碗机滤网清洗周期",
+  "description": "滤网拆洗步骤+异味根因+维修 vs 自清算例",
+  "tier": "quality",
+  "source_batch": "biz-P36z"
+ },
+ {
+  "slug": "shouxi-vs-jixi-chengben",
+  "category": "home",
+  "name": "手洗 vs 机洗成本",
+  "description": "水电时长对比表+健康度对比+临界套数算例",
+  "tier": "quality",
+  "source_batch": "biz-P36z"
+ },
+ {
+  "slug": "xiwanji-ganzao-shuiyin-fangzhi",
+  "category": "home",
+  "name": "洗碗机烘干水渍防治",
+  "description": "烘干模式对比+亮碟剂用法+存放留门算例",
+  "tier": "quality",
+  "source_batch": "biz-P36z"
  }
 ]
