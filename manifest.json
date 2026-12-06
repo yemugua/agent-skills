@@ -292166,5 +292166,59 @@
   "source_batch": "biz-P31v",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-guan-dao-fang-dong",
+  "category": "home",
+  "name": "冬季家庭管道防冻：管道自查+包裹保温+滴水防冻三步法",
+  "description": "按管道自查清单找出裸露与迎风管道，用保温材料包裹并留滴水防冻开关，算出保温材料花费，一夜排查全家用管防冻。",
+  "source_batch": "biz-P31w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-guan-dao-yu-ce-yue",
+  "category": "home",
+  "name": "家庭管道与预算：防冻材料预算表+改造花费对照",
+  "description": "按防冻材料预算表逐项备料，对照明装改管花费，给出先保温后改造的分步投入方案，一次算清家庭管道防冻账。",
+  "source_batch": "biz-P31w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-guan-dao-yu-ce-yue",
+  "category": "home",
+  "name": "冬季管道与预算：防冻改造材料+人工分项算账",
+  "description": "把冬季防冻改造拆成材料与人工两本账，按米计价复核报价，给出包工包料与自购材料的比价方案。",
+  "source_batch": "biz-P31w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "guan-dao-yu-yu-ce-yue",
+  "category": "home",
+  "name": "管道燃用与预算：阀门更换+水表防冻+防冻带配置",
+  "description": "按阀门、水表、防冻带三件套核对家庭管道燃用设施，算出更换与防护花费，一次配齐冬季管道燃用三件套。",
+  "source_batch": "biz-P31w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-guan-dao-an-quan",
+  "category": "home",
+  "name": "家庭管道安全：冻裂应急四步+关阀+报警配置",
+  "description": "按冻裂应急四步（关阀、断水、报警、求助）配置家庭管道安全包，算出应急包与维修花费，一次备好管道应急。",
+  "source_batch": "biz-P31w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-guan-dao-yu-yu-ce",
+  "category": "home",
+  "name": "冬季管道与燃用：管道改造+缴费+报装流程账",
+  "description": "按管道改造、缴费渠道、报装流程三张清单核对冬季管道燃用手续，算出改造与报装花费，一次办妥不欠账。",
+  "source_batch": "biz-P31w",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
