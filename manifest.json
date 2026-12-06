@@ -296545,5 +296545,53 @@
   "description": "止咳对症分级表+蒸vs炖差异+食材成本算例",
   "tier": "quality",
   "source_batch": "biz-P35j"
+ },
+ {
+  "slug": "suiping-xian-goumai-jisuan",
+  "category": "life",
+  "name": "碎屏险购买核算",
+  "description": "官方 vs 第三方保费表+维修价对照+出险临界点算例",
+  "tier": "quality",
+  "source_batch": "biz-P35k"
+ },
+ {
+  "slug": "shouji-dianchi-genghuan-bijia",
+  "category": "life",
+  "name": "手机电池更换比价",
+  "description": "健康度换机公式+官方/第三方价格表+换机 vs 换电池临界",
+  "tier": "quality",
+  "source_batch": "biz-P35k"
+ },
+ {
+  "slug": "shuju-xian-chongdiantou-anquan",
+  "category": "life",
+  "name": "数据线充电头安全",
+  "description": "功率匹配公式+山寨风险红线+认证线材价格算例",
+  "tier": "quality",
+  "source_batch": "biz-P35k"
+ },
+ {
+  "slug": "sanfang-weixiu-bijia-juece",
+  "category": "life",
+  "name": "第三方维修比价",
+  "description": "常见故障报价表+偷换件识别法+官方售后价差算例",
+  "tier": "quality",
+  "source_batch": "biz-P35k"
+ },
+ {
+  "slug": "shouji-huanxin-tanshi-shiji",
+  "category": "life",
+  "name": "手机换新时机",
+  "description": "发布周期价降曲线+以旧换新补贴算例+持有成本临界",
+  "tier": "quality",
+  "source_batch": "biz-P35k"
+ },
+ {
+  "slug": "jiushouji-dijia-celue",
+  "category": "life",
+  "name": "旧手机抵价策略",
+  "description": "平台回收价对比表+数据清除步骤+变卖渠道价差算例",
+  "tier": "quality",
+  "source_batch": "biz-P35k"
  }
 ]
