@@ -292868,5 +292868,59 @@
   "source_batch": "biz-P32i",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-sha-fa-bao-yang",
+  "category": "home",
+  "name": "冬季家庭沙发保养",
+  "description": "入冬前给全屋沙发做一次保养性自查：查坐垫、查框架、查布套皮面，防潮防裂一次办齐，全部勾选完成后能看出沙发塌陷、干裂、螨虫滋生情况，供暖季前完成检查。",
+  "source_batch": "biz-P32j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-sha-fa-yu-ce-yue",
+  "category": "home",
+  "name": "家庭沙发与预算",
+  "description": "把家庭沙发的用品采购预算与旧沙发改造花费一次算清：用品按频次算、改造按件数算，勾选完成后小钱大钱一笔平，不超支不漏项。",
+  "source_batch": "biz-P32j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-sha-fa-yu-ce-yue",
+  "category": "home",
+  "name": "冬季沙发与预算",
+  "description": "把冬季沙发的改造（加铺、换套、加防滑）、用品与人工一次算清：改造按件算、用品按次算、人工按项计，供暖前完成铺装，账目一笔平。",
+  "source_batch": "biz-P32j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "sha-fa-yu-yu-ce-yue",
+  "category": "home",
+  "name": "沙发燃用与预算",
+  "description": "把冬季燃气取暖与沙发保养一次算清：保养频次按周定、通风按次算、除湿按度算，勾选完成后省下的霉变清洗钱远大于投入。",
+  "source_batch": "biz-P32j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-sha-fa-an-quan",
+  "category": "home",
+  "name": "家庭沙发安全",
+  "description": "入冬前给全屋沙发做一次安全自查：查稳固、查防滑、查取暖距离、查燃气报警器，勾选完成后能看出沙发倾倒、滑动、取暖隐患，家庭沙发整个冬天安全。",
+  "source_batch": "biz-P32j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-sha-fa-yu-yu",
+  "category": "home",
+  "name": "冬季沙发与燃用",
+  "description": "入冬前把沙发改造、取暖缴费与取暖设备报装一次办清：改造按件算、缴费按当地供热口径核对、报装按项走官方流程，供暖前全部勾完，一站办齐。",
+  "source_batch": "biz-P32j",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
