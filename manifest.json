@@ -299809,5 +299809,53 @@
   "description": "费用结构占比+异动识别+下月预算调整算例",
   "tier": "quality",
   "source_batch": "biz-P37y"
+ },
+ {
+  "slug": "banjia-gongsi-bijia-hetong",
+  "category": "home",
+  "name": "搬家公司比价合同",
+  "description": "报价构成对比+隐性收费红线+合同条款算例",
+  "tier": "quality",
+  "source_batch": "biz-P37z"
+ },
+ {
+  "slug": "banjia-ri-cheng-dajian-liucheng",
+  "category": "home",
+  "name": "搬家日程搭建流程",
+  "description": "时间轴模板+打包进度+押金退返算例",
+  "tier": "quality",
+  "source_batch": "biz-P37z"
+ },
+ {
+  "slug": "yisuipin-dabao-hongxian",
+  "category": "home",
+  "name": "易碎品打包红线",
+  "description": "包裹标准+填充物选择+破损理赔算例",
+  "tier": "quality",
+  "source_batch": "biz-P37z"
+ },
+ {
+  "slug": "xinju-kaihuang-baojie-shunxu",
+  "category": "home",
+  "name": "新居开荒保洁顺序",
+  "description": "先上后下原则+重点区域+保洁花费算例",
+  "tier": "quality",
+  "source_batch": "biz-P37z"
+ },
+ {
+  "slug": "ruzhu-qi-shuizhuang-jie-guihua",
+  "category": "home",
+  "name": "入住启水装接规划",
+  "description": "水电气报装顺序+宽带预约+开通费用算例",
+  "tier": "quality",
+  "source_batch": "biz-P37z"
+ },
+ {
+  "slug": "banjia-wupin-qingdan-dabao-celue",
+  "category": "home",
+  "name": "搬家物品清单打包策略",
+  "description": "房间编号法+优先拆箱清单+缺件找回算例",
+  "tier": "quality",
+  "source_batch": "biz-P37z"
  }
 ]
