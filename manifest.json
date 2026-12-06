@@ -295459,5 +295459,59 @@
   "tier": "quality",
   "source_batch": "biz-P33o",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-shou-chi-bao-yang",
+  "category": "home",
+  "name": "冬季家庭手持料理棒保养",
+  "description": "冬前手持料理棒自查：刀头换新45元+机身清洁刷15元+杯体密封圈28元=88元保养包，自查一次搞定刀头与机身",
+  "tier": "quality",
+  "source_batch": "biz-P33p",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-shou-chi-yu-ce-yue",
+  "category": "home",
+  "name": "家庭手持料理棒与预算",
+  "description": "家庭手持料理棒用品预算：打蛋头39元+研磨杯65元+切碎杯88元=192元，备齐配件冬前改造一次到位",
+  "tier": "quality",
+  "source_batch": "biz-P33p",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-shou-chi-yu-ce-yue",
+  "category": "home",
+  "name": "冬季手持料理棒与预算",
+  "description": "冬季手持料理棒改造预算：改造套装120元+配件58元+人工80元=258元起、封顶320元，改造花费一表算清",
+  "tier": "quality",
+  "source_batch": "biz-P33p",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shou-chi-yu-yu-ce-yue",
+  "category": "home",
+  "name": "手持料理棒燃用与预算",
+  "description": "手持料理棒燃用预算：刀头更换42元+杯体密封26元+冬季电费15元=83元/季，保养换头能耗一表算清",
+  "tier": "quality",
+  "source_batch": "biz-P33p",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-shou-chi-an-quan",
+  "category": "home",
+  "name": "家庭手持料理棒安全",
+  "description": "家庭手持料理棒安全自查：防割护手22元+童锁提醒35元+防滑垫18元=75元，防割防烫防误触一次到位",
+  "tier": "quality",
+  "source_batch": "biz-P33p",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-shou-chi-yu-yu-ce",
+  "category": "home",
+  "name": "冬季手持料理棒与燃用",
+  "description": "冬季手持料理棒改造：改造135元+配件缴费60元+报装45元=240元起、封顶300元，改造缴费报装一表算清",
+  "tier": "quality",
+  "source_batch": "biz-P33p",
+  "version": "2.0.0"
  }
 ]
