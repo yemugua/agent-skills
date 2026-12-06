@@ -300205,5 +300205,53 @@
   "source_batch": "biz-P33r",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "lingyang-chongwu-jiankang-chabao-liucheng",
+  "category": "pet",
+  "name": "领养宠物健康查包流程",
+  "description": "领养宠物基础检查项+猫瘟筛查+隐性病费用算例",
+  "tier": "quality",
+  "source_batch": "biz-P38f"
+ },
+ {
+  "slug": "liulang-mao-weiyang-bianjie-guizhe",
+  "category": "pet",
+  "name": "流浪猫喂养边界规则",
+  "description": "流浪猫定点定量喂养+邻里冲突处理+TNR成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P38f"
+ },
+ {
+  "slug": "maozhua-shang-chuli-jiuyi-xian",
+  "category": "pet",
+  "name": "猫抓伤处理就医线",
+  "description": "猫抓伤伤口分级处理+疫苗接种时机+就医费用算例",
+  "tier": "quality",
+  "source_batch": "biz-P38f"
+ },
+ {
+  "slug": "lingyang-hou-guoying-qishu-celue",
+  "category": "pet",
+  "name": "领养后隔离过渡期策略",
+  "description": "领养后隔离天数+渐进接触节奏+应激处理算例",
+  "tier": "quality",
+  "source_batch": "biz-P38f"
+ },
+ {
+  "slug": "lao-mao-shiying-xinjia-celue",
+  "category": "pet",
+  "name": "老猫适应新家策略",
+  "description": "老猫搬新家房间圈定法+厕所定位+拒食应对算例",
+  "tier": "quality",
+  "source_batch": "biz-P38f"
+ },
+ {
+  "slug": "lingyang-chongwu-feiyong-yusuan",
+  "category": "pet",
+  "name": "领养宠物费用预算",
+  "description": "领养宠物首年开支清单+月度常态费+意外储备算例",
+  "tier": "quality",
+  "source_batch": "biz-P38f"
  }
 ]
