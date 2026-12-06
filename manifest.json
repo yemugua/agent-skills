@@ -295146,6 +295146,58 @@
   "name": "血压计家用测量规范",
   "description": "血压计家用测量时间/姿势标准表、袖带选型与自测记录模板",
   "tier": "quality",
-  "source_batch": "biz-P34m"
+  "source_batch": "biz-P34m",
+  "slug": "dong-ji-dian-dun-bao-yang",
+  "category": "home",
+  "name": "冬季家庭电炖锅保养",
+  "description": "冬季家庭电炖锅保养自查：硅胶锅盖垫圈45元+内胆釉面检查布26元+炖篮蒸架清洁刷18元=89元冬前保养包，教你自查锅盖扣合、内胆釉面与密封垫圈，冬前一次保养到位。",
+  "source_batch": "biz-P33l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-dian-dun-yu-ce-yue",
+  "category": "home",
+  "name": "家庭电炖锅与预算",
+  "description": "家庭电炖锅用品预算：中端主机399元+备用内胆88元+厨房插座改造150元=637元首年总账，按档位清单配主机与配件花费，钱花在哪一目了然。",
+  "source_batch": "biz-P33l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-dian-dun-yu-ce-yue",
+  "category": "home",
+  "name": "冬季电炖锅与预算",
+  "description": "冬季电炖锅改造预算：明装专线180元+慢炖配件包65元+人工120元=365元起、封顶460元，按改造+配件+人工分项拆账，冬季前装到位不冤枉钱。",
+  "source_batch": "biz-P33l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dian-dun-yu-yu-ce-yue",
+  "category": "home",
+  "name": "电炖锅燃用与预算",
+  "description": "电炖锅燃用与预算：换内胆96元+冬春季电费增量50元+汤渣废水处理23元=169元/年起，按换胆+电费+废水三段核算日常燃用成本。",
+  "source_batch": "biz-P33l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-dian-dun-an-quan",
+  "category": "home",
+  "name": "家庭电炖锅安全",
+  "description": "家庭电炖锅安全自查：防干烧报警器58元+温控旋钮备件32元+接液托盘25元=115元安全包，按防干烧+报警+接液三防线排查隐患。",
+  "source_batch": "biz-P33l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-dian-dun-yu-yu-ce",
+  "category": "home",
+  "name": "冬季电炖锅与燃用",
+  "description": "冬季电炖锅改造与燃用：电路改造165元+电费预存缴费100元+报装手续65元=330元起、封顶505元，按改造+缴费+报装三段办妥冬季手续。",
+  "source_batch": "biz-P33l",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
