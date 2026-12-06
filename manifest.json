@@ -299263,5 +299263,53 @@
   "description": "更换周期表+文具收纳+批量采购省钱算例",
   "tier": "quality",
   "source_batch": "biz-P37n"
+ },
+ {
+  "slug": "jia-ting-baoxian-shanwei-gongshi",
+  "category": "life",
+  "name": "家庭保险配置公式",
+  "description": "双十定律定预算、险种优先级排序、给全家算出该买什么保额多少钱的配置公式",
+  "tier": "quality",
+  "source_batch": "biz-P37o"
+ },
+ {
+  "slug": "baodan-nianjian-celie-liucheng",
+  "category": "life",
+  "name": "保单年检策略流程",
+  "description": "家庭保单年度体检：保障缺口排查表+续费日历+失效风险算例，一次年检防断保",
+  "tier": "quality",
+  "source_batch": "biz-P37o"
+ },
+ {
+  "slug": "youyueqi-tuixian-caozuo-fa",
+  "category": "life",
+  "name": "犹豫期退保操作法",
+  "description": "犹豫期天数规则+全额退保条件+损失计算算例，买错保险第一时间止损",
+  "tier": "quality",
+  "source_batch": "biz-P37o"
+ },
+ {
+  "slug": "lipeiziliao-banli-qingdan",
+  "category": "life",
+  "name": "理赔资料办理清单",
+  "description": "出险后理赔单证收集表+各环节时效红线+延期申诉算例，照单收集一次过审",
+  "tier": "quality",
+  "source_batch": "biz-P37o"
+ },
+ {
+  "slug": "baofei-zhanshou-yusuan-guizhe",
+  "category": "life",
+  "name": "保费占用预算规则",
+  "description": "保费收入比红线+缴费方式选择+断供代价算例，守住现金流不断保",
+  "tier": "quality",
+  "source_batch": "biz-P37o"
+ },
+ {
+  "slug": "sijia-yiwai-xian-bijia-xuangou",
+  "category": "life",
+  "name": "自驾意外险比价选购",
+  "description": "自驾出行意外险保障范围对照+单日/年度险价差+高频出行算例，买对不买贵",
+  "tier": "quality",
+  "source_batch": "biz-P37o"
  }
 ]
