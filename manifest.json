@@ -298429,5 +298429,53 @@
   "description": "美容服务项目对照、自购工具回本算例与美容频率决策",
   "tier": "quality",
   "source_batch": "biz-P36w"
+ },
+ {
+  "slug": "xiangce-beifen-shuang-fen-celue",
+  "category": "life",
+  "name": "相册备份双保险策略",
+  "description": "云+本地双副本法+备份周期表+丢失风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P36x"
+ },
+ {
+  "slug": "shouji-kongjian-zhanbi-paiming",
+  "category": "life",
+  "name": "手机空间占比排查",
+  "description": "存储分类排查表+大文件清理法+扩容 vs 清理算例",
+  "tier": "quality",
+  "source_batch": "biz-P36x"
+ },
+ {
+  "slug": "weixin-huancun-qingli-biaozhun",
+  "category": "life",
+  "name": "微信缓存清理标准",
+  "description": "缓存/聊天记录区分法+清理频次+误删红线",
+  "tier": "quality",
+  "source_batch": "biz-P36x"
+ },
+ {
+  "slug": "yunchu-huiyuan-bijia-xuangou",
+  "category": "life",
+  "name": "云存储会员比价选购",
+  "description": "各平台容量单价表+容量需求计算+免费额度利用",
+  "tier": "quality",
+  "source_batch": "biz-P36x"
+ },
+ {
+  "slug": "shouji-kaichang-jiasu-celue",
+  "category": "life",
+  "name": "手机卡顿加速策略",
+  "description": "后台应用管控表+动画设置法+换机临界算例",
+  "tier": "quality",
+  "source_batch": "biz-P36x"
+ },
+ {
+  "slug": "liao-tian-jilu-fenlei-cunfa",
+  "category": "life",
+  "name": "聊天记录分类存法",
+  "description": "重要记录导出法+迁移方法对照+丢失后悔成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P36x"
  }
 ]
