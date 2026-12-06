@@ -295621,5 +295621,53 @@
   "version": "2.0.0",
   "source_batch": "biz-P34q",
   "path": "life/yunmaofu-chongrong-hesuan"
+ },
+ {
+  "slug": "dianreshuidai-chongdian-anquan",
+  "category": "life",
+  "name": "电热水袋充电安全",
+  "description": "电热水袋（电暖宝）充电时长红线、鼓包报废判定、劣质电极式爆炸风险识别与选购价格算例",
+  "tier": "quality",
+  "source_batch": "biz-P34r"
+ },
+ {
+  "slug": "re-shuidai-guanshui-wendu",
+  "category": "life",
+  "name": "热水袋灌水温度",
+  "description": "热水袋灌水温度临界（80°C以下）、注水量八分满原理、排气与拧盖要点及烫伤后处置五步",
+  "tier": "quality",
+  "source_batch": "biz-P34r"
+ },
+ {
+  "slug": "shuiyi-xuangou-shuimian",
+  "category": "life",
+  "name": "睡衣面料与睡眠温度",
+  "description": "珊瑚绒/纯棉/法兰绒睡衣体感与保温对比表、过热影响入睡的温度临界、选码与洗护算例",
+  "tier": "quality",
+  "source_batch": "biz-P34r"
+ },
+ {
+  "slug": "chongdian-nuanshou-anquan",
+  "category": "life",
+  "name": "充电暖手宝使用",
+  "description": "充电暖手宝循环寿命表、漏液鼓包报废红线、暖手宝与热水袋的使用成本对比算例",
+  "tier": "quality",
+  "source_batch": "biz-P34r"
+ },
+ {
+  "slug": "shuidai-shouming-genghuan",
+  "category": "life",
+  "name": "热水袋寿命与更换",
+  "description": "热水袋橡胶老化裂纹自检表、更换周期标准、超期续用风险与维修/更换成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P34r"
+ },
+ {
+  "slug": "shuiqian-zuxu-shengwen",
+  "category": "life",
+  "name": "睡前足部升温法",
+  "description": "睡前泡脚水温时长表、厚袜辅助升温、足暖与入睡时长的实测验证法及过热红线",
+  "tier": "quality",
+  "source_batch": "biz-P34r"
  }
 ]
