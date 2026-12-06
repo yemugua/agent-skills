@@ -298969,5 +298969,53 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P37h"
+ },
+ {
+  "slug": "jiantou-goutong-canyutu",
+  "category": "life",
+  "name": "剪头沟通参考图",
+  "description": "发型术语对照+沟通话术+剪坏补救算例",
+  "tier": "quality",
+  "source_batch": "biz-P37i"
+ },
+ {
+  "slug": "ranfa-anquan-pishice-shi",
+  "category": "life",
+  "name": "染发安全皮试测试",
+  "description": "过敏测试步骤+敏感成分表+染后护理算例",
+  "tier": "quality",
+  "source_batch": "biz-P37i"
+ },
+ {
+  "slug": "xihu-yongpin-fenzhi-xuangou",
+  "category": "life",
+  "name": "洗护用品分质选购",
+  "description": "洗发水成分解读+硅油争议+年开销算例",
+  "tier": "quality",
+  "source_batch": "biz-P37i"
+ },
+ {
+  "slug": "famiao-shiyong-zhouqi-fa",
+  "category": "life",
+  "name": "发膜使用周期法",
+  "description": "发质分级对照+家庭vs店内价差+频率红线",
+  "tier": "quality",
+  "source_batch": "biz-P37i"
+ },
+ {
+  "slug": "shampu-cishu-shiying-guizhe",
+  "category": "life",
+  "name": "洗头次数适应规则",
+  "description": "发质-洗头频率表+水温红线+脱发焦虑算例",
+  "tier": "quality",
+  "source_batch": "biz-P37i"
+ },
+ {
+  "slug": "chuifeng-shangfa-hongxian",
+  "category": "life",
+  "name": "吹风机伤发红线",
+  "description": "温度距离参数+风嘴选择+护发精油算例",
+  "tier": "quality",
+  "source_batch": "biz-P37i"
  }
 ]
