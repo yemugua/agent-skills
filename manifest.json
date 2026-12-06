@@ -293300,5 +293300,53 @@
   "source_batch": "biz-P32p",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "yuxue-lumian-fangshuai",
+  "category": "travel",
+  "name": "雨雪路面防摔",
+  "description": "雨雪结冰路面行走防摔：小步幅企鹅步态、防滑鞋套与冰爪选择、摔倒时护腕护髋优先动作，含骨折治疗成本对比算例",
+  "tier": "quality",
+  "source_batch": "biz-P32p"
+ },
+ {
+  "slug": "yuxue-chuxing-zhuangbei",
+  "category": "travel",
+  "name": "雨雪出行装备清单",
+  "description": "雨雪冬季出行装备采购清单：防滑冰爪、伞骨等级、防水鞋面与普通鞋成本对比表，一次买齐不踩坑",
+  "tier": "quality",
+  "source_batch": "biz-P32p"
+ },
+ {
+  "slug": "dianping-dongye-yingji",
+  "category": "travel",
+  "name": "电动车冬季亏电应急",
+  "description": "电动车冬季亏电应急：仪表估算剩余续航里程法、推车/搭电/救援成本对比表与救援费用阶梯，含电话渠道",
+  "tier": "quality",
+  "source_batch": "biz-P32p"
+ },
+ {
+  "slug": "yuxue-jiashi-shache",
+  "category": "travel",
+  "name": "雨雪驾车刹车距离表",
+  "description": "雨雪驾车刹车距离公式与速查表：不同车速干燥/湿滑/结冰路面刹车距离对照，跟车距离倍数法则",
+  "tier": "quality",
+  "source_batch": "biz-P32p"
+ },
+ {
+  "slug": "yuxue-gongjiao-houche",
+  "category": "travel",
+  "name": "雨雪公交候车与换乘",
+  "description": "雨雪公交候车与换乘：延误查询渠道、候车保暖分区站位、挤车防摔要点，雨天迟到应对模板",
+  "tier": "quality",
+  "source_batch": "biz-P32p"
+ },
+ {
+  "slug": "dongji-yewan-tongqin",
+  "category": "travel",
+  "name": "冬季夜归通勤安全",
+  "description": "冬季夜归通勤安全：夜跑/下班暗路照明装备选型、结冰路段绕行地图标注法，含装备价格对比",
+  "tier": "quality",
+  "source_batch": "biz-P32p"
  }
 ]
