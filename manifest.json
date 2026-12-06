@@ -295247,5 +295247,61 @@
   "tier": "quality",
   "source_batch": "biz-P33m",
   "version": "2.0.0"
+ },
+ {
+  "slug": "xueya-ji-jiashi-shiyong",
+  "category": "health",
+  "name": "血压计家用测量规范",
+  "description": "血压计家用测量时间/姿势标准表、袖带选型与自测记录模板",
+  "tier": "quality",
+  "source_batch": "biz-P34m"
+ },
+ {
+  "slug": "kongfu-chouxue-zhunbei",
+  "category": "health",
+  "name": "空腹抽血准备清单",
+  "description": "禁食时长表+可饮水/禁食边界+药物停用分级表，按检查项目对号入座，一次看懂抽血前怎么吃怎么停药。",
+  "tier": "quality",
+  "source_batch": "biz-P34n"
+ },
+ {
+  "slug": "xuezhishe-xuagu-chun-sizhi",
+  "category": "health",
+  "name": "血脂四项（含载脂蛋白）解读",
+  "description": "总胆固醇/甘油三酯/LDL/HDL四项含义表+风险分级+饮食干预成本算例，拿报告5分钟算清自己该不该吃药。",
+  "tier": "quality",
+  "source_batch": "biz-P34n"
+ },
+ {
+  "slug": "niaosuan-pian-gao-yinshi",
+  "category": "health",
+  "name": "尿酸偏高饮食干预",
+  "description": "嘌呤含量分级表+降酸食物清单+复查周期与就医边界，照表吃饭三个月，少花冤枉钱降尿酸。",
+  "tier": "quality",
+  "source_batch": "biz-P34n"
+ },
+ {
+  "slug": "tijian-qian-tingyao-panduan",
+  "category": "health",
+  "name": "体检前停药判断",
+  "description": "可停/不可停药物分级表+漏服风险红线+医生沟通话术，体检前照表核对，不因停药出事也不因吃药白查。",
+  "tier": "quality",
+  "source_batch": "biz-P34n"
+ },
+ {
+  "slug": "fucha-jiadong-juece",
+  "category": "health",
+  "name": "复查加项决策",
+  "description": "按年龄/家族史加项清单+性价比排序+拒绝过度检查话术，体检加项前照表核对，一次加对不花冤枉钱。",
+  "tier": "quality",
+  "source_batch": "biz-P34n"
+ },
+ {
+  "slug": "xuetangyi-shiyong-jisuan",
+  "category": "health",
+  "name": "血糖仪使用与耗材账",
+  "description": "试纸单价×测量频次年成本公式+测量时间点表，算清一年花多少钱、哪些测一次就够。",
+  "tier": "quality",
+  "source_batch": "biz-P34n"
  }
 ]
