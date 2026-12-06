@@ -298285,5 +298285,53 @@
   "description": "证件有效期表+补办流程+过期风险算例",
   "tier": "quality",
   "source_batch": "biz-P36t"
+ },
+ {
+  "slug": "cailiao-jinchang-yanshou-qingdan",
+  "category": "home",
+  "name": "材料进场验收清单",
+  "description": "主材核对字段+以次充好识别+退换成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P36u"
+ },
+ {
+  "slug": "gongqi-yanqi-chufa-tiaokuan",
+  "category": "home",
+  "name": "工期延期触发条款",
+  "description": "延期认定标准+违约金公式+协商筹码算例",
+  "tier": "quality",
+  "source_batch": "biz-P36u"
+ },
+ {
+  "slug": "fukuan-jiedian-bijia-celue",
+  "category": "home",
+  "name": "付款节点把控策略",
+  "description": "分阶段付款比例表+尾款留存认例+预付红线",
+  "tier": "quality",
+  "source_batch": "biz-P36u"
+ },
+ {
+  "slug": "zhuangxiu-baoxian-riji-jilu",
+  "category": "home",
+  "name": "装修日志记录法",
+  "description": "每日拍照要点+变更单留存+纠纷证据算例",
+  "tier": "quality",
+  "source_batch": "biz-P36u"
+ },
+ {
+  "slug": "sheji-tu-zhiding-goutong-fa",
+  "category": "home",
+  "name": "设计图确认沟通法",
+  "description": "图纸核对清单+尺寸确认红线+返工成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P36u"
+ },
+ {
+  "slug": "weisheng-jian-bishui-yanshou",
+  "category": "home",
+  "name": "卫生间闭水验收",
+  "description": "闭水试验步骤+渗漏判定标准+返工代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P36u"
  }
 ]
