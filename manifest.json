@@ -289574,5 +289574,59 @@
   "source_batch": "biz-P29z",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-di-nuan-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能地暖国补申领与计算",
+  "description": "智能水地暖/电地暖国补申领条件、补贴公式与到手价算例，帮你算清能省多少钱、怎么申领不被坑",
+  "source_batch": "biz-P30a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-nuan-qi-fang-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能暖气片国补申领与比价",
+  "description": "智能暖气片国补申领规则、材质比价表与补贴算例，帮你选对材质、算准到手价",
+  "source_batch": "biz-P30a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-ti-jiao-xian-qu-shi-nuan-qi-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能踢脚线取暖器国补申领与流程",
+  "description": "智能踢脚线取暖器国补五步申领流程、补贴算例与退货规则，照做即可到账",
+  "source_batch": "biz-P30a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-shi-mo-xue-qu-shi-nuan-qi-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能石墨烯取暖器国补申领与计算",
+  "description": "智能石墨烯取暖器国补计算公式、多台算例与选购要点，算清到手价再下单",
+  "source_batch": "biz-P30a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-yu-feng-nuan-ba-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能风暖浴霸国补申领与比价",
+  "description": "智能风暖浴霸国补申领规则、功率比价表与补贴算例，帮你选对功率、算准到手价",
+  "source_batch": "biz-P30a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-shi-wai-nuan-shi-tong-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能室外暖饰筒国补申领与流程",
+  "description": "智能室外暖饰筒（取暖+照明一体）国补申领流程、算例与安全红线，照做即可到账",
+  "source_batch": "biz-P30a",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
