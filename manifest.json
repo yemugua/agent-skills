@@ -294909,5 +294909,53 @@
   "description": "按体重日需水公式、饮水机vs水碗对比、公猫尿闭风险自查红线",
   "tier": "quality",
   "source_batch": "biz-P34i"
+ },
+ {
+  "slug": "larou-lachang-xuangou",
+  "category": "home",
+  "name": "腊肉腊肠选购",
+  "description": "肥瘦比/晾干度判断表+亚硝酸盐超标风险+散装 vs 品牌算例",
+  "tier": "quality",
+  "source_batch": "biz-P34j"
+ },
+ {
+  "slug": "paocaitan-shiyong-jisuan",
+  "category": "home",
+  "name": "泡菜坛使用与成本",
+  "description": "盐水配比公式+生花处理法+自腌 vs 购买月成本对比",
+  "tier": "quality",
+  "source_batch": "biz-P34j"
+ },
+ {
+  "slug": "tangyuan-goumai-zhushi",
+  "category": "home",
+  "name": "汤圆选购与煮制",
+  "description": "冻裂/露馅判断表+含糖量差异+散装 vs 袋装算例",
+  "tier": "quality",
+  "source_batch": "biz-P34j"
+ },
+ {
+  "slug": "jiaozi-xian-pipei-bingdong",
+  "category": "home",
+  "name": "饺子馅调配与冻存",
+  "description": "荤素比例公式+包好冻存分装法+现包 vs 速冻成本对比",
+  "tier": "quality",
+  "source_batch": "biz-P34j"
+ },
+ {
+  "slug": "nianhuo-lihe-bijia",
+  "category": "home",
+  "name": "礼盒装年货比价",
+  "description": "单克折算公式+虚胖包装识别+直购 vs 礼盒算例",
+  "tier": "quality",
+  "source_batch": "biz-P34j"
+ },
+ {
+  "slug": "yancan-yanlizhi-panduan",
+  "category": "home",
+  "name": "腌腊食品盐分与健康量",
+  "description": "日摄入量计算式+高血压人群限量表+搭配解腻法",
+  "tier": "quality",
+  "source_batch": "biz-P34j"
  }
 ]
