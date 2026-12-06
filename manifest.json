@@ -289088,5 +289088,59 @@
   "source_batch": "biz-P29q",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "xue-ma-yi-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "按摩椅国补申领与计算",
+  "description": "按摩椅国补与地方补贴申领入口、补贴比例与实付金额计算，含算例与客服确认话术。",
+  "source_batch": "biz-P29r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xi-di-ji-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "洗地机国补申领与比价",
+  "description": "洗地机国补资格申领、三平台比价方法与补贴后到手价算例，可直接照抄比价话术。",
+  "source_batch": "biz-P29r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chu-man-yi-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "除螨仪国补申领与流程",
+  "description": "除螨仪国补资格查询、补贴申领五步流程与算例，附客服确认话术与凭证清单。",
+  "source_batch": "biz-P29r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "gua-tang-ji-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "挂烫机国补申领与计算",
+  "description": "挂烫机国补目录查询、补贴比例与到手价计算，含多件购买上限算例与客服话术。",
+  "source_batch": "biz-P29r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dian-dong-dai-bu-che-guobu-shenbao-yu-liucheng",
+  "category": "life",
+  "name": "电动代步车国补申领与流程",
+  "description": "电动代步车适老化辅具补贴申领全流程：目录确认、证件准备、定点机构购买与报销算例。",
+  "source_batch": "biz-P29r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ting-zheng-qi-guobu-shenbao-yu-bijia",
+  "category": "health",
+  "name": "助听器国补申领与比价",
+  "description": "助听器补贴通道查询、双耳验配比价方法与补贴算例，附验配资质与发票红线。",
+  "source_batch": "biz-P29r",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
