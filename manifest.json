@@ -289412,5 +289412,59 @@
   "source_batch": "biz-P29w",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-lin-shui-feng-ji-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能浴室暖风机国补申领与计算",
+  "description": "智能浴室暖风机国补申领与计算：能效核验、资格领取、补贴算例与安装红线。",
+  "source_batch": "biz-P29x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-jiao-chuang-qi-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能开窗器国补申领与流程",
+  "description": "智能开窗器国补申领与流程：目录核验、资格领取、五步流程与安装红线。",
+  "source_batch": "biz-P29x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-pai-qi-shan-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能排气扇国补申领与比价",
+  "description": "智能排气扇国补申领与比价：三渠道比价表、补贴叠加规则与算例。",
+  "source_batch": "biz-P29x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-lin-shui-yu-tang-niu-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能浴室镜柜国补申领与流程",
+  "description": "智能浴室镜柜国补申领与流程：量尺寸、领码、下单、安装、验收五步。",
+  "source_batch": "biz-P29x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-wei-yu-jiao-shu-niu-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能浴室取暖器国补申领与比价",
+  "description": "智能浴室取暖器国补申领与比价：三类取暖对比、渠道比价与算例。",
+  "source_batch": "biz-P29x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-wei-yu-shi-nang-yi-ti-ji-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能浴室暖衣一体机国补申领与计算",
+  "description": "智能浴室暖衣一体机国补申领与计算：补贴算例、全年电费账与安装红线。",
+  "source_batch": "biz-P29x",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
