@@ -299311,5 +299311,65 @@
   "description": "自驾出行意外险保障范围对照+单日/年度险价差+高频出行算例，买对不买贵",
   "tier": "quality",
   "source_batch": "biz-P37o"
+ },
+ {
+  "slug": "sijiantao-caizhi-bijia-xuangou",
+  "category": "home",
+  "name": "四件套材质比价选购",
+  "description": "支数含义+材质对比+套数成本算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P37p",
+  "path": "home/sijiantao-caizhi-bijia-xuangou/SKILL.md"
+ },
+ {
+  "slug": "zhentou-gaodu-pipei-fa",
+  "category": "home",
+  "name": "枕头高度匹配法",
+  "description": "肩宽测量法+材质对比+颈椎负担算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P37p",
+  "path": "home/zhentou-gaodu-pipei-fa/SKILL.md"
+ },
+ {
+  "slug": "chuangdian-baoyang-fanzhuan-zhouqi",
+  "category": "home",
+  "name": "床垫保养翻转周期",
+  "description": "翻转频次表+塌陷判断+更换临界算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P37p",
+  "path": "home/chuangdian-baoyang-fanzhuan-zhouqi/SKILL.md"
+ },
+ {
+  "slug": "cansi-bei-shiyong-hongxian",
+  "category": "home",
+  "name": "蚕丝被使用红线",
+  "description": "洗涤禁忌+晾晒方式+真假鉴别算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P37p",
+  "path": "home/cansi-bei-shiyong-hongxian/SKILL.md"
+ },
+ {
+  "slug": "chuanjia-jiegou-wengu-xuanze",
+  "category": "home",
+  "name": "床架结构稳固选择",
+  "description": "排骨架/整板对比+异响排查+安装成本算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P37p",
+  "path": "home/chuanjia-jiegou-wengu-xuanze/SKILL.md"
+ },
+ {
+  "slug": "beixin-huanji-cunchu-celue",
+  "category": "home",
+  "name": "被芯换季储存策略",
+  "description": "收纳前处理流程+压缩红线+防虫算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P37p",
+  "path": "home/beixin-huanji-cunchu-celue/SKILL.md"
  }
 ]
