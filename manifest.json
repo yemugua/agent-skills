@@ -295963,5 +295963,53 @@
   "description": "餐具分级消毒表+臭氧/高温原理+耗电与寿命算例",
   "tier": "quality",
   "source_batch": "biz-P34x"
+ },
+ {
+  "slug": "zhineng-yyx-shiyong-jisuan",
+  "category": "home",
+  "name": "智能音箱使用与月账",
+  "description": "唤醒词设置表、会员内容订阅成本算例与隐私录音关闭步骤",
+  "tier": "quality",
+  "source_batch": "biz-P34y"
+ },
+ {
+  "slug": "luyouqi-chuanqiang-bufang",
+  "category": "home",
+  "name": "路由器穿墙布置",
+  "description": "户型布点公式、中继与Mesh成本对比与信号实测方法",
+  "tier": "quality",
+  "source_batch": "biz-P34y"
+ },
+ {
+  "slug": "shipintonghua-jiaoxue-laoren",
+  "category": "home",
+  "name": "教长辈视频通话",
+  "description": "分步教学脚本、远程协助设置与防诈骗提醒红线",
+  "tier": "quality",
+  "source_batch": "biz-P34y"
+ },
+ {
+  "slug": "jiatingqun-shiyong-guifan",
+  "category": "home",
+  "name": "家庭群使用规范",
+  "description": "消息免打扰设置、重要信息标注法与红包钓鱼识别红线",
+  "tier": "quality",
+  "source_batch": "biz-P34y"
+ },
+ {
+  "slug": "touping-guzhang-paicha",
+  "category": "home",
+  "name": "电视手机投屏排障",
+  "description": "不识别排查顺序表、不同协议兼容表与备用方案成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P34y"
+ },
+ {
+  "slug": "kuandai-celiang-xuangou",
+  "category": "home",
+  "name": "宽带测速与选档",
+  "description": "理论速率换算公式、实际需求匹配表与升档降价时机算例",
+  "tier": "quality",
+  "source_batch": "biz-P34y"
  }
 ]
