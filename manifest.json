@@ -293888,5 +293888,59 @@
   "source_batch": "biz-P32z",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-chong-wu-wo-bao-yang",
+  "category": "home",
+  "name": "冬季家庭宠物窝保养",
+  "description": "冬季宠物窝保养自查三步走：保暖垫68元加防滑垫45元加窝垫套32元加挡风帘25元合计170元，教你按自查保暖防滑三步检查宠物窝，冬宠一次安顿到位。",
+  "source_batch": "biz-P33a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-chong-wu-wo-yu-ce-yue",
+  "category": "home",
+  "name": "家庭宠物窝与预算",
+  "description": "家庭宠物窝用品预算加改造花费：用品128元加改造262元合计390元，教你按用品清单与改造项目算账，一次到位。",
+  "source_batch": "biz-P33a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-chong-wu-wo-yu-ce-yue",
+  "category": "home",
+  "name": "冬季宠物窝与预算",
+  "description": "冬季宠物窝改造加用品加人工：改造310元加用品96元加人工140元合计546元起、封顶588元，教你按改造项目用品清单人工报价算账，一次到位。",
+  "source_batch": "biz-P33a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-wo-yu-yu-ce-yue",
+  "category": "home",
+  "name": "宠物窝燃用与预算",
+  "description": "宠物窝保养通风除湿三件事：保养52元加通风36元加除湿66元合计154元，教你按保养通风除湿三步自查，冬窝不霉不蛀一季省心。",
+  "source_batch": "biz-P33a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-chong-wu-wo-an-quan",
+  "category": "home",
+  "name": "家庭宠物窝安全",
+  "description": "家庭宠物窝安全自查：稳固132元加报警74元加防撞46元合计252元，教你按稳固报警防撞三步排查，冬窝一次加固到位。",
+  "source_batch": "biz-P33a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-chong-wu-wo-yu-yu-ce",
+  "category": "home",
+  "name": "冬季宠物窝与燃用",
+  "description": "冬季宠物窝改造加缴费加报装：改造340元加缴费135元加报装260—520元合计735元起，教你按改造缴费报装三步办理，取暖季一次到位。",
+  "source_batch": "biz-P33a",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
