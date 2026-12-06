@@ -290384,5 +290384,59 @@
   "source_batch": "biz-P30o",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "nian-zhong-ping-you-jiang-li-jisuan",
+  "category": "finance",
+  "name": "年终评优奖金计税与到手测算",
+  "description": "评优奖金并入工资与单独计税两档对照算例，20000 元档并入多缴 210 元、50000 元档单独计税多拿 5210 元，问 HR 确认话术一次说清。",
+  "source_batch": "biz-P30p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "she-bao-gong-jin-ji-shu-niandi-tiao-zheng",
+  "category": "finance",
+  "name": "社保公积金基数年底调整自查",
+  "description": "社保缴费基数上下限查询路径与个人缴费测算，社平 8000 元示例下限 4800 上限 24000，个人月缴 1395 元算例加单位申报核对清单。",
+  "source_batch": "biz-P30p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yao-se-qian-li-cai-an-pai",
+  "category": "finance",
+  "name": "压岁钱打理与定期安排",
+  "description": "压岁钱活期、教育金定存、国债三层打理与金额档收益对照，10000 元分层一年 139.4 元比全活期多赚 119.4 元。",
+  "source_batch": "biz-P30p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "nian-huo-gou-wu-bijia-yu-lie-dian",
+  "category": "home",
+  "name": "年货采购比价与清单",
+  "description": "年货囤货清单模板与生鲜耐储分类，示例清单按电商、超市、产地直发三渠道比价合计省 265 元，囤货时间点一次排好。",
+  "source_batch": "biz-P30p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "nian-huo-jie-man-jian-cou-dan-yu-bijia",
+  "category": "home",
+  "name": "年货节满减凑单与比价",
+  "description": "年货节满减规则拆解与凑单数学账，460 元购物车凑到 600 元实付 500 买 740 元货，历史价核验识破先涨价 20 元。",
+  "source_batch": "biz-P30p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "gao-su-mian-fei-tong-xing-shijian-chaxun",
+  "category": "travel",
+  "name": "春节高速免费通行时间查询与行程规划",
+  "description": "春节高速免费按驶离出口时间戳判定，320 公里行程赶在免费开始前进高速省 160 元过路费，ETC 扣费衔接核对一次说清。",
+  "source_batch": "biz-P30p",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
