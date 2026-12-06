@@ -294404,5 +294404,59 @@
   "source_batch": "biz-P33f",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-jing-hua-bao-yang",
+  "category": "home",
+  "name": "冬季家庭净水器保养",
+  "description": "冬季家庭净水器保养自查：TDS笔45元+PP棉滤芯98元+前置活性炭79元=222元冬前保养包，教你自查滤芯寿命与水质，冬前一次保养到位。",
+  "source_batch": "biz-P33g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-jing-hua-yu-ce-yue",
+  "category": "home",
+  "name": "家庭净水器与预算",
+  "description": "家庭净水器设备预算：主流RO主机1599元+首年滤芯耗材216元+厨下柜改造320元=2135元首年总账，按档位清单配主机与改造花费，钱花在哪一目了然。",
+  "source_batch": "biz-P33g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-jing-hua-yu-ce-yue",
+  "category": "home",
+  "name": "冬季净水器与预算",
+  "description": "冬季净水器改造预算：进水管防冻包扎65元+前置过滤改造185元+上门人工120元=370元起、封顶460元，按改造+滤芯+人工三段拆账，冬前改造不花冤枉钱。",
+  "source_batch": "biz-P33g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jing-hua-yu-yu-ce-yue",
+  "category": "home",
+  "name": "净水器燃用与预算",
+  "description": "净水器燃用与预算：换芯耗材177元+RO泵电费66元=243元/年起，按保养+换芯+废水三本账算清日常燃用成本。",
+  "source_batch": "biz-P33g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-jing-hua-an-quan",
+  "category": "home",
+  "name": "家庭净水器安全",
+  "description": "家庭净水器安全自查：漏水报警器99元+角阀更换45元+防漏托盘35元=179元，按装备+漏水+报警三防线查净水器安装安全。",
+  "source_batch": "biz-P33g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-jing-hua-yu-yu-ce",
+  "category": "home",
+  "name": "冬季净水器与燃用",
+  "description": "冬季净水器与燃用：报装调试150元+防冻改造210元+水费增量54元=294元起、封顶520元，按改造+缴费+报装三段办妥冬季净水器手续。",
+  "source_batch": "biz-P33g",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
