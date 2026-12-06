@@ -299071,5 +299071,53 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P37j"
+ },
+ {
+  "slug": "nianhui-jiedan-celue-guizhe",
+  "category": "career",
+  "name": "年会接单策略规则",
+  "description": "节目报名节奏+排练时间表+舞台失误预案，附报名截止临界日与备场费算例",
+  "tier": "quality",
+  "source_batch": "biz-P37k"
+ },
+ {
+  "slug": "tuangjian-dianqi-dizhi-bijia",
+  "category": "career",
+  "name": "团建场地地址比价",
+  "description": "场地类型单价表+交通耗时核算+人均预算算例，附砍价口径与合同核对点",
+  "tier": "quality",
+  "source_batch": "biz-P37k"
+ },
+ {
+  "slug": "jucan-diancai-renjun-gongshi",
+  "category": "career",
+  "name": "聚餐点菜人均公式",
+  "description": "人数-菜量配比+酒水控制红线+点餐避坑算例，附人均金额速算与菜单结构模板",
+  "tier": "quality",
+  "source_batch": "biz-P37k"
+ },
+ {
+  "slug": "nianhui-jiemu-shencha-hongxian",
+  "category": "career",
+  "name": "年会节目审查红线",
+  "description": "内容合规清单+彩排验收标准+临时救场算例，附节目送审时间表与撤换话术",
+  "tier": "quality",
+  "source_batch": "biz-P37k"
+ },
+ {
+  "slug": "tuangjian-huodong-baoxian-liucheng",
+  "category": "career",
+  "name": "团建活动报备流程",
+  "description": "高风险项目报备+保险购置+事故责任算例，附审批单模板与保额对照表",
+  "tier": "quality",
+  "source_batch": "biz-P37k"
+ },
+ {
+  "slug": "gongchai-baoxiao-banli-guizhe",
+  "category": "career",
+  "name": "公差报销办理规则",
+  "description": "票据留存清单+报销时限红线+垫付额度算例，附发票合规要点与被拒申诉话术",
+  "tier": "quality",
+  "source_batch": "biz-P37k"
  }
 ]
