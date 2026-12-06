@@ -294050,5 +294050,53 @@
   "source_batch": "biz-P33c",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "nuanqifang-shidu-guanli",
+  "category": "health",
+  "name": "暖气房湿度管理",
+  "description": "湿度计分级（30%-60%）+加湿器vs晾衣毛巾成本对比",
+  "tier": "quality",
+  "source_batch": "biz-P32q"
+ },
+ {
+  "slug": "dongji-xiye-huli",
+  "category": "health",
+  "name": "冬季洗浴频率与水温",
+  "description": "按肤质分浴频表+42°C皮脂膜破坏临界温度",
+  "tier": "quality",
+  "source_batch": "biz-P32q"
+ },
+ {
+  "slug": "shou-bu-cunlie-hufu",
+  "category": "health",
+  "name": "手部皴裂护理",
+  "description": "裂口分级处理表+尿素软膏vs就医成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P32q"
+ },
+ {
+  "slug": "chun-bu-ganlie-panduan",
+  "category": "health",
+  "name": "唇部干裂判断与护理",
+  "description": "剥唇皮感染风险+润唇膏成分选择表",
+  "tier": "quality",
+  "source_batch": "biz-P32q"
+ },
+ {
+  "slug": "dongji-xieli-jiankang",
+  "category": "health",
+  "name": "冬季洗头与头皮健康",
+  "description": "洗后吹干vs自然干权衡+头皮屑排查阶梯",
+  "tier": "quality",
+  "source_batch": "biz-P32q"
+ },
+ {
+  "slug": "shinei-tongfeng-shijian",
+  "category": "health",
+  "name": "冬季室内通风时间表",
+  "description": "CO2浓度与开窗时长公式+高层低层通风差异",
+  "tier": "quality",
+  "source_batch": "biz-P32q"
  }
 ]
