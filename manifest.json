@@ -300097,7 +300097,6 @@
   "description": "金领期限+再就业申报+续算规则算例",
   "tier": "quality",
   "source_batch": "biz-P38e"
-
  },
  {
   "slug": "dong-ji-ka-fei-bao-yang",
@@ -300150,6 +300149,60 @@
   "name": "冬季咖啡机与燃用",
   "description": "冬季咖啡机改造：电路改造260元+电费预存缴费120元+报装手续70元=450元起、封顶580元，改造缴费报装一表算清",
   "source_batch": "biz-P33q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-zhi-bing-bao-yang",
+  "category": "home",
+  "name": "冬季家庭制冰机保养",
+  "description": "冬季制冰机保养自查：机身清洁+冰格除霜+水路除垢，除垢剂25元+冰格32元+排水软管18元=75元，一次保养管一冬。",
+  "source_batch": "biz-P33r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-zhi-bing-yu-ce-yue",
+  "category": "home",
+  "name": "家庭制冰机与预算",
+  "description": "家庭制冰机用品预算：整机399元+冰格45元+除垢剂25元+收纳30元=499元，加台面改造120元，教你一次算清落地价。",
+  "source_batch": "biz-P33r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-zhi-bing-yu-ce-yue",
+  "category": "home",
+  "name": "冬季制冰机与预算",
+  "description": "冬季制冰机改造预算：防寒套68元+加长电源线35元+上门人工150元=275元封顶，改造前先谈一口价。",
+  "source_batch": "biz-P33r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-bing-yu-yu-ce-yue",
+  "category": "home",
+  "name": "制冰机燃用与预算",
+  "description": "制冰机燃用成本：除垢剂25元+滤芯40元+月均电费30元，月燃用约50元，教你把能耗与耗材算成明账。",
+  "source_batch": "biz-P33r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-zhi-bing-an-quan",
+  "category": "home",
+  "name": "家庭制冰机安全",
+  "description": "家庭制冰机安全配置：漏水报警器59元+防滑垫25元+漏电保护插头45元=129元，守住用水用电两道防线。",
+  "source_batch": "biz-P33r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-zhi-bing-yu-yu-ce",
+  "category": "home",
+  "name": "冬季制冰机与燃用",
+  "description": "冬季制冰机改造+缴费+报装：管路改造180元+报装费60元+材料55元=295元，报装前先核一口价。",
+  "source_batch": "biz-P33r",
   "tier": "quality",
   "version": "2.0.0"
  }
