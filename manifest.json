@@ -289952,5 +289952,59 @@
   "source_batch": "biz-P30g",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-an-ma-po-jian-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能按摩披肩国补申领与计算",
+  "description": "智能按摩披肩国补申领与计算：能效与热敷档位判定、15%-20%立减算例、双机组合账，一次申领省下两三百。",
+  "source_batch": "biz-P30h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-yan-bu-an-ma-yi-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能眼部按摩仪国补申领与比价",
+  "description": "智能眼部按摩仪国补申领与比价：渠道价差拆解、补贴叠加算例、同款四平台比价模板，一次比价省下百元。",
+  "source_batch": "biz-P30h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-jing-zui-an-ma-yi-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能颈椎按摩仪国补申领与流程",
+  "description": "智能颈椎按摩仪国补申领与流程：领券到发票五步流程、脉冲/揉捏选型、899 元算例，照流程走一次省 180 元。",
+  "source_batch": "biz-P30h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-zu-yu-pen-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能足浴盆国补申领与计算",
+  "description": "智能足浴盆国补申领与计算：水电分离与功率判定、15%立减算例、双盆组合账，一次申领省下近百元。",
+  "source_batch": "biz-P30h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-jie-dian-hui-shui-hu-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能电解水壶国补申领与比价",
+  "description": "智能电解水壶国补申领与比价：电解槽与材质判定、渠道价差拆解、299 元算例，一次比价省下 60 元。",
+  "source_batch": "biz-P30h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-dian-shui-hu-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能电水壶国补申领与流程",
+  "description": "智能电水壶国补申领与流程：领券到发票五步流程、材质与温控判定、199 元算例，照流程走一次省 30 元。",
+  "source_batch": "biz-P30h",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
