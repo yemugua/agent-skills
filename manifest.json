@@ -298573,5 +298573,59 @@
   "description": "烘干模式对比+亮碟剂用法+存放留门算例",
   "tier": "quality",
   "source_batch": "biz-P36z"
+ },
+ {
+  "slug": "paoxie-huansuan-biaozhun-lijucheng",
+  "category": "sports",
+  "name": "跑鞋换新标准里程",
+  "description": "鞋底磨损判断+公里数红线+价格区间算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P37a"
+ },
+ {
+  "slug": "chenpao-luxian-guihua-fa",
+  "category": "sports",
+  "name": "晨跑路线规划法",
+  "description": "安全要素清单+往返距离控制+路线切换策略",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P37a"
+ },
+ {
+  "slug": "paoqian-rentuo-dongtai-lachan",
+  "category": "sports",
+  "name": "跑前热身动态拉伸",
+  "description": "动态拉伸序列+静态拉伸时机+受伤预防算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P37a"
+ },
+ {
+  "slug": "yundong-huxi-jiezou-xunlian",
+  "category": "sports",
+  "name": "运动呼吸节奏训练",
+  "description": "两步一吸法+心率区间对照+岔气处理法",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P37a"
+ },
+ {
+  "slug": "paobu-shangtong-panduan-hongxian",
+  "category": "sports",
+  "name": "跑步伤痛判断红线",
+  "description": "酸痛 vs 疼痛分级+就医时机+休跑天数算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P37a"
+ },
+ {
+  "slug": "paobu-jihua-biji-suguanli",
+  "category": "sports",
+  "name": "跑步计划渐进管理",
+  "description": "周跑量递增公式+平台期调整+打卡记录法",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P37a"
  }
 ]
