@@ -295561,5 +295561,65 @@
   "description": "材质保温差对比表+焖泡 vs 煮茶风味差异+置办预算组合",
   "tier": "quality",
   "source_batch": "biz-P34p"
+ },
+ {
+  "slug": "nuanbaobao-shiyong-anquan",
+  "category": "life",
+  "name": "暖宝宝使用安全",
+  "description": "低温烫伤临界温度与时长、禁贴部位清单、采购单价对比算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P34q",
+  "path": "life/nuanbaobao-shiyong-anquan"
+ },
+ {
+  "slug": "fare-neiyi-xuangou",
+  "category": "life",
+  "name": "发热内衣选购",
+  "description": "吸湿发热原理、真假发热纤维判别表、与普通保暖内衣温差算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P34q",
+  "path": "life/fare-neiyi-xuangou"
+ },
+ {
+  "slug": "yumao-majia-diechuan",
+  "category": "life",
+  "name": "羽绒马甲叠穿法",
+  "description": "内层-马甲-外套三层穿衣逻辑、不同温度搭配表、购买性价比算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P34q",
+  "path": "life/yumao-majia-diechuan"
+ },
+ {
+  "slug": "zhuarong-jia-aocai",
+  "category": "life",
+  "name": "抓绒与摇粒绒选料",
+  "description": "克重梯度对比表、起球老化判断、洗护寿命成本算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P34q",
+  "path": "life/zhuarong-jia-aocai"
+ },
+ {
+  "slug": "baonuan-ku-xuangou",
+  "category": "life",
+  "name": "保暖裤选购核算",
+  "description": "加绒厚度分级表、臃肿vs保暖平衡点、价格档位对比算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P34q",
+  "path": "life/baonuan-ku-xuangou"
+ },
+ {
+  "slug": "yunmaofu-chongrong-hesuan",
+  "category": "life",
+  "name": "羽绒服充绒量核算",
+  "description": "克重/蓬松度换算公式、虚标克重验算法、换季购买价差算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P34q",
+  "path": "life/yunmaofu-chongrong-hesuan"
  }
 ]
