@@ -299515,5 +299515,53 @@
   "description": "带看核对项+房屋隐患记录+意向确认算例，二手房交易实务",
   "tier": "quality",
   "source_batch": "biz-P37s"
+ },
+ {
+  "slug": "qinzi-qixing-luxian-guihua",
+  "category": "family",
+  "name": "亲子骑行路线规划",
+  "description": "路线难度分级+安全装备清单+骑行时长算例",
+  "tier": "quality",
+  "source_batch": "biz-P37t"
+ },
+ {
+  "slug": "ertong-huaban-annquan-hongxian",
+  "category": "family",
+  "name": "儿童滑板安全红线",
+  "description": "佩戴规范+场地选择+年龄红线",
+  "tier": "quality",
+  "source_batch": "biz-P37t"
+ },
+ {
+  "slug": "ertong-jiarou-yundong-shijian",
+  "category": "family",
+  "name": "儿童柔韧运动时间",
+  "description": "拉伸方法+分龄时长+受伤风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P37t"
+ },
+ {
+  "slug": "ertong-huaban-che-xuangou",
+  "category": "family",
+  "name": "儿童滑板车选购",
+  "description": "高度调节+承重参数+价差算例",
+  "tier": "quality",
+  "source_batch": "biz-P37t"
+ },
+ {
+  "slug": "ertong-lunhua-xuecheng-bijia",
+  "category": "family",
+  "name": "儿童轮滑学成比价",
+  "description": "课程vs自学成本+护具套装+学时算例",
+  "tier": "quality",
+  "source_batch": "biz-P37t"
+ },
+ {
+  "slug": "ertong-yundong-xie-xuangou",
+  "category": "family",
+  "name": "儿童运动鞋选购",
+  "description": "尺码留余+鞋底软硬+换鞋频率算例",
+  "tier": "quality",
+  "source_batch": "biz-P37t"
  }
 ]
