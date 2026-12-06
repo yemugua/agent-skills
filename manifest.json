@@ -299215,5 +299215,53 @@
   "description": "皮试意义+过敏症状分级+急诊指征",
   "tier": "quality",
   "source_batch": "biz-P37m"
+ },
+ {
+  "slug": "kaixue-caigou-yusuan-fenjie",
+  "category": "family",
+  "name": "开学采购预算分解",
+  "description": "年级采购清单+高价项比价+总预算算例",
+  "tier": "quality",
+  "source_batch": "biz-P37n"
+ },
+ {
+  "slug": "zhuxiao-xingli-dabao-qingdan",
+  "category": "family",
+  "name": "住校行李打包清单",
+  "description": "必需品分级表+宿舍空间限制+漏带补寄成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P37n"
+ },
+ {
+  "slug": "huyan-taideng-xuangou-celue",
+  "category": "family",
+  "name": "护眼台灯选购策略",
+  "description": "照度参数+频闪测试法+价差性价比算例",
+  "tier": "quality",
+  "source_batch": "biz-P37n"
+ },
+ {
+  "slug": "xiaofu-dingzhi-bijia-juece",
+  "category": "family",
+  "name": "校服定制比价决策",
+  "description": "校服清洗频率+备用件购买临界+尺码留余算例",
+  "tier": "quality",
+  "source_batch": "biz-P37n"
+ },
+ {
+  "slug": "xin-xueqi-shijianbiao-mubiao",
+  "category": "family",
+  "name": "新学期时间表目标",
+  "description": "作息调整步骤+学习计划模板+习惯养成红线",
+  "tier": "quality",
+  "source_batch": "biz-P37n"
+ },
+ {
+  "slug": "wenzu-shiyong-shouming-guanli",
+  "category": "family",
+  "name": "文具使用寿命管理",
+  "description": "更换周期表+文具收纳+批量采购省钱算例",
+  "tier": "quality",
+  "source_batch": "biz-P37n"
  }
 ]
