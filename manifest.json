@@ -292112,5 +292112,59 @@
   "source_batch": "biz-P31u",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-xiao-fang-an-quan",
+  "category": "home",
+  "name": "冬季家庭消防安全：冬季消防自查与取暖器电热毯排查",
+  "description": "冬季入睡前按自查清单排查取暖器、电热毯与插排承载，算出更换花费，一次给全家冬季用电取暖上保险。",
+  "source_batch": "biz-P31v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-xiao-fang-yu-ce-yue",
+  "category": "home",
+  "name": "家庭消防与预算：消防改造预算与灭火器配置",
+  "description": "按家庭消防预算表核对灭火器配置、烟感安装与线路整改，算出全部改造花费，一次建立家庭消防投入账本。",
+  "source_batch": "biz-P31v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-xiao-fang-yu-ce-yue",
+  "category": "home",
+  "name": "冬季消防与预算：冬季消防改造与灭火器报警器配置",
+  "description": "入冬前按冬季改造清单核对线路、灭火器与报警器，算出冬季消防全套投入，一次把冬季火灾隐患预算落地。",
+  "source_batch": "biz-P31v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xiao-fang-yu-yu-ce-yue",
+  "category": "home",
+  "name": "消防燃用与预算：消防器材烟感与灭火毯配置账",
+  "description": "按燃用自查清单核对消防器材、烟感与灭火毯配置，算出器材套装花费，一次完成家庭消防器材自查。",
+  "source_batch": "biz-P31v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-xiao-fang-an-quan",
+  "category": "home",
+  "name": "家庭消防安全：火灾应急处置与逃生报警流程",
+  "description": "按火灾应急四步流程核对逃生路线、应急包与报警流程，算出应急投入，一次建立家庭火灾自处能力。",
+  "source_batch": "biz-P31v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-xiao-fang-yu-yu-ce",
+  "category": "home",
+  "name": "冬季消防与燃用：消防器材缴费与报装流程账",
+  "description": "按器材核对清单与缴费报装流程表核对消防器材、缴费渠道与报装手续，算出报装与预存花费，一次办妥燃用手续。",
+  "source_batch": "biz-P31v",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
