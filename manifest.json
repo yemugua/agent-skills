@@ -296305,5 +296305,53 @@
   "description": "大额存单利率窗口观察表、额度抢购节奏与流动性缺口算例",
   "tier": "quality",
   "source_batch": "biz-P35e"
+ },
+ {
+  "slug": "gongwei-jianshen-suipian-yundong",
+  "category": "career",
+  "name": "工位碎片运动",
+  "description": "每小时2分钟动作表+久坐代谢影响公式+器械预算算例",
+  "tier": "quality",
+  "source_batch": "biz-P35f"
+ },
+ {
+  "slug": "banba-jiacan-yingyang-bijia",
+  "category": "career",
+  "name": "办公室加餐比价",
+  "description": "坚果/酸奶/代餐单位蛋白成本算例+热量红线+囤货临界",
+  "tier": "quality",
+  "source_batch": "biz-P35f"
+ },
+ {
+  "slug": "banshi-zaosheng-yingdui",
+  "category": "career",
+  "name": "办公噪声应对",
+  "description": "开放式工位分贝表+降噪耳机档次比价+集中时段策略",
+  "tier": "quality",
+  "source_batch": "biz-P35f"
+ },
+ {
+  "slug": "tongqin-beibao-fenpei-jianggu",
+  "category": "career",
+  "name": "通勤背包减负",
+  "description": "双肩包负重红线10%体重+分区装包法+护脊款比价算例",
+  "tier": "quality",
+  "source_batch": "biz-P35f"
+ },
+ {
+  "slug": "wuxiu-zhuangbei-yusuan",
+  "category": "career",
+  "name": "午休装备预算",
+  "description": "颈枕/折叠床/行军床比价表+趴睡危害红线+回收期算例",
+  "tier": "quality",
+  "source_batch": "biz-P35f"
+ },
+ {
+  "slug": "gongwei-gaizao-yusuan-fenqi",
+  "category": "career",
+  "name": "工位改造分期预算",
+  "description": "腰靠/脚踏/显示器支架优先级+分期投入算例+公司报销谈判话术",
+  "tier": "quality",
+  "source_batch": "biz-P35f"
  }
 ]
