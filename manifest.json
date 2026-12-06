@@ -289736,5 +289736,59 @@
   "source_batch": "biz-P30c",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-dian-reshui-qi-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能电热水器国补申领与计算",
+  "description": "智能储水式电热水器国补申领条件、补贴公式与到手价逐元算例，帮你算清能省多少、怎么申领不被坑",
+  "source_batch": "biz-P30d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-tai-shi-reshui-qi-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能台式热水器国补申领与比价",
+  "description": "智能台式热水器（小厨宝）国补申领与三平台比价攻略，教你用历史价+补贴比例算出真实到手低价",
+  "source_batch": "biz-P30d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-ji-re-shi-reshui-qi-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能即热式热水器国补申领与流程",
+  "description": "智能即热式电热水器国补申领全流程，从领资格到安装验收的每一步、电路改造费用与逐元算例",
+  "source_batch": "biz-P30d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-zheng-kao-yi-ti-ji-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能蒸烤一体机国补申领与计算",
+  "description": "智能蒸烤一体机国补申领的补贴公式、以旧换新叠加与逐元到手价算例，一台机器顶两台",
+  "source_batch": "biz-P30d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-zheng-qi-kao-lu-yi-ti-ji-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能蒸汽烤箱一体机国补申领与比价",
+  "description": "智能蒸汽烤箱一体机国补申领后的品牌比价攻略，用同容量跨品牌到手价对比选出性价比最高那台",
+  "source_batch": "biz-P30d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-wei-yu-shui-shuan-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能浴室水栓国补申领与流程",
+  "description": "智能浴室水栓（恒温龙头）国补申领全流程，从水效判定到安装验收的每一步与逐元算例",
+  "source_batch": "biz-P30d",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
