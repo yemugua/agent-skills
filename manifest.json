@@ -291248,5 +291248,59 @@
    "source_batch": "biz-P31e",
    "tier": "quality",
    "version": "2.0.0"
+  },
+  {
+   "slug": "nian-ye-fan-cai-pu-zhu-yu-shi-dan",
+   "category": "cooking",
+   "name": "年夜饭菜单设计与食材清单",
+   "description": "按凉热荤素结构设计年夜饭菜单、按人头算量倒排采购，教用户一桌菜不浪费、预算算得清、当天不手忙脚乱。",
+   "source_batch": "biz-P31f",
+   "tier": "quality",
+   "version": "2.0.0"
+  },
+  {
+   "slug": "yu-zhi-pin-jia-bei-yu-an-quan",
+   "category": "cooking",
+   "name": "预制菜备菜与食品安全",
+   "description": "教你核验预制菜标签、按规范解冻、按安全标准复热，教用户年夜饭用预制菜省时省钱又不踩食安红线。",
+   "source_batch": "biz-P31f",
+   "tier": "quality",
+   "version": "2.0.0"
+  },
+  {
+   "slug": "nian-ye-fan-gong-ju-qi-pei",
+   "category": "cooking",
+   "name": "年夜饭厨具齐备与调用",
+   "description": "按人数配齐年夜饭厨具、自备与租赁比账、按流程清洗消毒，教用户开席前不抓瞎、宴后不累倒。",
+   "source_batch": "biz-P31f",
+   "tier": "quality",
+   "version": "2.0.0"
+  },
+  {
+   "slug": "yan-ke-bu-shu-yu-shi-pin-shang-zhuo-xu-shu",
+   "category": "cooking",
+   "name": "宴客布置与菜品上桌顺序",
+   "description": "按圆桌分区布置年夜饭桌面、按先冷后热先淡后浓上菜、教转盘礼仪，教用户开席有章法、宾主都舒服。",
+   "source_batch": "biz-P31f",
+   "tier": "quality",
+   "version": "2.0.0"
+  },
+  {
+   "slug": "jiu-shui-pei-she-yu-yu-suan",
+   "category": "cooking",
+   "name": "年夜饭酒水搭配与预算",
+   "description": "按菜品配酒类、备无酒精方案、按人头算酒水预算，教用户搭配不踩雷、开车不端杯、账算得清。",
+   "source_batch": "biz-P31f",
+   "tier": "quality",
+   "version": "2.0.0"
+  },
+  {
+   "slug": "nian-ye-can-shi-cai-yu-shao-kou-yi-xiao",
+   "category": "cooking",
+   "name": "年夜饭剩菜改造与食安",
+   "description": "教你按规范分层冷藏剩菜、按标准复热改造菜谱，教用户一桌剩菜变三顿饭、吃得安全不浪费。",
+   "source_batch": "biz-P31f",
+   "tier": "quality",
+   "version": "2.0.0"
   }
 ]
