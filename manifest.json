@@ -299017,5 +299017,59 @@
   "description": "温度距离参数+风嘴选择+护发精油算例",
   "tier": "quality",
   "source_batch": "biz-P37i"
+ },
+ {
+  "slug": "chongwu-liang-chengfen-biaodufa",
+  "category": "pet",
+  "name": "宠物粮成分标读法",
+  "description": "蛋白脂肪区间+诱食剂识别+劣质粮红线",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P37j"
+ },
+ {
+  "slug": "gou-wei-shi-liang-gongshi",
+  "category": "pet",
+  "name": "狗喂食量公式",
+  "description": "体重-日粮量对照+运动量修正+肥胖预警算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P37j"
+ },
+ {
+  "slug": "mao-yinshui-liang-jilu-fa",
+  "category": "pet",
+  "name": "猫饮水量记录法",
+  "description": "体重饮水量公式+饮水量异常就医线+饮水器选型算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P37j"
+ },
+ {
+  "slug": "chongwu-ling-shi-bili-hongxian",
+  "category": "pet",
+  "name": "宠物零食比例红线",
+  "description": "零食热量占比+喂食频率+挑食代价算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P37j"
+ },
+ {
+  "slug": "chongwu-liang-cunchu-biaozhun",
+  "category": "pet",
+  "name": "宠物粮储存标准",
+  "description": "开封保鲜期+储存容器选型+霉变识别算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P37j"
+ },
+ {
+  "slug": "you-quan-chongwu-jiuji-chuli",
+  "category": "pet",
+  "name": "异物误食急救处理",
+  "description": "吞食危险物清单+催吐边界+就医黄金时间算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P37j"
  }
 ]
