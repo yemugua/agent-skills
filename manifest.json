@@ -297079,5 +297079,53 @@
   "description": "各平台费率表+提现费红线+单笔净收益算例，卖闲置选对平台多赚一截",
   "tier": "quality",
   "source_batch": "biz-P35u"
+ },
+ {
+  "slug": "yujili-liangyi-yuedian",
+  "category": "home",
+  "name": "雨季晾衣除湿",
+  "description": "雨季室内晾晒通风法+除湿机vs烘干成本算例+霉味处理",
+  "tier": "quality",
+  "source_batch": "biz-P35v"
+ },
+ {
+  "slug": "yifu-shaishai-bianxing-hongxian",
+  "category": "home",
+  "name": "衣物晾晒变形红线",
+  "description": "材质反面晾晒表+肩部变形预防+领口松垮处理",
+  "tier": "quality",
+  "source_batch": "biz-P35v"
+ },
+ {
+  "slug": "liangyijia-xuangou-bijia",
+  "category": "home",
+  "name": "晾衣架选购比价",
+  "description": "落地/升降/壁挂对比表+承重参数+使用场景算例",
+  "tier": "quality",
+  "source_batch": "biz-P35v"
+ },
+ {
+  "slug": "beixin-shaishai-shijian-dui",
+  "category": "home",
+  "name": "被芯晾晒时长对照",
+  "description": "材质日晒时长表+中午vs傍晚效果+过度暴晒损伤",
+  "tier": "quality",
+  "source_batch": "biz-P35v"
+ },
+ {
+  "slug": "youqi-shaigan-weixian",
+  "category": "home",
+  "name": "油漆晾干通风红线",
+  "description": "VOC释放周期表+儿童孕妇回避期+通风时长算例",
+  "tier": "quality",
+  "source_batch": "biz-P35v"
+ },
+ {
+  "slug": "chayi-liangshai-wenzhi",
+  "category": "home",
+  "name": "茶叶药材晾晒",
+  "description": "含水量判定法+阴干vs暴晒品质+发霉报废临界",
+  "tier": "quality",
+  "source_batch": "biz-P35v"
  }
 ]
