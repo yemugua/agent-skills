@@ -297031,5 +297031,53 @@
   "description": "音量/铃声分级调整+来电振动补偿+听不清场景应对",
   "tier": "quality",
   "source_batch": "biz-P35t"
+ },
+ {
+  "slug": "ershou-yijia-huayu-celue",
+  "category": "life",
+  "name": "二手议价话术策略",
+  "description": "买卖双方常用话术表+让价阶梯公式+成交价算例，闲鱼/转转出手与到手价一次谈成",
+  "tier": "quality",
+  "source_batch": "biz-P35u"
+ },
+ {
+  "slug": "ertong-tongche-huishou-chushou",
+  "category": "life",
+  "name": "儿童推车回收出售",
+  "description": "品牌残值率表+回收渠道价差算例+季节定价法，儿童推车出手不贱卖",
+  "tier": "quality",
+  "source_batch": "biz-P35u"
+ },
+ {
+  "slug": "ershou-shuma-huishou-dijia",
+  "category": "life",
+  "name": "二手数码回收抵价",
+  "description": "官方回收vs平台价差表+成色定级公式+到手价算例，手机平板出手不被压价",
+  "tier": "quality",
+  "source_batch": "biz-P35u"
+ },
+ {
+  "slug": "ershou-jiadian-huishou-bijia-huanyun",
+  "category": "life",
+  "name": "二手家电回收比价（回收商vs以旧换新）",
+  "description": "回收商vs以旧换新差价算例+搬运费红线+拆机风险，冰箱洗衣机空调处置不亏钱",
+  "tier": "quality",
+  "source_batch": "biz-P35u"
+ },
+ {
+  "slug": "yanhuo-gongsi-bijia-feiyong",
+  "category": "life",
+  "name": "验货公司比价费用",
+  "description": "主流平台验货费率表+上门vs邮寄成本+拒收风险算例，二手贵重品交易验货省钱",
+  "tier": "quality",
+  "source_batch": "biz-P35u"
+ },
+ {
+  "slug": "ershou-pingtui-shouxu-fei-duibi",
+  "category": "life",
+  "name": "二手平台手续费对比",
+  "description": "各平台费率表+提现费红线+单笔净收益算例，卖闲置选对平台多赚一截",
+  "tier": "quality",
+  "source_batch": "biz-P35u"
  }
 ]
