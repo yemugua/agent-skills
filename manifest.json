@@ -294254,5 +294254,59 @@
   "source_batch": "biz-P33e",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-xin-feng-bao-yang",
+  "category": "home",
+  "name": "冬季家庭新风保养",
+  "description": "冬季家庭新风保养自查：压差检查18元+初效滤网46元+中效滤网45元+管道清灰45元+月度耗材44元=198元总投入，教你自查滤网堵塞与管道积灰，冬前一次保养到位。",
+  "source_batch": "biz-P33f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-xin-feng-yu-ce-yue",
+  "category": "home",
+  "name": "家庭新风与预算",
+  "description": "家庭新风设备预算：主机2899元+安装配件260元+首年滤网156元=3315元起，按档位清单配新风主机与改造花费，钱花在哪一目了然。",
+  "source_batch": "biz-P33f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-xin-feng-yu-ce-yue",
+  "category": "home",
+  "name": "冬季新风与预算",
+  "description": "冬季新风改造预算：吊顶改造1250元+壁挂机2199元+人工380元=3829元起、封顶4210元，按改造+设备+人工三段拆账，冬前改造不花冤枉钱。",
+  "source_batch": "biz-P33f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xin-feng-yu-yu-ce-yue",
+  "category": "home",
+  "name": "新风燃用与预算",
+  "description": "新风燃用与预算：冬季电费72元+高效滤网96元+热交换芯清洗55元=223元每季，按保养+能耗+过滤三本账算清日常燃用成本。",
+  "source_batch": "biz-P33f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-xin-feng-an-quan",
+  "category": "home",
+  "name": "家庭新风安全",
+  "description": "家庭新风安全自查：主机加固86元+CO₂报警器128元+止逆阀42元=256元，按稳固+报警+防冻三防线查新风安装安全。",
+  "source_batch": "biz-P33f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-xin-feng-yu-yu-ce",
+  "category": "home",
+  "name": "冬季新风与燃用",
+  "description": "冬季新风与燃用：管道保温480元+打孔支架260元+报装调试450元=1190元起、封顶1480元，按改造+缴费+报装三段办妥冬季新风手续。",
+  "source_batch": "biz-P33f",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
