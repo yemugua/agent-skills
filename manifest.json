@@ -296401,5 +296401,53 @@
   "description": "求职投递跟踪表字段设计、周投递量节奏与拒信复盘归档方法。",
   "tier": "quality",
   "source_batch": "biz-P35g"
+ },
+ {
+  "slug": "muer-paofa-shijian-hongxian",
+  "category": "home",
+  "name": "木耳泡发时限红线",
+  "description": "木耳泡发室温/水温/时长对照表，久泡产毒临界点与分批泡发实操法",
+  "tier": "quality",
+  "source_batch": "biz-P35h"
+ },
+ {
+  "slug": "xianggu-paofa-shuiwen",
+  "category": "home",
+  "name": "香菇泡发水温选择",
+  "description": "干香菇冷水vs温水泡发风味对照表，泡发率公式与干鲜换算比价临界点",
+  "tier": "quality",
+  "source_batch": "biz-P35h"
+ },
+ {
+  "slug": "fuzhu-haidai-paofa-duizhao",
+  "category": "home",
+  "name": "腐竹海带泡发对照",
+  "description": "腐竹与海带分段泡发时长表，加盐加速法与口感差异实测判断法",
+  "tier": "quality",
+  "source_batch": "biz-P35h"
+ },
+ {
+  "slug": "sungan-paofa-tuose",
+  "category": "home",
+  "name": "笋干泡发脱涩",
+  "description": "笋干换水次数公式、高压锅加速流程与碱用量安全红线",
+  "tier": "quality",
+  "source_batch": "biz-P35h"
+ },
+ {
+  "slug": "ganzhai-jiage-bijia-xuangou",
+  "category": "home",
+  "name": "干货比价选购",
+  "description": "泡发率换算真实单价公式、产地等级识别表与散装vs包装算例",
+  "tier": "quality",
+  "source_batch": "biz-P35h"
+ },
+ {
+  "slug": "paofa-shibai-jiuji",
+  "category": "home",
+  "name": "泡发失败急救",
+  "description": "干货发不开原因排查表、回炉处理法与报废损失临界算例",
+  "tier": "quality",
+  "source_batch": "biz-P35h"
  }
 ]
