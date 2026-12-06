@@ -296011,5 +296011,53 @@
   "description": "理论速率换算公式、实际需求匹配表与升档降价时机算例",
   "tier": "quality",
   "source_batch": "biz-P34y"
+ },
+ {
+  "slug": "nianli-songli-yusuan-fenpei",
+  "category": "family",
+  "name": "年礼预算分配",
+  "description": "按亲戚层级分层送礼金额表+总预算公式+避坑品类红线",
+  "tier": "quality",
+  "source_batch": "biz-P34z"
+ },
+ {
+  "slug": "kankan-laoren-liwu-qingdan",
+  "category": "family",
+  "name": "看望老人礼物清单",
+  "description": "按健康状况选品表+实用 vs 面子比价+探访频次建议",
+  "tier": "quality",
+  "source_batch": "biz-P34z"
+ },
+ {
+  "slug": "nianyefan-shijian-pu",
+  "category": "family",
+  "name": "年夜饭时间轴",
+  "description": "备菜倒推公式+冷菜热菜排序表+掌勺人力分工算例",
+  "tier": "quality",
+  "source_batch": "biz-P34z"
+ },
+ {
+  "slug": "baiyan-weixin-wenben-fanwei",
+  "category": "family",
+  "name": "拜年微信文案分派",
+  "description": "按辈分文案模板+群发 vs 单发边界+时机红线",
+  "tier": "quality",
+  "source_batch": "biz-P34z"
+ },
+ {
+  "slug": "chunlian-shijian-tiefa",
+  "category": "family",
+  "name": "春联张贴时间与方位",
+  "description": "上联下联判别法+左右方位规则+撕旧贴新时点",
+  "tier": "quality",
+  "source_batch": "biz-P34z"
+ },
+ {
+  "slug": "shousui-anpai-anquan",
+  "category": "family",
+  "name": "守岁安排与安全",
+  "description": "熬夜人群分级+儿童守岁边界+烟花爆竹安全红线",
+  "tier": "quality",
+  "source_batch": "biz-P34z"
  }
 ]
