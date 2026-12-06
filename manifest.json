@@ -291788,5 +291788,59 @@
   "source_batch": "biz-P31o",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "nian-hui-fan-gui-yu-hui-fu",
+  "category": "work",
+  "name": "春节返乡与返岗安排",
+  "description": "返岗时间倒推、路费报销核对与开工红包入账三件套，教务工者春节返岗钱算得清、日子排得准、报销报得上。",
+  "source_batch": "biz-P31p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "gong-zuo-fan-gui-yu-zhuan-xing",
+  "category": "work",
+  "name": "返乡与职业转型",
+  "description": "返乡后的职业选择、技能盘点与过渡期资金规划，教务工者转型不裸奔、方向选得准、过渡期钱够花。",
+  "source_batch": "biz-P31p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "gong-ren-qian-xing-yu-zhun-bei",
+  "category": "work",
+  "name": "务工返乡准备",
+  "description": "返乡前的证件、钱、行李三张清单与采购预算表，教务工者年前一周办事不抓瞎、证件不丢、行李不超标。",
+  "source_batch": "biz-P31p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "wu-gong-fan-gui-yu-an-pai",
+  "category": "work",
+  "name": "务工返程安排",
+  "description": "返程高峰抢票策略、换乘省钱算例与工作交接清单，教务工者返程票买得巧、交接交得清、不误开工。",
+  "source_batch": "biz-P31p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "nian-hui-qian-xing-yu-jia-qing",
+  "category": "work",
+  "name": "春节前返乡与请假",
+  "description": "年前请假的流程顺序、事假扣薪算例与年假抵扣话术，教务工者假请得合规、薪扣得明白、旷工风险为零。",
+  "source_batch": "biz-P31p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "fan-gui-ji-hua-yu-xin-ju",
+  "category": "work",
+  "name": "返乡计划与新居",
+  "description": "返乡安置的租房签约检查、首月落地算例与生活重建月度预算，教务工者新居留得下、生活接得上、社保不断档。",
+  "source_batch": "biz-P31p",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
