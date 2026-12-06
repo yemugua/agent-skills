@@ -296743,5 +296743,53 @@
   "description": "平台券/月卡/寄件比价表+单件均省算例+月寄量临界",
   "tier": "quality",
   "source_batch": "biz-P35n"
+ },
+ {
+  "slug": "chunjie-jiabanfei-jisuan-fenji",
+  "category": "career",
+  "name": "春节加班费分档核算",
+  "description": "春节法定假与调休日的三倍/两倍/1.5倍加班费分档核算表，月工资基数换算公式、值班与加班认定红线，附精确金额算例。",
+  "tier": "quality",
+  "source_batch": "biz-P35o"
+ },
+ {
+  "slug": "tiaoxiu-anpai-biaoce",
+  "category": "career",
+  "name": "调休安排表编制",
+  "description": "春节调休安排表编制方法：法定假与调休日区分、前后班次衔接排法、连班红线，附可复制的排班表模板与临界算例。",
+  "tier": "quality",
+  "source_batch": "biz-P35o"
+ },
+ {
+  "slug": "chunjie-zhiban-jiaohuan-celue",
+  "category": "career",
+  "name": "春节值班轮换策略",
+  "description": "春节值班轮换策略：意愿收集表模板、公平轮值公式、换班话术模板与加班费补偿算例，一次排班即见效。",
+  "tier": "quality",
+  "source_batch": "biz-P35o"
+ },
+ {
+  "slug": "fanchen-kaigong-shouuri",
+  "category": "career",
+  "name": "返岗开工首日安排",
+  "description": "春节返岗开工首日安排：收心事项清单、工作交接重启顺序、错峰通勤临界算例，第一天就进入状态不迟到不翻车。",
+  "tier": "quality",
+  "source_batch": "biz-P35o"
+ },
+ {
+  "slug": "kaigong-hongbao-shiyong-guizhe",
+  "category": "career",
+  "name": "开工红包使用规则",
+  "description": "开工红包金额寓意表、发放范围界定、报销与自付边界、个税红线，附精确金额算例，开工当天直接照办。",
+  "tier": "quality",
+  "source_batch": "biz-P35o"
+ },
+ {
+  "slug": "tongshi-bainian-fencun",
+  "category": "career",
+  "name": "同事拜年分寸",
+  "description": "同事拜年分寸：群发与单发边界、领导/平级/下属措辞差异、微信红包金额红线，附可直接复制的拜年话术模板。",
+  "tier": "quality",
+  "source_batch": "biz-P35o"
  }
 ]
