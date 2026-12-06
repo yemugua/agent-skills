@@ -293192,59 +293192,5 @@
   "version": "2.0.0",
   "category": "home",
   "source_batch": "biz-P32o"
- },
- {
-  "slug": "shuiqian-baonuan-ceshi-shuangcengbei",
-  "name": "睡前后被芯温度对照与双层盖法",
-  "description": "卧室夜温与被芯层数对照表，双层被vs整夜空调省电费算例",
-  "tier": "quality",
-  "version": "2.0.0",
-  "category": "home",
-  "source_batch": "biz-P32o"
- },
- {
-  "slug": "beixin-kezhong-xuangou",
-  "name": "冬被克重与充绒量按室温核算",
-  "description": "被芯克重对照表与充绒虚标验算，买错一床差价800元",
-  "tier": "quality",
-  "version": "2.0.0",
-  "category": "home",
-  "source_batch": "biz-P32o"
- },
- {
-  "slug": "beiwo-yure-fangfa",
-  "name": "被窝预热与热水袋续热成本法",
-  "description": "热水袋vs电热毯vs暖被宝每晚成本对比表与预热操作模板",
-  "tier": "quality",
-  "version": "2.0.0",
-  "category": "home",
-  "source_batch": "biz-P32o"
- },
- {
-  "slug": "chuangpin-jingdian-huaxian",
-  "name": "床品静电与化纤面料替换核算",
-  "description": "面料抗静电对照表与除静电产品年成本对比，一套纯棉根治",
-  "tier": "quality",
-  "version": "2.0.0",
-  "category": "home",
-  "source_batch": "biz-P32o"
- },
- {
-  "slug": "beixin-qingxi-duizhao",
-  "name": "冬被清洗与晾晒对照表",
-  "description": "五类被芯水洗干洗禁忌表，洗坏一次损失600元的临界点",
-  "tier": "quality",
-  "version": "2.0.0",
-  "category": "home",
-  "source_batch": "biz-P32o"
- },
- {
-  "slug": "dongji-lengwo-sisuo-jiufang",
-  "name": "冬季被窝冷源排查与锁温四步",
-  "description": "冷源排查表与锁温改盖法算例，10元替代900元加厚被",
-  "tier": "quality",
-  "version": "2.0.0",
-  "category": "home",
-  "source_batch": "biz-P32o"
  }
 ]
