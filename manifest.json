@@ -297319,5 +297319,53 @@
   "description": "12个月分区月历表+分区验收标准+钟点工vs自己做时薪算例",
   "tier": "quality",
   "source_batch": "biz-P35z"
+ },
+ {
+  "slug": "nianxiaohua-shuixian-shuiyang",
+  "category": "home",
+  "name": "年宵花水仙水养",
+  "description": "水仙刻球流程+花期控制温度表+自养vs成品盆算例",
+  "tier": "quality",
+  "source_batch": "biz-P36a"
+ },
+ {
+  "slug": "nianhua-baishe-xuangou",
+  "category": "home",
+  "name": "年花市场选购",
+  "description": "花市时段砍价曲线+保鲜期对照+预算分档算例",
+  "tier": "quality",
+  "source_batch": "biz-P36a"
+ },
+ {
+  "slug": "xianhua-yanghu-jianshui",
+  "category": "home",
+  "name": "鲜花养护剪水法",
+  "description": "斜剪水位换水频率表+保鲜剂替代法+寿命延长算例",
+  "tier": "quality",
+  "source_batch": "biz-P36a"
+ },
+ {
+  "slug": "duorou-guodong-wendu-hongxian",
+  "category": "home",
+  "name": "多肉过冬温度红线",
+  "description": "品系耐寒分级表+冻伤处理+室内摆放光照算例",
+  "tier": "quality",
+  "source_batch": "biz-P36a"
+ },
+ {
+  "slug": "lushi-jiating-baishe",
+  "category": "home",
+  "name": "绿植家庭摆设",
+  "description": "光照分区适配表+有毒品种儿童宠物红线+盆器成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P36a"
+ },
+ {
+  "slug": "nianhua-fangzhi-fengshui",
+  "category": "home",
+  "name": "年花方位布置",
+  "description": "客厅/玄关/餐桌适配花种+节日搭配色彩+总预算算例",
+  "tier": "quality",
+  "source_batch": "biz-P36a"
  }
 ]
