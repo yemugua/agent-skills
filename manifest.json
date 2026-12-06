@@ -289628,5 +289628,59 @@
   "source_batch": "biz-P30a",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-lin-yu-zhu-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能淋浴柱国补申领与计算",
+  "description": "恒温淋浴柱国补申领条件、补贴公式与到手价算例，帮你算清能省多少钱、怎么申领不被坑",
+  "source_batch": "biz-P30b",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-lin-yu-ping-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能淋浴屏国补申领与比价",
+  "description": "智能淋浴屏国补申领条件、补贴公式与到手价算例，帮你算清能省多少钱、怎么申领不被坑",
+  "source_batch": "biz-P30b",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-mian-pen-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能面盆国补申领与流程",
+  "description": "智能面盆国补申领条件、补贴公式与到手价算例，帮你算清能省多少钱、怎么申领不被坑",
+  "source_batch": "biz-P30b",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-tai-shang-pen-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能台上盆国补申领与计算",
+  "description": "智能台上盆国补申领条件、补贴公式与到手价算例，帮你算清能省多少钱、怎么申领不被坑",
+  "source_batch": "biz-P30b",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-tai-xia-pen-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能台下盆国补申领与比价",
+  "description": "智能台下盆国补申领条件、补贴公式与到手价算例，帮你算清能省多少钱、怎么申领不被坑",
+  "source_batch": "biz-P30b",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-lin-yu-jing-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能浴室镜国补申领与流程",
+  "description": "智能浴室镜国补申领条件、补贴公式与到手价算例，帮你算清能省多少钱、怎么申领不被坑",
+  "source_batch": "biz-P30b",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
