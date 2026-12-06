@@ -295819,5 +295819,53 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P34u"
+ },
+ {
+  "slug": "dongji-paobuzhuangbei-peizhi",
+  "category": "sports",
+  "name": "冬季跑步装备分层",
+  "description": "速干-保暖-防风三层穿搭表、低温呼吸护具选择与冬季跑步装备总投入算例",
+  "tier": "quality",
+  "source_batch": "biz-P34v"
+ },
+ {
+  "slug": "shiyne-jianshen-dongji-jihua",
+  "category": "sports",
+  "name": "室内健身冬季计划",
+  "description": "居家vs健身房月成本对比、冬季每周频次表与器材置办预算算例",
+  "tier": "quality",
+  "source_batch": "biz-P34v"
+ },
+ {
+  "slug": "dongyong-anquan-panduan",
+  "category": "sports",
+  "name": "冬泳安全判断",
+  "description": "下水前自评清单、水温时长红线表与禁忌人群分级",
+  "tier": "quality",
+  "source_batch": "biz-P34v"
+ },
+ {
+  "slug": "bingshi-yundong-fangshuai",
+  "category": "sports",
+  "name": "冰雪运动防摔装备",
+  "description": "护具分级表、滑雪摔伤部位风险分析与租赁vs自购成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P34v"
+ },
+ {
+  "slug": "dongji-yundong-lashang-yufang",
+  "category": "sports",
+  "name": "冬季运动拉伤预防",
+  "description": "冷环境热身延长公式、拉伤分级处置表与康复周期算例",
+  "tier": "quality",
+  "source_batch": "biz-P34v"
+ },
+ {
+  "slug": "yundong-hou-baonuan-huifu",
+  "category": "sports",
+  "name": "运动后保暖恢复",
+  "description": "汗后失温窗口识别、复温步骤与恢复饮品成本对比",
+  "tier": "quality",
+  "source_batch": "biz-P34v"
  }
 ]
