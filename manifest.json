@@ -289898,5 +289898,59 @@
   "source_batch": "biz-P30f",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-chu-shi-ji-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能厨师机国补申领与计算",
+  "description": "智能厨师机国补申领与计算：能效判定、直流电机选型、补贴立减算例与到手价核验，一次申领省下两三百。",
+  "source_batch": "biz-P30g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-liao-liao-ji-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能料理机国补申领与比价",
+  "description": "智能料理机国补申领与比价：同型号跨平台比价、补贴叠加规则、券后实付算例，三分钟选出最便宜的渠道。",
+  "source_batch": "biz-P30g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-xi-cai-ji-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能洗菜机国补申领与流程",
+  "description": "智能洗菜机国补申领与流程：云闪付领资格到立减到账全流程、果蔬净化等级、299 元机型精确算例。",
+  "source_batch": "biz-P30g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-xiao-pi-ji-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能削皮机国补申领与计算",
+  "description": "智能削皮机国补申领与计算：削皮刀头规格、土豆山药胡萝卜通用性、199 元机型补贴算例与到手价公式。",
+  "source_batch": "biz-P30g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-dan-dan-qi-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能打蛋器国补申领与比价",
+  "description": "智能打蛋器国补申领与比价：打蛋速度与档位、129 元机型跨平台比价、补贴叠加后实付算例。",
+  "source_batch": "biz-P30g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-po-bi-liao-liao-ji-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能破壁料理机国补申领与流程",
+  "description": "智能破壁料理机国补申领与流程：免洗技术、一级能效认定、云闪付领资格到立减全流程与精确算例。",
+  "source_batch": "biz-P30g",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
