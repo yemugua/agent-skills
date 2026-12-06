@@ -297463,5 +297463,53 @@
   "description": "溢价时段表+叫车顺序法+备选接驳算例",
   "tier": "quality",
   "source_batch": "biz-P36c"
+ },
+ {
+  "slug": "xinnian-cunqian-jihua-fenjie",
+  "category": "career",
+  "name": "新年存钱计划分解",
+  "description": "目标倒推月存公式+优先级排序+进度红线",
+  "tier": "quality",
+  "source_batch": "biz-P36d"
+ },
+ {
+  "slug": "wushierzhou-cunqian-tiaozhan",
+  "category": "career",
+  "name": "52周存钱挑战",
+  "description": "递增/递减两种路径表+断周补存法+全年总额算例",
+  "tier": "quality",
+  "source_batch": "biz-P36d"
+ },
+ {
+  "slug": "lingcunzhengqu-tiyao-hesuan",
+  "category": "career",
+  "name": "零存整取提前支取核算",
+  "description": "利率损失公式+到期转存节奏+与货基对比算例",
+  "tier": "quality",
+  "source_batch": "biz-P36d"
+ },
+ {
+  "slug": "gongzi-daizhang-4gongzhang",
+  "category": "career",
+  "name": "工资到账四账户分配",
+  "description": "生活/储蓄/应急/娱乐比例公式+发薪日自动转存设置+月光红线",
+  "tier": "quality",
+  "source_batch": "biz-P36d"
+ },
+ {
+  "slug": "wutong-cunqian-kou-kaiyuan",
+  "category": "career",
+  "name": "无痛攒钱扣款源",
+  "description": "小额高频 vs 大额低频对比+自动化扣款设置+波动月回退法",
+  "tier": "quality",
+  "source_batch": "biz-P36d"
+ },
+ {
+  "slug": "feibiyao-zhichu-shaijian",
+  "category": "career",
+  "name": "非必要支出筛减",
+  "description": "拿铁因子统计法+订阅审查清单+月省算例",
+  "tier": "quality",
+  "source_batch": "biz-P36d"
  }
 ]
