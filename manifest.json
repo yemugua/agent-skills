@@ -298867,5 +298867,53 @@
   "description": "露营费用分摊实操：装备AA折旧法、人均费用表、首次入坑投入算例，一次算清谁该出多少钱",
   "tier": "quality",
   "source_batch": "biz-P37f"
+ },
+ {
+  "slug": "geshui-zhuanxiang-fujia-kouchu-youhua",
+  "category": "career",
+  "name": "个税专项附加扣除优化",
+  "description": "七项扣除对照表+填写常见错+到手增收算例",
+  "tier": "quality",
+  "source_batch": "biz-P37g"
+ },
+ {
+  "slug": "gongzi-goucheng-bilie-duizhang",
+  "category": "career",
+  "name": "工资条构成比列对账",
+  "description": "应发/实发拆解+扣款项异常识别+误差追讨算例",
+  "tier": "quality",
+  "source_batch": "biz-P37g"
+ },
+ {
+  "slug": "linghuo-jiushui-geshui-hongxian",
+  "category": "career",
+  "name": "灵活就业社保个税红线",
+  "description": "缴费基数选择+减免政策+断缴影响算例",
+  "tier": "quality",
+  "source_batch": "biz-P37g"
+ },
+ {
+  "slug": "qishui-huisuan-tuikui-liucheng",
+  "category": "career",
+  "name": "个税汇算退税流程",
+  "description": "汇算时间窗+退税材料清单+补税红线",
+  "tier": "quality",
+  "source_batch": "biz-P37g"
+ },
+ {
+  "slug": "nianxin-huofen-jiaoyao-celue",
+  "category": "career",
+  "name": "年薪拆分优化策略",
+  "description": "年终奖/月薪比例+临界点避坑+到手总额算例",
+  "tier": "quality",
+  "source_batch": "biz-P37g"
+ },
+ {
+  "slug": "wugong-baoxian-daijian-gongshi",
+  "category": "career",
+  "name": "五险一金基数算法",
+  "description": "缴费比例表+基数上下限+到手差异算例",
+  "tier": "quality",
+  "source_batch": "biz-P37g"
  }
 ]
