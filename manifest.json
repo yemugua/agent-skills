@@ -297175,5 +297175,53 @@
   "description": "免费vs付费功能对比表+年订阅成本算例+工具栈精简法",
   "tier": "quality",
   "source_batch": "biz-P35w"
+ },
+ {
+  "slug": "jianguo-lihe-bijia-goumai",
+  "category": "home",
+  "name": "坚果礼盒比价购买",
+  "description": "散装坚果与礼盒装单价换算表、保质期红线与自装礼盒成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P35x"
+ },
+ {
+  "slug": "jiushui-nianli-xuangou-hongxian",
+  "category": "home",
+  "name": "酒水年礼选购红线",
+  "description": "白酒真伪鉴别要点、溢价陷阱识别与预算分档算例",
+  "tier": "quality",
+  "source_batch": "biz-P35x"
+ },
+ {
+  "slug": "nianli-baozhuang-ziti-celue",
+  "category": "home",
+  "name": "年礼包装自提策略",
+  "description": "简易包装材料清单、成本对比算例与体面度平衡",
+  "tier": "quality",
+  "source_batch": "biz-P35x"
+ },
+ {
+  "slug": "nianhuo-youji-shijian-guizhe",
+  "category": "home",
+  "name": "年货邮寄时间规则",
+  "description": "停运前节点表、冷链时效红线与生鲜寄递算例",
+  "tier": "quality",
+  "source_batch": "biz-P35x"
+ },
+ {
+  "slug": "techan-songli-dabao-fangshi",
+  "category": "home",
+  "name": "特产送礼打包方式",
+  "description": "保鲜包装法、运输破损预防与机场 vs 快递成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P35x"
+ },
+ {
+  "slug": "chaoshi-nianhuo-xuangou-yongjin",
+  "category": "home",
+  "name": "超市年货选购拥金",
+  "description": "满减叠加公式、临期品识别红线与购物车预算控制",
+  "tier": "quality",
+  "source_batch": "biz-P35x"
  }
 ]
