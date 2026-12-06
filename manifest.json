@@ -290924,5 +290924,59 @@
   "source_batch": "biz-P30y",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chu-shi-qi-xuan-gou-yu-shi-yong",
+  "category": "home",
+  "name": "除湿机选购与使用：南方冬季湿冷防潮",
+  "description": "按房间面积算日除湿量、选对水箱容量与功率档位，附电费账与摆放自查，教南方家庭冬季一次选对不返潮。",
+  "source_batch": "biz-P30z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-kai-chuang-tong-feng-wen-du",
+  "category": "home",
+  "name": "冬季开窗通风频次与时长",
+  "description": "每日通风频次与时长对照表、雾霾天替代方案与节能账，教北方供暖家庭冬天既换气又不冻透、算清暖气损耗。",
+  "source_batch": "biz-P30z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "han-shi-cang-shu-yu-shi-cai-cun-cang",
+  "category": "home",
+  "name": "冬季囤菜储存：耐储与冷藏分层",
+  "description": "按耐储分层表存菜、识别发芽霉变信号、附一家三口两周囤菜预算，教北方家庭冬季囤菜不烂不坏。",
+  "source_batch": "biz-P30z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "nian-ye-shi-cai-an-pai-yu-shou-cang",
+  "category": "home",
+  "name": "年夜饭食材安排与采购清单",
+  "description": "按菜单倒排采购时间表、生鲜冷链自查与 8 人桌份量测算，教年夜饭食材一次买齐不浪费、冷链不断链。",
+  "source_batch": "biz-P30z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-wu-dong-ji-bao-yang",
+  "category": "home",
+  "name": "冬季室内绿植养护",
+  "description": "按植物类型定浇水频次、暖气房加湿摆放与冻害信号识别，教冬天室内绿植不旱死也不涝死。",
+  "source_batch": "biz-P30z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-shi-kong-wen-du-guan-li",
+  "category": "home",
+  "name": "冬季室内温湿度管理",
+  "description": "舒适温湿度区间表、测量点位自查与加湿除湿选型决策，教冬天室内环境一次测准、一次调对。",
+  "source_batch": "biz-P30z",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
