@@ -289520,5 +289520,59 @@
   "source_batch": "biz-P29y",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-xiao-lu-gui-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能消毒柜国补申领与计算",
+  "description": "智能消毒柜国补资格判断、补贴比例计算、精确到手价算例与领券立减流程。",
+  "source_batch": "biz-P29z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-dao-ju-gui-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能刀具柜国补申领与比价",
+  "description": "智能刀具柜国补跨渠道比价方法，含线上线下差价算例与砍价话术。",
+  "source_batch": "biz-P29z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-yi-chuang-jing-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能穿衣镜国补申领与流程",
+  "description": "智能穿衣镜国补五步申领流程，从查目录到到账确认每步附核对点。",
+  "source_batch": "biz-P29z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-yu-long-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能浴缸国补申领与计算",
+  "description": "智能浴缸国补资格判断、补贴封顶算例与水电改造预算账。",
+  "source_batch": "biz-P29z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-lin-yu-fang-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能淋浴房国补申领与比价",
+  "description": "智能淋浴房国补按平方比价，含智能款溢价算例与套餐拆解。",
+  "source_batch": "biz-P29z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-xian-shui-tai-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能洗漱台国补申领与流程",
+  "description": "智能洗漱台国补申领流程、套装补贴算例与线下砍价模板。",
+  "source_batch": "biz-P29z",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
