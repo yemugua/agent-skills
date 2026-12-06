@@ -291464,5 +291464,59 @@
   "source_batch": "biz-P31i",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "fan-cheng-ji-piao-jian-lou",
+  "category": "travel",
+  "name": "返程机票捡漏技巧",
+  "description": "春节返程高峰用退改回流、临近起飞波动与比价工具三招捡漏，教你按时间线逐步排查可省几百元的低价票。",
+  "source_batch": "biz-P31j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "kuai-su-ji-piao-yu-huo-che-dui-bi",
+  "category": "travel",
+  "name": "快速机票与火车票对比",
+  "description": "用时间成本账和门到门成本两把尺子对比机票与火车票，教你把路上时间折算成钱再决策。",
+  "source_batch": "biz-P31j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "huo-ban-hang-ban-xuan-ze-yu-feng-xian",
+  "category": "travel",
+  "name": "红眼航班选择与风险",
+  "description": "用价差与睡眠成本两笔账评估红眼航班，教你算清机场交通衔接与适合人群，返程高峰省钱又少受罪。",
+  "source_batch": "biz-P31j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "fei-gui-piao-yu-tu-xing-ce-lue",
+  "category": "travel",
+  "name": "飞归票与图省策略",
+  "description": "用红眼+中转组合拼出低价飞归方案，教你与中转衔接的空铁联运对比，把「图省」变成可算账的省钱策略。",
+  "source_batch": "biz-P31j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "nian-hou-fan-cheng-shi-jian-ce-yue",
+  "category": "travel",
+  "name": "春节返程时间测算",
+  "description": "用返程高峰日预测、提前购票天数与价格曲线三件套测算春节返程，教你算出最省钱的出发日与购票窗口。",
+  "source_batch": "biz-P31j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ji-piao-shi-jian-fang-she-yu-gui-lv",
+  "category": "travel",
+  "name": "机票时间方案与规律",
+  "description": "用时刻选择、中转衔接与退改规则三张表制定机票时间方案，教你按时刻规律下单并算清退改账。",
+  "source_batch": "biz-P31j",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
