@@ -293510,5 +293510,59 @@
   "source_batch": "biz-P32s",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-yang-tai-shou-cang",
+  "category": "home",
+  "name": "冬季家庭阳台收纳",
+  "description": "入冬前给家庭阳台做一次收纳自查：按晾晒、储物、杂物三区重排晾挂区与储物区，配齐晾杆、收纳箱与防风夹，投入268元一次性解决冬季阳台晾衣慢、杂物堆地、排水口堵三个问题。",
+  "source_batch": "biz-P32t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-yang-tai-yu-ce-yue",
+  "category": "home",
+  "name": "家庭阳台与预算",
+  "description": "给家庭阳台做一次年度预算：阳台用品按四口之家用量算年耗（约156元），改造花费按晾挂、储物、排水三块算（约420元），合计约576元，晾衣前先核对钱花在哪。",
+  "source_batch": "biz-P32t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-yang-tai-yu-ce-yue",
+  "category": "home",
+  "name": "冬季阳台与预算",
+  "description": "冬季阳台改造预算：改造件380元（晾杆加固、防风帘、排水疏通）、冬季用品150元、人工260元，合计790元，把冬天阳台一次改到位。",
+  "source_batch": "biz-P32t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yang-tai-yu-yu-ce-yue",
+  "category": "home",
+  "name": "阳台燃用与预算",
+  "description": "阳台燃用（保养＋通风＋除湿）年度预算：晾杆防锈保养92元、通风改造45元、除湿用品78元，合计215元，按官方口径自查阳台保养、通风、除湿三块燃用状况。",
+  "source_batch": "biz-P32t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-yang-tai-an-quan",
+  "category": "home",
+  "name": "家庭阳台安全",
+  "description": "家庭阳台安全自查：防滑135元、报警92元、防坠加固58元，合计285元，按官方口径自查阳台防滑、报警、防坠三块安全项。",
+  "source_batch": "biz-P32t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-yang-tai-yu-yu-ce",
+  "category": "home",
+  "name": "冬季阳台与燃用",
+  "description": "冬季阳台与燃用（改造＋缴费＋报装）：改造620元、缴费110元、报装400—800元，把冬天阳台改造、水电缴费与报装一次算清。",
+  "source_batch": "biz-P32t",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
