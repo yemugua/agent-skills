@@ -294957,5 +294957,53 @@
   "description": "日摄入量计算式+高血压人群限量表+搭配解腻法",
   "tier": "quality",
   "source_batch": "biz-P34j"
+ },
+ {
+  "slug": "xuedixue-baoyang-qingxi",
+  "category": "life",
+  "name": "雪地靴清洗保养",
+  "description": "水洗变形风险+专用清洁剂 vs 湿布成本算例+防水喷涂周期",
+  "tier": "quality",
+  "source_batch": "biz-P34k"
+ },
+ {
+  "slug": "pixue-shangyou-huzhi",
+  "category": "life",
+  "name": "皮靴上油与护理",
+  "description": "上油频率表+鞋油选型+开裂预防与修复成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P34k"
+ },
+ {
+  "slug": "hongxieqi-shiyong-anquan",
+  "category": "life",
+  "name": "烘鞋器使用安全",
+  "description": "功率与定时设置+劣质产品过热风险+烘鞋 vs 报纸吸湿成本对比",
+  "tier": "quality",
+  "source_batch": "biz-P34k"
+ },
+ {
+  "slug": "mianwaoliang-xuangou-jisuan",
+  "category": "life",
+  "name": "棉袜量选购核算",
+  "description": "按周更换频次公式+含棉量差异+整打 vs 单双算例",
+  "tier": "quality",
+  "source_batch": "biz-P34k"
+ },
+ {
+  "slug": "niuzi-dayi-shoucang",
+  "category": "life",
+  "name": "呢子大衣收纳防虫",
+  "description": "挂/叠判定+防虫剂安全距离+干洗 vs 自理成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P34k"
+ },
+ {
+  "slug": "houshui-xuezi-fanghua",
+  "category": "life",
+  "name": "厚袜与鞋垫防寒组合",
+  "description": "分层保暖逻辑+羊毛袜 vs 棉袜保温差+组合成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P34k"
  }
 ]
