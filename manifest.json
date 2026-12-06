@@ -290600,5 +290600,59 @@
   "source_batch": "biz-P30s",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "nei-zhi-hua-xue-chang-xuan-ze-yu-bijia",
+  "category": "travel",
+  "name": "室内滑雪场选择与比价",
+  "description": "南方无雪城市选室内滑雪场：雪票档位、恒温雪质与去北方雪场的交通成本三线对照，一次算清家门口滑雪到底花多少钱。",
+  "source_batch": "biz-P30t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "bing-chang-hua-dong-yu-an-quan",
+  "category": "travel",
+  "name": "室外冰场滑冰与安全",
+  "description": "室外冰场滑冰的成本与安全全拆解：门票、私教课、冰刀租赁与保险逐项比价，外加新手必守的安全红线，滑一次冰不花冤枉钱也不受伤。",
+  "source_batch": "biz-P30t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "wu-song-guan-kan-xian-lu",
+  "category": "travel",
+  "name": "雾凇观赏线路与最佳时刻",
+  "description": "看雾凇拼的是天气窗口与出发时间：最佳观赏条件对照、提前订房与清晨出发的成本账，一次安排到位不白跑。",
+  "source_batch": "biz-P30t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "han-zhen-sa-na-xuan-ze-yu-jia-ge",
+  "category": "health",
+  "name": "桑拿汗蒸选择与价格",
+  "description": "桑拿汗蒸馆价格全拆解：湿蒸、干蒸、太空舱三类型价差与疗程卡单次账，办卡前把每次真实成本算出来。",
+  "source_batch": "biz-P30t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "wen-quan-jiu-dian-xuan-ze-yu-bijia",
+  "category": "travel",
+  "name": "温泉酒店选择与比价",
+  "description": "温泉酒店套餐拆解：房费、温泉门票、餐费逐项拆开算，单订与套餐对比后知道哪种买法真省钱。",
+  "source_batch": "biz-P30t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-hua-xue-xue-fei-gui-hua",
+  "category": "travel",
+  "name": "冬季滑雪费用规划",
+  "description": "冬季滑雪季全套费用规划：雪票、装备、住宿、交通、餐饮、保险六项清单模板与预算表，两日行程总账一次算清。",
+  "source_batch": "biz-P30t",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
