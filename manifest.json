@@ -297997,5 +297997,53 @@
   "description": "免赔额-保费差公式、出险概率权衡、年度总成本算例。",
   "tier": "quality",
   "source_batch": "biz-P36n"
+ },
+ {
+  "slug": "dongji-chuanda-fenceng-gongshi",
+  "category": "life",
+  "name": "冬季穿搭分层公式",
+  "description": "三层穿衣法+材质搭配表+全套预算算例",
+  "tier": "quality",
+  "source_batch": "biz-P36o"
+ },
+ {
+  "slug": "maozi-erzhao-baojian-xuangou",
+  "category": "life",
+  "name": "帽子耳罩保暖选购",
+  "description": "材质保温对比+保暖部位优先级+选品成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P36o"
+ },
+ {
+  "slug": "weijin-shoutao-bijia-xuangou",
+  "category": "life",
+  "name": "围巾手套比价选购",
+  "description": "羊毛/抓绒对比+触屏手套参数+单品预算算例",
+  "tier": "quality",
+  "source_batch": "biz-P36o"
+ },
+ {
+  "slug": "dongji-waitao-bijia-xuangou",
+  "category": "life",
+  "name": "冬季外套比价选购",
+  "description": "羽绒服/棉服/大衣保暖比+场景适配表+换季折扣算例",
+  "tier": "quality",
+  "source_batch": "biz-P36o"
+ },
+ {
+  "slug": "zuzhen-fu-dianzu-shiyong-guizhe",
+  "category": "life",
+  "name": "足部保暖用品规则",
+  "description": "鞋垫/暖脚贴选型+冻疮预防红线+重复使用算例",
+  "tier": "quality",
+  "source_batch": "biz-P36o"
+ },
+ {
+  "slug": "jiarong-ku-shiyong-celue",
+  "category": "life",
+  "name": "加绒裤使用策略",
+  "description": "克重分级对照+起球处理法+洗涤保养红线",
+  "tier": "quality",
+  "source_batch": "biz-P36o"
  }
 ]
