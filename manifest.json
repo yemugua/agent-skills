@@ -298381,5 +298381,53 @@
   "description": "凭方购买边界+疗程完整原则+耐药风险算例",
   "tier": "quality",
   "source_batch": "biz-P36v"
+ },
+ {
+  "slug": "chongwu-xiujia-fa-liucheng",
+  "category": "pet",
+  "name": "宠物修剪指甲流程",
+  "description": "犬猫指甲修剪的血线识别法、工具选型与剪伤止血处理算例",
+  "tier": "quality",
+  "source_batch": "biz-P36w"
+ },
+ {
+  "slug": "mao-shugao-pinlv-guizhe",
+  "category": "pet",
+  "name": "猫咪梳毛频率规则",
+  "description": "猫咪掉毛季节性对照表、梳子选型与毛球症就医红线",
+  "tier": "quality",
+  "source_batch": "biz-P36w"
+ },
+ {
+  "slug": "chongwu-xizao-shuiwen-hongxian",
+  "category": "pet",
+  "name": "宠物洗澡水温红线",
+  "description": "犬猫洗澡水温区间、洗液选型与洗澡频率对照算例",
+  "tier": "quality",
+  "source_batch": "biz-P36w"
+ },
+ {
+  "slug": "chongwu-tima-ji-bie-celue",
+  "category": "pet",
+  "name": "宠物剃毛级别策略",
+  "description": "夏季剃毛误区、留长标准与降温替代方案算例",
+  "tier": "quality",
+  "source_batch": "biz-P36w"
+ },
+ {
+  "slug": "chongwu-shou-fei-dabiao",
+  "category": "pet",
+  "name": "宠物身高体重达标",
+  "description": "体型评分法（BCS）、喂量公式与肥胖风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P36w"
+ },
+ {
+  "slug": "chongwu-meirong-jiage-bijia",
+  "category": "pet",
+  "name": "宠物美容价格比价",
+  "description": "美容服务项目对照、自购工具回本算例与美容频率决策",
+  "tier": "quality",
+  "source_batch": "biz-P36w"
  }
 ]
