@@ -295669,5 +295669,53 @@
   "description": "睡前泡脚水温时长表、厚袜辅助升温、足暖与入睡时长的实测验证法及过热红线",
   "tier": "quality",
   "source_batch": "biz-P34r"
+ },
+ {
+  "slug": "dongbei-dongyou-fanghan-zhuangbei",
+  "category": "travel",
+  "name": "东北冬季游防寒装备",
+  "description": "东北冬季游分温区穿戴表、电子设备低温续航红线与租赁vs自购成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P34s"
+ },
+ {
+  "slug": "xuexiang-lvyou-bijia",
+  "category": "travel",
+  "name": "雪乡滑雪场住宿比价",
+  "description": "雪乡火炕与酒店单价对比表、旺季涨幅红线与预订时机算例",
+  "tier": "quality",
+  "source_batch": "biz-P34s"
+ },
+ {
+  "slug": "wenquan-piao-bijia-xuanze",
+  "category": "travel",
+  "name": "温泉票比价选择",
+  "description": "温泉单人双人含餐套餐单价折算表、高峰时段差价算例与选择策略",
+  "tier": "quality",
+  "source_batch": "biz-P34s"
+ },
+ {
+  "slug": "bingxueshijie-piao-hesuan",
+  "category": "travel",
+  "name": "冰雪大世界票务核算",
+  "description": "冰雪大世界日场夜场票价差、套票vs单项核算与排队时间成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P34s"
+ },
+ {
+  "slug": "biyao-hainan-zusfang",
+  "category": "travel",
+  "name": "避寒海南过冬月租",
+  "description": "海南过冬淡旺季月租曲线表、短租vs长租临界点与中介费红线",
+  "tier": "quality",
+  "source_batch": "biz-P34s"
+ },
+ {
+  "slug": "dongji-jingdian-piao-celue",
+  "category": "travel",
+  "name": "冬季景区错峰购票",
+  "description": "冬季景区淡季票价降幅表、优惠票证核对与预约退改规则算例",
+  "tier": "quality",
+  "source_batch": "biz-P34s"
  }
 ]
