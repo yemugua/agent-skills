@@ -292814,5 +292814,59 @@
   "source_batch": "biz-P32h",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-di-tan-bao-yang",
+  "category": "home",
+  "name": "冬季家庭地毯保养",
+  "description": "入冬前给全屋地毯做一次保养性自查：查绒面、查背面、查底垫，防潮防蛀一次办齐，全部勾选完成后能看出地毯起球、霉斑、蛀洞情况，供暖季前完成检查。",
+  "source_batch": "biz-P32i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-di-tan-yu-ce-yue",
+  "category": "home",
+  "name": "家庭地毯与预算",
+  "description": "把家庭地毯的用品采购预算与旧地毯翻新改造花费一次算清：用品按面积算、改造按米数算，勾选完成后小钱大钱一笔平，不超支不漏项。",
+  "source_batch": "biz-P32i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-di-tan-yu-ce-yue",
+  "category": "home",
+  "name": "冬季地毯与预算",
+  "description": "把冬季地毯改造（加铺、更换）＋用品＋人工一次算清：改造按块算、用品按面积算、人工按块计，供暖前完成铺装，账目一笔平。",
+  "source_batch": "biz-P32i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "di-tan-yu-yu-ce-yue",
+  "category": "home",
+  "name": "地毯燃用与预算",
+  "description": "把冬季燃气取暖与地毯保养一次算清：保养频次按周定、通风按次算、除湿按度算，勾选完成后省下的霉变重铺钱远大于投入。",
+  "source_batch": "biz-P32i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-di-tan-an-quan",
+  "category": "home",
+  "name": "家庭地毯安全",
+  "description": "入冬前给全屋地毯做一次安全自查：查防滑、查固定、查取暖距离、查燃气报警器，勾选完成后能看出地毯滑动、绊倒、取暖隐患，家庭地毯整个冬天安全。",
+  "source_batch": "biz-P32i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-di-tan-yu-yu",
+  "category": "home",
+  "name": "冬季地毯与燃用",
+  "description": "入冬前把地毯改造、燃气缴费与取暖设备报装一次办清：改造按块算、缴费按立方米算、报装按项走官方流程，供暖前全部勾完，一站办齐。",
+  "source_batch": "biz-P32i",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
