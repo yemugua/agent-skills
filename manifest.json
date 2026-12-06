@@ -293348,5 +293348,59 @@
   "description": "冬季夜归通勤安全：夜跑/下班暗路照明装备选型、结冰路段绕行地图标注法，含装备价格对比",
   "tier": "quality",
   "source_batch": "biz-P32p"
+ },
+ {
+  "slug": "dong-ji-chu-fang-shou-cang",
+  "category": "home",
+  "name": "冬季家庭厨房收纳",
+  "description": "入冬前给家庭厨房做一次收纳自查：按洗切、烹饪、备餐、囤菜四区重排台面与冰箱，囤菜按先吃后吃排序，投入356元一次性解决冬季厨房乱与菜找不到的问题。",
+  "source_batch": "biz-P32q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-chu-fang-yu-ce-yue",
+  "category": "home",
+  "name": "家庭厨房与预算",
+  "description": "给家庭厨房用品做一份年预算表：锅具、刀具、保鲜、收纳逐项定价，再单列改造花费，算清一年厨房要花多少钱，超支项目按优先级砍。",
+  "source_batch": "biz-P32q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-chu-fang-yu-ce-yue",
+  "category": "home",
+  "name": "冬季厨房与预算",
+  "description": "冬季厨房改造怎么花钱不糊涂：改造材料、冬季用品、人工费三分项拆账，算出改造总额与每平米单价，付款前对照这张分项表逐项核价。",
+  "source_batch": "biz-P32q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chu-fang-yu-yu-ce-yue",
+  "category": "home",
+  "name": "厨房燃用与预算",
+  "description": "厨房燃用三件事：油烟机与灶具保养、通风换气、冬季除湿，附保养记表与金额算例，把保养通风除湿的开销算成一张年账，燃用安全自查一次过。",
+  "source_batch": "biz-P32q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-chu-fang-an-quan",
+  "category": "home",
+  "name": "家庭厨房安全",
+  "description": "厨房安全自查三件套：地面防滑、燃气与烟雾报警、油锅起火处置，按防滑垫＋报警器＋灭火毯清单配齐，算清安全改造花了多少钱，出事时知道先做什么。",
+  "source_batch": "biz-P32q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-chu-fang-yu-yu-ce",
+  "category": "home",
+  "name": "冬季厨房与燃用",
+  "description": "冬季厨房燃气改造全流程预算：改造花费、缴费口径、报装报修三段拆账，算清改造＋缴费＋报装一共要准备多少钱，流程按官方口径走一遍不踩坑。",
+  "source_batch": "biz-P32q",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
