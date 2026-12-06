@@ -289196,5 +289196,59 @@
   "source_batch": "biz-P29s",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "zheng-qi-ta-ba-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "蒸汽拖把国补申领与计算",
+  "description": "蒸汽拖把国补申领与计算：清洁电器补贴口径、价目表、补贴算例与验收红线，本篇给工具表与可复制话术。",
+  "source_batch": "biz-P29t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "bu-yi-qing-xi-ji-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "布艺清洗机国补申领与比价",
+  "description": "布艺清洗机国补申领与比价：清洁电器补贴口径、平台比价方法、补贴叠加算例与红线。",
+  "source_batch": "biz-P29t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "di-di-qing-xi-ji-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "地毯清洗机国补申领与流程",
+  "description": "地毯清洗机国补申领与流程：清洁电器补贴口径、五步申领流程、价目与算例、红线。",
+  "source_batch": "biz-P29t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "gao-ya-qing-xi-ji-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "高压清洗机国补申领与计算",
+  "description": "高压清洗机国补申领与计算：清洁电器补贴口径、家用机型价目、补贴算例与红线。",
+  "source_batch": "biz-P29t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-jian-shen-jing-guobu-shenbao-yu-bijia",
+  "category": "life",
+  "name": "智能健身镜国补申领与比价",
+  "description": "智能健身镜国补申领与比价：健身器材补贴口径、机型比价、算例与红线。",
+  "source_batch": "biz-P29t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "you-xi-zhu-ti-guobu-shenbao-yu-liucheng",
+  "category": "life",
+  "name": "游戏主机国补申领与流程",
+  "description": "游戏主机国补申领与流程：数码产品补贴口径、申领流程、算例与红线。",
+  "source_batch": "biz-P29t",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
