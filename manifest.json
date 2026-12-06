@@ -298477,5 +298477,53 @@
   "description": "重要记录导出法+迁移方法对照+丢失后悔成本算例",
   "tier": "quality",
   "source_batch": "biz-P36x"
+ },
+ {
+  "slug": "fangzhui-chuang-shiying-guizhe",
+  "category": "home",
+  "name": "防坠窗适配规则",
+  "description": "防坠窗适配规则：家里窗户到底要不要装限位器，答案只有一个标准：可开启扇净高度（或宽度）小于等于90厘米且孩子能爬到的…",
+  "tier": "quality",
+  "source_batch": "biz-P36y"
+ },
+ {
+  "slug": "dianti-anquan-chengzu-hongxian",
+  "category": "home",
+  "name": "电梯安全乘坐红线",
+  "description": "电梯安全乘坐红线：电梯乘坐的三条硬红线：超载报警响即退出最后进者、被困时严禁扒门撬门、儿童乘梯必须成人牵手。超载判断不…",
+  "tier": "quality",
+  "source_batch": "biz-P36y"
+ },
+ {
+  "slug": "jiayong-miehuoqi-genghuan-zhouqi",
+  "category": "home",
+  "name": "家用灭火器更换周期",
+  "description": "家用灭火器更换周期：家用灭火器买对、放对、换对三件事一次办清。买对：家庭选ABC干粉灭火器，常见2kg（覆盖60-80㎡…",
+  "tier": "quality",
+  "source_batch": "biz-P36y"
+ },
+ {
+  "slug": "jiuzhang-shiyong-jiuji-fa",
+  "category": "home",
+  "name": "止血带使用急救法",
+  "description": "止血带使用急救法：止血带是大出血（喷射状、浸透衣物、按压无效）时的保命手段，用对救命、用错致残，核心规则是「记时间、限…",
+  "tier": "quality",
+  "source_batch": "biz-P36y"
+ },
+ {
+  "slug": "yongdian-anquan-yinhuan-paicha",
+  "category": "home",
+  "name": "用电安全隐患排查",
+  "description": "用电安全隐患排查：家庭用电排查按「插座-线路-大功率-应急」四步走，一次1小时查完全屋。第一步插座负载判断：国家规范单…",
+  "tier": "quality",
+  "source_batch": "biz-P36y"
+ },
+ {
+  "slug": "ranqi-rengshuiqi-anquan-shiyong",
+  "category": "home",
+  "name": "燃气热水器安全使用",
+  "description": "燃气热水器安全使用：燃气热水器安全的三个硬指标：通风、年限、检修。通风要求：烟道式/强排式热水器必须安装在通风处，浴室内…",
+  "tier": "quality",
+  "source_batch": "biz-P36y"
  }
 ]
