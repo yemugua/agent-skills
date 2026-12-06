@@ -297853,5 +297853,53 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P36k"
+ },
+ {
+  "slug": "youmen-luogan-fucha-liucheng",
+  "category": "health",
+  "name": "幽门螺杆菌复查流程",
+  "description": "四联疗程后停药期+复查方法对比+家庭分餐红线，含就医边界",
+  "tier": "quality",
+  "source_batch": "biz-P36l"
+ },
+ {
+  "slug": "jingdongmai-chaosheng-shiying-renqun",
+  "category": "health",
+  "name": "颈动脉超声适用人群",
+  "description": "筛查年龄建议+斑块随访频次+检查必要性算例，含就医边界",
+  "tier": "quality",
+  "source_batch": "biz-P36l"
+ },
+ {
+  "slug": "tijian-xiangmu-jiagou-juece",
+  "category": "health",
+  "name": "体检项目加项决策",
+  "description": "高危人群加项对照表+加项价差算例+过度检查红线，含就医边界",
+  "tier": "quality",
+  "source_batch": "biz-P36l"
+ },
+ {
+  "slug": "xueya-zice-riji-jilu",
+  "category": "health",
+  "name": "血压自测日记记录",
+  "description": "早晚测量规范+记录字段表+异常就医临界值，含就医边界",
+  "tier": "quality",
+  "source_batch": "biz-P36l"
+ },
+ {
+  "slug": "xuezhi-gaomai-diaozhen-juece",
+  "category": "health",
+  "name": "血脂偏高调养决策",
+  "description": "指标分级对照+饮食调整方案+复查周期算例，含就医边界",
+  "tier": "quality",
+  "source_batch": "biz-P36l"
+ },
+ {
+  "slug": "xuetang-bo-fen-jilu-fa",
+  "category": "health",
+  "name": "血糖波动记录法",
+  "description": "测量时间点表+波动范围判定+控糖目标算例，含就医边界",
+  "tier": "quality",
+  "source_batch": "biz-P36l"
  }
 ]
