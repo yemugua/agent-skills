@@ -297415,5 +297415,53 @@
   "description": "手机删照策略：相册清理频次表+重复图判定+云存储容量临界算例，春节前清出几十G",
   "tier": "quality",
   "source_batch": "biz-P36b"
+ },
+ {
+  "slug": "gongjiao-huancheng-gongshi",
+  "category": "travel",
+  "name": "公交换乘公式",
+  "description": "换乘次数最小化法+步行衔接段计算+月通勤算例",
+  "tier": "quality",
+  "source_batch": "biz-P36c"
+ },
+ {
+  "slug": "yueka-tongqin-youhui-hesuan",
+  "category": "travel",
+  "name": "月卡通勤优惠核算",
+  "description": "公交月卡/地铁次数卡对比+打折临界次数公式+年省算例",
+  "tier": "quality",
+  "source_batch": "biz-P36c"
+ },
+ {
+  "slug": "gongjiaoka-chongzhi-qudao-bijia",
+  "category": "travel",
+  "name": "交通卡充值渠道比价",
+  "description": "线上 vs 线下费率表+退款规则红线+余额监控法",
+  "tier": "quality",
+  "source_batch": "biz-P36c"
+ },
+ {
+  "slug": "zaogaofeng-cuofeng-celue",
+  "category": "travel",
+  "name": "早高峰错峰策略",
+  "description": "提前出发收益曲线+拥挤度对照+时间成本换算公式",
+  "tier": "quality",
+  "source_batch": "biz-P36c"
+ },
+ {
+  "slug": "tongqin-luxian-duibi-gongshi",
+  "category": "travel",
+  "name": "通勤路线对比公式",
+  "description": "时间+费用双因子法+雨天备份线+月度总账算例",
+  "tier": "quality",
+  "source_batch": "biz-P36c"
+ },
+ {
+  "slug": "weishi-dache-pingjia-cehua",
+  "category": "travel",
+  "name": "雨雪天打车比价策略",
+  "description": "溢价时段表+叫车顺序法+备选接驳算例",
+  "tier": "quality",
+  "source_batch": "biz-P36c"
  }
 ]
