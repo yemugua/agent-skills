@@ -296257,5 +296257,53 @@
   "description": "年前事务清单倒推表+快递停运截止日红线+赶工时间算例",
   "tier": "quality",
   "source_batch": "biz-P35d"
+ },
+ {
+  "slug": "nianzhongjiang-daizhang-fenpei",
+  "category": "career",
+  "name": "年终奖到账分配",
+  "description": "年终奖到账按应急/储蓄/投资三角分配，含比例公式、精确算例与冲动消费红线",
+  "tier": "quality",
+  "source_batch": "biz-P35e"
+ },
+ {
+  "slug": "chunjie-kaihuo-yusuan-hesuan",
+  "category": "career",
+  "name": "春节开销总账核算",
+  "description": "春节红包/年礼/聚餐/路费分项核算表，含总预算公式、超支预警临界点算例",
+  "tier": "quality",
+  "source_batch": "biz-P35e"
+ },
+ {
+  "slug": "yasuiqian-fengcun-guize",
+  "category": "career",
+  "name": "压岁钱封存规则",
+  "description": "压岁钱代管与自管的年龄分级规则、存单利率算例与挪用红线",
+  "tier": "quality",
+  "source_batch": "biz-P35e"
+ },
+ {
+  "slug": "jieri-zhangdan-fupan-muban",
+  "category": "career",
+  "name": "假期账单复盘模板",
+  "description": "假期后账单分类复盘表、超支科目识别法与下月调整公式",
+  "tier": "quality",
+  "source_batch": "biz-P35e"
+ },
+ {
+  "slug": "cunru-qian-shijian-chuang",
+  "category": "career",
+  "name": "闲钱存入时点规划",
+  "description": "闲钱存活期/定期/货基的收益对比、存入时点选择、到期衔接算例与提前支取损失红线",
+  "tier": "quality",
+  "source_batch": "biz-P35e"
+ },
+ {
+  "slug": "dasuo-cundan-shijian-cehua",
+  "category": "career",
+  "name": "大额存单时点规划",
+  "description": "大额存单利率窗口观察表、额度抢购节奏与流动性缺口算例",
+  "tier": "quality",
+  "source_batch": "biz-P35e"
  }
 ]
