@@ -296593,5 +296593,59 @@
   "description": "平台回收价对比表+数据清除步骤+变卖渠道价差算例",
   "tier": "quality",
   "source_batch": "biz-P35k"
+ },
+ {
+  "slug": "jiating-bao-nian-he-suan",
+  "category": "home",
+  "name": "家庭融合套餐核算",
+  "description": "宽带+手机+电视捆绑比价表+单订vs融合临界算例+合约违约金红线",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P35l"
+ },
+ {
+  "slug": "kuandai-xuangou-lilv-duibi",
+  "category": "home",
+  "name": "宽带速率选档比价",
+  "description": "按家庭设备数选档公式+百兆vs千兆价差算例+升档时机",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P35l"
+ },
+ {
+  "slug": "jidinghe-taocan-jiangdang",
+  "category": "home",
+  "name": "机顶盒套餐降档",
+  "description": "频道实际观看统计法+降档流程+年节省算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P35l"
+ },
+ {
+  "slug": "xiehaowang-suan-shijian",
+  "category": "home",
+  "name": "携号转网核算",
+  "description": "转网前后套餐对比表+在网送费冲突红线+转网窗口时间",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P35l"
+ },
+ {
+  "slug": "liuliang-chao-tao-canshi",
+  "category": "home",
+  "name": "流量超套风险",
+  "description": "分档计价公式+达量限速规则+流量提醒设置步骤",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P35l"
+ },
+ {
+  "slug": "jiating-tongxunfei-yongsuan",
+  "category": "home",
+  "name": "家庭通信费年账",
+  "description": "全家号码支出汇总表+副卡vs独立卡算例+年降费目标",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P35l"
  }
 ]
