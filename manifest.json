@@ -296887,5 +296887,53 @@
   "description": "寄养/上门喂养/宠物店价差表+春节寄养溢价算例+考察清单。",
   "tier": "quality",
   "source_batch": "biz-P35q"
+ },
+ {
+  "slug": "woshi-shidu-tiaojie-shuimian",
+  "category": "life",
+  "name": "卧室湿度与睡眠",
+  "description": "湿度40%-60%区间对照+加湿/除湿成本算例+干燥对鼻炎的影响与应对",
+  "tier": "quality",
+  "source_batch": "biz-P35r"
+ },
+ {
+  "slug": "zhentou-qingxi-zhouqi-biao",
+  "category": "life",
+  "name": "枕头清洁周期表",
+  "description": "不同填充物清洗频次+发黄更换判定+枕头寿命成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P35r"
+ },
+ {
+  "slug": "chuanpin-mianliao-xuangou-duizhao",
+  "category": "life",
+  "name": "床品面料对照",
+  "description": "纯棉/天丝/聚酯纤维透气性对比+价格带算例+洗护要求",
+  "tier": "quality",
+  "source_batch": "biz-P35r"
+ },
+ {
+  "slug": "shuiqian-yishi-liucheng-ban",
+  "category": "life",
+  "name": "睡前仪式流程版",
+  "description": "30分钟倒序流程表+屏幕退出时点+助眠工具成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P35r"
+ },
+ {
+  "slug": "qichuang-naozhong-celue",
+  "category": "life",
+  "name": "起床闹钟策略",
+  "description": "睡眠周期90分钟法+闹钟位置红线+光照唤醒成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P35r"
+ },
+ {
+  "slug": "wanshui-qiangpo-jielu",
+  "category": "life",
+  "name": "晚睡强迫戒断",
+  "description": "拖延归因自测表+逐步提前公式+戒断失败回退方案",
+  "tier": "quality",
+  "source_batch": "biz-P35r"
  }
 ]
