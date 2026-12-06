@@ -292760,5 +292760,59 @@
   "source_batch": "biz-P32g",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-chuang-lian-bao-yang",
+  "category": "home",
+  "name": "冬季家庭窗帘保养",
+  "description": "入冬前给全屋窗帘做一次保养自查：霉斑三查、变形三查、防潮三防，照表逐项打勾，把受潮发霉、褪色变形、静电积尘三类冬季窗帘风险在集中供暖前处理掉。",
+  "source_batch": "biz-P32h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-chuang-lian-yu-ce-yue",
+  "category": "home",
+  "name": "家庭窗帘与预算",
+  "description": "把家庭窗帘的保养用品预算与翻新改造花费一次算清：用品按用途分档列清单，改造按面积单价拆人工材料，照表填数即出总账，小钱保养加大钱改造一次配平。",
+  "source_batch": "biz-P32h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-chuang-lian-yu-ce-yue",
+  "category": "home",
+  "name": "冬季窗帘与预算",
+  "description": "把冬季窗帘改造的用品、人工与改造总价一次拆清：改造按面积单价拆材料人工，用品按冬季刚需列清单，照表填数即出冬季总账，改造大头与冬季刚需小账分得明明白白。",
+  "source_batch": "biz-P32h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chuang-lian-yu-yu-ce-yue",
+  "category": "home",
+  "name": "窗帘燃用与预算",
+  "description": "把窗帘保养、遮光、保温三件取暖季大事一次理清：保养定频次、遮光定层数、保温定材料，照表排班并算清设备投入与省下的取暖费，一笔投入长期见效。",
+  "source_batch": "biz-P32h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-chuang-lian-an-quan",
+  "category": "home",
+  "name": "家庭窗帘安全",
+  "description": "入冬前给全屋窗帘做一次安全自查：防火三查、缠绕三查、报警三设，照表逐项打勾，把窗帘起火、儿童缠绕、地暖漏水三类家庭窗帘风险在集中供暖前处理掉。",
+  "source_batch": "biz-P32h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-chuang-lian-yu-yu",
+  "category": "home",
+  "name": "冬季窗帘与燃用",
+  "description": "入冬前把窗帘改造、取暖缴费与报装三件事一次理清：改造按面积拆账，缴费按供热口径核对，报装走当地供热公司流程，照表逐项对，改造与取暖两本账一本清。",
+  "source_batch": "biz-P32h",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
