@@ -295059,5 +295059,53 @@
   "description": "分层保暖逻辑+羊毛袜 vs 棉袜保温差+组合成本算例",
   "tier": "quality",
   "source_batch": "biz-P34k"
+ },
+ {
+  "slug": "hanjia-zuoye-shijianbiao",
+  "category": "family",
+  "name": "寒假作业时间表",
+  "description": "寒假作业时间表：可执行表/公式+精确金额算例+合规红线，一次使用即见效。",
+  "tier": "quality",
+  "source_batch": "biz-P34l"
+ },
+ {
+  "slug": "hanjia-ban-bijia-juece",
+  "category": "family",
+  "name": "寒假班比价决策",
+  "description": "寒假班比价决策：可执行表/公式+精确金额算例+合规红线，一次使用即见效。",
+  "tier": "quality",
+  "source_batch": "biz-P34l"
+ },
+ {
+  "slug": "xueri-huwai-ertong-anquan",
+  "category": "family",
+  "name": "雪天儿童户外安全",
+  "description": "雪天儿童户外安全：可执行表/公式+精确金额算例+合规红线，一次使用即见效。",
+  "tier": "quality",
+  "source_batch": "biz-P34l"
+ },
+ {
+  "slug": "hanjia-shipin-shijian-guanli",
+  "category": "family",
+  "name": "寒假屏幕时间管理",
+  "description": "寒假屏幕时间管理：可执行表/公式+精确金额算例+合规红线，一次使用即见效。",
+  "tier": "quality",
+  "source_batch": "biz-P34l"
+ },
+ {
+  "slug": "hanjia-yuehui-shouzhi-jisuan",
+  "category": "family",
+  "name": "寒假同学聚会收支",
+  "description": "寒假同学聚会收支：可执行表/公式+精确金额算例+合规红线，一次使用即见效。",
+  "tier": "quality",
+  "source_batch": "biz-P34l"
+ },
+ {
+  "slug": "huaxue-chuci-yusuan",
+  "category": "family",
+  "name": "初次滑雪预算核算",
+  "description": "初次滑雪预算核算：可执行表/公式+精确金额算例+合规红线，一次使用即见效。",
+  "tier": "quality",
+  "source_batch": "biz-P34l"
  }
 ]
