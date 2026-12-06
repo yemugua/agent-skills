@@ -291572,5 +291572,59 @@
   "source_batch": "biz-P31k",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dian-ying-zhi-bian-yu-shou-ban",
+  "category": "entertainment",
+  "name": "电影周边收藏与手办",
+  "description": "春节档电影周边到手办的正版核验、系列收集与溢价避坑三步法，教你按官方渠道收、按系列算账、不追高。",
+  "source_batch": "biz-P31l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chao-wan-yu-ma-na-suan",
+  "category": "entertainment",
+  "name": "潮玩与盲盒算账",
+  "description": "把盲盒从赌一把变成算明白，抽盒概率账、隐藏款期望成本与二手回血三张表，教你设预算、不上头。",
+  "source_batch": "biz-P31l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "nian-hui-shou-ban-xuan-ze",
+  "category": "entertainment",
+  "name": "年会手办选择",
+  "description": "年会伴手礼用手办的预算分层、真伪核验与采购话术，教你按人均定档、批量议价、抽验留证，一次办妥。",
+  "source_batch": "biz-P31l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ying-pian-wu-liao-yu-xing-zuo-shou-ban",
+  "category": "entertainment",
+  "name": "影片物料与星座手办",
+  "description": "春节档影片官方物料包与星座联名手办的收藏分级法，教你按官方渠道收、按折算单价算、按三档收藏。",
+  "source_batch": "biz-P31l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "gao-su-lu-kuang-chaxun-yu-tu-xing",
+  "category": "travel",
+  "name": "高速路况查询与图行",
+  "description": "春运高速出行的官方查询路径、拥堵预测与错峰三招，教你出发前三查、路上不堵心、错峰省时间。",
+  "source_batch": "biz-P31l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "che-du-su-du-yu-gao-su-tong-gao",
+  "category": "travel",
+  "name": "车速与高速通告解读",
+  "description": "高速开车的限速标识对照、测速点分布与疲劳红线解读，教你按余量控速、按官方公布查测速、不碰疲劳线。",
+  "source_batch": "biz-P31l",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
