@@ -296059,5 +296059,53 @@
   "description": "熬夜人群分级+儿童守岁边界+烟花爆竹安全红线",
   "tier": "quality",
   "source_batch": "biz-P34z"
+ },
+ {
+  "slug": "gongxiang-chongdianbao-haoshi-fangfan",
+  "category": "life",
+  "name": "共享充电宝超时防坑",
+  "description": "共享充电宝超时防坑：计价封顶规则表、跨品牌归还不计费边界与忘还损失算例，一次租借前对照即省真金白银。",
+  "tier": "quality",
+  "source_batch": "biz-P35a"
+ },
+ {
+  "slug": "gongxiang-yusan-guihai-shijian",
+  "category": "life",
+  "name": "共享雨伞归还时限",
+  "description": "共享雨伞归还时限：免费时长判定、押金扣罚规则与忘还损失算例，一场雨也能算清账。",
+  "tier": "quality",
+  "source_batch": "biz-P35a"
+ },
+ {
+  "slug": "zizhu-xiche-haocai-mingxi",
+  "category": "life",
+  "name": "自助洗车耗材明细",
+  "description": "自助洗车耗材明细：水枪/泡沫/毛巾用量表、单次成本算例与洗车店比价临界点，算清第几次自助才回本。",
+  "tier": "quality",
+  "source_batch": "biz-P35a"
+ },
+ {
+  "slug": "shiyong-gongxiang-dayinji",
+  "category": "life",
+  "name": "共享打印机使用流程",
+  "description": "共享打印机使用流程：文件格式转换表、单页成本算例与打印店比价，赶时间的文件一次印对。",
+  "tier": "quality",
+  "source_batch": "biz-P35a"
+ },
+ {
+  "slug": "shiyong-anmoyi-bijia",
+  "category": "life",
+  "name": "共享按摩椅使用比价",
+  "description": "共享按摩椅使用比价：时长分段计价表、分钟性价比算例与久坐健康红线，商场歇脚前先算这一笔。",
+  "tier": "quality",
+  "source_batch": "biz-P35a"
+ },
+ {
+  "slug": "jicungui-cunchang-guize",
+  "category": "life",
+  "name": "寄存柜存放规则",
+  "description": "寄存柜存放规则：超时计费表、贵重物品风险红线与过夜存件成本算例，存一次之前先看清柜子的账。",
+  "tier": "quality",
+  "source_batch": "biz-P35a"
  }
 ]
