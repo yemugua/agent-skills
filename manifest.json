@@ -292922,5 +292922,59 @@
   "source_batch": "biz-P32j",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-tan-dian-bao-yang",
+  "category": "home",
+  "name": "冬季家庭床垫保养",
+  "description": "入冬前给全屋床垫做一次保养性自查：查表面、查内部、查潮湿度，防螨防潮一次办齐，全部勾选完成后能看出床垫塌陷、螨虫滋生、受潮霉变情况，供暖季前完成检查。",
+  "source_batch": "biz-P32k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-tan-dian-yu-ce-yue",
+  "category": "home",
+  "name": "家庭床垫与预算",
+  "description": "把家庭床垫的用品采购预算与旧床垫改造花费一次算清：用品按频次算、改造按件数算，勾选完成后小钱大钱一笔平，不超支不漏项。",
+  "source_batch": "biz-P32k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-tan-dian-yu-ce-yue",
+  "category": "home",
+  "name": "冬季床垫与预算",
+  "description": "把冬季床垫的改造（加铺软垫、加固、换面）、用品与人工一次算清：改造按件算、用品按次算、人工按项计，供暖前完成铺装，账目一笔平。",
+  "source_batch": "biz-P32k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "tan-dian-yu-yu-ce-yue",
+  "category": "home",
+  "name": "床垫燃用与预算",
+  "description": "把冬季燃气取暖与床垫保养一次算清：保养频次按周定、通风按次算、除湿按度算，勾选完成后省下的霉变重铺钱远大于投入。",
+  "source_batch": "biz-P32k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-tan-dian-an-quan",
+  "category": "home",
+  "name": "家庭床垫安全",
+  "description": "入冬前给全屋床垫做一次安全自查：查稳固、查防滑、查取暖距离、查燃气报警器，勾选完成后能看出床垫滑动、床架倾倒、取暖隐患，家庭床垫整个冬天安全。",
+  "source_batch": "biz-P32k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-tan-dian-yu-yu",
+  "category": "home",
+  "name": "冬季床垫与燃用",
+  "description": "入冬前把床垫改造、取暖缴费与取暖设备报装一次办清：改造按件算、缴费按当地供热口径核对、报装按项走官方流程，供暖前全部勾完，一站办齐。",
+  "source_batch": "biz-P32k",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
