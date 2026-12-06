@@ -299611,5 +299611,53 @@
   "description": "真丝晾晒方式、收纳折叠红线与变形代价算例，一条晾法守住垂坠版型",
   "tier": "quality",
   "source_batch": "biz-P37u"
+ },
+ {
+  "slug": "laoren-fenyao-fenhe-celue",
+  "category": "health",
+  "name": "老人分药分盒策略",
+  "description": "分药盒配置+漏服检查法+多药冲突红线",
+  "tier": "quality",
+  "source_batch": "biz-P37v"
+ },
+ {
+  "slug": "zhuxingqi-shiyong-annquan-fa",
+  "category": "health",
+  "name": "助行器使用安全法",
+  "description": "高度调节法+使用场景分级+跌倒风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P37v"
+ },
+ {
+  "slug": "laoren-yongyao-loufu-chuli",
+  "category": "health",
+  "name": "老人用药漏服处理",
+  "description": "漏服补服规则表+双倍服药红线+记录法",
+  "tier": "quality",
+  "source_batch": "biz-P37v"
+ },
+ {
+  "slug": "yiyao-shiyong-hongxian-guizhe",
+  "category": "health",
+  "name": "宜药使用红线规则",
+  "description": "多重用药风险+自行停药危害+复诊时机算例",
+  "tier": "quality",
+  "source_batch": "biz-P37v"
+ },
+ {
+  "slug": "laoren-tijian-xiangmu-nianjian",
+  "category": "health",
+  "name": "老人体检项目年检",
+  "description": "必查项清单+加项建议+筛查周期算例",
+  "tier": "quality",
+  "source_batch": "biz-P37v"
+ },
+ {
+  "slug": "yongyao-annquan-cunchu-hongxian",
+  "category": "health",
+  "name": "用药安全储存红线",
+  "description": "温湿度要求+原包装保存+误服应急算例",
+  "tier": "quality",
+  "source_batch": "biz-P37v"
  }
 ]
