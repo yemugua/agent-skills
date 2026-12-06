@@ -299905,5 +299905,53 @@
   "description": "低洼判别法+雨沟距离+搬迁成本算例",
   "tier": "quality",
   "source_batch": "biz-P38a"
+ },
+ {
+  "slug": "kuandai-taocan-bijia-xuangou",
+  "category": "home",
+  "name": "宽带套餐比价选购",
+  "description": "宽带套餐比价选购：带宽/合约期对比+捆绑陷阱+月费临界算例。把销售报价拆成可比较的真实月费，含精确临界点算例，一次使用即见效。",
+  "tier": "quality",
+  "source_batch": "biz-P38b"
+ },
+ {
+  "slug": "kuandai-cesu-budabiao-paicha",
+  "category": "home",
+  "name": "宽带测速不达标排查",
+  "description": "宽带测速不达标排查：测速规范+分段定位法+维权依据算例。按标准方法测速、分段定位故障点，含可量化的维权赔付依据，一次排查即见效。",
+  "tier": "quality",
+  "source_batch": "biz-P38b"
+ },
+ {
+  "slug": "luyouqi-bai-fang-xinhao-celue",
+  "category": "home",
+  "name": "路由器摆放信号策略",
+  "description": "路由器摆放信号策略：位置选择+天线角度+信号覆盖算例。找到家里信号最差的房间并用覆盖公式反推摆放点，含加装扩展的成本临界算例，一次挪位即见效。",
+  "tier": "quality",
+  "source_batch": "biz-P38b"
+ },
+ {
+  "slug": "guangmao-ruhe-yu-luyouqi-dajian",
+  "category": "home",
+  "name": "光猫路由与路由器组网",
+  "description": "光猫路由与路由器组网：桥接/路由模式选择+组网拓扑+设备成本算例。判断该不该改桥接、怎么接线提速，含改桥接与设备投入的临界账，一次组网即见效。",
+  "tier": "quality",
+  "source_batch": "biz-P38b"
+ },
+ {
+  "slug": "liuliang-taocan-bijia-hongxian",
+  "category": "home",
+  "name": "流量套餐比价红线",
+  "description": "流量套餐比价红线：用量测算+限速陷阱+超套代价算例。先算真实月用量再比套餐，含限速档与超套费的临界算例，10分钟选对不踩坑。",
+  "tier": "quality",
+  "source_batch": "biz-P38b"
+ },
+ {
+  "slug": "jiating-wangluo-zuowang-guizhe",
+  "category": "home",
+  "name": "家庭网络组网规则",
+  "description": "家庭网络组网规则：有线回程优先+Mesh布点+组网花费算例。按户型定拓扑、按弱信号房间定布点，含各方案每元成本的临界算例，一次布网到位不返工。",
+  "tier": "quality",
+  "source_batch": "biz-P38b"
  }
 ]
