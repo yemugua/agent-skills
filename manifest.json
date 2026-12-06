@@ -294909,5 +294909,59 @@
   "description": "按体重日需水公式、饮水机vs水碗对比、公猫尿闭风险自查红线",
   "tier": "quality",
   "source_batch": "biz-P34i"
+ },
+ {
+  "slug": "dong-ji-dian-ya-bao-yang",
+  "category": "home",
+  "name": "冬季家庭电压力锅保养",
+  "description": "冬季家庭电压力锅保养自查：食品级密封圈39元+排气阀清洁刷15元+内胆涂层检查布22元=76元冬前保养包，教你自查锅盖扣合、密封圈老化与排气阀通畅，冬前一次保养到位。",
+  "source_batch": "biz-P33k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-dian-ya-yu-ce-yue",
+  "category": "home",
+  "name": "家庭电压力锅与预算",
+  "description": "家庭电压力锅用品预算：备用内胆79元+蒸架配件25元+厨房插座改造130元=234元首年总账，按档位清单配主机与配件花费，钱花在哪一目了然。",
+  "source_batch": "biz-P33k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-dian-ya-yu-ce-yue",
+  "category": "home",
+  "name": "冬季电压力锅与预算",
+  "description": "冬季电压力锅改造预算：明装专线160元+配件包58元+人工110元=328元起、封顶415元，按改造+配件+人工分项拆账，冬季前装到位不冤枉钱。",
+  "source_batch": "biz-P33k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dian-ya-yu-yu-ce-yue",
+  "category": "home",
+  "name": "电压力锅燃用与预算",
+  "description": "电压力锅燃用与预算：换圈42元+电费增量31元+废水排放处理16元=89元/年起，按换圈+电费+废水三段核算日常燃用成本。",
+  "source_batch": "biz-P33k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-dian-ya-an-quan",
+  "category": "home",
+  "name": "家庭电压力锅安全",
+  "description": "家庭电压力锅安全自查：防堵报警器68元+限压阀备件35元+接液托盘19元=122元安全包，按防堵+报警+接液三防线排查隐患。",
+  "source_batch": "biz-P33k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-dian-ya-yu-yu-ce",
+  "category": "home",
+  "name": "冬季电压力锅与燃用",
+  "description": "冬季电压力锅改造与燃用：电路改造175元+电费预存缴费90元+报装手续60元=325元起、封顶498元，按改造+缴费+报装三段办妥冬季手续。",
+  "source_batch": "biz-P33k",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
