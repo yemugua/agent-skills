@@ -293138,5 +293138,59 @@
   "source_batch": "biz-P32n",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-xie-gui-shou-cang",
+  "category": "home",
+  "name": "冬季家庭鞋柜收纳",
+  "description": "入冬前给家庭鞋柜做一次收纳性自查：查分区、查层板、查除味、防潮防霉一次办齐，全部勾选完成后能看出鞋柜异味、返潮、塞爆三类问题，冬季换鞋高峰前一次性整理到位。",
+  "source_batch": "biz-P32o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-xie-gui-yu-ce-yue",
+  "category": "home",
+  "name": "家庭鞋柜与预算",
+  "description": "把家庭鞋柜的用品采购与改造花费拆成两张预算表逐项填数，用品按鞋撑、除味、除湿、护理分类，改造按层板、密封、接水盘单列，算得出全年投入与单处分摊，供入冬前一次性备齐。",
+  "source_batch": "biz-P32o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-xie-gui-yu-ce-yue",
+  "category": "home",
+  "name": "冬季鞋柜与预算",
+  "description": "把冬季鞋柜的改造、用品、人工三项拆账逐项填数，改造按层板加装与柜内灯带计、用品按防滑与除湿计、人工按上门测量安装计，算得出冬季总投入与每处分摊，供入冬前一次性备齐。",
+  "source_batch": "biz-P32o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xie-gui-yu-yu-ce-yue",
+  "category": "home",
+  "name": "鞋柜燃用与预算",
+  "description": "把鞋柜的保养、通风、除湿三项拆账逐项填数，保养按护理剂计、通风按定时插座计、除湿按除湿盒计，算得出单次投入与全年频次成本，供冬季一次备齐。",
+  "source_batch": "biz-P32o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-xie-gui-an-quan",
+  "category": "home",
+  "name": "家庭鞋柜安全",
+  "description": "把家庭鞋柜的安全自查拆成稳固、报警两条线，稳固按防倾倒与防滑计、报警按烟感与电池计，算得出安全改造投入，供入冬前一次备齐。",
+  "source_batch": "biz-P32o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-xie-gui-yu-yu-ce",
+  "category": "home",
+  "name": "冬季鞋柜与燃用",
+  "description": "把冬季鞋柜的改造、缴费、报装三段手续拆账逐项填数，改造按防潮层板与感应灯计、缴费按家政深度保洁计、报装按入户改造备案计，算得出手续总账，供入冬前一次办齐。",
+  "source_batch": "biz-P32o",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
