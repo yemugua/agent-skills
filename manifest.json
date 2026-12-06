@@ -298333,5 +298333,53 @@
   "description": "闭水试验步骤+渗漏判定标准+返工代价算例",
   "tier": "quality",
   "source_batch": "biz-P36u"
+ },
+ {
+  "slug": "ertong-liuxing-ganmao-bijie",
+  "category": "health",
+  "name": "儿童流感感冒区别",
+  "description": "症状对照表+就医指征+检测必要性算例，一次分清流感与普通感冒",
+  "tier": "quality",
+  "source_batch": "biz-P36v"
+ },
+ {
+  "slug": "zhiyuanti-ganran-jiuji-liucheng",
+  "category": "health",
+  "name": "支原体感染就诊流程",
+  "description": "典型症状识别+检查项目选择+用药边界",
+  "tier": "quality",
+  "source_batch": "biz-P36v"
+ },
+ {
+  "slug": "tu-shi-fu-xie-buye-hongxian",
+  "category": "health",
+  "name": "呕吐腹泻补液红线",
+  "description": "补液盐用法+脱水判断+急诊指征",
+  "tier": "quality",
+  "source_batch": "biz-P36v"
+ },
+ {
+  "slug": "ertong-kese-jiu-yi-shiji",
+  "category": "health",
+  "name": "儿童咳嗽就医时机",
+  "description": "咳嗽分型对照+两周红线+雾化必要性算例",
+  "tier": "quality",
+  "source_batch": "biz-P36v"
+ },
+ {
+  "slug": "xiongpian-shiyong-biyao-xing",
+  "category": "health",
+  "name": "胸片检查必要性",
+  "description": "辐射量对比+重复检查红线+替代方案算例",
+  "tier": "quality",
+  "source_batch": "biz-P36v"
+ },
+ {
+  "slug": "kangshengsu-shiyong-hongxian",
+  "category": "health",
+  "name": "抗生素使用红线",
+  "description": "凭方购买边界+疗程完整原则+耐药风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P36v"
  }
 ]
