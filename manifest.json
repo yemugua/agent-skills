@@ -299467,5 +299467,53 @@
   "description": "喂食量公式+过量污染红线+假期断食算例",
   "tier": "quality",
   "source_batch": "biz-P37r"
+ },
+ {
+  "slug": "ershoushu-banli-liucheng",
+  "category": "life",
+  "name": "二手房屋办理流程",
+  "description": "过户材料清单+办理顺序+跑腿次数算例，二手房交易实务",
+  "tier": "quality",
+  "source_batch": "biz-P37s"
+ },
+ {
+  "slug": "shoupan-dangtian-liucheng",
+  "category": "life",
+  "name": "收房当天流程",
+  "description": "水电燃气过户步骤+物业结清+押金追讨算例，二手房交易实务",
+  "tier": "quality",
+  "source_batch": "biz-P37s"
+ },
+ {
+  "slug": "goufang-weiyuejin-tiaokuan",
+  "category": "life",
+  "name": "购房违约金条款",
+  "description": "定金/订金区别+违约金上限红线+维权算例，二手房交易实务",
+  "tier": "quality",
+  "source_batch": "biz-P37s"
+ },
+ {
+  "slug": "weiyuejin-jisuan-guizhe",
+  "category": "life",
+  "name": "违约金计算规则",
+  "description": "常见比例表+协商空间+诉讼成本算例，二手房交易实务",
+  "tier": "quality",
+  "source_batch": "biz-P37s"
+ },
+ {
+  "slug": "zhongjiefei-bijia-tanhua",
+  "category": "life",
+  "name": "中介费比价谈法",
+  "description": "费率区间+打包谈价+跳单红线，二手房交易实务",
+  "tier": "quality",
+  "source_batch": "biz-P37s"
+ },
+ {
+  "slug": "fangyuan-daijian-yanshou-qingdan",
+  "category": "life",
+  "name": "房源带看验收清单",
+  "description": "带看核对项+房屋隐患记录+意向确认算例，二手房交易实务",
+  "tier": "quality",
+  "source_batch": "biz-P37s"
  }
 ]
