@@ -299953,5 +299953,53 @@
   "description": "家庭网络组网规则：有线回程优先+Mesh布点+组网花费算例。按户型定拓扑、按弱信号房间定布点，含各方案每元成本的临界算例，一次布网到位不返工。",
   "tier": "quality",
   "source_batch": "biz-P38b"
+ },
+ {
+  "slug": "hunli-zhici-xiezuo-muban",
+  "category": "family",
+  "name": "婚礼致辞写作模板",
+  "description": "新人/父母致辞结构+时长控制+冷场救场算例",
+  "tier": "quality",
+  "source_batch": "biz-P38c"
+ },
+ {
+  "slug": "hunyan-jingjiu-shunxu-guizhe",
+  "category": "family",
+  "name": "婚宴敬酒顺序规则",
+  "description": "主桌/次桌动线+敬酒话术+漏桌补救算例",
+  "tier": "quality",
+  "source_batch": "biz-P38c"
+ },
+ {
+  "slug": "hunli-jiangbing-fenliang-yusuan",
+  "category": "family",
+  "name": "婚礼礼品份量预算",
+  "description": "伴手礼份数测算+档次选择+缺口补买算例",
+  "tier": "quality",
+  "source_batch": "biz-P38c"
+ },
+ {
+  "slug": "hunli-dangtian-shijianbiao-paiban",
+  "category": "family",
+  "name": "婚礼当天时间表排班",
+  "description": "时间轴模板+人员分工+延误风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P38c"
+ },
+ {
+  "slug": "hunyan-cai-dan-ding-zhi-hongxian",
+  "category": "family",
+  "name": "婚宴菜单定制红线",
+  "description": "菜品数量标准+忌口排查+退菜损失算例",
+  "tier": "quality",
+  "source_batch": "biz-P38c"
+ },
+ {
+  "slug": "hunli-siyi-fenwei-jiaoliu",
+  "category": "family",
+  "name": "婚礼司仪沟通要点",
+  "description": "流程确认+风格沟通+加价陷阱算例",
+  "tier": "quality",
+  "source_batch": "biz-P38c"
  }
 ]
