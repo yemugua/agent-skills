@@ -296209,5 +296209,53 @@
   "description": "分龄工具清单、机构vs家庭启蒙成本算例、兴趣保护红线",
   "tier": "quality",
   "source_batch": "biz-P35c"
+ },
+ {
+  "slug": "guanxiangchang-dianfei-mingxi",
+  "category": "home",
+  "name": "灌香肠加工明细",
+  "description": "肉料比配表+加工费核算+自制vs代工成本临界点",
+  "tier": "quality",
+  "source_batch": "biz-P35d"
+ },
+ {
+  "slug": "laba-suan-zhizuo-shijian",
+  "category": "home",
+  "name": "腊八蒜制作时点",
+  "description": "温度与变绿关系+封坛日期表+失败原因排查",
+  "tier": "quality",
+  "source_batch": "biz-P35d"
+ },
+ {
+  "slug": "xiaonian-saochen-liebiao",
+  "category": "home",
+  "name": "小年扫尘清单",
+  "description": "分区打扫顺序表+工具耗材清单+请钟点工vs自己打扫成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P35d"
+ },
+ {
+  "slug": "nianhuo-bijia-paiduian",
+  "category": "home",
+  "name": "年货比价排单",
+  "description": "分渠道价格表+囤货时间窗+总预算分配算例",
+  "tier": "quality",
+  "source_batch": "biz-P35d"
+ },
+ {
+  "slug": "nianyefan-yuding-hetong",
+  "category": "home",
+  "name": "年夜饭预订合同",
+  "description": "定金规则+退改条款红线+到店vs外送比价算例",
+  "tier": "quality",
+  "source_batch": "biz-P35d"
+ },
+ {
+  "slug": "lari-saoduan-jihua",
+  "category": "home",
+  "name": "腊月日程倒排",
+  "description": "年前事务清单倒推表+快递停运截止日红线+赶工时间算例",
+  "tier": "quality",
+  "source_batch": "biz-P35d"
  }
 ]
