@@ -293084,5 +293084,59 @@
   "source_batch": "biz-P32m",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-liang-yi-bao-yang",
+  "category": "home",
+  "name": "冬季家庭晾衣区保养",
+  "description": "入冬前给家庭晾衣区做一次保养性自查：查晾杆、查晾网、查地面、查墙面，防潮防霉一次办齐，全部勾选完成后能看出晾衣区返潮、霉变、生锈情况，南方潮湿冬季前完成检查。",
+  "source_batch": "biz-P32n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-liang-yi-yu-ce-yue",
+  "category": "home",
+  "name": "家庭晾衣区与预算",
+  "description": "把家庭晾衣区的用品采购与改造花费拆成两张预算表逐项填数，用品按衣架、晾网、除湿分类，改造按晾杆加装、防霉处理单列，算得出全年投入与单处分摊，南方冬季前一次性备齐。",
+  "source_batch": "biz-P32n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-liang-yi-yu-ce-yue",
+  "category": "home",
+  "name": "冬季晾衣区与预算",
+  "description": "把冬季晾衣区的改造、用品、人工三项拆账逐项填数，改造按晾衣设备加装计、用品按防风防湿用品计、人工按上门安装计，算得出冬季总投入与每处分摊，供南方冬季前一次性备齐。",
+  "source_batch": "biz-P32n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "liang-yi-yu-yu-ce-yue",
+  "category": "home",
+  "name": "晾衣区燃用与预算",
+  "description": "把晾衣区的保养、通风、除湿三项拆账逐项填数，保养按除螨防锈计、通风按换气扇定时计、除湿按除湿盒计，算得出单次投入与全年频次成本，供南方冬季前一次备齐。",
+  "source_batch": "biz-P32n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-liang-yi-an-quan",
+  "category": "home",
+  "name": "家庭晾衣区安全",
+  "description": "把家庭晾衣区的安全自查拆成稳固、报警两条线，稳固按晾衣架防倾倒与防滑计、报警按烟雾报警器计，算得出安全改造投入，供南方冬季前一次备齐。",
+  "source_batch": "biz-P32n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-liang-yi-yu-yu-ce",
+  "category": "home",
+  "name": "冬季晾衣区与燃用",
+  "description": "把冬季晾衣区的改造、缴费、报装三段手续拆账逐项填数，改造按干衣设备加装计、缴费按冬季电费预存计、报装按报装安装费计，算得出手续总账，供南方冬季前一次办齐。",
+  "source_batch": "biz-P32n",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
