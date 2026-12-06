@@ -296935,5 +296935,53 @@
   "description": "拖延归因自测表+逐步提前公式+戒断失败回退方案",
   "tier": "quality",
   "source_batch": "biz-P35r"
+ },
+ {
+  "slug": "dengjixiang-chicun-xuangou",
+  "category": "travel",
+  "name": "登机箱尺寸选购",
+  "description": "各航司尺寸红线表+容量取舍+软硬壳比价算例",
+  "tier": "quality",
+  "source_batch": "biz-P35s"
+ },
+ {
+  "slug": "tuoyun-xianzhong-guize-bijia",
+  "category": "travel",
+  "name": "托运限重规则比价",
+  "description": "各航司免费额对照+超重费计算公式+分人拆箱算例",
+  "tier": "quality",
+  "source_batch": "biz-P35s"
+ },
+ {
+  "slug": "lvxing-yiwu-candan-gongshi",
+  "category": "travel",
+  "name": "旅行衣物清单公式",
+  "description": "按天数配比公式+洗涤计划+行李减重算例",
+  "tier": "quality",
+  "source_batch": "biz-P35s"
+ },
+ {
+  "slug": "huaxue-zhuangbei-zulin-bijia",
+  "category": "travel",
+  "name": "滑雪装备租赁比价",
+  "description": "租vs买分项价格表+雪场租赁单日算例+年滑次数临界",
+  "tier": "quality",
+  "source_batch": "biz-P35s"
+ },
+ {
+  "slug": "lvxing-dianqi-dai-guizhe",
+  "category": "travel",
+  "name": "旅行电器携带规则",
+  "description": "各国电压插座对照表+转换头清单+大功率禁带红线",
+  "tier": "quality",
+  "source_batch": "biz-P35s"
+ },
+ {
+  "slug": "yazhou-lvxing-erju-bijia",
+  "category": "travel",
+  "name": "亚洲出行二具比价",
+  "description": "转化插头/热水壶清单+酒店配套核对法+闲置率算例",
+  "tier": "quality",
+  "source_batch": "biz-P35s"
  }
 ]
