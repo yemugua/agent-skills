@@ -289844,5 +289844,59 @@
   "source_batch": "biz-P30e",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-dou-jiang-ji-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能豆浆机国补申领与计算",
+  "description": "智能豆浆机国补申领条件、补贴公式与到手价逐元算例，帮你算清能省多少、怎么申领不被坑",
+  "source_batch": "biz-P30f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-zha-zhi-ji-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能榨汁机国补申领与比价",
+  "description": "智能榨汁机国补申领要点、同档机型比价表与到手价逐元算例，帮你选对机型不花冤枉钱",
+  "source_batch": "biz-P30f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-jiao-rou-ji-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能绞肉机国补申领与流程",
+  "description": "智能绞肉机国补申领全流程，从能效判定到下单核销的每一步与逐元算例，帮你一次申领成功",
+  "source_batch": "biz-P30f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-suan-naiji-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能冰淇淋机国补申领与计算",
+  "description": "智能冰淇淋机国补申领条件、补贴公式与到手价逐元算例，帮你算清能省多少、怎么申领不被坑",
+  "source_batch": "biz-P30f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-suan-naiji-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能酸奶机国补申领与比价",
+  "description": "智能酸奶机国补申领要点、同档机型比价表与到手价逐元算例，帮你选对机型一次申领成功",
+  "source_batch": "biz-P30f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-wei-yu-gui-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能浴室柜国补申领与流程",
+  "description": "智能浴室柜国补申领全流程，从水效与能效判定到安装验收的每一步与逐元算例，帮你一次申领成功",
+  "source_batch": "biz-P30f",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
