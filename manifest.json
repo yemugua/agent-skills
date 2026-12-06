@@ -297511,5 +297511,53 @@
   "description": "拿铁因子统计法+订阅审查清单+月省算例",
   "tier": "quality",
   "source_batch": "biz-P36d"
+ },
+ {
+  "slug": "chongwu-wanju-xuangou-anquan",
+  "category": "pet",
+  "name": "宠物玩具安全选购",
+  "description": "宠物玩具安全选购：含对照表、精确金额算例与避坑红线。",
+  "tier": "quality",
+  "source_batch": "biz-P36e"
+ },
+ {
+  "slug": "chongwu-chuchou-fangfa-bijia",
+  "category": "pet",
+  "name": "宠物除臭方法比价",
+  "description": "宠物除臭方法比价：含对照表、精确金额算例与避坑红线。",
+  "tier": "quality",
+  "source_batch": "biz-P36e"
+ },
+ {
+  "slug": "gouwo-qingxi-zhouqi",
+  "category": "pet",
+  "name": "狗窝清洗周期",
+  "description": "狗窝清洗周期：含对照表、精确金额算例与避坑红线。",
+  "tier": "quality",
+  "source_batch": "biz-P36e"
+ },
+ {
+  "slug": "chongwu-dian-goumai-bijia",
+  "category": "pet",
+  "name": "宠物垫选购比价",
+  "description": "宠物垫选购比价：含对照表、精确金额算例与避坑红线。",
+  "tier": "quality",
+  "source_batch": "biz-P36e"
+ },
+ {
+  "slug": "mao-sha-fa-huanyong-juece",
+  "category": "pet",
+  "name": "猫沙发换用决策",
+  "description": "猫沙发换用决策：含对照表、精确金额算例与避坑红线。",
+  "tier": "quality",
+  "source_batch": "biz-P36e"
+ },
+ {
+  "slug": "chongwu-yongpin-tuanhuo-hesuan",
+  "category": "pet",
+  "name": "宠物用品团购核算",
+  "description": "宠物用品团购核算：含对照表、精确金额算例与避坑红线。",
+  "tier": "quality",
+  "source_batch": "biz-P36e"
  }
 ]
