@@ -299857,5 +299857,53 @@
   "description": "房间编号法+优先拆箱清单+缺件找回算例",
   "tier": "quality",
   "source_batch": "biz-P37z"
+ },
+ {
+  "slug": "luying-chuiju-xuanpei-shiyong",
+  "category": "life",
+  "name": "露营炊具选配使用",
+  "description": "套锅/卡式炉搭配+燃料估算+换购成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P38a"
+ },
+ {
+  "slug": "kashilu-waiyong-annquan-hongxian",
+  "category": "life",
+  "name": "卡式炉外用安全红线",
+  "description": "风向摆放+气罐存放+爆燃事故算例",
+  "tier": "quality",
+  "source_batch": "biz-P38a"
+ },
+ {
+  "slug": "yuji-luying-fangyu-celue",
+  "category": "life",
+  "name": "雨季露营防雨策略",
+  "description": "天幕搭法+营地排水+装备防潮损失算例",
+  "tier": "quality",
+  "source_batch": "biz-P38a"
+ },
+ {
+  "slug": "shuidai-wenbiao-xuangou-bijia",
+  "category": "life",
+  "name": "睡袋温标选购比价",
+  "description": "温标解读+舒适/极限差价+误购退换算例",
+  "tier": "quality",
+  "source_batch": "biz-P38a"
+ },
+ {
+  "slug": "luying-shiwu-baoxian-celue",
+  "category": "life",
+  "name": "露营食物保鲜策略",
+  "description": "保温箱分层+冰袋用量+变质浪费算例",
+  "tier": "quality",
+  "source_batch": "biz-P38a"
+ },
+ {
+  "slug": "yingdi-paishui-xuandi-guizhe",
+  "category": "life",
+  "name": "营地排水选址规则",
+  "description": "低洼判别法+雨沟距离+搬迁成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P38a"
  }
 ]
