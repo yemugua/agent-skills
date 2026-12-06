@@ -298819,5 +298819,53 @@
   "description": "懒人防晒方案+产品精简选型+年度预算算例",
   "tier": "quality",
   "source_batch": "biz-P37e"
+ },
+ {
+  "slug": "luying-didian-xuanze-ji-shi",
+  "category": "life",
+  "name": "露营地选址技巧",
+  "description": "露营地选址实操：场地类型对照表、收费与免费营地差价算例、预约时间点规划，周末出发前一次看完",
+  "tier": "quality",
+  "source_batch": "biz-P37f"
+ },
+ {
+  "slug": "shaokao-shicai-caidan-gongshi",
+  "category": "life",
+  "name": "烧烤食材菜单公式",
+  "description": "露营烧烤食材采购公式：人均量计算、提前腌制清单、食材保鲜红线，照表买菜不浪费不中毒",
+  "tier": "quality",
+  "source_batch": "biz-P37f"
+ },
+ {
+  "slug": "huying-zuoye-shui-baozhang",
+  "category": "life",
+  "name": "野营作业水保障",
+  "description": "露营饮水保障实操：人均饮水量公式、水源净化方法分级、运水工具算例，两天一夜不再背水不足",
+  "tier": "quality",
+  "source_batch": "biz-P37f"
+ },
+ {
+  "slug": "luying-shouwei-liucheng",
+  "category": "life",
+  "name": "露营收尾流程",
+  "description": "露营收尾实操：垃圾分类法、场地恢复步骤、押金扣款红线，按清单走30分钟干净离场不扣押金",
+  "tier": "quality",
+  "source_batch": "biz-P37f"
+ },
+ {
+  "slug": "luying-anquan-hongxian",
+  "category": "life",
+  "name": "露营安全红线",
+  "description": "露营安全实操：用火管控、天气预警判断、撤离信号与时间算例，出发前一次读懂何时必须下撤",
+  "tier": "quality",
+  "source_batch": "biz-P37f"
+ },
+ {
+  "slug": "luying-yusuan-fenxiang",
+  "category": "life",
+  "name": "露营预算分摊",
+  "description": "露营费用分摊实操：装备AA折旧法、人均费用表、首次入坑投入算例，一次算清谁该出多少钱",
+  "tier": "quality",
+  "source_batch": "biz-P37f"
  }
 ]
