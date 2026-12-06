@@ -294458,5 +294458,59 @@
   "source_batch": "biz-P33g",
   "tier": "quality",
   "version": "2.0.0"
- }
+ },
+ {
+  "slug": "dong-ji-jing-hua-yu-yu-ce",
+  "category": "home",
+  "name": "冬季净水器与燃用",
+  "description": "冬季净水器与燃用：报装调试150元+防冻改造210元+水费增量54元=294元起、封顶520元，按改造+缴费+报装三段办妥冬季净水器手续。",
+  "source_batch": "biz-P33g",
+  "tier": "quality",
+  "version": "2.0.0",
+  "slug": "pingding-jixue-chuli",
+  "category": "home",
+  "name": "平台积雪清理与责任划分",
+  "description": "自清/物业清责任划分+融雪剂腐蚀伤害+摔伤追责取证",
+  "tier": "quality",
+  "source_batch": "biz-P34d"
+ },
+ {
+  "slug": "shuiguan-fangdong-taogci",
+  "category": "home",
+  "name": "水管防冻套餐实测",
+  "description": "裸露管保温棉包裹成本表+夜间滴水防冻费算例",
+  "tier": "quality",
+  "source_batch": "biz-P34d"
+ },
+ {
+  "slug": "shuibiao-donglie-yingji",
+  "category": "home",
+  "name": "水表冻裂应急处理",
+  "description": "关阀顺序+报修时限与责任认定+冻裂自费 vs 报销算例",
+  "tier": "quality",
+  "source_batch": "biz-P34d"
+ },
+ {
+  "slug": "taiyangneng-shangshui-dongjie",
+  "category": "home",
+  "name": "太阳能热水器冬季上水",
+  "description": "上水时间窗口表+真空管炸裂风险与维修算例",
+  "tier": "quality",
+  "source_batch": "biz-P34d"
+ },
+ {
+  "slug": "luoshuiguan-dusai-qingli",
+  "category": "home",
+  "name": "落水管冰堵疏通",
+  "description": "冰堵定位法+自疏 vs 高空作业收费对比+砸伤追责红线",
+  "tier": "quality",
+  "source_batch": "biz-P34d"
+ },
+ {
+  "slug": "yuanluo-jixue-chubing",
+  "category": "home",
+  "name": "庭院积雪冰面处置",
+  "description": "铲雪护腰姿势+防滑铺设成本表+访客摔伤责任预防",
+  "tier": "quality",
+  "source_batch": "biz-P34d" }
 ]
