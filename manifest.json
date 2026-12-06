@@ -296353,5 +296353,53 @@
   "description": "腰靠/脚踏/显示器支架优先级+分期投入算例+公司报销谈判话术",
   "tier": "quality",
   "source_batch": "biz-P35f"
+ },
+ {
+  "slug": "zhaopinhui-xianchang-celue",
+  "category": "career",
+  "name": "招聘会现场策略",
+  "description": "招聘会现场怎么逛：展位优先级排序法、三分钟自我介绍脚本与简历材料份数成本算例。",
+  "tier": "quality",
+  "source_batch": "biz-P35g"
+ },
+ {
+  "slug": "xiaozhao-chunzhao-shijianbiao",
+  "category": "career",
+  "name": "校招春招时间表",
+  "description": "分行业网申窗口表、早鸟批优势公式与春招补录机会捕捉方法。",
+  "tier": "quality",
+  "source_batch": "biz-P35g"
+ },
+ {
+  "slug": "neitui-qingqiu-wenben",
+  "category": "career",
+  "name": "内推请求文案",
+  "description": "弱关系触达模板、请求措辞分级与答谢成本算例。",
+  "tier": "quality",
+  "source_batch": "biz-P35g"
+ },
+ {
+  "slug": "yuancheng-mianshi-houtao",
+  "category": "career",
+  "name": "远程面试后援",
+  "description": "远程面试设备双备份清单、网络故障应对话术与灯光改造预算算例。",
+  "tier": "quality",
+  "source_batch": "biz-P35g"
+ },
+ {
+  "slug": "zuopinji-zhanshi-ban",
+  "category": "career",
+  "name": "作品集展示版式",
+  "description": "设计/内容类求职的作品集页序逻辑表、项目卡片要素与在线托管成本算例。",
+  "tier": "quality",
+  "source_batch": "biz-P35g"
+ },
+ {
+  "slug": "qiuzhi-toudi-guanli",
+  "category": "career",
+  "name": "投递进度管理",
+  "description": "求职投递跟踪表字段设计、周投递量节奏与拒信复盘归档方法。",
+  "tier": "quality",
+  "source_batch": "biz-P35g"
  }
 ]
