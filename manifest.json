@@ -290978,5 +290978,59 @@
   "source_batch": "biz-P30z",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "gong-niao-fei-jiao-fen-yu-zhui-jiao-ni-da-jin",
+  "category": "home",
+  "name": "供暖费缴纳与滞纳金",
+  "description": "采暖季中段忘缴供暖费的补救路径：缴纳渠道对照、按日万分之几算滞纳金算例、减免情形，教用户先查本地供热条例再缴费不花冤枉钱。",
+  "source_batch": "biz-P31a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "nuan-shi-bao-wen-bu-da-biao-qu-wei",
+  "category": "home",
+  "name": "供暖温度不达标维权与测温",
+  "description": "室温不达标维权的完整路径：书面测温申请流程、温度标准对照、按日退费折算算例，教用户先留证据再谈退费，一次维权拿回钱。",
+  "source_batch": "biz-P31a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ting-gong-yu-hui-fu-ban-li",
+  "category": "home",
+  "name": "供暖停供与恢复办理",
+  "description": "整季不住人的房屋如何申请停供省费用、停供条件与保证金规则、恢复供热办理流程与费用处理，教用户提前一个采暖季办手续不花冤枉钱。",
+  "source_batch": "biz-P31a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "nan-fang-cai-nuan-jie-jue-fang-an",
+  "category": "home",
+  "name": "南方无集中供暖采暖方案",
+  "description": "南方家庭分户采暖方案对比：空调、电油汀、明装暖气片、地暖的电费气费账与安全要点，教一次选对不返工、不超预算。",
+  "source_batch": "biz-P31a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "gong-niao-fa-piao-shen-piao-yu-bao-xiao",
+  "category": "home",
+  "name": "供暖费发票报销与凭证",
+  "description": "供暖费发票抬头规则、单位报销凭证链、电子发票丢失补办流程，教用户一次开票即报销、凭证留存不返工。",
+  "source_batch": "biz-P31a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "nuan-hua-she-bei-gai-zao-yu-bijia",
+  "category": "home",
+  "name": "供暖设施改造与暖气片选购",
+  "description": "集中供暖小区改造流程与明装暖气片按片计价算例：报批、施工、验收全环节，与集中供暖衔接注意事项，教一次改造不返工不超支。",
+  "source_batch": "biz-P31a",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
