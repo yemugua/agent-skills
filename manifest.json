@@ -300255,6 +300255,54 @@
   "source_batch": "biz-P38f"
  },
  {
+  "slug": "jingshuiqi-bijia-taocan-chengben",
+  "category": "home",
+  "name": "净水器比价套餐成本",
+  "description": "RO/超滤差价、滤芯年耗与装机临界点算例",
+  "tier": "quality",
+  "source_batch": "biz-P38g"
+ },
+ {
+  "slug": "yinshuiji-neidang-qingxi-zhouqi",
+  "category": "home",
+  "name": "饮水机内胆清洗周期",
+  "description": "除垢步骤、消毒频次与请人自洗成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P38g"
+ },
+ {
+  "slug": "tongzhuangshui-anquan-qixian-hongxian",
+  "category": "home",
+  "name": "桶装水安全期限红线",
+  "description": "开封保质期、水站比价与存放条件算例",
+  "tier": "quality",
+  "source_batch": "biz-P38g"
+ },
+ {
+  "slug": "shaokai-yinshui-shijian-guizhe",
+  "category": "home",
+  "name": "烧开饮水时间规则",
+  "description": "沸腾时长、千滚水真相与电费成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P38g"
+ },
+ {
+  "slug": "jingshui-lvxin-genghuan-shiyong",
+  "category": "home",
+  "name": "净水滤芯更换时机",
+  "description": "滤芯寿命表、超期风险与换芯费用算例",
+  "tier": "quality",
+  "source_batch": "biz-P38g"
+ },
+ {
+  "slug": "baowenhu-qingxi-annquan-hongxian",
+  "category": "home",
+  "name": "保温壶清洗安全红线",
+  "description": "水垢清除法、壶口清洁与变质水危害算例",
+  "tier": "quality",
+  "source_batch": "biz-P38g"
+ },
+ {
   "slug": "dong-ji-dian-shui-bao-yang",
   "category": "home",
   "name": "冬季家庭电水壶保养",
