@@ -292436,5 +292436,59 @@
   "source_batch": "biz-P32a",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-chong-wu-an-quan",
+  "category": "home",
+  "name": "冬季家庭宠物安全",
+  "description": "入冬前给家里毛孩子做一次安全自查：状态自查、保暖三查、防滑三步，照官方养护常识逐项打勾，把冻伤、滑倒、呼吸道三类冬季风险在降温前处理掉。",
+  "source_batch": "biz-P32b",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-chong-wu-yu-ce-yue",
+  "category": "home",
+  "name": "家庭宠物与预算",
+  "description": "把家庭宠物的年度花销摊成一张可执行的预算表：主粮、猫砂、零食按体重和单价算得出钱，再给猫爬架、狗窝这类一次性的改造花费单独立项，一次填表全年照着买。",
+  "source_batch": "biz-P32b",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-chong-wu-yu-ce-yue",
+  "category": "home",
+  "name": "冬季宠物与预算",
+  "description": "入冬前给宠物做一次改造加用品加人工的冬季预算：窝具防风改造、防寒用品换新、上门喂养人工按次算，三项分开立账，一次填表把冬天的宠物开销锁死。",
+  "source_batch": "biz-P32b",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-yu-yu-ce-yue",
+  "category": "home",
+  "name": "宠物燃用与预算",
+  "description": "把宠物的疫苗、驱虫这两项官方建议的年度必做项目摊成一张年费表：三针疫苗加狂犬按宠物体重定频次，体内外驱虫按月排期，安全观察要点写进表里，照着缴费不漏项。",
+  "source_batch": "biz-P32b",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-chong-wu-an-quan",
+  "category": "home",
+  "name": "家庭宠物安全",
+  "description": "家庭宠物安全的核心是防走失：项圈铭牌、芯片植入、牵引绳三件套把走失概率压到最低，再备一张走失应急卡——走失后 24 小时黄金寻找期按步骤行动，该报警时果断报警。",
+  "source_batch": "biz-P32b",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-chong-wu-yu-yu-ce",
+  "category": "home",
+  "name": "冬季宠物与燃用",
+  "description": "冬季宠物养护的最后一道手续是改造加缴费加报装：窝具防寒改造、年度体检缴费、上门喂养服务报装，三段手续各有一张核对表，入冬前按顺序办完，冬天省心。",
+  "source_batch": "biz-P32b",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
