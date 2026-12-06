@@ -293996,5 +293996,59 @@
   "source_batch": "biz-P33b",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-niao-long-shou-cang",
+  "category": "home",
+  "name": "冬季家庭鸟笼收纳",
+  "description": "冬季家庭鸟笼收纳自查：鸟笼体检96元+保暖垫45元+笼罩32元+月度检查20元合计193元，教按自查保暖收纳三步做完，一次到位。",
+  "source_batch": "biz-P33c",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-niao-long-yu-ce-yue",
+  "category": "home",
+  "name": "家庭鸟笼与预算",
+  "description": "家庭鸟笼用品预算与改造花费：用品168元+改造252元合计420元，教按用品清单与改造项目逐项算钱，一次到位。",
+  "source_batch": "biz-P33c",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-niao-long-yu-ce-yue",
+  "category": "home",
+  "name": "冬季鸟笼与预算",
+  "description": "冬季鸟笼改造用品人工预算：改造305元+用品96元+人工150元合计551元、封顶596元，教按改造项目用品清单人工逐项算钱。",
+  "source_batch": "biz-P33c",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "niao-long-yu-yu-ce-yue",
+  "category": "home",
+  "name": "鸟笼燃用与预算",
+  "description": "鸟笼取暖燃用预算：保养52元+通风36元+保温68元合计156元，教按保养通风保温三栏算取暖设备运行账。",
+  "source_batch": "biz-P33c",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-niao-long-an-quan",
+  "category": "home",
+  "name": "家庭鸟笼安全",
+  "description": "家庭鸟笼安全自查：稳固148元+报警92元+防逃55元合计295元，教按稳固报警防逃三步排查，一次到位。",
+  "source_batch": "biz-P33c",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-niao-long-yu-yu-ce",
+  "category": "home",
+  "name": "冬季鸟笼与燃用",
+  "description": "冬季鸟笼改造缴费报装预算：改造340元+缴费128元+报装260至520元合计728元，教按改造缴费报装三步算钱。",
+  "source_batch": "biz-P33c",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
