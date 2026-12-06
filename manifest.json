@@ -296449,5 +296449,53 @@
   "description": "干货发不开原因排查表、回炉处理法与报废损失临界算例",
   "tier": "quality",
   "source_batch": "biz-P35h"
+ },
+ {
+  "slug": "zuowen-fudao-suliao-fa",
+  "category": "family",
+  "name": "作文辅导素材法",
+  "description": "观察日记攒素材法+结构模板表+报班vs家辅导成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P35i"
+ },
+ {
+  "slug": "hanjia-zuoye-fenpei-paiqi",
+  "category": "family",
+  "name": "寒假作业分配排期",
+  "description": "按科目均衡排期公式+每日时限红线+赶工风险预警",
+  "tier": "quality",
+  "source_batch": "biz-P35i"
+ },
+ {
+  "slug": "kaoshi-cujin-jiangli-fenpei",
+  "category": "family",
+  "name": "考试进步奖励分配",
+  "description": "目标达成阶梯奖励表+现金vs物质激励算例+攀比红线",
+  "tier": "quality",
+  "source_batch": "biz-P35i"
+ },
+ {
+  "slug": "shuxue-yingyongti-fenbu",
+  "category": "family",
+  "name": "数学应用题拆解",
+  "description": "读题圈关键词法+分步列式模板+错因分类统计",
+  "tier": "quality",
+  "source_batch": "biz-P35i"
+ },
+ {
+  "slug": "yingyu-tingli-mopan",
+  "category": "family",
+  "name": "英语听力磨耳",
+  "description": "每日碎片听音法+分级材料选择表+App订阅vs免费资源成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P35i"
+ },
+ {
+  "slug": "xuexi-jiaju-xuangou-bijia",
+  "category": "family",
+  "name": "学习桌椅选购比价",
+  "description": "高度匹配公式+护眼灯参数表+千元级vs平价款算例",
+  "tier": "quality",
+  "source_batch": "biz-P35i"
  }
 ]
