@@ -290762,5 +290762,59 @@
   "source_batch": "biz-P30v",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "xue-yi-mao-xuan-gou-yu-bijia",
+  "category": "home",
+  "name": "羽绒服选购与比价",
+  "description": "蓬松度档位价差、按充绒量算成本、钻绒避坑与比价渠道，12 月冬季买羽绒服的算账工具。",
+  "source_batch": "biz-P30w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "han-tao-ku-xuan-gou-yu-anquan",
+  "category": "home",
+  "name": "雪地靴选购与安全",
+  "description": "防滑等级与雪地实测、防水认证核验、仿皮与真皮价差，12 月雪地靴选购的安全算账工具。",
+  "source_batch": "biz-P30w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "bao-nuan-yi-fu-xuan-gou-yu-bijia",
+  "category": "home",
+  "name": "保暖内衣选购与比价",
+  "description": "自发热宣称核验、克重选择、尺码退货规则，12 月保暖内衣选购的算账工具。",
+  "source_batch": "biz-P30w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "mao-xian-wei-jin-xuan-gou-yu-bijia",
+  "category": "home",
+  "name": "羊毛围巾选购与比价",
+  "description": "羊绒含量吊牌核验、起球测试、护理成本账，12 月羊毛围巾选购的算账工具。",
+  "source_batch": "biz-P30w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shui-ni-tan-xuan-gou-yu-anquan",
+  "category": "home",
+  "name": "水暖毯选购与安全",
+  "description": "功率与水电安全、恒温档选择、与电热毯电费对比账，12 月水暖毯选购的算账工具。",
+  "source_batch": "biz-P30w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "bao-nuan-xie-xuan-gou-yu-bijia",
+  "category": "home",
+  "name": "保暖鞋垫/发热鞋垫选购与比价",
+  "description": "发热原理核验、续航实测、扁平足适配，12 月发热鞋垫选购的算账工具。",
+  "source_batch": "biz-P30w",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
