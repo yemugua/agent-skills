@@ -297223,5 +297223,53 @@
   "description": "满减叠加公式、临期品识别红线与购物车预算控制",
   "tier": "quality",
   "source_batch": "biz-P35x"
+ },
+ {
+  "slug": "liugan-pu-tong-ganmao-fenbian",
+  "category": "health",
+  "name": "流感普通感冒分辨",
+  "description": "症状对照表+检测必要性判断+就医窗口红线",
+  "tier": "quality",
+  "source_batch": "biz-P35y"
+ },
+ {
+  "slug": "fashao-wulijiangwen-cuoshi",
+  "category": "health",
+  "name": "发烧物理降温误区",
+  "description": "捂汗/酒精擦浴禁用红线+正确降退方法+体温计使用对照",
+  "tier": "quality",
+  "source_batch": "biz-P35y"
+ },
+ {
+  "slug": "ertong-fuxie-jiushui-liucheng",
+  "category": "health",
+  "name": "儿童腹泻补液流程",
+  "description": "口服补液盐配置法+脱水分级观察表+就医红线",
+  "tier": "quality",
+  "source_batch": "biz-P35y"
+ },
+ {
+  "slug": "yeke-huanti-shuiwu-gaoban",
+  "category": "health",
+  "name": "夜咳缓解睡前方案",
+  "description": "垫高/加湿/蜂蜜适用年龄+环境排查清单+就医边界",
+  "tier": "quality",
+  "source_batch": "biz-P35y"
+ },
+ {
+  "slug": "ganmao-yao-chongfu-yongyao-paicha",
+  "category": "health",
+  "name": "感冒药重复用药排查",
+  "description": "成分对照表+叠加风险红线+购药咨询话术",
+  "tier": "quality",
+  "source_batch": "biz-P35y"
+ },
+ {
+  "slug": "fashao-jiuwai-jiuzhen-hongxian",
+  "category": "health",
+  "name": "发烧居家就医红线",
+  "description": "成人与儿童就医体温阈值表+危险信号清单+夜间就诊安排算例",
+  "tier": "quality",
+  "source_batch": "biz-P35y"
  }
 ]
