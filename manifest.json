@@ -296647,5 +296647,53 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P35l"
+ },
+ {
+  "slug": "ruzhi-tijian-jiagu-banli",
+  "category": "health",
+  "name": "入职体检加急办理",
+  "description": "加急窗口表+当日出报告流程+加急费vs延误算例",
+  "tier": "quality",
+  "source_batch": "biz-P35m"
+ },
+ {
+  "slug": "jiazhao-tijian-liucheng-yongshi",
+  "category": "health",
+  "name": "驾证体检流程用时",
+  "description": "医院vs体检站耗时对比+换证窗口红线+代办费算例",
+  "tier": "quality",
+  "source_batch": "biz-P35m"
+ },
+ {
+  "slug": "yimiao-jiezhongdian-xuanze",
+  "category": "health",
+  "name": "疫苗接种点选择",
+  "description": "社区vs私立价差表+库存查询法+往返时间成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P35m"
+ },
+ {
+  "slug": "tijian-baogao-lingqu-liucheng",
+  "category": "health",
+  "name": "体检报告领取流程",
+  "description": "纸质vs电子报告对比+代领授权要求+补办成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P35m"
+ },
+ {
+  "slug": "gongli-siying-tijian-bijia",
+  "category": "health",
+  "name": "公立私立体检比价",
+  "description": "同项目价差表+报告互认边界+总花费算例",
+  "tier": "quality",
+  "source_batch": "biz-P35m"
+ },
+ {
+  "slug": "chaojian-qian-zhunbei-qingdan",
+  "category": "health",
+  "name": "超声检查前准备",
+  "description": "不同部位禁食憋尿规则表+漏准备重检成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P35m"
  }
 ]
