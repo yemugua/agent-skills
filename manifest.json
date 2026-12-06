@@ -296791,5 +296791,53 @@
   "description": "同事拜年分寸：群发与单发边界、领导/平级/下属措辞差异、微信红包金额红线，附可直接复制的拜年话术模板。",
   "tier": "quality",
   "source_batch": "biz-P35o"
+ },
+ {
+  "slug": "yiyuantang-diaotang-peibi",
+  "category": "home",
+  "name": "羊肉汤吊汤配比",
+  "description": "羊骨/水比例公式+去膻步骤+外食 vs 自煮成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P35p"
+ },
+ {
+  "slug": "jiating-huoguo-candan-yusuan",
+  "category": "home",
+  "name": "家庭火锅账单预算",
+  "description": "底料/肉类/菜品分项表+人数换算公式+外食临界算例",
+  "tier": "quality",
+  "source_batch": "biz-P35p"
+ },
+ {
+  "slug": "paomian-jiatiao-bijia",
+  "category": "home",
+  "name": "泡面加料比价",
+  "description": "加蛋/青菜/火腿单价表+营养提升组合+外卖比价临界",
+  "tier": "quality",
+  "source_batch": "biz-P35p"
+ },
+ {
+  "slug": "shouganzhun-jiating-zhizuo",
+  "category": "home",
+  "name": "手擀面家庭制作",
+  "description": "面水比例公式+醒面时长+自制 vs 机制面成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P35p"
+ },
+ {
+  "slug": "xianqiepan-shicai-bijia",
+  "category": "home",
+  "name": "鲜切面食材比价",
+  "description": "自制 vs 购买单价公式+冻鲜面保存法+月支出算例",
+  "tier": "quality",
+  "source_batch": "biz-P35p"
+ },
+ {
+  "slug": "dongji-luomian-shicai-duizhao",
+  "category": "home",
+  "name": "冬季热汤面食对照",
+  "description": "热量饱腹对照表+单人餐成本算例+备菜时序",
+  "tier": "quality",
+  "source_batch": "biz-P35p"
  }
 ]
