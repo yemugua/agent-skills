@@ -299713,5 +299713,53 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P37w"
+ },
+ {
+  "slug": "ranqizao-huoli-tiaojie-shiyong",
+  "category": "home",
+  "name": "燃气灶火力调节使用",
+  "description": "风门调整法+火力档位+黄焰危害算例",
+  "tier": "quality",
+  "source_batch": "biz-P37x"
+ },
+ {
+  "slug": "yanyouji-zaoyin-chuli-fa",
+  "category": "home",
+  "name": "油烟机噪音处理法",
+  "description": "异响排查表+固件松动处理+维修成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P37x"
+ },
+ {
+  "slug": "yanyouji-youbi-qingxi-zhouqi",
+  "category": "home",
+  "name": "油烟机油杯清洗周期",
+  "description": "油杯清理频次+滤网处理+自清vs请人算例",
+  "tier": "quality",
+  "source_batch": "biz-P37x"
+ },
+ {
+  "slug": "zaotai-youwu-fangzhi-celue",
+  "category": "home",
+  "name": "灶台油污防制策略",
+  "description": "及时擦拭法+重油污处理+清洁剂选择算例",
+  "tier": "quality",
+  "source_batch": "biz-P37x"
+ },
+ {
+  "slug": "zaotai-gangdi-heigou-chuli",
+  "category": "home",
+  "name": "灶台锅底黑垢处理",
+  "description": "黑垢成因+去垢方法+锅具寿命算例",
+  "tier": "quality",
+  "source_batch": "biz-P37x"
+ },
+ {
+  "slug": "mei-qi-shiyong-annquan-hongxian",
+  "category": "home",
+  "name": "煤气使用安全红线",
+  "description": "软管检查+熄火保护+漏气处置算例",
+  "tier": "quality",
+  "source_batch": "biz-P37x"
  }
 ]
