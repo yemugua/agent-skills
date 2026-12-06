@@ -298915,5 +298915,59 @@
   "description": "缴费比例表+基数上下限+到手差异算例",
   "tier": "quality",
   "source_batch": "biz-P37g"
+ },
+ {
+  "slug": "daogong-ruimen-jiben-qiefa",
+  "category": "home",
+  "name": "刀工入门基本切法",
+  "description": "新手下厨第一课：握刀姿势、片/丁/丝规格表、磨刀频率算例，一次学会不切手",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P37h"
+ },
+ {
+  "slug": "yanzhi-shijian-duibiao-guizhe",
+  "category": "home",
+  "name": "腌制时间对照规则",
+  "description": "肉类腌制时长表、盐量比例公式与过咸补救算例，新手腌肉不再靠猜",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P37h"
+ },
+ {
+  "slug": "haoyou-yongliang-kongzhi-fa",
+  "category": "home",
+  "name": "酱油用量控制法",
+  "description": "生抽老抽分工规则、减盐替换公式与一瓶酱油的菜品成本算例，调味不翻车",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P37h"
+ },
+ {
+  "slug": "tangcu-zhi-gubi-peibi",
+  "category": "home",
+  "name": "糖醋汁黄金配比",
+  "description": "糖醋汁1234口诀、浓稠调整法与糖用量红线，一次调出饭店味",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P37h"
+ },
+ {
+  "slug": "zhengcai-shijian-panduan-fa",
+  "category": "home",
+  "name": "蒸菜时间判断法",
+  "description": "食材厚度-蒸制时间对照表、熟度判断技巧与过火代价算例，蒸菜不夹生不蒸老",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P37h"
+ },
+ {
+  "slug": "bingxiang-shouwei-cai-yunyong",
+  "category": "home",
+  "name": "冰箱剩菜巧运用",
+  "description": "剩饭剩菜改造清单、回锅禁忌与一周省菜钱算例，剩菜变新菜不浪费",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P37h"
  }
 ]
