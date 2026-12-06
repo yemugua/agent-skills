@@ -299761,5 +299761,53 @@
   "description": "软管检查+熄火保护+漏气处置算例",
   "tier": "quality",
   "source_batch": "biz-P37x"
+ },
+ {
+  "slug": "shouzhi-fenlei-tixi-dajian",
+  "category": "home",
+  "name": "收支分类体系搭建",
+  "description": "大类/子类字段设计+记账粒度+分类错误率红线",
+  "tier": "quality",
+  "source_batch": "biz-P37y"
+ },
+ {
+  "slug": "yuedu-duizhang-liucheng-fa",
+  "category": "home",
+  "name": "月度对账流程法",
+  "description": "对账清单+差异定位法+账实不符处理算例",
+  "tier": "quality",
+  "source_batch": "biz-P37y"
+ },
+ {
+  "slug": "chongdong-xiaofei-lengji-chufa",
+  "category": "home",
+  "name": "冲动消费冷静期触发",
+  "description": "冷静期天数规则+购物车沉淀法+退款损失算例",
+  "tier": "quality",
+  "source_batch": "biz-P37y"
+ },
+ {
+  "slug": "wanggou-zhangdan-fu-pan-fa",
+  "category": "home",
+  "name": "网购账单复盘法",
+  "description": "平台账单导出+高频低价值识别+退订省费算例",
+  "tier": "quality",
+  "source_batch": "biz-P37y"
+ },
+ {
+  "slug": "dingyue-fuwu-fei-yong-pandian",
+  "category": "home",
+  "name": "订阅服务费用盘点",
+  "description": "会员/自动续费清单+年化成本换算+退订时机算例",
+  "tier": "quality",
+  "source_batch": "biz-P37y"
+ },
+ {
+  "slug": "jiating-kaizhi-yuebao-fenxi",
+  "category": "home",
+  "name": "家庭开销月报分析",
+  "description": "费用结构占比+异动识别+下月预算调整算例",
+  "tier": "quality",
+  "source_batch": "biz-P37y"
  }
 ]
