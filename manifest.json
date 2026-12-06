@@ -291680,5 +291680,59 @@
   "source_batch": "biz-P31m",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "du-jia-lu-ying-xuan-ze-yu-bijia",
+  "category": "travel",
+  "name": "春节度假目的地选择与比价",
+  "description": "春节选目的地不靠感觉靠分层：先按类型圈定候选池，再按预算分层锁定档位，最后用官方渠道逐项比价，把度假钱花在刀刃上。",
+  "source_batch": "biz-P31n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "lv-you-mu-di-pi-pan-yu-wen-ti",
+  "category": "travel",
+  "name": "春节旅游目的地判别与问题",
+  "description": "春节选目的地先过三关：目的地信息官方核验、避坑清单排查、问题清单自检，把网红滤镜挡在出发之前。",
+  "source_batch": "biz-P31n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "du-jia-wen-ti-yu-xing-qi-shi-jian",
+  "category": "travel",
+  "name": "春节度假问题与时间选择",
+  "description": "春节出游九问九答：人多、贵、天气、孩子、老人怎么兼顾，用出发日期选择和季节适配把假期过顺。",
+  "source_batch": "biz-P31n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "nian-hui-du-jia-yu-suan-yu-bijia",
+  "category": "travel",
+  "name": "春节度假预算比价",
+  "description": "春节度假预算一张表算清：总预算拆六项、分项比价、预留应急，让每一笔钱都有去处、有依据。",
+  "source_batch": "biz-P31n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "lu-ying-xuan-ze-yu-an-pai-liu-cheng",
+  "category": "travel",
+  "name": "春节旅游选择安排流程",
+  "description": "春节出游安排按流程走：先定日期再锁交通，机票酒店联动预订，行程衔接留缓冲，六步走完不返工。",
+  "source_batch": "biz-P31n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "du-jia-shi-jian-yu-xing-cheng-gui-hua",
+  "category": "travel",
+  "name": "春节度假时间与行程规划",
+  "description": "春节行程按时间块排：每日一核心、上午出行下午休、弹性留四成，把假期排成能落地的模板而不是愿望清单。",
+  "source_batch": "biz-P31n",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
