@@ -291356,5 +291356,59 @@
   "source_batch": "biz-P31g",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "gao-su-fu-wu-qu-xuan-ze-yu-bijia",
+  "category": "car",
+  "name": "高速服务区选择与比价",
+  "description": "春节长途自驾的服务区筛选与比价工具，用加油餐饮价差表、充电桩状态和休息时长规划，把补给站变成省钱省时节点。",
+  "source_batch": "biz-P31h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chang-tu-zi-jia-zhi-nan",
+  "category": "car",
+  "name": "长途自驾规划指南",
+  "description": "春节长途自驾的行程规划工具，用每日里程上限、分段休息和天气查询三张表，把千里返乡拆成可执行的两天方案。",
+  "source_batch": "biz-P31h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-shi-bao-xing-yu-fu-lai",
+  "category": "car",
+  "name": "疲劳驾驶防范与轮换",
+  "description": "春节长途驾驶的疲劳防范与轮换机制工具，用连续驾驶红线、双人轮换表和提神替代清单，保证两个人都清醒到家。",
+  "source_batch": "biz-P31h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-you-gui-hua-yu-bijia",
+  "category": "car",
+  "name": "加油规划与油价比价",
+  "description": "春节自驾的加油规划工具，用沿途油价查询、加油时机和油量续航公式，把排队焦虑变成一张可执行的加油清单。",
+  "source_batch": "biz-P31h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "gao-su-ting-che-fang-xuan-ze",
+  "category": "car",
+  "name": "高速停车区选择与安全",
+  "description": "高速故障停车与夜间停车的安全工具，用应急停车带规范动作清单和夜间停车点选择标准，把危险场景变成标准流程。",
+  "source_batch": "biz-P31h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chang-tu-yun-huo-yu-an-quan",
+  "category": "car",
+  "name": "随车物资与安全清单",
+  "description": "春节冬季长途自驾的随车物资与安全清单工具，用冬季随车包、应急工具和证件清单三张表，把半路抛锚变成小意外。",
+  "source_batch": "biz-P31h",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
