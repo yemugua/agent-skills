@@ -297799,5 +297799,59 @@
   "description": "生日随礼台账字段设计、回礼临界公式与礼尚往来红线，人情账不再糊涂。",
   "tier": "quality",
   "source_batch": "biz-P36j"
+ },
+ {
+  "slug": "chouti-fenge-shouna-fa",
+  "category": "home",
+  "name": "抽屉分隔收纳法",
+  "description": "分格尺寸计算+物品分类表+分隔盒成本算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P36k"
+ },
+ {
+  "slug": "zhenkong-shounadai-shiyong-guizhe",
+  "category": "home",
+  "name": "真空收纳袋使用规则",
+  "description": "衣物分类适配表+压缩率公式+漏气处理",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P36k"
+ },
+ {
+  "slug": "chuwuxiang-dizuo-bijia",
+  "category": "home",
+  "name": "储物箱底座比价",
+  "description": "承重参数表+堆叠安全高度+滑轮款算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P36k"
+ },
+ {
+  "slug": "yijia-leixing-bijia-xuangou",
+  "category": "home",
+  "name": "衣架类型比价选购",
+  "description": "植械/塑料/木材质对比+衣橱容量提升算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P36k"
+ },
+ {
+  "slug": "yinjian-kuandai-shouna-liucheng",
+  "category": "home",
+  "name": "玄关宽带收纳流程",
+  "description": "线材理线法+标签管理+弱电箱整理算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P36k"
+ },
+ {
+  "slug": "shouna-wupin-daijian-celue",
+  "category": "home",
+  "name": "收纳物品断舍离策略",
+  "description": "一年未用判定法+捐赠渠道比价+卖回血算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P36k"
  }
 ]
