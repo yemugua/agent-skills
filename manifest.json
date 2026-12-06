@@ -292598,5 +292598,59 @@
   "source_batch": "biz-P32d",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-men-chuang-an-quan",
+  "category": "home",
+  "name": "冬季家庭门窗安全",
+  "description": "入冬前给全屋门窗做一次安全自查：门框五金三查、密封条毛条三查、冬季风险三对照，照表逐项打勾，把漏风结冰、密封老化、轨道卡滞三类冬季风险在降温前处理掉。",
+  "source_batch": "biz-P32e",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-men-chuang-yu-ce-yue",
+  "category": "home",
+  "name": "家庭门窗与预算",
+  "description": "把家庭门窗的密封、清洁、五金备件摊成一张年预算表，教你按樘窗算用量、按家庭人数定档位，一次算清年度用品账与改造花费，避免冬天临时抱佛脚买贵。",
+  "source_batch": "biz-P32e",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-men-chuang-yu-ce-yue",
+  "category": "home",
+  "name": "冬季门窗与预算",
+  "description": "入冬前给门窗改造做一次分项拆账：材料、用品、人工三栏分开算，教你按樘窗算材料用量、按工时算人工费，避免冬季旺季人工加价被多收。",
+  "source_batch": "biz-P32e",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "men-chuang-yu-yu-ce-yue",
+  "category": "home",
+  "name": "门窗燃用与预算",
+  "description": "把门窗的保温、通风与取暖用电算成一张燃用账：教你会算换气频次、防寒保温投入与电费节约，安全通风与省电防寒一次兼顾，一次使用即见效。",
+  "source_batch": "biz-P32e",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-men-chuang-an-quan",
+  "category": "home",
+  "name": "家庭门窗安全",
+  "description": "入冬前给全屋门窗做一次防盗安全自查：锁具三查、猫眼防护三查、报警装置三查，照表逐项打勾，把锁具老化、猫眼窥视、夜间盲区三类风险在降温前处理掉。",
+  "source_batch": "biz-P32e",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-men-chuang-yu-yu-ce",
+  "category": "home",
+  "name": "冬季门窗与燃用",
+  "description": "入冬前给门窗改造走一遍「改造—缴费—报装」三段手续，教你会拆旧窗、核对改造合同、按流程报装备案，避免旺季抢工与手续遗漏，把冬季门窗改造一次办顺。",
+  "source_batch": "biz-P32e",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
