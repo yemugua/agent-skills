@@ -289304,5 +289304,59 @@
   "source_batch": "biz-P29u",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-wei-xun-kao-lu-yi-ti-ji-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "微蒸烤一体机国补申领与计算",
+  "description": "微蒸烤一体机国补品类核验、地方扩围与平台券叠加、精确金额算例与防骗红线。",
+  "source_batch": "biz-P29v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "di-shang-ji-qu-shui-yi-ti-ji-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "台式净饮一体机国补申领与比价",
+  "description": "台式净饮一体机国补三渠道比价、滤芯年成本十年总账与防坑红线。",
+  "source_batch": "biz-P29v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yi-er-xiao-lu-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "婴儿消毒柜国补申领与流程",
+  "description": "婴儿消毒柜国补五步申领流程、材料清单、精确算例与防坑红线。",
+  "source_batch": "biz-P29v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "nai-ping-xiao-lu-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "奶瓶消毒器国补申领与计算",
+  "description": "奶瓶消毒器国补申领计算、三类消毒方式对比与材质适配红线。",
+  "source_batch": "biz-P29v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-wu-yi-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能衣柜国补申领与比价",
+  "description": "智能衣柜国补申领与比价、功能配置比价表、电路负荷核验与防坑红线。",
+  "source_batch": "biz-P29v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-shu-niu-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能书柜国补申领与流程",
+  "description": "智能书柜国补五步申领流程、板材环保核验与防潮防虫红线。",
+  "source_batch": "biz-P29v",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
