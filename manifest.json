@@ -298237,5 +298237,53 @@
   "description": "食材-时间表+泄压方式选择+失误处理算例",
   "tier": "quality",
   "source_batch": "biz-P36s"
+ },
+ {
+  "slug": "chongwu-jizhuan-banli-guizhe",
+  "category": "pet",
+  "name": "宠物登记办理规则",
+  "description": "犬证材料清单+年审周期+逾期罚款算例与临界点",
+  "tier": "quality",
+  "source_batch": "biz-P36t"
+ },
+ {
+  "slug": "chongwu-tixian-jiage-bijia",
+  "category": "pet",
+  "name": "宠物体检价格比价",
+  "description": "基础套餐项目对照+加项价差+年检必要性算例",
+  "tier": "quality",
+  "source_batch": "biz-P36t"
+ },
+ {
+  "slug": "gou-chuwai-xingzou-hongxian",
+  "category": "pet",
+  "name": "狗外出遛弯红线",
+  "description": "牵引绳规格+禁入场所清单+伤人责任算例",
+  "tier": "quality",
+  "source_batch": "biz-P36t"
+ },
+ {
+  "slug": "chongwu-jiankang-dang-an-jilu",
+  "category": "pet",
+  "name": "宠物健康档案记录",
+  "description": "疫苗驱虫时间轴+体重曲线+就诊携带清单",
+  "tier": "quality",
+  "source_batch": "biz-P36t"
+ },
+ {
+  "slug": "chongwu-jiyuan-biyao-xing",
+  "category": "pet",
+  "name": "宠物就医必要性",
+  "description": "症状分级对照表+自购药红线+急诊费算例",
+  "tier": "quality",
+  "source_batch": "biz-P36t"
+ },
+ {
+  "slug": "chongwu-zhengjian-daoqi-tixing",
+  "category": "pet",
+  "name": "宠物证件到期提醒",
+  "description": "证件有效期表+补办流程+过期风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P36t"
  }
 ]
