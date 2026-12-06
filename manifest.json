@@ -291194,5 +291194,59 @@
    "source_batch": "biz-P31d",
    "tier": "quality",
    "version": "2.0.0"
+  },
+  {
+   "slug": "lv-you-xin-yi-xian-xuan-gou",
+   "category": "insurance",
+   "name": "旅游意外险选购与条款核对",
+   "description": "按保额档次选对旅游意外险，逐条核对高风险运动免责与投保生效时间，教用户春节出游前把保障买够、把免责问清。",
+   "source_batch": "biz-P31e",
+   "tier": "quality",
+   "version": "2.0.0"
+  },
+  {
+   "slug": "hang-ban-yan-huo-xian-yu-piao",
+   "category": "insurance",
+   "name": "航班延误险与理赔",
+   "description": "搞懂延误定义、起赔门槛与赔付标准，教用户春节返乡赶飞机时选对延误险、留好延误证明、顺利拿到赔款。",
+   "source_batch": "biz-P31e",
+   "tier": "quality",
+   "version": "2.0.0"
+  },
+  {
+   "slug": "xing-li-yan-huo-xian-yu-piao",
+   "category": "insurance",
+   "name": "行李延误险与托保障碍",
+   "description": "搞懂托运行李丢失赔付限额、贵重物品除外与凭证留存规则，教用户春节托运后行李出问题能按条款拿到赔偿。",
+   "source_batch": "biz-P31e",
+   "tier": "quality",
+   "version": "2.0.0"
+  },
+  {
+   "slug": "tui-gai-bao-zhang-yu-jie-ding-tiao-kuan",
+   "category": "insurance",
+   "name": "退改保障与免责条款",
+   "description": "搞懂退改保障的费用报销上限、不可抗力情形与航司政策叠加规则，教用户春节行程突变时把退改损失降到最低。",
+   "source_batch": "biz-P31e",
+   "tier": "quality",
+   "version": "2.0.0"
+  },
+  {
+   "slug": "zi-jia-jiu-yuan-yu-ji-hu",
+   "category": "insurance",
+   "name": "自驾救援与道路救援服务",
+   "description": "搞懂道路救援服务范围、免费次数与拖车费用规则，教用户春节自驾返乡途中亏电爆胎抛锚时花最少的钱解决问题。",
+   "source_batch": "biz-P31e",
+   "tier": "quality",
+   "version": "2.0.0"
+  },
+  {
+   "slug": "hai-wai-lv-you-bao-xian-jia-yue",
+   "category": "insurance",
+   "name": "境外游保险与紧急医疗救援",
+   "description": "搞懂紧急医疗救援、医疗费用垫付与旅行证件遗失援助规则，教用户春节出境游前把救援网络和垫付能力配齐。",
+   "source_batch": "biz-P31e",
+   "tier": "quality",
+   "version": "2.0.0"
   }
 ]
