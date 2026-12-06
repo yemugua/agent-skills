@@ -291734,5 +291734,59 @@
   "source_batch": "biz-P31n",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "zhan-shi-fu-wu-yu-wu-can",
+  "category": "travel",
+  "name": "春运车站服务与候车餐饮",
+  "description": "春运赶车别只顾赶车：免费服务清单、重点旅客预约、问询路径一次备齐，候车吃饭不花冤枉钱。",
+  "source_batch": "biz-P31o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "huo-che-zhan-fu-wu-yu-dao-su",
+  "category": "travel",
+  "name": "春运火车票到站时刻与换乘衔接",
+  "description": "到站时刻查得准、换乘留得足、晚点有预案，三步把赶不上车的焦虑拆掉。",
+  "source_batch": "biz-P31o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "deng-hou-shi-yu-zhan-tai-shi-jian",
+  "category": "travel",
+  "name": "春运候车室选择与站台时间管理",
+  "description": "候车室选对、检票时间记牢、站台辨识不慌，候车时间从煎熬变成可控。",
+  "source_batch": "biz-P31o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhan-nei-wu-can-yu-shi-pin-an-quan",
+  "category": "travel",
+  "name": "春运站内餐饮比价与食品安全",
+  "description": "站内吃饭贵不贵、有没有安全隐患、能不能自带食品，一张表算清楚。",
+  "source_batch": "biz-P31o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhan-tai-yu-chu-hang-yu-ce-yue",
+  "category": "travel",
+  "name": "春运站台查询与乘降组织预测",
+  "description": "站台怎么查、怎么排队、怎么预测客流，把站台时间变成可控变量。",
+  "source_batch": "biz-P31o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "che-ci-yu-ce-yu-yu-lai",
+  "category": "travel",
+  "name": "春运车次余票与加开临客预测",
+  "description": "余票怎么看、加开临客去哪查、买不到票怎么办，三步把春运抢票焦虑变成行动清单。",
+  "source_batch": "biz-P31o",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
