@@ -297607,5 +297607,53 @@
   "description": "备胎使用流程：非全尺寸限速红线+更换步骤+补胎救援成本算例",
   "tier": "quality",
   "source_batch": "biz-P36f"
+ },
+ {
+  "slug": "cuofeng-fancheng-shijian-celue",
+  "category": "travel",
+  "name": "错峰返程时间策略",
+  "description": "春节返程高峰日票价曲线拆解 + 提前返程省钱算例 + 尾程票候补法，帮你算出早走一天省多少钱",
+  "tier": "quality",
+  "source_batch": "biz-P36g"
+ },
+ {
+  "slug": "fancheng-xingli-dabao-jiqiao",
+  "category": "travel",
+  "name": "返程行李打包技巧",
+  "description": "返程行李真空袋使用法 + 易碎品分装规则 + 超重费规避算例，一个箱子多装三分之一还不挨罚",
+  "tier": "quality",
+  "source_batch": "biz-P36g"
+ },
+ {
+  "slug": "houtaixiang-techan-fengzhuang",
+  "category": "travel",
+  "name": "后备箱特产封装",
+  "description": "自驾返程后备箱特产装载：液态密封法+气味隔离+划痕防护成本算例，后备箱不串味不掉价",
+  "tier": "quality",
+  "source_batch": "biz-P36g"
+ },
+ {
+  "slug": "gaosu-fancheng-duche-duibi",
+  "category": "travel",
+  "name": "高速返程堵车对比",
+  "description": "春节高速返程免费截止日策略 + 夜行vs白天耗时对比 + 服务区补给算例，堵在路上的时间与钱都算清",
+  "tier": "quality",
+  "source_batch": "biz-P36g"
+ },
+ {
+  "slug": "huoche-fancheng-houtiao-juece",
+  "category": "travel",
+  "name": "火车返程候补决策",
+  "description": "返程买不到票时：候补 vs 高铁 vs 飞机比价表 + 中转方案算例 + 退改红线，一张决策表定方案",
+  "tier": "quality",
+  "source_batch": "biz-P36g"
+ },
+ {
+  "slug": "fancheng-daixiaoxin-shipu",
+  "category": "travel",
+  "name": "返程带家乡小食谱",
+  "description": "返程带家乡小食：保鲜期对照表 + 密封分装法 + 送礼分量算例，带回去的东西完好不失礼",
+  "tier": "quality",
+  "source_batch": "biz-P36g"
  }
 ]
