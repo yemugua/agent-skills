@@ -291896,5 +291896,59 @@
   "source_batch": "biz-P31q",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-pi-fu-hu-gai",
+  "category": "beauty",
+  "name": "冬季皮肤护理与保湿：秋冬保湿三步与成分核对",
+  "description": "冬季干燥脱皮起皮按三步保湿法自查肤质、核对成分清单，算出全套护理成本，一次建立冬季护肤标准动作。",
+  "source_batch": "biz-P31r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "han-shi-hua-pu-yu-ru-yan",
+  "category": "beauty",
+  "name": "冬季护肤与润颜：润颜产品选择与肤质适配",
+  "description": "按肤质选润颜产品，核对其核心成分与宣称边界，算清润颜精华的克价账，一次选对不交智商税。",
+  "source_batch": "biz-P31r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-hua-pu-yu-cai-pin",
+  "category": "beauty",
+  "name": "冬季护肤与产品选择：新品成分表与渠道比价",
+  "description": "冬季新品按成分表前三位判断价值，跨渠道比价避坑，算清同款价差，一次建立理性选品流程。",
+  "source_batch": "biz-P31r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "pi-fu-yang-shui-yu-bao-hu",
+  "category": "beauty",
+  "name": "皮肤润湿与护理：润湿品选择与使用顺序",
+  "description": "按功效类型选润湿品、按顺序使用，算出夜间润湿套装日均成本，一次把润湿做对。",
+  "source_batch": "biz-P31r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-jiao-yang-yu-hua-bao",
+  "category": "beauty",
+  "name": "冬季角质与护理：去角质频率与敏感肌禁忌",
+  "description": "按肤质定去角质频率，对照工具与酸类风险，算清单次护理成本，一次建立冬季角质管理边界。",
+  "source_batch": "biz-P31r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-ru-yang-yu-yang-shui",
+  "category": "beauty",
+  "name": "冬季润养与润湿：夜间护理与唇部手足",
+  "description": "夜间润养流程加唇部手足专项护理，算清全家冬季润养成本，一次补齐最易忽略的三处。",
+  "source_batch": "biz-P31r",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
