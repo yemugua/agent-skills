@@ -295915,5 +295915,53 @@
   "description": "驿站超期费规则+代收风险红线+寄件时点算例",
   "tier": "quality",
   "source_batch": "biz-P34w"
+ },
+ {
+  "slug": "guizhou-shouna-fenqu",
+  "category": "home",
+  "name": "橱柜分区收纳",
+  "description": "锅碗/调料/干货分区表+分层置物架成本算例+动线优化",
+  "tier": "quality",
+  "source_batch": "biz-P34x"
+ },
+ {
+  "slug": "aliaojia-shiyong-buzhi",
+  "category": "home",
+  "name": "调料架布置与用量",
+  "description": "常用调料位置排序+保质期标注法+调料月消耗成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P34x"
+ },
+ {
+  "slug": "shuicao-xiashui-fangdu",
+  "category": "home",
+  "name": "水槽下水防堵",
+  "description": "过滤网选择表+油脂冷凝堵塞原理+疏通剂vs上门成本对比",
+  "tier": "quality",
+  "source_batch": "biz-P34x"
+ },
+ {
+  "slug": "caiban-xiaodu-genghuan",
+  "category": "home",
+  "name": "菜板消毒与更换",
+  "description": "生熟分板颜色方案+发霉更换判定+不同材质寿命算例",
+  "tier": "quality",
+  "source_batch": "biz-P34x"
+ },
+ {
+  "slug": "xwanji-guoji-canshi",
+  "category": "home",
+  "name": "洗碗机放置餐碗规范",
+  "description": "摆放角度表+洗不净原因排查+耗材月成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P34x"
+ },
+ {
+  "slug": "xiaodgui-shiyong-zhouqi",
+  "category": "home",
+  "name": "消毒柜使用周期",
+  "description": "餐具分级消毒表+臭氧/高温原理+耗电与寿命算例",
+  "tier": "quality",
+  "source_batch": "biz-P34x"
  }
 ]
