@@ -293192,5 +293192,59 @@
   "source_batch": "biz-P32o",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-xuan-guan-shou-cang",
+  "category": "home",
+  "name": "冬季家庭玄关收纳",
+  "description": "入冬前给家庭玄关做一次收纳性自查：查分区、查换鞋、查台面，按表勾完一次整理到位，冬季进出换鞋高峰不再堆成山。",
+  "source_batch": "biz-P32p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-xuan-guan-yu-ce-yue",
+  "category": "home",
+  "name": "家庭玄关与预算",
+  "description": "给家庭玄关改造算清两笔钱：用品预算与改造花费，轻改造、重改造两档预算表照着填，多少钱一目了然。",
+  "source_batch": "biz-P32p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-xuan-guan-yu-ce-yue",
+  "category": "home",
+  "name": "冬季玄关与预算",
+  "description": "给冬季玄关改造算清「用品+人工」两笔钱：感应灯、洞洞板、换鞋凳、防滑垫逐项计价，人工按点位算，冬季改造预算不再拍脑袋。",
+  "source_batch": "biz-P32p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xuan-guan-yu-yu-ce-yue",
+  "category": "home",
+  "name": "玄关燃用与预算",
+  "description": "给家庭燃气使用算一笔冬季账：玄关与厨房边的燃气表、热水器按保养表自查，通风除湿做在日常，燃气账单月月能算清。",
+  "source_batch": "biz-P32p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-xuan-guan-an-quan",
+  "category": "home",
+  "name": "家庭玄关安全",
+  "description": "给家庭玄关做一次安全自查：防滑、防盗、报警三张检查表对着勾，防滑垫、门磁报警器、感应灯各花多少钱算得清，入户第一道防线一次到位。",
+  "source_batch": "biz-P32p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-xuan-guan-yu-yu-ce",
+  "category": "home",
+  "name": "冬季玄关与燃用",
+  "description": "冬季燃气取暖需求上升，玄关附近燃气设施的改造、缴费、报装三步走：材料清单、费用区间、办理顺序一次说清，照单办事不跑空。",
+  "source_batch": "biz-P32p",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
