@@ -291032,5 +291032,59 @@
   "source_batch": "biz-P31a",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "yuan-xiao-deng-hui-yu-lan-guan-kan",
+  "category": "entertainment",
+  "name": "元宵灯会与灯展观赏",
+  "description": "元宵灯展类型与门票比价、人流错峰时段选择、观赏安全站位，教用户第一次看灯展就看得值、看得安全。",
+  "source_batch": "biz-P31b",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "tang-yuan-xuan-gou-yu-zhi-fa",
+  "category": "home",
+  "name": "元宵汤圆选购与煮制",
+  "description": "元宵速冻与手工每颗价差算例、馅料选择、煮制火候三步，教用户花对钱、煮出 Q 弹不破皮的汤圆。",
+  "source_batch": "biz-P31b",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "deng-mi-ca-yu-yuan-xiao-huo-dong",
+  "category": "entertainment",
+  "name": "猜灯谜与元宵活动参与",
+  "description": "灯谜类型入门三步、庙会景区活动参与攻略、奖品兑换算例，教用户零基础也能猜中灯谜、兑走奖品。",
+  "source_batch": "biz-P31b",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yuan-xiao-chu-you-li-xian-xian-lu",
+  "category": "travel",
+  "name": "元宵出游线路选择",
+  "description": "元宵短途线路三类选择、住宿与灯会联动、返程衔接规划，教用户用一张预算表定下不折腾的元宵两日游。",
+  "source_batch": "biz-P31b",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jie-zhan-fan-cheng-shi-jian-yu-piao",
+  "category": "travel",
+  "name": "春节返程高峰购票时机",
+  "description": "12306 放票时间线、候补与捡漏窗口、错峰一天价差算例，教用户返程高峰买得上票还省下钱。",
+  "source_batch": "biz-P31b",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yuan-xiao-yin-huo-yu-nian-hou-tiao-jian",
+  "category": "home",
+  "name": "元宵饮食与节后调整",
+  "description": "元宵热量账、节后作息调整、肠胃恢复三步，教用户吃好元宵、快速切回工作节奏。",
+  "source_batch": "biz-P31b",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
