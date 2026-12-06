@@ -294807,5 +294807,59 @@
   "source_batch": "biz-P33i",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-guan-xian-bao-yang",
+  "category": "home",
+  "name": "冬季家庭管线机保养",
+  "description": "冬季家庭管线机保养自查：压力检测表19元+PP棉滤芯59元+柠檬酸除垢剂26元=104元冬前保养包，教你自查接口水压与滤芯状态，冬前一次保养到位。",
+  "source_batch": "biz-P33j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-guan-xian-yu-ce-yue",
+  "category": "home",
+  "name": "家庭管线机与预算",
+  "description": "家庭管线机用品预算：即热主机499元+滤芯年耗118元+角阀配件45元=662元首年总账，按档位清单配主机与配件花费，钱花在哪一目了然。",
+  "source_batch": "biz-P33j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-guan-xian-yu-ce-yue",
+  "category": "home",
+  "name": "冬季管线机与预算",
+  "description": "冬季管线机改造预算：明装接管180元+滤芯62元+人工125元=367元起、封顶463元，按改造+滤芯+人工分项拆账，冬季前装管线机不冤枉钱。",
+  "source_batch": "biz-P33j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "guan-xian-yu-yu-ce-yue",
+  "category": "home",
+  "name": "管线机燃用与预算",
+  "description": "管线机燃用与预算：换芯66元+水费增量24元+废水排放72元=162元/年起，按换芯+水质增量+废水三段核算日常燃用成本。",
+  "source_batch": "biz-P33j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-guan-xian-an-quan",
+  "category": "home",
+  "name": "家庭管线机安全",
+  "description": "家庭管线机安全自查：水浸报警器75元+检修角阀42元+接水托盘28元=145元安全包，按装前+漏水+报警三防线排查管线机隐患。",
+  "source_batch": "biz-P33j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-guan-xian-yu-yu-ce",
+  "category": "home",
+  "name": "冬季管线机与燃用",
+  "description": "冬季管线机改造与燃用：明装改造175元+报装手续135元+滤芯预留68元=378元起、封顶560元，按改造+缴费+报装三段办妥冬季管线机手续。",
+  "source_batch": "biz-P33j",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
