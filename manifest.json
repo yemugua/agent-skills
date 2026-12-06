@@ -291626,5 +291626,59 @@
   "source_batch": "biz-P31l",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "nian-hui-da-sao-an-pai-yu-liu-cheng",
+  "category": "home",
+  "name": "春节大扫除安排与流程",
+  "description": "春节前大扫除的分区流程、人员分工与时间倒排工具，按五区流程表、分工表和七天倒排日历，把大扫除拆成每天半小时的可执行任务。",
+  "source_batch": "biz-P31m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "da-sao-chu-jie-yu-fang-fa",
+  "category": "home",
+  "name": "大扫除除方法与技巧",
+  "description": "大扫除顽固污渍处理、高处低处作业顺序与安全守则工具，按污渍类型对症配方和自上而下流程，避开清洁剂混用伤人与高处坠落两个坑。",
+  "source_batch": "biz-P31m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-da-sao-yu-shi-jian-gui-hua",
+  "category": "home",
+  "name": "家庭大扫除与时间规划",
+  "description": "家庭大扫除的分次与一次方案、周末利用与耗时估算工具，按分次拆解法、周末时间块和按户型估算表，把大扫除装进日常节奏不熬夜。",
+  "source_batch": "biz-P31m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "da-sao-gong-ju-yu-hua-fei",
+  "category": "home",
+  "name": "大扫除工具与花费",
+  "description": "大扫除必备工具清单、自购与租赁选择和花费比价工具，按工具三档清单、租买决策线和服务比价表，把工具钱花在刀刃上。",
+  "source_batch": "biz-P31m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "nian-hui-qing-jie-yu-yu-fang",
+  "category": "home",
+  "name": "春节清洁与预防",
+  "description": "春节清洁后的防霉防潮、日常维护与年后维持工具，按防霉点位清单、每周维护表和年后维持日历，让干净状态多撑一个月。",
+  "source_batch": "biz-P31m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "da-sao-yu-fang-yu-ji-hua",
+  "category": "home",
+  "name": "大扫除预防与计划",
+  "description": "大扫除前的收纳断舍离、防尘措施与年后计划工具，按断舍离三问、防尘四招和年后计划模板，从源头减少年后的清洁工作量。",
+  "source_batch": "biz-P31m",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
