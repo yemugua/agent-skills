@@ -297703,5 +297703,53 @@
   "description": "电脑备份3-3-2法：三副本两介质一异地规则+云端成本算例+恢复演练节奏，数据不丢。",
   "tier": "quality",
   "source_batch": "biz-P36h"
+ },
+ {
+  "slug": "ertong-shengao-guanzhu-gongshi",
+  "category": "health",
+  "name": "儿童身高关注公式",
+  "description": "遗传靶身高计算+生长速度红线+骨龄检测必要性",
+  "tier": "quality",
+  "source_batch": "biz-P36i"
+ },
+ {
+  "slug": "ertong-shili-jiancha-guizhe-shijian",
+  "category": "health",
+  "name": "儿童视力检查时间表",
+  "description": "分龄筛查节点+远视储备判定+建档提醒法",
+  "tier": "quality",
+  "source_batch": "biz-P36i"
+ },
+ {
+  "slug": "ertong-shuaya-xiguan-peiyang",
+  "category": "health",
+  "name": "儿童刷牙习惯培养",
+  "description": "含氟牙膏用量分段表+巴氏刷牙法+窝沟封闭时机",
+  "tier": "quality",
+  "source_batch": "biz-P36i"
+ },
+ {
+  "slug": "ertong-huyan-dengguang-biaozhun",
+  "category": "health",
+  "name": "儿童护眼灯光标准",
+  "description": "读写照度参数+频闪判定+台灯选购成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P36i"
+ },
+ {
+  "slug": "ertong-bushi-hongxian",
+  "category": "health",
+  "name": "儿童补食红线",
+  "description": "分龄营养素需求表+补剂滥用风险+食补优先级算例",
+  "tier": "quality",
+  "source_batch": "biz-P36i"
+ },
+ {
+  "slug": "ertong-shili-fuzha-guizhe",
+  "category": "health",
+  "name": "儿童视力复查规则",
+  "description": "近视进展预警公式+复查频次分级+镜片更换临界算例",
+  "tier": "quality",
+  "source_batch": "biz-P36i"
  }
 ]
