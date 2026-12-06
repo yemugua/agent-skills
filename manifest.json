@@ -294254,5 +294254,53 @@
   "source_batch": "biz-P33e",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "di-nuan-fenshuiqi-paiqi",
+  "category": "home",
+  "name": "地暖分水器排气实操",
+  "description": "地暖不热先用不热回路定位法找出气堵回路，再按排气步骤自排；附上门维修 vs 自排成本对比算例。",
+  "tier": "quality",
+  "source_batch": "biz-P34b"
+ },
+ {
+  "slug": "nuanqibure-weixiu-shenchuan",
+  "category": "home",
+  "name": "暖气不热排查申修路径",
+  "description": "暖气不热按物业→供热公司→12345 三阶投诉推进，附测温退费标准与可直接复制的话术。",
+  "tier": "quality",
+  "source_batch": "biz-P34b"
+ },
+ {
+  "slug": "chuanglian-baowen-xuangou",
+  "category": "home",
+  "name": "保温窗帘选购与安装",
+  "description": "保温窗帘按材质厚度保温系数对比表选购，附轨道离墙距离安装要点与装后室温提升实测法。",
+  "tier": "quality",
+  "source_batch": "biz-P34b"
+ },
+ {
+  "slug": "gongre-shoufei-hesuan",
+  "category": "home",
+  "name": "供热费收缴与核价",
+  "description": "面积口径与热计量两种计费公式对照，附热费核算步骤与报停保号成本算例，多交可申请核减。",
+  "tier": "quality",
+  "source_batch": "biz-P34b"
+ },
+ {
+  "slug": "dian-re-ditan-anquan",
+  "category": "home",
+  "name": "电热地毯使用安全",
+  "description": "电热地毯按功率与电路承载验算用电安全，附跳闸临界点算例与局部热点隐患自查表。",
+  "tier": "quality",
+  "source_batch": "biz-P34b"
+ },
+ {
+  "slug": "nuanqi-pian-qingxi-jisuan",
+  "category": "home",
+  "name": "暖气片清洁与效率",
+  "description": "暖气片积灰散热损失率估算、清洁步骤，以及自拆清洗 vs 上门清洗成本对比与临界点。",
+  "tier": "quality",
+  "source_batch": "biz-P34b"
  }
 ]
