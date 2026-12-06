@@ -298045,5 +298045,53 @@
   "description": "克重分级对照+起球处理法+洗涤保养红线",
   "tier": "quality",
   "source_batch": "biz-P36o"
+ },
+ {
+  "slug": "qiangmian-buqi-xiaojishou",
+  "category": "home",
+  "name": "墙面补漆小魔术",
+  "description": "补漆笔选色法+分层修补步骤+请人 vs 自修算例。家居小损伤自修决策与成本算例，一次操作即可见效。",
+  "tier": "quality",
+  "source_batch": "biz-P36p"
+ },
+ {
+  "slug": "diban-huahen-bujiu-fa",
+  "category": "home",
+  "name": "地板划痕修补法",
+  "description": "划痕分级判断+修补膏用法+换板 vs 修补算例。家居小损伤自修决策与成本算例，一次操作即可见效。",
+  "tier": "quality",
+  "source_batch": "biz-P36p"
+ },
+ {
+  "slug": "bizhi-qiaobian-zhanjie-liucheng",
+  "category": "home",
+  "name": "壁纸翘边粘贴流程",
+  "description": "胶水选型+整平手法+重贴 vs 换新算例。家居小损伤自修决策与成本算例，一次操作即可见效。",
+  "tier": "quality",
+  "source_batch": "biz-P36p"
+ },
+ {
+  "slug": "men-heyi-yanxiao-liucheng",
+  "category": "home",
+  "name": "门合页异响消音流程",
+  "description": "异响原因排查表+上油手法+更换合页算例。家居小损伤自修决策与成本算例，一次操作即可见效。",
+  "tier": "quality",
+  "source_batch": "biz-P36p"
+ },
+ {
+  "slug": "diban-qiqiao-chuli-guizhe",
+  "category": "home",
+  "name": "地板起翘处理规则",
+  "description": "受潮判断法+重压复位步骤+大面积返工红线。家居小损伤自修决策与成本算例，一次操作即可见效。",
+  "tier": "quality",
+  "source_batch": "biz-P36p"
+ },
+ {
+  "slug": "tijiaoxian-songdong-guding-fa",
+  "category": "home",
+  "name": "踢脚线松动固定法",
+  "description": "胶钉选择+固定间距表+返工成本算例。家居小损伤自修决策与成本算例，一次操作即可见效。",
+  "tier": "quality",
+  "source_batch": "biz-P36p"
  }
 ]
