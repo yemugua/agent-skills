@@ -298723,5 +298723,53 @@
   "description": "请柬回执统计法+席位确认+爽约临界算例",
   "tier": "quality",
   "source_batch": "biz-P37c"
+ },
+ {
+  "slug": "kongtiao-haodian-duibi-shiyong",
+  "category": "home",
+  "name": "空调耗电对比使用",
+  "description": "温度设定耗电曲线+变频定频对比+月电费算例，设定温度每调高1度省电多少一目了然",
+  "tier": "quality",
+  "source_batch": "biz-P37d"
+ },
+ {
+  "slug": "xinfeng-xitong-baoyang-zhouqi",
+  "category": "home",
+  "name": "新风系统保养周期",
+  "description": "滤芯更换节点+热交换芯检查+自换vs请人算例，新风不保养等于白花钱",
+  "tier": "quality",
+  "source_batch": "biz-P37d"
+ },
+ {
+  "slug": "kongqi-xunhuanshan-shiyong-celue",
+  "category": "home",
+  "name": "空气循环扇使用策略",
+  "description": "与空调搭配法+摆放角度+节能效果算例，一把几十块的扇子每年省上百元电费",
+  "tier": "quality",
+  "source_batch": "biz-P37d"
+ },
+ {
+  "slug": "jiashiqi-anshi-guizhe",
+  "category": "home",
+  "name": "加湿器按时规则",
+  "description": "湿度目标区间+水质红线+清洗频次算例，加湿器用错比不用更伤呼吸道",
+  "tier": "quality",
+  "source_batch": "biz-P37d"
+ },
+ {
+  "slug": "chu-shiji-jiangjie-xiaoyi",
+  "category": "home",
+  "name": "除湿机降湿效率",
+  "description": "日除湿量选型+档位用法+梅雨季电费算例，选小了白转、开错了白费电",
+  "tier": "quality",
+  "source_batch": "biz-P37d"
+ },
+ {
+  "slug": "kongtiao-yao-kong-shiling-chuli",
+  "category": "home",
+  "name": "空调遥控失灵处理",
+  "description": "电池/接收头排查表+通用遥控选购+报修成本算例，五分钟自查省一次上门费",
+  "tier": "quality",
+  "source_batch": "biz-P37d"
  }
 ]
