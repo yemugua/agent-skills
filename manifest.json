@@ -291140,5 +291140,59 @@
   "source_batch": "biz-P31c",
   "tier": "quality",
   "version": "2.0.0"
- }
+ },
+  {
+   "slug": "jian-shen-jia-nian-kapian-tan-pan",
+   "category": "fitness",
+   "name": "健身房年卡谈判与合同要点",
+   "description": "按天折算的日均成本、销售话术拆解与冷静期条款，教用户在签年卡前把价格谈到底、把条款问清楚。",
+   "source_batch": "biz-P31d",
+   "tier": "quality",
+   "version": "2.0.0"
+  },
+  {
+   "slug": "jian-shen-jia-tui-kuan-yu-wei-quan",
+   "category": "fitness",
+   "name": "健身房退费与维权",
+   "description": "合同退费条款核对、证据链留存与投诉渠道，教用户在健身房闭店跑路前把预付的钱退回来。",
+   "source_batch": "biz-P31d",
+   "tier": "quality",
+   "version": "2.0.0"
+  },
+  {
+   "slug": "you-yong-guan-yu-yong-yu-bijia",
+   "category": "fitness",
+   "name": "游泳馆办卡与比价",
+   "description": "次卡与年卡价差算账、泳道高峰时段与水质核验，教用户冬天办游泳卡办得值、游得放心。",
+   "source_batch": "biz-P31d",
+   "tier": "quality",
+   "version": "2.0.0"
+  },
+  {
+   "slug": "yu-m-chang-di-yong-yu-an-quan",
+   "category": "fitness",
+   "name": "羽毛球场地预订与安全",
+   "description": "场地预订渠道比价、高峰时段避坑与热身护具清单，教用户订得到场地、打得安全、伤得少。",
+   "source_batch": "biz-P31d",
+   "tier": "quality",
+   "version": "2.0.0"
+  },
+  {
+   "slug": "ma-xi-la-yu-yu-na-xian-ze",
+   "category": "fitness",
+   "name": "普拉提与瑜伽馆选择",
+   "description": "器械普拉提与团课价差、私教课单价对比与教练资质核验，教用户选对馆、请对人、不被私教话术绑架。",
+   "source_batch": "biz-P31d",
+   "tier": "quality",
+   "version": "2.0.0"
+  },
+  {
+   "slug": "yun-dong-ni-tui-yu-shi-jian-an-pai",
+   "category": "fitness",
+   "name": "运动扭伤防护与时间安排",
+   "description": "RICE 处置流程、10 分钟热身与每周运动时间安排，教用户冬季室内运动防扭伤、伤了会处理。",
+   "source_batch": "biz-P31d",
+   "tier": "quality",
+   "version": "2.0.0"
+  }
 ]
