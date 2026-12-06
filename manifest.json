@@ -292328,5 +292328,59 @@
   "source_batch": "biz-P31y",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-ji-dian-bao-yang",
+  "category": "home",
+  "name": "冬季家庭家电保养",
+  "description": "入冬前给家电做自查+清洁+除霜三步保养，按官方口径逐项排查，省下请人清洗的钱。",
+  "source_batch": "biz-P31z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-ji-dian-yu-ce-yue",
+  "category": "home",
+  "name": "家庭家电与预算",
+  "description": "把家电保养做成一张可执行的预算表：材料单价×数量算出保养花费，再对比修、换、改造的花费决策。",
+  "source_batch": "biz-P31z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-ji-dian-yu-ce-yue",
+  "category": "home",
+  "name": "冬季家电与预算",
+  "description": "入冬前给家电做一次改造+材料+人工预算规划，按线路、插座、取暖设备三类改造项目把冬季保养预算一次算清。",
+  "source_batch": "biz-P31z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ji-dian-yu-yu-ce-yue",
+  "category": "home",
+  "name": "家电燃用与预算",
+  "description": "冬季家电燃用角度保养：取暖设备通风、防潮与能耗管理，用一张通风防潮清单把燃用成本算清楚。",
+  "source_batch": "biz-P31z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-ji-dian-an-quan",
+  "category": "home",
+  "name": "家庭家电安全",
+  "description": "冬季家电安全自查：漏电保护、防倾倒固定、线路老化三件事，按官方安全口径逐项排查，把隐患在入冬前清掉。",
+  "source_batch": "biz-P31z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-ji-dian-yu-yu-ce",
+  "category": "home",
+  "name": "冬季家电与燃用",
+  "description": "冬季家电改造+缴费+报装一条龙：先改造线路与设备，再算清电费燃气费与报装流程，入冬前把燃用成本与手续办妥。",
+  "source_batch": "biz-P31z",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
