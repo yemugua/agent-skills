@@ -294100,6 +294100,54 @@
   "source_batch": "biz-P32q"
  },
  {
+  "slug": "dongji-caigou-zhouqi",
+  "category": "home",
+  "name": "冬季蔬菜采购周期表",
+  "description": "耐储/易烂蔬菜分类+每周采购频次与腐烂损耗率算例",
+  "tier": "quality",
+  "source_batch": "biz-P34a"
+ },
+ {
+  "slug": "sudong-shuijiao-yuxuan",
+  "category": "home",
+  "name": "速冻水饺选购与煮制",
+  "description": "散装vs袋装单价对比表+点数复秤防缺重算例",
+  "tier": "quality",
+  "source_batch": "biz-P34a"
+ },
+ {
+  "slug": "dongji-tingdian-shiwu-yingji",
+  "category": "home",
+  "name": "冬季停电食物应急",
+  "description": "冰箱断电4小时安全临界+分层取用顺序表，避免整箱肉报废",
+  "tier": "quality",
+  "source_batch": "biz-P34a"
+ },
+ {
+  "slug": "zaochan-shifenzhong-liucheng",
+  "category": "home",
+  "name": "冬季10分钟早餐流水线",
+  "description": "前一晚备料时间轴+燕麦/鸡蛋/挂面三线成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P34a"
+ },
+ {
+  "slug": "dongji-bianli-dai-fan",
+  "category": "home",
+  "name": "冬季带饭便当方案",
+  "description": "耐加热菜分类表+保温饭盒vs食堂月成本对比",
+  "tier": "quality",
+  "source_batch": "biz-P34a"
+ },
+ {
+  "slug": "dongji-tunhuo-jisuan",
+  "category": "home",
+  "name": "冬季家庭囤货临界核算",
+  "description": "按人数×天数囤货量公式+过度囤货浪费红线算例",
+  "tier": "quality",
+  "source_batch": "biz-P34a"
+ },
+ {
   "slug": "dong-ji-pa-chong-shou-cang",
   "category": "home",
   "name": "冬季家庭爬宠箱收纳",
