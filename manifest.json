@@ -292976,5 +292976,59 @@
   "source_batch": "biz-P32k",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-zhen-tou-bao-yang",
+  "category": "home",
+  "name": "冬季家庭枕头保养",
+  "description": "入冬前给全屋枕头做一次保养性自查：查枕面、查枕芯、查枕套，防潮防螨一次办齐，全部勾选完成后能看出枕芯塌陷、螨虫滋生、受潮霉变情况，供暖季前完成检查。",
+  "source_batch": "biz-P32l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-zhen-tou-yu-ce-yue",
+  "category": "home",
+  "name": "家庭枕头与预算",
+  "description": "把家庭枕头的用品采购预算与旧枕改造花费一次算清：用品按个数算、改造按件算，勾选完成后小钱大钱一笔平，不超支不漏项。",
+  "source_batch": "biz-P32l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-zhen-tou-yu-ce-yue",
+  "category": "home",
+  "name": "冬季枕头与预算",
+  "description": "把冬季枕头的改造（加硬棉、升级枕芯、补缝）、用品与人工一次算清：改造按件算、用品按个算、人工按次算，供暖前完成，账目一笔平。",
+  "source_batch": "biz-P32l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhen-tou-yu-yu-ce-yue",
+  "category": "home",
+  "name": "枕头燃用与预算",
+  "description": "把冬季取暖使用与枕头保养一次算清：保养频次按次定、通风按夜算、除湿按盒算，勾选完成后省下的霉变重置钱远大于投入。",
+  "source_batch": "biz-P32l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-zhen-tou-an-quan",
+  "category": "home",
+  "name": "家庭枕头安全",
+  "description": "入冬前给全屋枕头做一次安全自查：查稳固、查防滑、查取暖距离、查报警器，勾选完成后能看出枕头滑动、床品挤压、取暖隐患，家庭枕头整个冬天安全。",
+  "source_batch": "biz-P32l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-zhen-tou-yu-yu",
+  "category": "home",
+  "name": "冬季枕头与燃用",
+  "description": "入冬前把枕头改造、取暖缴费与取暖设备报装一次办清：改造按件算、缴费按当地供热口径核对、报装按项走官方流程，供暖前全部勾完，一站办齐。",
+  "source_batch": "biz-P32l",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
