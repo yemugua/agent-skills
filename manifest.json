@@ -297751,5 +297751,53 @@
   "description": "近视进展预警公式+复查频次分级+镜片更换临界算例",
   "tier": "quality",
   "source_batch": "biz-P36i"
+ },
+ {
+  "slug": "ertong-shengri-jiating-cehua",
+  "category": "family",
+  "name": "儿童生日家庭策划",
+  "description": "家办 vs 酒店办儿童生日的成本对比表、环节流程表与总预算算例，帮你算清楚哪边更省钱更省心。",
+  "tier": "quality",
+  "source_batch": "biz-P36j"
+ },
+ {
+  "slug": "shengri-dangao-bijia-daxiao",
+  "category": "family",
+  "name": "生日蛋糕比价尺寸",
+  "description": "人数-蛋糕尺寸对照表、定制 vs 现货价差与配送费算例，买蛋糕不花冤枉钱。",
+  "tier": "quality",
+  "source_batch": "biz-P36j"
+ },
+ {
+  "slug": "tongxue-shengri-liwu-huili-guizhe",
+  "category": "family",
+  "name": "同学生日礼物回礼规则",
+  "description": "同学生日送礼金额对等原则、班级聚餐分摊算例与攀比红线，小学生家长的送礼止损指南。",
+  "tier": "quality",
+  "source_batch": "biz-P36j"
+ },
+ {
+  "slug": "shengri-ju-can-jiudian-bijia",
+  "category": "family",
+  "name": "生日聚餐酒店比价",
+  "description": "生日聚餐酒店的包间费与人均价差表、自带酒水红线及人均总账算例，订包间前先看这笔账。",
+  "tier": "quality",
+  "source_batch": "biz-P36j"
+ },
+ {
+  "slug": "laoren-shouyan-anpai-liucheng",
+  "category": "family",
+  "name": "老人寿宴安排流程",
+  "description": "老人寿宴的流程时间轴、菜量公式与回礼预算算例，60/66/70/80 大寿一次办明白。",
+  "tier": "quality",
+  "source_batch": "biz-P36j"
+ },
+ {
+  "slug": "shengri-suiyaji-lu-zhu-jiu-cuoshi",
+  "category": "family",
+  "name": "生日随礼记账备忘",
+  "description": "生日随礼台账字段设计、回礼临界公式与礼尚往来红线，人情账不再糊涂。",
+  "tier": "quality",
+  "source_batch": "biz-P36j"
  }
 ]
