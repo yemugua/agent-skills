@@ -290006,5 +290006,59 @@
   "source_batch": "biz-P30h",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-dian-dong-ti-xu-dao-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能电动剃须刀国补申领与计算",
+  "description": "智能电动剃须刀国补申领与计算：充电式判定、15%-20%立减算例、双机组合账，券后实付精确到分。",
+  "source_batch": "biz-P30i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-ti-xu-dao-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能剃须刀国补申领与比价",
+  "description": "智能剃须刀国补申领与比价：同型号跨平台价差、补贴后到手价、赠品拆价三招比价法。",
+  "source_batch": "biz-P30i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-dian-re-tan-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能电热毯国补申领与流程",
+  "description": "智能电热毯国补申领与流程：资格领取、立减下单、双温区选型与算例，五步领补贴全流程。",
+  "source_batch": "biz-P30i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-shui-nuan-shui-chuang-dian-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能水暖床垫国补申领与计算",
+  "description": "智能水暖床垫国补申领与计算：水电分离原理、主机功率选型、15%-20%立减算例与电费账。",
+  "source_batch": "biz-P30i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-re-fu-yan-zhao-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能热敷眼罩国补申领与比价",
+  "description": "智能热敷眼罩国补申领与比价：蒸汽片 vs 电加热恒温款、一年成本对比、比价算例与话术。",
+  "source_batch": "biz-P30i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-an-ma-kao-dian-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能按摩靠垫国补申领与流程",
+  "description": "智能按摩靠垫国补申领与流程：腰靠颈靠选型、15%-20%立减算例、五步申领与话术模板。",
+  "source_batch": "biz-P30i",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
