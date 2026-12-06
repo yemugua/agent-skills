@@ -290222,5 +290222,59 @@
   "source_batch": "biz-P30l",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-dian-re-zuo-dian-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能电热坐垫国补申报流程",
+  "description": "智能电热坐垫国补申报五步流程，从查目录到留凭证一次走完，附到手价算例与功率对比账。",
+  "source_batch": "biz-P30m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-dian-re-ma-jia-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能电热马甲国补申报与比价",
+  "description": "智能电热马甲国补资格核对与三平台比价，原价补贴一起比，先涨价后补贴一眼识破。",
+  "source_batch": "biz-P30m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-nuan-feng-ji-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能暖风机国补申报与金额计算",
+  "description": "智能暖风机国补补贴公式与封顶规则，599 元到手 479.2 元，附电费长期账与取暖器对比。",
+  "source_batch": "biz-P30m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-dian-re-hu-xi-guobu-shenbao-yu-liucheng",
+  "category": "health",
+  "name": "智能电热护膝国补申报与流程",
+  "description": "智能电热护膝国补申报五步流程，139 元补后 118.15 元，老人代办与低温烫伤防线一次讲清。",
+  "source_batch": "biz-P30m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-dian-re-yao-dai-guobu-shenbao-yu-bijia",
+  "category": "health",
+  "name": "智能电热腰带国补申报与比价",
+  "description": "智能电热腰带国补资格核对与功能档位比价，189 元补后 160.65 元，和医院理疗算长期账。",
+  "source_batch": "biz-P30m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-yan-dai-re-fu-guobu-shenbao-yu-jisuan",
+  "category": "health",
+  "name": "智能盐袋热敷国补申报与金额计算",
+  "description": "智能盐袋热敷国补补贴公式与多档算例，79 元插电款补后 67.15 元，微波款与插电款成本账一次算清。",
+  "source_batch": "biz-P30m",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
