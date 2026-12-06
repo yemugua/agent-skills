@@ -298627,5 +298627,53 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P37a"
+ },
+ {
+  "slug": "jianshen-bijilu-xiangmu-bijia",
+  "category": "sports",
+  "name": "健身房比价项目对比",
+  "description": "年卡/月卡/次卡单价表+促销节点+隐性收费红线",
+  "tier": "quality",
+  "source_batch": "biz-P37b"
+ },
+ {
+  "slug": "tushou-xunlian-zhouji-paike",
+  "category": "sports",
+  "name": "徒手训练周计划排课",
+  "description": "分肌群日历表+组次进阶公式+过训红线",
+  "tier": "quality",
+  "source_batch": "biz-P37b"
+ },
+ {
+  "slug": "jianshen-sunshang-yufang-hongxian",
+  "category": "sports",
+  "name": "健身损伤预防红线",
+  "description": "重量递增原则+护具使用场景+就医指征",
+  "tier": "quality",
+  "source_batch": "biz-P37b"
+ },
+ {
+  "slug": "jianshen-yinshi-buchong-shiji",
+  "category": "sports",
+  "name": "健身饮食补充时机",
+  "description": "蛋白摄入公式+练后窗口期+补剂必要性算例",
+  "tier": "quality",
+  "source_batch": "biz-P37b"
+ },
+ {
+  "slug": "shoushen-duanqi-mubiao-fenjie",
+  "category": "sports",
+  "name": "瘦身短期目标分解",
+  "description": "周减重红线+热量缺口公式+平台期应对",
+  "tier": "quality",
+  "source_batch": "biz-P37b"
+ },
+ {
+  "slug": "jianshen-dazhong-yule-qicai-bijia",
+  "category": "sports",
+  "name": "健身家用器材比价",
+  "description": "哑铃/弹力带/踏步机投入对照+闲置率考量+组合购置算例",
+  "tier": "quality",
+  "source_batch": "biz-P37b"
  }
 ]
