@@ -299419,5 +299419,53 @@
   "description": "挂失渠道、补办时限与临时卡用法算例，卡丢了医保不停报",
   "tier": "quality",
   "source_batch": "biz-P37q"
+ },
+ {
+  "slug": "yu-bing-shibie-chuli-liucheng",
+  "category": "pet",
+  "name": "鱼病识别处理流程",
+  "description": "常见鱼病对照表+隔离步骤+用药边界",
+  "tier": "quality",
+  "source_batch": "biz-P37r"
+ },
+ {
+  "slug": "guanshangyu-siliang-guizhe",
+  "category": "pet",
+  "name": "观赏鱼死量规则",
+  "description": "密度计算公式+过密风险+伤亡止损算例",
+  "tier": "quality",
+  "source_batch": "biz-P37r"
+ },
+ {
+  "slug": "yugang-dianyuan-annquan-hongxian",
+  "category": "pet",
+  "name": "鱼缸电源安全红线",
+  "description": "漏保配置+防水布置+加热棒风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P37r"
+ },
+ {
+  "slug": "yugang-yidong-yunshu-fa",
+  "category": "pet",
+  "name": "鱼缸移运方法",
+  "description": "搬运分步流程+鱼群转缸适应+破损成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P37r"
+ },
+ {
+  "slug": "yugang-yunying-xinshou-bijia",
+  "category": "pet",
+  "name": "鱼缸预算新手比价",
+  "description": "尺寸价位对照+耗材年成本+入坑总投入算例",
+  "tier": "quality",
+  "source_batch": "biz-P37r"
+ },
+ {
+  "slug": "yu-liang-touwei-pinglv-guizhe",
+  "category": "pet",
+  "name": "鱼粮投喂频率规则",
+  "description": "喂食量公式+过量污染红线+假期断食算例",
+  "tier": "quality",
+  "source_batch": "biz-P37r"
  }
 ]
