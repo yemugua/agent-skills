@@ -293618,5 +293618,59 @@
   "source_batch": "biz-P32u",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-shu-zhuo-shou-cang",
+  "category": "home",
+  "name": "冬季家庭书桌收纳",
+  "description": "入冬前给家庭书桌做一次自查：分区、理线、防潮三步到位，用233元一套收纳件把桌面与抽屉理顺，囤放按常用在前原则摆放，教你自查不踩坑。",
+  "source_batch": "biz-P32v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-shu-zhuo-yu-ce-yue",
+  "category": "home",
+  "name": "家庭书桌与预算",
+  "description": "给家庭书桌做一张用品预算表和一张改造花费表：用品223元加改造269元合计492元，教你按先用品后改造顺序花钱，避免边买边改的重复支出。",
+  "source_batch": "biz-P32v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-shu-zhuo-yu-ce-yue",
+  "category": "home",
+  "name": "冬季书桌与预算",
+  "description": "冬季书桌改造预算：改造342元加用品84元加人工120元合计546元起，加厚板与应急金封顶598元，教你按改造用品人工三段拆账给书桌做冬季补光防潮，钱花在哪一目了然。",
+  "source_batch": "biz-P32v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shu-zhuo-yu-yu-ce-yue",
+  "category": "home",
+  "name": "书桌燃用与预算",
+  "description": "书桌保养通风除湿三件套预算：保养64元加通风70元加除湿82元合计216元，教你按周保养月通风季除湿的节奏养桌子，让书桌常年不发霉不变形。",
+  "source_batch": "biz-P32v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-shu-zhuo-an-quan",
+  "category": "home",
+  "name": "家庭书桌安全",
+  "description": "家庭书桌安全自查：稳固168元加报警80元加防撞57元合计305元，教你按稳固报警防撞三步排查书桌隐患，有幼儿家庭一次改造到位。",
+  "source_batch": "biz-P32v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-shu-zhuo-yu-yu-ce",
+  "category": "home",
+  "name": "冬季书桌与燃用",
+  "description": "冬季书桌改造缴费报装三段账：改造285元加缴费150元加报装200至400元，教你按先改造再缴费后报装的顺序办手续，居家办公书桌的用电与网络一次到位不返工。",
+  "source_batch": "biz-P32v",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
