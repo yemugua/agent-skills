@@ -291518,5 +291518,59 @@
   "source_batch": "biz-P31j",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "hong-bao-li-yi-yu-shu-ceng",
+  "category": "family",
+  "name": "红包礼仪与数额讲究",
+  "description": "春节发红包的数额讲究与吉利数字对照，教你按关系定档、避开禁忌数字，把面子与里子都安排明白。",
+  "source_batch": "biz-P31k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yao-se-qian-li-yi-yu-yu-suan",
+  "category": "family",
+  "name": "压岁钱礼仪与预算",
+  "description": "春节压岁钱的预算分层与发放礼仪，教你按长辈晚辈分档、备好新钞，把压岁钱安排得体面不超标。",
+  "source_batch": "biz-P31k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hong-bao-song-fang-yu-jiao-lv",
+  "category": "family",
+  "name": "红包送法与讲究",
+  "description": "春节红包的送法礼仪与时机选择，教你当面递、代送说、话术跟，把红包送到人情到位。",
+  "source_batch": "biz-P31k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hong-bao-yu-shu-yu-jie-jiao",
+  "category": "family",
+  "name": "红包数额与交接",
+  "description": "春节红包按关系层级定数额、现金与电子红包按场合切换、规范交接流程，教你发得清楚收得明白。",
+  "source_batch": "biz-P31k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hong-bao-yu-suan-yu-zhun-bei",
+  "category": "family",
+  "name": "红包预算与准备",
+  "description": "春节红包总预算编制与节前准备清单，教你按人群清单算总账、把新钞红包封采购一次备齐。",
+  "source_batch": "biz-P31k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "qing-jie-hong-bao-yu-feng-dian",
+  "category": "family",
+  "name": "红包封袋与清洁",
+  "description": "春节红包封袋选购、新钞预约与封袋清洁整理，教你把包装道具备齐、旧袋复用有标准，细节不掉链子。",
+  "source_batch": "biz-P31k",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
