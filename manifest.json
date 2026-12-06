@@ -291950,5 +291950,59 @@
   "source_batch": "biz-P31r",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-dian-lu-an-quan",
+  "category": "home",
+  "name": "冬季家庭电路安全：冬季电路自查与高负荷线路排查",
+  "description": "冬季入睡前按电路自查清单排查高负荷与老化隐患，算出改造花费，一次建立家庭电路安全底线。",
+  "source_batch": "biz-P31s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-dian-yong-yu-ce-yue",
+  "category": "home",
+  "name": "家庭用电与预算：家电清单与功率电费测算",
+  "description": "按家电清单核对功率与使用时长，算出月度电费预算，一次建立家庭用电账本。",
+  "source_batch": "biz-P31s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-yong-dian-an-quan",
+  "category": "home",
+  "name": "冬季用电安全：大功率电器与取暖器电热毯",
+  "description": "大功率电器与取暖器电热毯按安全清单自查，算出违规用电隐患成本，一次守住冬季用电红线。",
+  "source_batch": "biz-P31s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-yong-dian-yu-ce-yue",
+  "category": "home",
+  "name": "冬季用电与预算：电费账单解读与峰谷节能",
+  "description": "解读电费账单峰谷时段与阶梯电价，算出峰谷切换节能账，一次压降冬季电费。",
+  "source_batch": "biz-P31s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dian-lu-yu-dian-yong-an-quan",
+  "category": "home",
+  "name": "电路与用电安全：跳闸排查与漏电保护",
+  "description": "跳闸按排查清单定位故障，算出漏电保护改造花费，一次建立跳闸自处与漏电防护能力。",
+  "source_batch": "biz-P31s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-yong-dian-yu-ce-yue",
+  "category": "home",
+  "name": "家庭用电预算：月度电费与节能改造回本",
+  "description": "月度电费按分项拆解，算出节能改造投入与回本周期，一次把电费预算做出回本账。",
+  "source_batch": "biz-P31s",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
