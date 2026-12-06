@@ -293564,5 +293564,59 @@
   "source_batch": "biz-P32t",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-can-bian-shou-cang",
+  "category": "home",
+  "name": "冬季家庭餐边柜收纳",
+  "description": "入冬前给家庭餐边柜做一次自查：分区、囤货、防潮三步到位，用238元一套收纳件把柜内台面理顺，囤货按两周用量上限摆放，教你自查不踩坑。",
+  "source_batch": "biz-P32u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-can-bian-yu-ce-yue",
+  "category": "home",
+  "name": "家庭餐边柜与预算",
+  "description": "给家庭餐边柜做一张用品预算表和一张改造花费表：用品312元加改造465元合计777元，教你按先用品后改造的顺序花钱，避免边买边改的重复支出。",
+  "source_batch": "biz-P32u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-can-bian-yu-ce-yue",
+  "category": "home",
+  "name": "冬季餐边柜与预算",
+  "description": "冬季餐边柜改造预算：改造426元加用品186元加人工240元合计852元起，加厚板与应急金封顶954元，教你按改造用品人工三段拆账给餐边柜做冬季防潮补光，钱花在哪一目了然。",
+  "source_batch": "biz-P32u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "can-bian-yu-yu-ce-yue",
+  "category": "home",
+  "name": "餐边柜燃用与预算",
+  "description": "餐边柜保养通风除湿三件套预算：保养78元加通风54元加除湿102元合计234元，教你按周保养月通风季除湿的节奏养柜子，让餐边柜常年不返味。",
+  "source_batch": "biz-P32u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-can-bian-an-quan",
+  "category": "home",
+  "name": "家庭餐边柜安全",
+  "description": "家庭餐边柜安全自查：防倾倒固定118元加燃气报警96元加防撞条45元合计259元，教你按稳固报警防撞三步排查餐边柜隐患，有幼儿家庭一次改造到位。",
+  "source_batch": "biz-P32u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-can-bian-yu-yu-ce",
+  "category": "home",
+  "name": "冬季餐边柜与燃用",
+  "description": "冬季餐边柜改造缴费报装三段账：改造460元加缴费130元加报装350至700元，教你按先改造再缴费后报装的顺序办手续，餐边柜冬季用气用电一次到位不返工。",
+  "source_batch": "biz-P32u",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
