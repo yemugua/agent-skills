@@ -290654,5 +290654,59 @@
   "source_batch": "biz-P30t",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-shu-bao-gao-gou-zheng-yu-mo-ban",
+  "category": "work",
+  "name": "述职报告结构与模板",
+  "description": "述职报告 STAR 结构模板与数据包装话术：四段式框架、评分权重换算与开场白模板，把流水账改写成有得分、有证据的述职。",
+  "source_batch": "biz-P30u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "nian-zhong-zong-jie-gou-xian-yu-ti-xian",
+  "category": "work",
+  "name": "年终总结框架与提效",
+  "description": "年终总结三段式框架、素材归档清单与防流水账公式：平时攒素材、年底拼结构，把三天的活压到一天出稿。",
+  "source_batch": "biz-P30u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ji-xiao-mian-tai-hua-lu-yu-yu-qian",
+  "category": "work",
+  "name": "绩效面谈话术与预期管理",
+  "description": "绩效面谈预期管理三步话术与负面反馈应对：先锚定标准、再确认事实、后锁定行动，把被评价变成对齐标准。",
+  "source_batch": "biz-P30u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "nian-ding-ce-yue-yu-cheng-bao-hui-bao",
+  "category": "work",
+  "name": "年底预算编制与呈报",
+  "description": "年底预算编制五步流程、呈报口径对照表与审批要点：基数、增量、口径三件事算清楚，呈报一次过。",
+  "source_batch": "biz-P30u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ren-shi-diao-dong-yu-ying-dui-ce-lue",
+  "category": "work",
+  "name": "人事调动与应对策略",
+  "description": "人事调动类型区分、谈判筹码清单与书面确认：平调、晋升、降职、借调各有打法，调动谈话前把账算清、把字签好。",
+  "source_batch": "biz-P30u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ji-xiao-kao-he-dui-ce-yu-bian-yi",
+  "category": "work",
+  "name": "绩效考核对齐与申诉",
+  "description": "绩效申诉五要素清单、证据留存规范与渠道选择：事实、标准、证据、诉求、渠道五件套齐了，申诉才有成功率。",
+  "source_batch": "biz-P30u",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
