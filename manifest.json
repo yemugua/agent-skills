@@ -295141,18 +295141,12 @@
   "source_batch": "biz-P34m"
  },
  {
-  "slug": "xueya-ji-jiashi-shiyong",
-  "category": "health",
-  "name": "血压计家用测量规范",
-  "description": "血压计家用测量时间/姿势标准表、袖带选型与自测记录模板",
-  "tier": "quality",
-  "source_batch": "biz-P34m",
   "slug": "dong-ji-dian-dun-bao-yang",
   "category": "home",
   "name": "冬季家庭电炖锅保养",
   "description": "冬季家庭电炖锅保养自查：硅胶锅盖垫圈45元+内胆釉面检查布26元+炖篮蒸架清洁刷18元=89元冬前保养包，教你自查锅盖扣合、内胆釉面与密封垫圈，冬前一次保养到位。",
-  "source_batch": "biz-P33l",
   "tier": "quality",
+  "source_batch": "biz-P33l",
   "version": "2.0.0"
  },
  {
@@ -295198,6 +295192,60 @@
   "description": "冬季电炖锅改造与燃用：电路改造165元+电费预存缴费100元+报装手续65元=330元起、封顶505元，按改造+缴费+报装三段办妥冬季手续。",
   "source_batch": "biz-P33l",
   "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-su-nai-bao-yang",
+  "category": "home",
+  "name": "冬季家庭酸奶机保养",
+  "description": "冬季家庭酸奶机保养自查：食品级密封圈32元+内胆清洁刷15元+发酵温度计28元=75元冬前保养包，教你自查内胆、密封圈与恒温温控，冬前一次保养到位。",
+  "tier": "quality",
+  "source_batch": "biz-P33m",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-su-nai-yu-ce-yue",
+  "category": "home",
+  "name": "家庭酸奶机与预算",
+  "description": "家庭酸奶机用品预算：中端主机199元+备用玻璃胆55元+插座改造86元=340元首年总账，教你列酸奶机用品清单与改造花费，钱花得明白。",
+  "tier": "quality",
+  "source_batch": "biz-P33m",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-su-nai-yu-ce-yue",
+  "category": "home",
+  "name": "冬季酸奶机与预算",
+  "description": "冬季酸奶机改造预算：明装专线120元+配件包48元+人工90元=258元起、封顶320元，教你列冬季改造清单与配件人工花费，一笔笔算清。",
+  "tier": "quality",
+  "source_batch": "biz-P33m",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "su-nai-yu-yu-ce-yue",
+  "category": "home",
+  "name": "酸奶机燃用与预算",
+  "description": "酸奶机燃用与预算：换胆62元+电费增量45元/年+废水处理18元=125元/年起，教你算清日常燃用成本，年年不糊涂。",
+  "tier": "quality",
+  "source_batch": "biz-P33m",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-su-nai-an-quan",
+  "category": "home",
+  "name": "家庭酸奶机安全",
+  "description": "家庭酸奶机安全自查：防干烧报警器42元+温控备件26元+接液托盘19元=87元安全包，教你自查防干烧、报警与温控，安全过冬。",
+  "tier": "quality",
+  "source_batch": "biz-P33m",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-su-nai-yu-yu-ce",
+  "category": "home",
+  "name": "冬季酸奶机与燃用",
+  "description": "冬季酸奶机与燃用：电路改造135元+电费预存60元+报装手续40元=235元起、封顶310元，教你列冬季燃用三笔账，改造缴费报装一次办清。",
+  "tier": "quality",
+  "source_batch": "biz-P33m",
   "version": "2.0.0"
  }
 ]
