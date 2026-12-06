@@ -295351,8 +295351,7 @@
   "description": "奖金发放前后谈利弊+证据准备清单+期望值锚定公式",
   "tier": "quality",
   "source_batch": "biz-P34o"
- }
-,
+ },
  {
   "slug": "dong-ji-mian-bao-bao-yang",
   "category": "home",
@@ -295405,6 +295404,60 @@
   "description": "冬季面包机与燃用：电路改造158元+电费预存缴费75元+报装手续50元=283元起、封顶360元，教你列冬季燃用三笔账，改造缴费报装一次办清。",
   "tier": "quality",
   "source_batch": "biz-P33n",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-chu-shi-bao-yang",
+  "category": "home",
+  "name": "冬季家庭厨师机保养",
+  "description": "冬前厨师机保养自查：揉面钩磨损检查68元+机身散热口清灰25元+碗密封圈更换42元=135元保养包，自查清单一次搞定揉面钩与机身",
+  "tier": "quality",
+  "source_batch": "biz-P33o",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-chu-shi-yu-ce-yue",
+  "category": "home",
+  "name": "家庭厨师机与预算",
+  "description": "家庭厨师机用品预算：中端主机2199元+三件套搅拌桨128元+厨房插座改造260元=2587元首年总账，钱花在哪一目了然",
+  "tier": "quality",
+  "source_batch": "biz-P33o",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-chu-shi-yu-ce-yue",
+  "category": "home",
+  "name": "冬季厨师机与预算",
+  "description": "冬季厨师机改造预算：明装专线320元+冬季配件包88元+人工150元=558元起、封顶830元，改造三笔钱一次算清",
+  "tier": "quality",
+  "source_batch": "biz-P33o",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chu-shi-yu-yu-ce-yue",
+  "category": "home",
+  "name": "厨师机燃用与预算",
+  "description": "厨师机燃用与预算：换钩95元+冬春季电费增量120元/年+散热清灰35元=250元/年起，保养与能耗一起算账",
+  "tier": "quality",
+  "source_batch": "biz-P33o",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-chu-shi-an-quan",
+  "category": "home",
+  "name": "家庭厨师机安全",
+  "description": "家庭厨师机安全自查：防烫隔热垫56元+过载报警器78元+接液托盘33元=167元安全包，防烫与报警一次配齐",
+  "tier": "quality",
+  "source_batch": "biz-P33o",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-chu-shi-yu-yu-ce",
+  "category": "home",
+  "name": "冬季厨师机与燃用",
+  "description": "冬季厨师机与燃用：电路改造380元+电费预存缴费150元+报装手续80元=610元起、封顶780元，改造缴费报装一次办完",
+  "tier": "quality",
+  "source_batch": "biz-P33o",
   "version": "2.0.0"
  }
 ]
