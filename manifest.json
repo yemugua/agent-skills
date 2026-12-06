@@ -292544,5 +292544,59 @@
   "source_batch": "biz-P32c",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-zhao-ming-an-quan",
+  "category": "home",
+  "name": "冬季家庭照明安全",
+  "description": "入冬前给全屋照明做一次安全自查：灯具三查、线路三查、冬季风险三对照，照表逐项打勾，把灯泡老化、线路发热、取暖灯烤窗帘三类冬季风险在降温前处理掉。",
+  "source_batch": "biz-P32d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-zhao-ming-yu-ce-yue",
+  "category": "home",
+  "name": "家庭照明与预算",
+  "description": "把家庭照明的花销摊成一张可执行的预算表：日常灯泡灯管按用量和单价算得出年账，一次性改造花费（灯带、调光开关、感应灯）单独立项，一次填表全年照着买。",
+  "source_batch": "biz-P32d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-zhao-ming-yu-ce-yue",
+  "category": "home",
+  "name": "冬季照明与预算",
+  "description": "入冬前给照明做一次冬季改造预算：补光改造、起夜设备、取暖季高负荷灯具换新、人工上门三段各算各的钱，分项拆账后再定总投入，一页表看清冬天照明要花多少。",
+  "source_batch": "biz-P32d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhao-ming-yu-yu-ce-yue",
+  "category": "home",
+  "name": "照明燃用与预算",
+  "description": "照明要「用起来」才既安全又省钱：安全燃用（灯具位置与散热）、节能燃用（LED替换与随手关灯）、调光燃用（调光开关与色温），三张表自查，照着用把照明电费和安全隐患一起降下来。",
+  "source_batch": "biz-P32d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-zhao-ming-an-quan",
+  "category": "home",
+  "name": "家庭照明安全",
+  "description": "家庭照明安全的核心是防触电与快报警：湿手不碰、灯具接地、漏电保护三防线，跳闸排查五步、焦味冒烟即断电两动作，照清单自查，把触电风险在出事之前压住。",
+  "source_batch": "biz-P32d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-zhao-ming-yu-yu-ce",
+  "category": "home",
+  "name": "冬季照明与燃用",
+  "description": "冬季照明燃用的最后一道手续是改造加缴费加报装：灯位改造与感应加装、电费账单核对与峰谷切换、照明增容新装申请，三段手续各有一张核对表，入冬前按顺序办完。",
+  "source_batch": "biz-P32d",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
