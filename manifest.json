@@ -296107,5 +296107,59 @@
   "description": "寄存柜存放规则：超时计费表、贵重物品风险红线与过夜存件成本算例，存一次之前先看清柜子的账。",
   "tier": "quality",
   "source_batch": "biz-P35a"
+ },
+ {
+  "slug": "yongche-niandu-chengben-hesuan",
+  "category": "life",
+  "name": "养车年度成本核算",
+  "description": "保险/保养/油费/折旧分项表+单车年均支出公式+持有成本红线",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P35b"
+ },
+ {
+  "slug": "youtong-huanche-bijia-juece",
+  "category": "life",
+  "name": "油车换电车比价",
+  "description": "油费vs电费年差公式+电池衰减换车临界+保值率对比算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P35b"
+ },
+ {
+  "slug": "tongqin-kaiche-huayou-gongshi",
+  "category": "life",
+  "name": "通勤开车油耗公式",
+  "description": "百公里油耗换算+单程成本算例+拼车分摊临界点",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P35b"
+ },
+ {
+  "slug": "gaosufei-luxian-gusuan",
+  "category": "life",
+  "name": "高速费路线预估",
+  "description": "费率标准表+节假日免费窗口+绕行比价算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P35b"
+ },
+ {
+  "slug": "jiayou-youhui-celie-bijia",
+  "category": "life",
+  "name": "加油优惠渠道比价",
+  "description": "APP/会员/油卡折扣表+升均省钱算例+优惠叠加红线",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P35b"
+ },
+ {
+  "slug": "dianping-lianhe-yongche-jisuan",
+  "category": "life",
+  "name": "打车地铁联合通勤",
+  "description": "打车 vs 地铁时间-成本表+雨天溢价策略+月通勤总账算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P35b"
  }
 ]
