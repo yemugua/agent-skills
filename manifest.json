@@ -293456,5 +293456,59 @@
   "source_batch": "biz-P32r",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-xi-yi-shou-cang",
+  "category": "home",
+  "name": "冬季家庭洗衣区收纳",
+  "description": "入冬前给家庭洗衣区做一次收纳自查：按洗涤、晾挂、折叠、清洁四区重排洗衣机周边与晾衣区，配齐晾挂与防滑件，投入289元一次性解决冬季衣物厚、晾干慢、洗衣区乱三个问题。",
+  "source_batch": "biz-P32s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-xi-yi-yu-ce-yue",
+  "category": "home",
+  "name": "家庭洗衣区与预算",
+  "description": "给家庭洗衣区做一次年度预算：洗衣用品按四口之家用量算年耗（约216元），改造花费按置物、防滑、排水三块算（约358元），合计约574元，洗衣前先核对钱花在哪。",
+  "source_batch": "biz-P32s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-xi-yi-yu-ce-yue",
+  "category": "home",
+  "name": "冬季洗衣区与预算",
+  "description": "冬季洗衣区改造预算：改造件268元（加晾杆、暖风除湿、排水）、冬季用品142元、人工120元，合计530元，把冬天洗衣区一次改到位。",
+  "source_batch": "biz-P32s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xi-yi-yu-yu-ce-yue",
+  "category": "home",
+  "name": "洗衣区燃用与预算",
+  "description": "洗衣区燃用（保养＋通风＋除湿）年度预算：洗衣机槽清洗96元、通风改造36元、除湿用品92元，合计224元，按官方口径自查洗衣区燃用状况。",
+  "source_batch": "biz-P32s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-xi-yi-an-quan",
+  "category": "home",
+  "name": "家庭洗衣区安全",
+  "description": "家庭洗衣区安全自查：防滑126元、报警85元、防烫防水43元，合计254元，按官方口径自查洗衣区防滑、报警、洗剂存放三块安全项。",
+  "source_batch": "biz-P32s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-xi-yi-yu-yu-ce",
+  "category": "home",
+  "name": "冬季洗衣区与燃用",
+  "description": "冬季洗衣区与燃用（改造＋缴费＋报装）：改造640元、缴费120元、报装350—700元，把冬天洗衣区改造、水电缴费与报装一次算清。",
+  "source_batch": "biz-P32s",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
