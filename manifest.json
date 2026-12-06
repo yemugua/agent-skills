@@ -295717,5 +295717,53 @@
   "description": "冬季景区淡季票价降幅表、优惠票证核对与预约退改规则算例",
   "tier": "quality",
   "source_batch": "biz-P34s"
+ },
+ {
+  "slug": "sijidou-weishu-anquan",
+  "category": "health",
+  "name": "四季豆未熟中毒防线",
+  "description": "四季豆未熟中毒防线：含时间线/判据表/红线与就医边界",
+  "tier": "quality",
+  "source_batch": "biz-P34t"
+ },
+ {
+  "slug": "baiyang-tiannu-chuli",
+  "category": "health",
+  "name": "白果银杏中毒处理",
+  "description": "白果银杏中毒处理：含时间线/判据表/红线与就医边界",
+  "tier": "quality",
+  "source_batch": "biz-P34t"
+ },
+ {
+  "slug": "xiandoujiang-jiafei-fangfa",
+  "category": "health",
+  "name": "生豆浆假沸防假熟",
+  "description": "生豆浆假沸防假熟：含时间线/判据表/红线与就医边界",
+  "tier": "quality",
+  "source_batch": "biz-P34t"
+ },
+ {
+  "slug": "yeshengmogu-shibie-hongxian",
+  "category": "health",
+  "name": "野生蘑菇识别红线",
+  "description": "野生蘑菇识别红线：含时间线/判据表/红线与就医边界",
+  "tier": "quality",
+  "source_batch": "biz-P34t"
+ },
+ {
+  "slug": "yanzhi-yaxiao-suanyan",
+  "category": "health",
+  "name": "腌制品亚硝酸盐峰值",
+  "description": "腌制品亚硝酸盐峰值：含时间线/判据表/红线与就医边界",
+  "tier": "quality",
+  "source_batch": "biz-P34t"
+ },
+ {
+  "slug": "bxiang-lisite-fanghu",
+  "category": "health",
+  "name": "冰箱李斯特菌防护",
+  "description": "冰箱李斯特菌防护：含时间线/判据表/红线与就医边界",
+  "tier": "quality",
+  "source_batch": "biz-P34t"
  }
 ]
