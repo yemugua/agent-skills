@@ -290276,5 +290276,59 @@
   "source_batch": "biz-P30m",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-qu-nuan-qi-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能取暖器国补申报与比价",
+  "description": "智能取暖器国补资格核对与类型比价，269 元补后 228.65 元，小太阳、快热炉、陶瓷款按场景一次选对。",
+  "source_batch": "biz-P30n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-you-ting-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能油汀取暖器国补申报与金额计算",
+  "description": "智能油汀取暖器国补补贴公式与占空比电费账，469 元补后 375.2 元，和直热式取暖器的月电费差异算给你看。",
+  "source_batch": "biz-P30n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-shi-mo-xi-qu-nuan-qi-guobu-shenbao-yu-liucheng",
+  "category": "home",
+  "name": "智能石墨烯取暖器国补申报流程",
+  "description": "智能石墨烯取暖器国补五步申报流程，699 元补后 559.2 元，附概念溢价识别与材质真伪核验方法。",
+  "source_batch": "biz-P30n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-dian-re-zhuo-dian-guobu-shenbao-yu-bijia",
+  "category": "home",
+  "name": "智能电热桌垫国补申报与比价",
+  "description": "智能电热桌垫国补资格核对与桌面办公比价，249 元补后 211.65 元，附功率安全红线与整冬电费账。",
+  "source_batch": "biz-P30n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-dian-re-shou-tao-guobu-shenbao-yu-liucheng",
+  "category": "health",
+  "name": "智能电热手套国补申报与流程",
+  "description": "智能电热手套国补申报流程与充电款电池账，399 元补后 319.2 元，户外通勤档位续航一次算清。",
+  "source_batch": "biz-P30n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-nuan-bei-ji-guobu-shenbao-yu-jisuan",
+  "category": "home",
+  "name": "智能暖被机国补申报与金额计算",
+  "description": "智能暖被机国补补贴公式与双用途账，799 元补后 639.2 元，睡前烘被除螨与烘干机的分工一次算清。",
+  "source_batch": "biz-P30n",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
