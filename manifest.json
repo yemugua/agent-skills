@@ -290870,5 +290870,59 @@
   "source_batch": "biz-P30x",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "ji-ting-yao-xiang-jia-bei-qing-dan",
+  "category": "health",
+  "name": "家庭药箱备药清单",
+  "description": "三层备药清单（常备/季节/急救）加效期管理，一晚搭好冬季家庭药箱，不囤药不浪费。",
+  "source_batch": "biz-P30y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chuan-gan-yao-fen-san-yi-jia-bei",
+  "category": "health",
+  "name": "感冒药分装与备药",
+  "description": "感冒药成分对照表帮你避免重复用药，按成人/儿童分装备药，儿童剂量以说明书为准。",
+  "source_batch": "biz-P30y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ti-wen-yi-xuan-gou-yu-shi-yong",
+  "category": "health",
+  "name": "体温计选购与使用",
+  "description": "水银、电子、额温枪三种体温计价差与测量规范对比，冬季测体温不再测不准。",
+  "source_batch": "biz-P30y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xue-yang-yi-xuan-gou-yu-shi-yong",
+  "category": "health",
+  "name": "血氧仪选购与使用",
+  "description": "指夹式血氧仪怎么选、读数怎么看，误差范围与异常读数就医指征一次讲清。",
+  "source_batch": "biz-P30y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ji-ting-yi-liao-qi-xian-yu-qi-ge",
+  "category": "health",
+  "name": "家庭医疗器械选购与资质核验",
+  "description": "家用医疗器械怎么核验械字号注册证，血压计校准与渠道避坑一次讲透。",
+  "source_batch": "biz-P30y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jiu-jia-yao-yi-yuan-shen-wu-an-quan",
+  "category": "health",
+  "name": "居家用药安全与误服防范",
+  "description": "误服处置流程、药盒管理与老人儿童防误服三件套，家庭用药安全一次到位。",
+  "source_batch": "biz-P30y",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
