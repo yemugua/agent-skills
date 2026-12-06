@@ -294452,5 +294452,53 @@
   "description": "铲雪护腰姿势+防滑铺设成本表+访客摔伤责任预防",
   "tier": "quality",
   "source_batch": "biz-P34d"
+ },
+ {
+  "slug": "shalian-huanxi-jiezou",
+  "category": "home",
+  "name": "纱帘换洗节奏",
+  "description": "拆装步骤+机洗/干洗成本对比+发黄漂白临界",
+  "tier": "quality",
+  "source_batch": "biz-P34e"
+ },
+ {
+  "slug": "zheguanglian-xuangou",
+  "category": "home",
+  "name": "遮光帘选购与安装",
+  "description": "遮光率实测法+睡眠质量提升与价格档位表",
+  "tier": "quality",
+  "source_batch": "biz-P34e"
+ },
+ {
+  "slug": "mudiban-dongji-baoyang",
+  "category": "home",
+  "name": "木地板冬季保养",
+  "description": "地暖温度临界27°C+干缩缝隙预防与修复成本",
+  "tier": "quality",
+  "source_batch": "biz-P34e"
+ },
+ {
+  "slug": "falunrong-mutan-qingxi",
+  "category": "home",
+  "name": "珊瑚绒毛毯清洗",
+  "description": "起球掉毛处理法+机洗vs手洗成本与寿命对比",
+  "tier": "quality",
+  "source_batch": "biz-P34e"
+ },
+ {
+  "slug": "dianre-xitou-anquan",
+  "category": "home",
+  "name": "电热坐垫使用安全",
+  "description": "功率验算+低温烫伤临界与定时设置",
+  "tier": "quality",
+  "source_batch": "biz-P34e"
+ },
+ {
+  "slug": "menlian-baowen-xuangou",
+  "category": "home",
+  "name": "保温门帘选购与安装",
+  "description": "磁吸vs普通门帘密封效果+装后室温提升与电费省算例",
+  "tier": "quality",
+  "source_batch": "biz-P34e"
  }
 ]
