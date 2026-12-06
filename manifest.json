@@ -291141,166 +291141,220 @@
   "tier": "quality",
   "version": "2.0.0"
  },
-  {
-   "slug": "jian-shen-jia-nian-kapian-tan-pan",
-   "category": "fitness",
-   "name": "健身房年卡谈判与合同要点",
-   "description": "按天折算的日均成本、销售话术拆解与冷静期条款，教用户在签年卡前把价格谈到底、把条款问清楚。",
-   "source_batch": "biz-P31d",
-   "tier": "quality",
-   "version": "2.0.0"
-  },
-  {
-   "slug": "jian-shen-jia-tui-kuan-yu-wei-quan",
-   "category": "fitness",
-   "name": "健身房退费与维权",
-   "description": "合同退费条款核对、证据链留存与投诉渠道，教用户在健身房闭店跑路前把预付的钱退回来。",
-   "source_batch": "biz-P31d",
-   "tier": "quality",
-   "version": "2.0.0"
-  },
-  {
-   "slug": "you-yong-guan-yu-yong-yu-bijia",
-   "category": "fitness",
-   "name": "游泳馆办卡与比价",
-   "description": "次卡与年卡价差算账、泳道高峰时段与水质核验，教用户冬天办游泳卡办得值、游得放心。",
-   "source_batch": "biz-P31d",
-   "tier": "quality",
-   "version": "2.0.0"
-  },
-  {
-   "slug": "yu-m-chang-di-yong-yu-an-quan",
-   "category": "fitness",
-   "name": "羽毛球场地预订与安全",
-   "description": "场地预订渠道比价、高峰时段避坑与热身护具清单，教用户订得到场地、打得安全、伤得少。",
-   "source_batch": "biz-P31d",
-   "tier": "quality",
-   "version": "2.0.0"
-  },
-  {
-   "slug": "ma-xi-la-yu-yu-na-xian-ze",
-   "category": "fitness",
-   "name": "普拉提与瑜伽馆选择",
-   "description": "器械普拉提与团课价差、私教课单价对比与教练资质核验，教用户选对馆、请对人、不被私教话术绑架。",
-   "source_batch": "biz-P31d",
-   "tier": "quality",
-   "version": "2.0.0"
-  },
-  {
-   "slug": "yun-dong-ni-tui-yu-shi-jian-an-pai",
-   "category": "fitness",
-   "name": "运动扭伤防护与时间安排",
-   "description": "RICE 处置流程、10 分钟热身与每周运动时间安排，教用户冬季室内运动防扭伤、伤了会处理。",
-   "source_batch": "biz-P31d",
-   "tier": "quality",
-   "version": "2.0.0"
-  },
-  {
-   "slug": "lv-you-xin-yi-xian-xuan-gou",
-   "category": "insurance",
-   "name": "旅游意外险选购与条款核对",
-   "description": "按保额档次选对旅游意外险，逐条核对高风险运动免责与投保生效时间，教用户春节出游前把保障买够、把免责问清。",
-   "source_batch": "biz-P31e",
-   "tier": "quality",
-   "version": "2.0.0"
-  },
-  {
-   "slug": "hang-ban-yan-huo-xian-yu-piao",
-   "category": "insurance",
-   "name": "航班延误险与理赔",
-   "description": "搞懂延误定义、起赔门槛与赔付标准，教用户春节返乡赶飞机时选对延误险、留好延误证明、顺利拿到赔款。",
-   "source_batch": "biz-P31e",
-   "tier": "quality",
-   "version": "2.0.0"
-  },
-  {
-   "slug": "xing-li-yan-huo-xian-yu-piao",
-   "category": "insurance",
-   "name": "行李延误险与托保障碍",
-   "description": "搞懂托运行李丢失赔付限额、贵重物品除外与凭证留存规则，教用户春节托运后行李出问题能按条款拿到赔偿。",
-   "source_batch": "biz-P31e",
-   "tier": "quality",
-   "version": "2.0.0"
-  },
-  {
-   "slug": "tui-gai-bao-zhang-yu-jie-ding-tiao-kuan",
-   "category": "insurance",
-   "name": "退改保障与免责条款",
-   "description": "搞懂退改保障的费用报销上限、不可抗力情形与航司政策叠加规则，教用户春节行程突变时把退改损失降到最低。",
-   "source_batch": "biz-P31e",
-   "tier": "quality",
-   "version": "2.0.0"
-  },
-  {
-   "slug": "zi-jia-jiu-yuan-yu-ji-hu",
-   "category": "insurance",
-   "name": "自驾救援与道路救援服务",
-   "description": "搞懂道路救援服务范围、免费次数与拖车费用规则，教用户春节自驾返乡途中亏电爆胎抛锚时花最少的钱解决问题。",
-   "source_batch": "biz-P31e",
-   "tier": "quality",
-   "version": "2.0.0"
-  },
-  {
-   "slug": "hai-wai-lv-you-bao-xian-jia-yue",
-   "category": "insurance",
-   "name": "境外游保险与紧急医疗救援",
-   "description": "搞懂紧急医疗救援、医疗费用垫付与旅行证件遗失援助规则，教用户春节出境游前把救援网络和垫付能力配齐。",
-   "source_batch": "biz-P31e",
-   "tier": "quality",
-   "version": "2.0.0"
-  },
-  {
-   "slug": "nian-ye-fan-cai-pu-zhu-yu-shi-dan",
-   "category": "cooking",
-   "name": "年夜饭菜单设计与食材清单",
-   "description": "按凉热荤素结构设计年夜饭菜单、按人头算量倒排采购，教用户一桌菜不浪费、预算算得清、当天不手忙脚乱。",
-   "source_batch": "biz-P31f",
-   "tier": "quality",
-   "version": "2.0.0"
-  },
-  {
-   "slug": "yu-zhi-pin-jia-bei-yu-an-quan",
-   "category": "cooking",
-   "name": "预制菜备菜与食品安全",
-   "description": "教你核验预制菜标签、按规范解冻、按安全标准复热，教用户年夜饭用预制菜省时省钱又不踩食安红线。",
-   "source_batch": "biz-P31f",
-   "tier": "quality",
-   "version": "2.0.0"
-  },
-  {
-   "slug": "nian-ye-fan-gong-ju-qi-pei",
-   "category": "cooking",
-   "name": "年夜饭厨具齐备与调用",
-   "description": "按人数配齐年夜饭厨具、自备与租赁比账、按流程清洗消毒，教用户开席前不抓瞎、宴后不累倒。",
-   "source_batch": "biz-P31f",
-   "tier": "quality",
-   "version": "2.0.0"
-  },
-  {
-   "slug": "yan-ke-bu-shu-yu-shi-pin-shang-zhuo-xu-shu",
-   "category": "cooking",
-   "name": "宴客布置与菜品上桌顺序",
-   "description": "按圆桌分区布置年夜饭桌面、按先冷后热先淡后浓上菜、教转盘礼仪，教用户开席有章法、宾主都舒服。",
-   "source_batch": "biz-P31f",
-   "tier": "quality",
-   "version": "2.0.0"
-  },
-  {
-   "slug": "jiu-shui-pei-she-yu-yu-suan",
-   "category": "cooking",
-   "name": "年夜饭酒水搭配与预算",
-   "description": "按菜品配酒类、备无酒精方案、按人头算酒水预算，教用户搭配不踩雷、开车不端杯、账算得清。",
-   "source_batch": "biz-P31f",
-   "tier": "quality",
-   "version": "2.0.0"
-  },
-  {
-   "slug": "nian-ye-can-shi-cai-yu-shao-kou-yi-xiao",
-   "category": "cooking",
-   "name": "年夜饭剩菜改造与食安",
-   "description": "教你按规范分层冷藏剩菜、按标准复热改造菜谱，教用户一桌剩菜变三顿饭、吃得安全不浪费。",
-   "source_batch": "biz-P31f",
-   "tier": "quality",
-   "version": "2.0.0"
-  }
+ {
+  "slug": "jian-shen-jia-nian-kapian-tan-pan",
+  "category": "fitness",
+  "name": "健身房年卡谈判与合同要点",
+  "description": "按天折算的日均成本、销售话术拆解与冷静期条款，教用户在签年卡前把价格谈到底、把条款问清楚。",
+  "source_batch": "biz-P31d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jian-shen-jia-tui-kuan-yu-wei-quan",
+  "category": "fitness",
+  "name": "健身房退费与维权",
+  "description": "合同退费条款核对、证据链留存与投诉渠道，教用户在健身房闭店跑路前把预付的钱退回来。",
+  "source_batch": "biz-P31d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "you-yong-guan-yu-yong-yu-bijia",
+  "category": "fitness",
+  "name": "游泳馆办卡与比价",
+  "description": "次卡与年卡价差算账、泳道高峰时段与水质核验，教用户冬天办游泳卡办得值、游得放心。",
+  "source_batch": "biz-P31d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yu-m-chang-di-yong-yu-an-quan",
+  "category": "fitness",
+  "name": "羽毛球场地预订与安全",
+  "description": "场地预订渠道比价、高峰时段避坑与热身护具清单，教用户订得到场地、打得安全、伤得少。",
+  "source_batch": "biz-P31d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ma-xi-la-yu-yu-na-xian-ze",
+  "category": "fitness",
+  "name": "普拉提与瑜伽馆选择",
+  "description": "器械普拉提与团课价差、私教课单价对比与教练资质核验，教用户选对馆、请对人、不被私教话术绑架。",
+  "source_batch": "biz-P31d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yun-dong-ni-tui-yu-shi-jian-an-pai",
+  "category": "fitness",
+  "name": "运动扭伤防护与时间安排",
+  "description": "RICE 处置流程、10 分钟热身与每周运动时间安排，教用户冬季室内运动防扭伤、伤了会处理。",
+  "source_batch": "biz-P31d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "lv-you-xin-yi-xian-xuan-gou",
+  "category": "insurance",
+  "name": "旅游意外险选购与条款核对",
+  "description": "按保额档次选对旅游意外险，逐条核对高风险运动免责与投保生效时间，教用户春节出游前把保障买够、把免责问清。",
+  "source_batch": "biz-P31e",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hang-ban-yan-huo-xian-yu-piao",
+  "category": "insurance",
+  "name": "航班延误险与理赔",
+  "description": "搞懂延误定义、起赔门槛与赔付标准，教用户春节返乡赶飞机时选对延误险、留好延误证明、顺利拿到赔款。",
+  "source_batch": "biz-P31e",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xing-li-yan-huo-xian-yu-piao",
+  "category": "insurance",
+  "name": "行李延误险与托保障碍",
+  "description": "搞懂托运行李丢失赔付限额、贵重物品除外与凭证留存规则，教用户春节托运后行李出问题能按条款拿到赔偿。",
+  "source_batch": "biz-P31e",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "tui-gai-bao-zhang-yu-jie-ding-tiao-kuan",
+  "category": "insurance",
+  "name": "退改保障与免责条款",
+  "description": "搞懂退改保障的费用报销上限、不可抗力情形与航司政策叠加规则，教用户春节行程突变时把退改损失降到最低。",
+  "source_batch": "biz-P31e",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zi-jia-jiu-yuan-yu-ji-hu",
+  "category": "insurance",
+  "name": "自驾救援与道路救援服务",
+  "description": "搞懂道路救援服务范围、免费次数与拖车费用规则，教用户春节自驾返乡途中亏电爆胎抛锚时花最少的钱解决问题。",
+  "source_batch": "biz-P31e",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hai-wai-lv-you-bao-xian-jia-yue",
+  "category": "insurance",
+  "name": "境外游保险与紧急医疗救援",
+  "description": "搞懂紧急医疗救援、医疗费用垫付与旅行证件遗失援助规则，教用户春节出境游前把救援网络和垫付能力配齐。",
+  "source_batch": "biz-P31e",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "nian-ye-fan-cai-pu-zhu-yu-shi-dan",
+  "category": "cooking",
+  "name": "年夜饭菜单设计与食材清单",
+  "description": "按凉热荤素结构设计年夜饭菜单、按人头算量倒排采购，教用户一桌菜不浪费、预算算得清、当天不手忙脚乱。",
+  "source_batch": "biz-P31f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yu-zhi-pin-jia-bei-yu-an-quan",
+  "category": "cooking",
+  "name": "预制菜备菜与食品安全",
+  "description": "教你核验预制菜标签、按规范解冻、按安全标准复热，教用户年夜饭用预制菜省时省钱又不踩食安红线。",
+  "source_batch": "biz-P31f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "nian-ye-fan-gong-ju-qi-pei",
+  "category": "cooking",
+  "name": "年夜饭厨具齐备与调用",
+  "description": "按人数配齐年夜饭厨具、自备与租赁比账、按流程清洗消毒，教用户开席前不抓瞎、宴后不累倒。",
+  "source_batch": "biz-P31f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yan-ke-bu-shu-yu-shi-pin-shang-zhuo-xu-shu",
+  "category": "cooking",
+  "name": "宴客布置与菜品上桌顺序",
+  "description": "按圆桌分区布置年夜饭桌面、按先冷后热先淡后浓上菜、教转盘礼仪，教用户开席有章法、宾主都舒服。",
+  "source_batch": "biz-P31f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jiu-shui-pei-she-yu-yu-suan",
+  "category": "cooking",
+  "name": "年夜饭酒水搭配与预算",
+  "description": "按菜品配酒类、备无酒精方案、按人头算酒水预算，教用户搭配不踩雷、开车不端杯、账算得清。",
+  "source_batch": "biz-P31f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "nian-ye-can-shi-cai-yu-shao-kou-yi-xiao",
+  "category": "cooking",
+  "name": "年夜饭剩菜改造与食安",
+  "description": "教你按规范分层冷藏剩菜、按标准复热改造菜谱，教用户一桌剩菜变三顿饭、吃得安全不浪费。",
+  "source_batch": "biz-P31f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "guo-nian-ban-shou-li-xuan-gou-yu-bijia",
+  "category": "home",
+  "name": "春节伴手礼选购与比价",
+  "description": "春节返乡送礼的伴手礼预算分层比价工具，用渠道价差表和预算分层公式快速选出轻便体面、可机场提货的礼盒组合。",
+  "source_batch": "biz-P31g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "te-chan-nian-huo-xuan-gou-yu-bijia",
+  "category": "home",
+  "name": "特产年货选购与产地核验",
+  "description": "春节囤特产年货的产地核验与保质期把关工具，用产地标识核验表和线上线下价差算例避开「产地造假」和「临期清仓」两个坑。",
+  "source_batch": "biz-P31g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "nian-fen-hong-jiu-xuan-gou-yu-bijia",
+  "category": "home",
+  "name": "年份红酒选购与比价",
+  "description": "春节送长辈红酒的年份等级与适饮期把关工具，用年份等级表和按预算选档算例避开「假年份」和「买了不能喝」两个坑。",
+  "source_batch": "biz-P31g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yin-she-song-zhang-bei-nian-ling",
+  "category": "home",
+  "name": "银饰送长辈选购与成色核验",
+  "description": "春节送长辈银饰的成色换算与证书核验工具，用 S925/足银成色换算表和克价对比算例避开「一口价虚高」和「假证书」两个坑。",
+  "source_batch": "biz-P31g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "bai-cha-song-gift-xuan-gou-yu-bijia",
+  "category": "home",
+  "name": "茶叶送礼选购与比价",
+  "description": "春节送长辈茶叶的等级标识与春茶秋茶差异把关工具，用等级标识核验表和试饮装策略避开「等级虚标」和「春茶秋茶混淆」两个坑。",
+  "source_batch": "biz-P31g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "nian-ling-qi-ta-xiang-qing-xuan-gou",
+  "category": "home",
+  "name": "春节糕点礼盒选购",
+  "description": "春节囤糕点礼盒的保质期冷链与团购价把关工具，用保质期与冷链核验表和散装礼盒算例避开「临期清仓」和「礼盒溢价」两个坑。",
+  "source_batch": "biz-P31g",
+  "tier": "quality",
+  "version": "2.0.0"
+ }
 ]
