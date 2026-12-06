@@ -299371,5 +299371,53 @@
   "version": "2.0.0",
   "source_batch": "biz-P37p",
   "path": "home/beixin-huanji-cunchu-celue/SKILL.md"
+ },
+ {
+  "slug": "yibao-guzhang-jiaokuan-zhuihui",
+  "category": "life",
+  "name": "医保重复缴费追回",
+  "description": "重复扣款识别、线上退费流程与追回时限算例，帮你在发现医保被重复扣费后第一时间把钱要回来",
+  "tier": "quality",
+  "source_batch": "biz-P37q"
+ },
+ {
+  "slug": "yibao-duandiao-bujiao-hongxian",
+  "category": "life",
+  "name": "医保断缴补缴红线",
+  "description": "断缴影响期对照表、补缴规则与报销损失算例，算清断一个月到底亏多少钱",
+  "tier": "quality",
+  "source_batch": "biz-P37q"
+ },
+ {
+  "slug": "shengyu-jintie-shenling-liucheng",
+  "category": "life",
+  "name": "生育津贴申领流程",
+  "description": "材料清单、发放标准公式与申请时限算例，别让上万块的津贴卡在流程上",
+  "tier": "quality",
+  "source_batch": "biz-P37q"
+ },
+ {
+  "slug": "gongshang-yiding-shenqing-gongshi",
+  "category": "life",
+  "name": "工伤认定申请公式",
+  "description": "认定时限、材料清单与待遇标准算例，48小时规则和一年时限一图看清",
+  "tier": "quality",
+  "source_batch": "biz-P37q"
+ },
+ {
+  "slug": "yibao-mulu-yongyao-duibi",
+  "category": "life",
+  "name": "医保目录用药对比",
+  "description": "甲乙丙类报销比例差、集采替代方案与自费红线算例，住院前先算自费账",
+  "tier": "quality",
+  "source_batch": "biz-P37q"
+ },
+ {
+  "slug": "shebaoka-gua-shi-banli-fa",
+  "category": "life",
+  "name": "社保卡挂失补办法",
+  "description": "挂失渠道、补办时限与临时卡用法算例，卡丢了医保不停报",
+  "tier": "quality",
+  "source_batch": "biz-P37q"
  }
 ]
