@@ -298141,5 +298141,53 @@
   "description": "冷藏时限表+回锅沸腾要求+高风险品种清单",
   "tier": "quality",
   "source_batch": "biz-P36q"
+ },
+ {
+  "slug": "jianli-lianghua-yeji-gaixie",
+  "category": "career",
+  "name": "简历量化业绩改写",
+  "description": "用\"动词+数字\"公式把简历里的职责描述改写成量化业绩，含改写前后对照模板与含水量红线",
+  "tier": "quality",
+  "source_batch": "biz-P36r"
+ },
+ {
+  "slug": "mianshi-zhuanzhe-wenti-yingdui",
+  "category": "career",
+  "name": "面试转折问题应对",
+  "description": "离职原因与简历空白期的标准话术模板、追问应对与踩雷红线",
+  "tier": "quality",
+  "source_batch": "biz-P36r"
+ },
+ {
+  "slug": "tiaocao-lizhi-jiaojie-shijian",
+  "category": "career",
+  "name": "跳槽离职交接时间",
+  "description": "交接清单模板、年终奖与空窗成本的时间点权衡算例",
+  "tier": "quality",
+  "source_batch": "biz-P36r"
+ },
+ {
+  "slug": "mianshi-fanwen-huanjie-celue",
+  "category": "career",
+  "name": "面试反问环节策略",
+  "description": "反问问题清单、面试官反应的信号解读与加班文化红线探测",
+  "tier": "quality",
+  "source_batch": "biz-P36r"
+ },
+ {
+  "slug": "xinzi-qiwang-biaoda-hua",
+  "category": "career",
+  "name": "薪资期望表达话术",
+  "description": "区间报价法、当前薪资回答红线与谈薪临界点算例",
+  "tier": "quality",
+  "source_batch": "biz-P36r"
+ },
+ {
+  "slug": "ruzhao-qian-que-ren-qingdan",
+  "category": "career",
+  "name": "入职前确认清单",
+  "description": "offer 核对字段清单、试用期条款红线与违约金算例",
+  "tier": "quality",
+  "source_batch": "biz-P36r"
  }
 ]
