@@ -290708,5 +290708,59 @@
   "source_batch": "biz-P30u",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "sheng-jin-dan-bian-yu-yan-jiang",
+  "category": "work",
+  "name": "晋升答辩准备与演讲",
+  "description": "一站式晋升答辩备战：八分钟陈述结构、评委高频提问应对表、材料清单与评分换算示例，从准备到上场一次搞定。",
+  "source_batch": "biz-P30v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "tiao-cao-shi-ji-yu-xin-jian-gang-xuan-ze",
+  "category": "work",
+  "name": "跳槽时机与新岗选择",
+  "description": "跳槽决策工具包：招聘旺季时机日历、多份 offer 对比测算表、背景调查准备清单，帮你在窗口期做出可算账的选择。",
+  "source_batch": "biz-P30v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ci-zhi-jiao-jie-yu-wen-juan-ti-xing",
+  "category": "work",
+  "name": "离职交接与问卷处理",
+  "description": "离职全流程工具：交接清单模板、竞业与保密边界自查、离职证明要素核对表与问卷应答策略，体面退场不踩坑。",
+  "source_batch": "biz-P30v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "nian-zhong-bao-jiang-tan-pan-yu-shu-ju",
+  "category": "work",
+  "name": "年终奖谈判与数据",
+  "description": "年终奖谈判实战：数据弹药清单、加薪幅度测算公式、谈崩预案与话术，把年终节点变成一次有准备的谈判。",
+  "source_batch": "biz-P30v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "kai-nian-jihua-yu-nian-hou-bu-shu",
+  "category": "work",
+  "name": "开年计划与年后布局",
+  "description": "开年计划落地工具：年度目标拆解模板、资源盘点表、与上级对齐议程模板，让 12 月做的计划在 1 月就能跑起来。",
+  "source_batch": "biz-P30v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-liu-gua-yi-mian-jiezhong",
+  "category": "health",
+  "name": "冬季流感疫苗接种",
+  "description": "流感疫苗接种全攻略：接种人群与禁忌自查、预约路径、费用与医保口径、不良反应应对，12 月窗口期照着做即可。",
+  "source_batch": "biz-P30v",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
