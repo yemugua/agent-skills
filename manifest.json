@@ -291842,5 +291842,59 @@
   "source_batch": "biz-P31p",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "yang-tai-zhong-cai-yu-shi-wu",
+  "category": "home",
+  "name": "阳台种菜与食用安全",
+  "description": "冬季阳台适种品种对照、容器深度与光照要求三张表，教城市家庭一盆起步、算得清投入、吃得放心。",
+  "source_batch": "biz-P31q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yang-tai-zhi-wu-yu-jia-yang",
+  "category": "home",
+  "name": "阳台植物与养护",
+  "description": "耐阴品种对照、冬季浇水施肥节奏表与绿植预算算例，教新手把阳台绿植养到绿油油、钱花得明白。",
+  "source_batch": "biz-P31q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yang-tai-cai-yuan-yu-shi-pin",
+  "category": "home",
+  "name": "阳台菜园与食品选择",
+  "description": "品种按食用部位分类、基质配比与轮作安排三张表，教阳台菜园选得准、土壤配得对、种得久。",
+  "source_batch": "biz-P31q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yang-tai-cai-pin-yu-shi-pin-an-quan",
+  "category": "home",
+  "name": "阳台菜品与食品安全",
+  "description": "食用部位安全、农残认知与清洗三步法，教分清哪些部位能吃、怎么洗才放心、花小钱办大事。",
+  "source_batch": "biz-P31q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yang-tai-dong-wu-yu-shi-wu",
+  "category": "home",
+  "name": "阳台动物与食物",
+  "description": "阳台堆肥箱算例、动物食用禁忌与卫生红线，教把厨余变肥料、养得安全、用得放心。",
+  "source_batch": "biz-P31q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yang-tai-shi-jian-yu-shi-pin-gui-hua",
+  "category": "home",
+  "name": "阳台时间与食品规划",
+  "description": "四季播种时间线、轮种安排与收获周期账，教阳台菜园按季节排班、按茬轮种、按月算收获。",
+  "source_batch": "biz-P31q",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
