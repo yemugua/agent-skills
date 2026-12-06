@@ -298189,5 +298189,53 @@
   "description": "offer 核对字段清单、试用期条款红线与违约金算例",
   "tier": "quality",
   "source_batch": "biz-P36r"
+ },
+ {
+  "slug": "dianfanbao-neidan-bijia-xuangou",
+  "category": "home",
+  "name": "电饭煲内胆比价选购",
+  "description": "内胆材质对比+涂层脱落红线+容量适配算例",
+  "tier": "quality",
+  "source_batch": "biz-P36s"
+ },
+ {
+  "slug": "dianfanbao-yuliang-mifan-gongshi",
+  "category": "home",
+  "name": "电饭煲余量煮饭公式",
+  "description": "米水比例表+剩饭保存红线+一锅多用算例",
+  "tier": "quality",
+  "source_batch": "biz-P36s"
+ },
+ {
+  "slug": "dianshuihu-anquan-hongxian",
+  "category": "home",
+  "name": "电水壶安全红线",
+  "description": "干烧风险清单+除垢周期+选购防干烧算例",
+  "tier": "quality",
+  "source_batch": "biz-P36s"
+ },
+ {
+  "slug": "pobiji-buzhi-peibi-biao",
+  "category": "home",
+  "name": "破壁机食谱配比表",
+  "description": "常见食材配比+空转红线+清洗省事算例",
+  "tier": "quality",
+  "source_batch": "biz-P36s"
+ },
+ {
+  "slug": "dianzhunguo-baozhang-celue",
+  "category": "home",
+  "name": "电炖锅慢炖策略",
+  "description": "隔水炖时间表+预约功能用法+耗电成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P36s"
+ },
+ {
+  "slug": "dianyali-guo-shijian-duizhao",
+  "category": "home",
+  "name": "电压力锅时间对照",
+  "description": "食材-时间表+泄压方式选择+失误处理算例",
+  "tier": "quality",
+  "source_batch": "biz-P36s"
  }
 ]
