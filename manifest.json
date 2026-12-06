@@ -299119,5 +299119,53 @@
   "description": "票据留存清单+报销时限红线+垫付额度算例，附发票合规要点与被拒申诉话术",
   "tier": "quality",
   "source_batch": "biz-P37k"
+ },
+ {
+  "slug": "qipaoqi-genghuan-shengshui-fa",
+  "category": "home",
+  "name": "起泡器更换省水法",
+  "description": "水龙头起泡器流量对比、拆洗步骤与水费节省算例",
+  "tier": "quality",
+  "source_batch": "biz-P37l"
+ },
+ {
+  "slug": "yushita-shuixiao-shuli-chuli",
+  "category": "home",
+  "name": "浴室排水慢疏通处理",
+  "description": "毛发清理法、疏通剂使用红线与请人vs自通成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P37l"
+ },
+ {
+  "slug": "shuilongtou-zhouqi-genghuan-fa",
+  "category": "home",
+  "name": "水龙头周期更换法",
+  "description": "阀芯寿命判断、滴漏的真实代价与更换成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P37l"
+ },
+ {
+  "slug": "xiashui-fanwei-yiwei-shan-hongxian",
+  "category": "home",
+  "name": "下水返味异味清除红线",
+  "description": "地漏选型、存水弯检查与防臭改造算例",
+  "tier": "quality",
+  "source_batch": "biz-P37l"
+ },
+ {
+  "slug": "ruanguan-anquan-jiancha-zhouqi",
+  "category": "home",
+  "name": "软管安全检查周期",
+  "description": "水管软管老化判断、更换时限与爆管损失算例",
+  "tier": "quality",
+  "source_batch": "biz-P37l"
+ },
+ {
+  "slug": "mabu-xiaoshui-yimiao-xuanze",
+  "category": "home",
+  "name": "马桶小配件选购",
+  "description": "密封圈浮球选购、水箱漏水排查与自修成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P37l"
  }
 ]
