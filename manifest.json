@@ -292706,5 +292706,59 @@
   "source_batch": "biz-P32f",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-di-ban-bao-yang",
+  "category": "home",
+  "name": "冬季家庭地板保养",
+  "description": "入冬前给全屋木地板做一次保养自查：起拱三查、缝隙三对、防潮三防，照表逐项打勾，把受潮膨胀、干燥开裂、拖地积水三类冬季地板风险在集中供暖前处理掉。",
+  "source_batch": "biz-P32g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-di-ban-yu-ce-yue",
+  "category": "home",
+  "name": "家庭地板与预算",
+  "description": "把家庭地板的保养用品预算与翻新改造花费一次算清：用品按用途分档列清单，改造按面积单价拆人工材料，照表填数即出总账，小钱保养加大钱改造一次配平。",
+  "source_batch": "biz-P32g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-di-ban-yu-ce-yue",
+  "category": "home",
+  "name": "冬季地板与预算",
+  "description": "把冬季地板改造的用品、人工与改造总价一次拆清：改造按面积单价拆材料人工，用品按冬季刚需列清单，照表填数即出冬季总账，改造大头与冬季刚需小账分得明明白白。",
+  "source_batch": "biz-P32g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "di-ban-yu-yu-ce-yue",
+  "category": "home",
+  "name": "地板燃用与预算",
+  "description": "把地板保养、通风、除湿三件取暖季大事一次理清：保养定频次、通风定时段、除湿定设备，照表排班并算清设备投入与省下的维修钱，一笔投入长期见效。",
+  "source_batch": "biz-P32g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-di-ban-an-quan",
+  "category": "home",
+  "name": "家庭地板安全",
+  "description": "入冬前给全屋木地板做一次安全自查：湿滑三查、防撞三查、隐患三报，照表逐项打勾，把滑倒、磕碰、地暖漏水三类家庭地板风险在集中供暖前处理掉。",
+  "source_batch": "biz-P32g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-di-ban-yu-yu-ce",
+  "category": "home",
+  "name": "冬季地板与燃用",
+  "description": "入冬前把地板改造、取暖缴费与报装三件事一次理清：改造按面积拆账，缴费按供热口径核对，报装走当地供热公司流程，照表逐项对，改造与取暖两本账一本清。",
+  "source_batch": "biz-P32g",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
