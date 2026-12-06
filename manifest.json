@@ -294657,5 +294657,59 @@
   "description": "密封条+双层膜+厚帘三件套总投入与室温提升实测表",
   "tier": "quality",
   "source_batch": "biz-P34f"
+ },
+ {
+  "slug": "dong-ji-qian-zhi-bao-yang",
+  "category": "home",
+  "name": "冬季家庭前置过滤器保养",
+  "description": "冬季家庭前置过滤器保养自查：反冲自查32元+40微米滤芯58元+防冻保温套26元=116元冬前保养包，教你自查前滤状态，冬前一次保养到位。",
+  "source_batch": "biz-P33i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-qian-zhi-yu-ce-yue",
+  "category": "home",
+  "name": "家庭前置过滤器与预算",
+  "description": "家庭前置过滤器用品预算：反冲洗主机480元+滤芯年耗96元+冲洗阀管件40元=616元首年总账，按档位清单配主机与滤芯花费，钱花在哪一目了然。",
+  "source_batch": "biz-P33i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-qian-zhi-yu-ce-yue",
+  "category": "home",
+  "name": "冬季前置过滤器与预算",
+  "description": "冬季前置过滤器改造预算：明装接管180元+40微米滤芯58元+人工120元=358元起、封顶428元，按改造+滤芯+人工分项拆账，冬季前装前滤不冤枉钱。",
+  "source_batch": "biz-P33i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "qian-zhi-yu-yu-ce-yue",
+  "category": "home",
+  "name": "前置过滤器燃用与预算",
+  "description": "前置过滤器燃用与预算：换芯58元+反冲水费增量18元+废水排放改造65元=141元/年起，按换芯+反冲+废水三段核算日常燃用成本。",
+  "source_batch": "biz-P33i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-qian-zhi-an-quan",
+  "category": "home",
+  "name": "家庭前置过滤器安全",
+  "description": "家庭前置过滤器安全自查：漏水报警器68元+角阀39元+接水托盘25元=132元安全包，按装前+漏水+报警三防线排查前滤隐患。",
+  "source_batch": "biz-P33i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-qian-zhi-yu-yu-ce",
+  "category": "home",
+  "name": "冬季前置过滤器与燃用",
+  "description": "冬季前置过滤器与燃用：改造160元+报装130元+滤芯预留58元=348元起、封顶520元，按改造+缴费+报装三段办妥冬季前滤手续。",
+  "source_batch": "biz-P33i",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
