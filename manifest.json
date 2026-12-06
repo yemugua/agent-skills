@@ -297949,5 +297949,53 @@
   "description": "夜班费法规底线+离职赔偿情形+合同审查清单",
   "tier": "quality",
   "source_batch": "biz-P36m"
+ },
+ {
+  "slug": "chuxian-lipeiliucheng-xinshou",
+  "category": "life",
+  "name": "出险理赔流程新手版",
+  "description": "第一次出险不慌：报案时限表、单证清单、小额自付临界算例。",
+  "tier": "quality",
+  "source_batch": "biz-P36n"
+ },
+ {
+  "slug": "wuye-dianfei-bijiao",
+  "category": "life",
+  "name": "物业费电费比价",
+  "description": "物业费服务对照表、不缴红线、转供电加价投诉渠道与退费算例。",
+  "tier": "quality",
+  "source_batch": "biz-P36n"
+ },
+ {
+  "slug": "lipeijin-duizhang-jiaoyan-fa",
+  "category": "life",
+  "name": "理赔金对账校验法",
+  "description": "定损单核对字段、理赔到账周期、差额申诉算例与12378话术。",
+  "tier": "quality",
+  "source_batch": "biz-P36n"
+ },
+ {
+  "slug": "daolu-shigu-siyao-baoliu-qingdan",
+  "category": "life",
+  "name": "事故四要保留清单",
+  "description": "现场拍照清单、证据保留时限、私了红线。",
+  "tier": "quality",
+  "source_batch": "biz-P36n"
+ },
+ {
+  "slug": "daolu-shigu-sichu-baoliu-qingdan",
+  "category": "life",
+  "name": "事故四处置保留清单",
+  "description": "现场处置顺序、保险报案话术、拖车费算例。",
+  "tier": "quality",
+  "source_batch": "biz-P36n"
+ },
+ {
+  "slug": "chexian-mianpei-chouze-bijia",
+  "category": "life",
+  "name": "车险免赔策略比价",
+  "description": "免赔额-保费差公式、出险概率权衡、年度总成本算例。",
+  "tier": "quality",
+  "source_batch": "biz-P36n"
  }
 ]
