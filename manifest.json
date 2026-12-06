@@ -293402,5 +293402,59 @@
   "source_batch": "biz-P32q",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-yu-shi-shou-cang",
+  "category": "home",
+  "name": "冬季家庭浴室收纳",
+  "description": "入冬前给家庭浴室做一次收纳自查：按洗漱、淋浴、洗护、清洁四区重排台面与柜内，配防滑垫与扶手，投入346元一次性解决冬季浴室乱、潮、滑三个问题。",
+  "source_batch": "biz-P32r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-yu-shi-yu-ce-yue",
+  "category": "home",
+  "name": "家庭浴室与预算",
+  "description": "给家庭浴室用品做一份年预算（洗护、毛巾地巾、替换芯约281元），再算改造花费（恒温花洒、挡水条、置物架约374元），合计约655元，洗澡前先核对钱花在哪。",
+  "source_batch": "biz-P32r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-yu-shi-yu-ce-yue",
+  "category": "home",
+  "name": "冬季浴室与预算",
+  "description": "入冬给浴室做改造预算：密封与防冻改造528元＋暖风机等用品210元＋师傅人工180元，合计918元，冬季洗澡不再又冷又滑。",
+  "source_batch": "biz-P32r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yu-shi-yu-yu-ce-yue",
+  "category": "home",
+  "name": "浴室燃用与预算",
+  "description": "浴室保养86元＋通风64元＋除湿128元，合计278元：花洒除垢、排气扇清洗、氯化钙除湿盒三件套，一套算清冬季浴室防潮防堵的钱。",
+  "source_batch": "biz-P32r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-yu-shi-an-quan",
+  "category": "home",
+  "name": "家庭浴室安全",
+  "description": "家庭浴室安全自查：防滑118元＋报警161元＋防烫防水47元，合计326元，防滑垫、安全扶手、CO与水浸报警器三件套，老人洗澡有扶手、漏气有警报。",
+  "source_batch": "biz-P32r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-yu-shi-yu-yu-ce",
+  "category": "home",
+  "name": "冬季浴室与燃用",
+  "description": "冬季浴室改造860元（换热水器＋防潮浴室柜）＋冬季月增缴费95元＋燃气报装300—800元，改造、缴费、报装三段算清冬天浴室的钱。",
+  "source_batch": "biz-P32r",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
