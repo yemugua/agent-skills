@@ -305038,5 +305038,59 @@
   "description": "部位差异基准：腋温正常上限约37.3℃（需测足5分钟且夹紧）、口温约37.5℃（测前30分钟禁热水冰饮）、耳温枪按说明书校准模式约37.7-38℃因品牌而异、额温枪受环境与出汗影响最大误差可达±0.5-1℃只做粗筛。误差陷阱：额温枪对着刚敷过的额头/刚摘帽子出汗的额头读数偏低，漏掉真发热；耳温枪未换干净套或耳垢遮挡读数偏低。校准周期：电子体温计每年与水银对照或购第二支互测验证一次，偏差>0.2℃弃用；耳温枪电池弱光闪烁提示即换电池再测。误判算例：孩子用额温枪测得36.9℃「不烧」入睡，凌晨惊厥送急诊——耳温或腋温复核本可发现38.8℃，额温枪粗筛偏低的代价是一次急诊+惊厥风险；正确做法是孩子精神差时一律用腋温或耳温复核5分钟再定。发热就医红线：3个月以下婴儿任何≥38℃直接就医；儿童发热超过3天、体温≥41℃、伴抽搐颈强直皮疹不退立即就医；成人持续低热超2周就医查因，不是自测能解决的。可复制对照卡：腋37.3/口37.5/耳37.7三行贴体温计盒内。",
   "tier": "quality",
   "source_batch": "biz-P40x"
+ },
+ {
+  "slug": "jianli-muban-bijia-celue-fa",
+  "category": "career",
+  "name": "简历模板比价策略法",
+  "description": "模板成本+岗位适配+被刷代价算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P40y"
+ },
+ {
+  "slug": "ziwojieshao-shijian-kongzhi-fa",
+  "category": "career",
+  "name": "自我介绍时间控制法",
+  "description": "分钟分档+亮点前置+超时算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P40y"
+ },
+ {
+  "slug": "qunmian-jiaose-dapei-celue-fa",
+  "category": "career",
+  "name": "群面角色搭配策略法",
+  "description": "角色选择+发言顺序+沉默代价算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P40y"
+ },
+ {
+  "slug": "mianshiguan-wenti-yugao-fa",
+  "category": "career",
+  "name": "面试官问题预判法",
+  "description": "高频题库+追问链+翻车算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P40y"
+ },
+ {
+  "slug": "shixi-zhuanzheng-tiaokuan-hongxian-fa",
+  "category": "career",
+  "name": "实习转正条款红线法",
+  "description": "转正率+口头承诺+落空算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P40y"
+ },
+ {
+  "slug": "jianli-toudi-jiezou-guizhe-fa",
+  "category": "career",
+  "name": "简历投递节奏规则法",
+  "description": "渠道分层+频次上限+错失算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P40y"
  }
 ]
