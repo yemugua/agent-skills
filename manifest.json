@@ -304078,5 +304078,53 @@
   "description": "相亲中的信息核实清单、安全边界与被骗代价算例，识别杀猪盘与婚恋诈骗信号",
   "tier": "quality",
   "source_batch": "biz-P40g"
+ },
+ {
+  "slug": "chenspao-shijian-anpai-celue-fa",
+  "category": "sports",
+  "name": "晨跑时间安排策略法",
+  "description": "起床时窗+空腹判断+迟到代价算例，晨跑时间安排一次定表",
+  "tier": "quality",
+  "source_batch": "biz-P40h"
+ },
+ {
+  "slug": "paobu-luxian-guihua-bijia-fa",
+  "category": "sports",
+  "name": "跑步路线规划比价法",
+  "description": "路线安全+补给点+绕路代价算例，跑步路线一次比选定线",
+  "tier": "quality",
+  "source_batch": "biz-P40h"
+ },
+ {
+  "slug": "paobu-jiangli-jindu-jilufa",
+  "category": "sports",
+  "name": "跑步奖励进度记录法",
+  "description": "里程碑设定+奖励预算+弃跑代价算例，跑步打卡与奖励一次建账",
+  "tier": "quality",
+  "source_batch": "biz-P40h"
+ },
+ {
+  "slug": "pao-tuan-chengyuan-bijia-celue-fa",
+  "category": "sports",
+  "name": "跑团会费比价策略法",
+  "description": "团费比价+活动频次+踩坑算例，跑团会费比价一次算清",
+  "tier": "quality",
+  "source_batch": "biz-P40h"
+ },
+ {
+  "slug": "paobu-yulei-shiyong-hongxian-fa",
+  "category": "sports",
+  "name": "跑步雨具使用红线法",
+  "description": "雨天判断+防滑装备+摔倒代价算例，雨跑装备与红线一次配齐",
+  "tier": "quality",
+  "source_batch": "biz-P40h"
+ },
+ {
+  "slug": "paobu-shanghan-yingdui-liucheng-fa",
+  "category": "sports",
+  "name": "跑步伤风应对流程法",
+  "description": "伤风判别+处理步骤+就医边界算例，跑后受寒处理一次走通流程",
+  "tier": "quality",
+  "source_batch": "biz-P40h"
  }
 ]
