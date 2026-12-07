@@ -301890,5 +301890,53 @@
   "description": "机位布置+关键镜头清单+漏拍风险算例",
   "tier": "quality",
   "source_batch": "biz-P38w"
+ },
+ {
+  "slug": "chongwu-dongji-baonuan-celue",
+  "category": "pet",
+  "name": "宠物冬季保暖策略",
+  "description": "室温红线+穿衣判别+着凉就医算例",
+  "tier": "quality",
+  "source_batch": "biz-P38y"
+ },
+ {
+  "slug": "chongwu-erduo-qingli-shiyong-fa",
+  "category": "pet",
+  "name": "宠物耳道清洁实用法",
+  "description": "清洁频次+耳瞒识别+就医代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P38y"
+ },
+ {
+  "slug": "chongwu-sanbu-guizhe-hongxian",
+  "category": "pet",
+  "name": "宠物遛弯规则红线",
+  "description": "牵引用具+烈日/严寒时段+意外风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P38y"
+ },
+ {
+  "slug": "goudu-chu-annquan-shiyong-celue",
+  "category": "pet",
+  "name": "狗狗独处安全实用策略",
+  "description": "独处时长+拆家防制+监控成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P38y"
+ },
+ {
+  "slug": "mao-yingji-huanjie-shiyong-celue",
+  "category": "pet",
+  "name": "猫应激缓解实用策略",
+  "description": "应激诱因+费洛蒙使用+就医边界算例",
+  "tier": "quality",
+  "source_batch": "biz-P38y"
+ },
+ {
+  "slug": "chongwu-feipang-guanli-jihua-fa",
+  "category": "pet",
+  "name": "宠物肥胖管理计划法",
+  "description": "体况评分+减重节奏+减肥开支算例",
+  "tier": "quality",
+  "source_batch": "biz-P38y"
  }
 ]
