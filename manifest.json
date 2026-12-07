@@ -302142,5 +302142,53 @@
   "description": "积分有效期+兑换价值+过期浪费算例",
   "tier": "quality",
   "source_batch": "biz-P39c"
+ },
+ {
+  "slug": "sui-fang-fucha-zhouqi-guizhe",
+  "category": "health",
+  "name": "慢病随访复查周期规则",
+  "description": "高血压/糖尿病复查间隔与漏检补救路径",
+  "tier": "quality",
+  "source_batch": "biz-P39d"
+ },
+ {
+  "slug": "yaowu-jiliang-shijian-guizhe",
+  "category": "health",
+  "name": "药物剂量时间规则",
+  "description": "漏服处理与擅自停药风险",
+  "tier": "quality",
+  "source_batch": "biz-P39d"
+ },
+ {
+  "slug": "jiazhong-yaoxiang-changbei-qingdan",
+  "category": "health",
+  "name": "家庭药箱常备清单",
+  "description": "常备药类目与效期管理",
+  "tier": "quality",
+  "source_batch": "biz-P39d"
+ },
+ {
+  "slug": "menzhen-jiuzhen-liucheng-shengshi-fa",
+  "category": "health",
+  "name": "门诊就诊流程省时法",
+  "description": "挂号时段与检查顺序编排",
+  "tier": "quality",
+  "source_batch": "biz-P39d"
+ },
+ {
+  "slug": "yibao-baoxiao-bili-jisuan-fa",
+  "category": "health",
+  "name": "医保报销比例计算法",
+  "description": "起付线封顶线与自付算例",
+  "tier": "quality",
+  "source_batch": "biz-P39d"
+ },
+ {
+  "slug": "jiankang-dangan-jianshi-guanli-fa",
+  "category": "health",
+  "name": "健康档案建档管理法",
+  "description": "档案内容与跨院调阅互认",
+  "tier": "quality",
+  "source_batch": "biz-P39d"
  }
 ]
