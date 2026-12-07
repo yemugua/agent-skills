@@ -302634,5 +302634,53 @@
   "description": "糖色火候四阶段判断+失败重做成本+糖耗算例",
   "tier": "quality",
   "source_batch": "biz-P39l"
+ },
+ {
+  "slug": "shouji-neicun-qingli-celue-fa",
+  "category": "home",
+  "name": "手机内存清理策略法",
+  "description": "存储分区+缓存清点+换机浪费算例。手机日常维护实用技能，含精确金额算例与可复制操作模板。",
+  "tier": "quality",
+  "source_batch": "biz-P39m"
+ },
+ {
+  "slug": "shouji-dianchi-jiankang-baoyang-fa",
+  "category": "home",
+  "name": "手机电池健康保养法",
+  "description": "充放电曲线+换电池报价+衰减代价算例。手机日常维护实用技能，含精确金额算例与可复制操作模板。",
+  "tier": "quality",
+  "source_batch": "biz-P39m"
+ },
+ {
+  "slug": "shouji-diu-you-hui-shou-fa",
+  "category": "home",
+  "name": "手机旧机回收法",
+  "description": "数据擦除+回收比价+隐私泄露风险算例。手机日常维护实用技能，含精确金额算例与可复制操作模板。",
+  "tier": "quality",
+  "source_batch": "biz-P39m"
+ },
+ {
+  "slug": "shouji-ershouchuzhi-dingjia-fa",
+  "category": "home",
+  "name": "手机二手出售定价法",
+  "description": "成色定级+平台抽成+压价对策算例。手机日常维护实用技能，含精确金额算例与可复制操作模板。",
+  "tier": "quality",
+  "source_batch": "biz-P39m"
+ },
+ {
+  "slug": "shouji-yingyong-dingyue-chaxun-fa",
+  "category": "home",
+  "name": "手机应用订阅查询法",
+  "description": "自动续费排查+退订路径+多扣追回算例。手机日常维护实用技能，含精确金额算例与可复制操作模板。",
+  "tier": "quality",
+  "source_batch": "biz-P39m"
+ },
+ {
+  "slug": "shouji-kaipailan-zhengli-celue",
+  "category": "home",
+  "name": "手机通知整理策略",
+  "description": "通知分级+免打扰+误漏代价算例。手机日常维护实用技能，含精确金额算例与可复制操作模板。",
+  "tier": "quality",
+  "source_batch": "biz-P39m"
  }
 ]
