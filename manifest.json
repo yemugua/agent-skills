@@ -304174,5 +304174,53 @@
   "description": "用药清单+过敏标注+重复用药风险",
   "tier": "quality",
   "source_batch": "biz-P40i"
+ },
+ {
+  "slug": "banshi-tongqin-jiancha-anquan-fa",
+  "category": "travel",
+  "name": "班车通勤检查安全法",
+  "description": "班次时刻+座位规则+误车代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P40j"
+ },
+ {
+  "slug": "gongjiao-shibiao-zhengwo-celue-fa",
+  "category": "travel",
+  "name": "公交时刻掌握策略法",
+  "description": "时刻表用法+换乘衔接+误车代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P40j"
+ },
+ {
+  "slug": "tongqin-yongpin-suibao-qingdan-fa",
+  "category": "travel",
+  "name": "通勤用品随包清单法",
+  "description": "随身四件套+采购预算+缺项代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P40j"
+ },
+ {
+  "slug": "cuofeng-chufa-shijian-jisuan-fa",
+  "category": "travel",
+  "name": "错峰出发时间计算法",
+  "description": "高峰区间+提前量+迟到风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P40j"
+ },
+ {
+  "slug": "dache-yueshang-bijia-celue-fa",
+  "category": "travel",
+  "name": "打车月账比价策略法",
+  "description": "平台比价+会员卡+超支算例",
+  "tier": "quality",
+  "source_batch": "biz-P40j"
+ },
+ {
+  "slug": "gongxiang-danche-shiyong-guizhe-fa",
+  "category": "travel",
+  "name": "共享单车使用规则法",
+  "description": "卡券选择+停车规范+罚款算例",
+  "tier": "quality",
+  "source_batch": "biz-P40j"
  }
 ]
