@@ -303174,5 +303174,45 @@
   "description": "按桌下安装、电源线与支架三件事施工，教你用「承重余量」算清支架选型并避开改线与塌陷坑。",
   "tier": "quality",
   "source_batch": "biz-P39v"
+ },
+ {
+  "slug": "che-nei-kong-qi-guanli-celue-fa",
+  "category": "home",
+  "name": "车内空气管理策略法",
+  "description": "检测仪选购+超标判读+治理付费算例",
+  "tier": "quality",
+  "source_batch": "biz-P39v"
+ },
+ {
+  "slug": "tong-feng-shi-duan-you-hua-celue",
+  "category": "home",
+  "name": "通风时段优化策略",
+  "description": "开窗时长+PM交叉+冷暖损失算例",
+  "tier": "quality",
+  "source_batch": "biz-P39v"
+ },
+ {
+  "slug": "jia-shi-qi-shiyong-hongxian-fa",
+  "category": "home",
+  "name": "加湿器使用红线法",
+  "description": "湿度上限+水质选择+细菌滋生算例",
+  "tier": "quality",
+  "source_batch": "biz-P39v"
+ },
+ {
+  "slug": "chu-shi-ji-bai-fang-celue-fa",
+  "category": "home",
+  "name": "除湿机摆放策略法",
+  "description": "摆放位置+排水设置+能耗算例",
+  "tier": "quality",
+  "source_batch": "biz-P39v"
+ },
+ {
+  "slug": "fengshan-huanqi-liucheng-guizhe",
+  "category": "home",
+  "name": "风扇换气流程规则",
+  "description": "换气路径+对流组织+闷热代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P39v"
  }
 ]
