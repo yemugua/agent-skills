@@ -300573,37 +300573,10 @@
   "version": "2.0.0"
  },
  {
-  "slug": "dong-ji-dian-huo-bao-yang",
-  "category": "home",
-  "name": "冬季家庭电火锅保养",
-  "description": "冬季电火锅三步自查：整机断电自查+内胆除垢养护+电源线隐患排查，保养花费20元+内胆更换35元+电源线22元=77元，一次保养管一冬。",
-  "source_batch": "biz-P33v",
-  "tier": "quality",
-  "version": "2.0.0"
- },
- {
   "slug": "jia-ting-dian-huo-yu-ce-yue",
   "category": "home",
   "name": "家庭电火锅与预算",
   "description": "家庭电火锅用品预算规划：主机269元+汤碗四件套35元+漏勺18元+锅架28元=350元，桌面改造插座30元+走线25元=55元，一次规划管全家一冬。",
-  "source_batch": "biz-P33v",
-  "tier": "quality",
-  "version": "2.0.0"
- },
- {
-  "slug": "dong-ji-dian-huo-yu-ce-yue",
-  "category": "home",
-  "name": "冬季电火锅与预算",
-  "description": "冬季入冬电火锅电路改造预算：16A空开35元+阻燃线槽22元+接线端子12元+电工人工95元=164元，提前改造不跳闸不烫手，过冬安心。",
-  "source_batch": "biz-P33v",
-  "tier": "quality",
-  "version": "2.0.0"
- },
- {
-  "slug": "dian-huo-yu-yu-ce-yue",
-  "category": "home",
-  "name": "电火锅燃用与预算",
-  "description": "电火锅燃用成本自查：入冬保养除垢34元+1800W煮2小时约3.6度电1.98元/次，全冬25次燃用总账83.5元，台账管住能耗与花费。",
   "source_batch": "biz-P33v",
   "tier": "quality",
   "version": "2.0.0"
@@ -300618,6 +300591,73 @@
   "version": "2.0.0"
  },
  {
+  "slug": "dian-huo-yu-yu-ce-yue",
+  "category": "home",
+  "name": "电火锅燃用与预算",
+  "description": "电火锅燃用成本自查：入冬保养除垢34元+1800W煮2小时约3.6度电1.98元/次，全冬25次燃用总账83.5元，台账管住能耗与花费。",
+  "source_batch": "biz-P33v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "nianhuo-shouna-baoxian-celue",
+  "category": "home",
+  "name": "年货收纳保鲜策略",
+  "description": "分区存放+防潮防霉+复称回潮算例，节后年货按四区归位，干货回潮复称判别霉变。",
+  "tier": "quality",
+  "source_batch": "biz-P38j"
+ },
+ {
+  "slug": "nianhuo-shiyong-qingdan-dabao-celue",
+  "category": "home",
+  "name": "年货实用清单打包策略",
+  "description": "分类采购法+囤量红线+过期浪费算例，一次列出年货采买清单并控制总花费。",
+  "tier": "quality",
+  "source_batch": "biz-P38j"
+ },
+ {
+  "slug": "guozi-nianhuo-shiyong-guizhe",
+  "category": "home",
+  "name": "果子年货实用规则",
+  "description": "开封保存+混合坚果比价+油耗变质算例，年货坚果糖果买得省、存得住。",
+  "tier": "quality",
+  "source_batch": "biz-P38j"
+ },
+ {
+  "slug": "chunlian-caigou-shijian-guizhe",
+  "category": "home",
+  "name": "春联采买时机规则",
+  "description": "张贴时间+尺寸选择+字体风格算例，春联买对时间买对尺寸，贴出来端正不出洋相。",
+  "tier": "quality",
+  "source_batch": "biz-P38j"
+ },
+ {
+  "slug": "dong-ji-dian-huo-bao-yang",
+  "category": "home",
+  "name": "冬季家庭电火锅保养",
+  "description": "冬季电火锅三步自查：整机断电自查+内胆除垢养护+电源线隐患排查，保养花费20元+内胆更换35元+电源线22元=77元，一次保养管一冬。",
+  "source_batch": "biz-P33v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jiushui-nianhuo-xuangou-bijia",
+  "category": "home",
+  "name": "酒水年货选购比价",
+  "description": "宴请用量测算+档次搭配+退酒规则算例，春节酒水按人头买够不买贵、喝不完能退。",
+  "tier": "quality",
+  "source_batch": "biz-P38j"
+ },
+ {
+  "slug": "dong-ji-dian-huo-yu-ce-yue",
+  "category": "home",
+  "name": "冬季电火锅与预算",
+  "description": "冬季入冬电火锅电路改造预算：16A空开35元+阻燃线槽22元+接线端子12元+电工人工95元=164元，提前改造不跳闸不烫手，过冬安心。",
+  "source_batch": "biz-P33v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
   "slug": "dong-ji-dian-huo-yu-yu-ce",
   "category": "home",
   "name": "冬季电火锅与燃用",
@@ -300625,5 +300665,13 @@
   "source_batch": "biz-P33v",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "la-wei-xuangou-baocun-hongxian",
+  "category": "home",
+  "name": "腊味选购保存红线",
+  "description": "腊肠/腊肉判别+悬挂保存+变质风险算例，买到好腊味并守住发霉变质的临界时间。",
+  "tier": "quality",
+  "source_batch": "biz-P38j"
  }
 ]
