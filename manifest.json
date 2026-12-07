@@ -300775,5 +300775,53 @@
   "description": "孩子压岁钱教育规则——保管方式+财商引导+挪用边界算例",
   "tier": "quality",
   "source_batch": "biz-P38k"
+ },
+ {
+  "slug": "niandu-tijian-taocan-bijia-xuangou",
+  "category": "health",
+  "name": "年度体检套餐比价选购",
+  "description": "基础/深度套餐差价+必要性判断+溢价陷阱算例",
+  "tier": "quality",
+  "source_batch": "biz-P38l"
+ },
+ {
+  "slug": "ruzhi-tijian-xiangmu-xuzhi-hongxian",
+  "category": "health",
+  "name": "入职体检项目须知红线",
+  "description": "必检项+不合格项处理+复检权利算例",
+  "tier": "quality",
+  "source_batch": "biz-P38l"
+ },
+ {
+  "slug": "nianjian-fuke-chabu-liucheng",
+  "category": "health",
+  "name": "年检妇科查补流程",
+  "description": "检查项目周期+经期避开+筛查间隔算例",
+  "tier": "quality",
+  "source_batch": "biz-P38l"
+ },
+ {
+  "slug": "zhongliu-shaicha-nianling-shiyong",
+  "category": "health",
+  "name": "肿瘤筛查年龄适用",
+  "description": "低剂量CT/肠镜年龄线+家族史加码+筛查间隔算例",
+  "tier": "quality",
+  "source_batch": "biz-P38l"
+ },
+ {
+  "slug": "tijian-jiadong-jiage-bijia-fa",
+  "category": "health",
+  "name": "体检加项价格比价法",
+  "description": "加项溢价对比+自费门诊替代+性价比临界算例",
+  "tier": "quality",
+  "source_batch": "biz-P38l"
+ },
+ {
+  "slug": "baogao-lingqu-yuedu-cunchu-guizhe",
+  "category": "health",
+  "name": "报告领取阅读存储规则",
+  "description": "电子报告下载+重点指标标注+历史对比算例",
+  "tier": "quality",
+  "source_batch": "biz-P38l"
  }
 ]
