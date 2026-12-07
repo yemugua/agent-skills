@@ -301143,5 +301143,59 @@
   "source_batch": "biz-P33z",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dian-re-shou-lian-xuan-gou-yu-shi-yong",
+  "category": "home",
+  "name": "电热毛巾架选购与使用",
+  "description": "冬季电热毛巾架按功率选择+防水等级+安装方式三步选购：杆式每月电费约 6.6 元，烘干式翻倍，选对档位一次装对。",
+  "source_batch": "biz-P34d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shu-fang-nuan-feng-ji-xuan-xuan",
+  "category": "home",
+  "name": "浴室暖风机选购",
+  "description": "冬季浴室暖风机按 IP 防水等级+功率档位+定时三要素选购：最高档每小时 1.1 元，洗澡 20 分钟约 0.37 元，定时关机防忘。",
+  "source_batch": "biz-P34d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shou-jiao-qi-xuan-gou-yu-shi-yong",
+  "category": "home",
+  "name": "暖脚器选购与使用",
+  "description": "冬季暖脚器按场景+档位+断电三步选购：桌面办公中档每天 0.99 元，床下款认自动断电，一算就明白。",
+  "source_batch": "biz-P34d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yu-le-nuan-feng-xuan-xuan-yu-an-quan",
+  "category": "home",
+  "name": "浴室暖风机安全与用电",
+  "description": "冬季浴室用电安全自查：漏保 30mA/0.1s 动作、防溅盒改造 110 元一次到位，加热类设备红线逐条核。",
+  "source_batch": "biz-P34d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "nuan-feng-lian-xuan-gou-yu-bijia",
+  "category": "home",
+  "name": "暖风机与暖脚器选购比价",
+  "description": "冬季暖风机同功能三档比价：129/299/599 元档三年总账，中端省 27.1 元且安全配置齐全，参数核对表一次分清值不值。",
+  "source_batch": "biz-P34d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "re-shui-dai-yu-shu-fang-an-quan",
+  "category": "home",
+  "name": "电热毛巾架与浴室安全",
+  "description": "冬季电热毛巾架安全自查：漏水断电+安装牢固+定时三关，100W 定时 3 小时每天 0.165 元，装牢断电才敢用。",
+  "source_batch": "biz-P34d",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
