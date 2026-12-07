@@ -300927,6 +300927,54 @@
   "source_batch": "biz-P38m"
  },
  {
+  "slug": "yiwu-suoshui-yufang-bujiu-fa",
+  "category": "home",
+  "name": "衣物缩水预防补救法",
+  "description": "水温红线+缩水复原+报废损失算例",
+  "tier": "quality",
+  "source_batch": "biz-P38n"
+ },
+ {
+  "slug": "zhensi-xihu-shouxi-hongxian",
+  "category": "home",
+  "name": "真丝洗护手洗红线",
+  "description": "中性洗涤剂+晾干方式+洗坏代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P38n"
+ },
+ {
+  "slug": "yuyongji-ji-xi-hongxian",
+  "category": "home",
+  "name": "羽绒服机洗红线",
+  "description": "模式选择+烘干方式+爆炸风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P38n"
+ },
+ {
+  "slug": "xiyive-bijia-yongliang-hongxian",
+  "category": "home",
+  "name": "洗衣液比价用量红线",
+  "description": "浓度对比+用量刻度+年耗成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P38n"
+ },
+ {
+  "slug": "xiaobaixie-qingxi-shiyong-celue",
+  "category": "home",
+  "name": "小白鞋清洗实用策略",
+  "description": "漂白技巧+防黄存放+换新临界算例",
+  "tier": "quality",
+  "source_batch": "biz-P38n"
+ },
+ {
+  "slug": "yiwu-chuwei-shiyong-guizhe",
+  "category": "home",
+  "name": "衣物除味实用规则",
+  "description": "火锅味/烟味处理+晾晒时长+除味成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P38n"
+ },
+ {
   "slug": "dong-ji-zhu-dan-bao-yang",
   "category": "home",
   "name": "冬季家庭煮蛋器保养",
