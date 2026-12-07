@@ -307264,5 +307264,59 @@
   "source_batch": "biz-P41ac",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "gua-tang-ji-xuan-gou-yu-bijia",
+  "category": "health",
+  "name": "挂烫机选购与比价",
+  "description": "挂烫机怎么选：蒸汽类型、功率、底板材质、水箱容量、蒸汽量五维对照，教你按需求挑对型号，避免买错闲置或烫坏衣服。",
+  "source_batch": "biz-P41ad",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "gua-tang-ji-shi-yong-yu-an-yi",
+  "category": "health",
+  "name": "挂烫机使用与熨烫技巧",
+  "description": "挂烫机怎么用才烫得平：挂烫vs平烫、面料分档、蒸汽距离、熨烫顺序，教你衬衫西装一次烫平不烫坏。",
+  "source_batch": "biz-P41ad",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "gua-tang-ji-yu-ce-yue",
+  "category": "health",
+  "name": "挂烫机预算与组合方案",
+  "description": "挂烫机怎么配预算：整机、水箱配件、除垢剂、收纳分项算账，家庭/出租屋/旅行三档组合方案，教你不花冤枉钱。",
+  "source_batch": "biz-P41ad",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "gua-tang-ji-an-quan-yu-wu-yi",
+  "category": "health",
+  "name": "挂烫机安全与异响排查",
+  "description": "挂烫机常见问题排查：不出蒸汽、水渍喷出、底板漏水、异响，教你自查小问题，安全使用不烫伤人。",
+  "source_batch": "biz-P41ad",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "gua-tang-ji-pei-jian-yu-pei-huan",
+  "category": "health",
+  "name": "挂烫机配件与除垢维护",
+  "description": "挂烫机配件怎么选怎么养：除垢剂、水箱密封、出汽孔清洁、水箱配件，教你定期除垢延长寿命，年成本可控。",
+  "source_batch": "biz-P41ad",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-gua-tang-ji-yu-ce-yue",
+  "category": "health",
+  "name": "冬季挂烫机使用与预算",
+  "description": "冬天挂烫机使用注意：低温蒸汽弱、厚外套熨烫难度大、年末大扫除熨烫高峰，教你冬季熨烫安排和预算规划。",
+  "source_batch": "biz-P41ad",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
