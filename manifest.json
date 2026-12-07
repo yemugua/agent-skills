@@ -301746,5 +301746,53 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P38x"
+ },
+ {
+  "slug": "gaoyuan-lvxing-yangqi-shiyong-hongxian",
+  "category": "travel",
+  "name": "高原旅行氧气使用红线",
+  "description": "血氧阈值+吸氧时机+依赖风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P38u"
+ },
+ {
+  "slug": "gaoyuan-yishang-hongxian-jiuyi-xian",
+  "category": "travel",
+  "name": "高原异常红线就医线",
+  "description": "高反分级+下撤指征+就医费用算例",
+  "tier": "quality",
+  "source_batch": "biz-P38u"
+ },
+ {
+  "slug": "chuanzang-zijia-gaofan-yufang-celue",
+  "category": "travel",
+  "name": "川藏自驾高反预防策略",
+  "description": "行程爬升节奏+药物准备+折返成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P38u"
+ },
+ {
+  "slug": "cangqu-liyi-jihui-guizhe",
+  "category": "travel",
+  "name": "藏区礼仪禁忌规则",
+  "description": "寺庙禁忌+拍照边界+冲突代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P38u"
+ },
+ {
+  "slug": "gaoyuan-zhuangbei-xuangou-qingdan",
+  "category": "travel",
+  "name": "高原装备选购清单",
+  "description": "防寒分层+防晒等级+漏带代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P38u"
+ },
+ {
+  "slug": "gaoyuan-hangcheng-xingcheng-jiexou-fa",
+  "category": "travel",
+  "name": "高原行程节奏解用法",
+  "description": "首日海拔红线+休整日安排+赶路代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P38u"
  }
 ]
