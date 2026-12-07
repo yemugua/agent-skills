@@ -303262,5 +303262,53 @@
   "description": "碗具选型+清洗频次+下巴炎就医算例",
   "tier": "quality",
   "source_batch": "biz-P39w"
+ },
+ {
+  "slug": "dian-re-bei-pian-xuan-xuan-yu-bijia",
+  "category": "home",
+  "name": "电热杯垫选购与比价",
+  "description": "按功率档、杯底尺寸与防水等级三件事选垫比价，教你用「元每 10W」算清每档实付价并避开虚标小功率。",
+  "tier": "quality",
+  "source_batch": "biz-P39x"
+ },
+ {
+  "slug": "dian-re-bei-pian-shi-yong-yu-wen-shi",
+  "category": "home",
+  "name": "电热杯垫使用与温控",
+  "description": "按档位搭配、定时关机与适配杯型三件事用垫，教你用「档位×时长」算清每日电费并避开整夜空烧。",
+  "tier": "quality",
+  "source_batch": "biz-P39x"
+ },
+ {
+  "slug": "dian-re-bei-pian-yu-ce-yue",
+  "category": "home",
+  "name": "电热杯垫预算",
+  "description": "按整机与多件套两本账做预算，教你用「台数×单价+适配器+电费」算清一冬总账并避开拆卖加价。",
+  "tier": "quality",
+  "source_batch": "biz-P39x"
+ },
+ {
+  "slug": "dian-re-bei-pian-an-quan",
+  "category": "home",
+  "name": "电热杯垫安全",
+  "description": "按过热断电、防烫外壳与线缆三件事自查，教你用「空烧断电+外壳温升」验机并避开排插过载与线缆破损。",
+  "tier": "quality",
+  "source_batch": "biz-P39x"
+ },
+ {
+  "slug": "dian-re-bei-pian-wen-shi-yu-wu-yin",
+  "category": "home",
+  "name": "电热杯垫温控与静音",
+  "description": "按恒温档、噪音与夜灯三件事选垫，教你用「恒温功率差」算清每月电费并避开指示灯刺眼与风扇噪音。",
+  "tier": "quality",
+  "source_batch": "biz-P39x"
+ },
+ {
+  "slug": "dian-re-bei-pian-pei-jian-yu-jia-zhuang",
+  "category": "home",
+  "name": "电热杯垫配件与安装",
+  "description": "按供电方式、适配器功率与桌面固定三件事施工，教你用「供电功率上限」选配件并避开改线、塌陷与悬空走线。",
+  "tier": "quality",
+  "source_batch": "biz-P39x"
  }
-]
+ ]
