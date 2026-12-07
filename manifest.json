@@ -305674,5 +305674,53 @@
   "description": "想买的先写进预购单静置期+必要性评分+后悔算例，72小时后再决定买不买，当场算出省下的冲动钱",
   "tier": "quality",
   "source_batch": "biz-P41k"
+ },
+ {
+  "slug": "ketang-wenju-shiyong-guizhe-fa",
+  "category": "education",
+  "name": "课堂文具使用规则法",
+  "description": "课堂文具使用规则法：消耗品补给+丢三落四+重复购买算例。可执行操作路径+精确金额算例+合规红线，一次见效。",
+  "tier": "quality",
+  "source_batch": "biz-P41l"
+ },
+ {
+  "slug": "taideng-huyan-baoyang-hongxian-fa",
+  "category": "education",
+  "name": "台灯护眼保养红线法",
+  "description": "台灯护眼保养红线法：照度标准+频闪判别+视力风险算例。可执行操作路径+精确金额算例+合规红线，一次见效。",
+  "tier": "quality",
+  "source_batch": "biz-P41l"
+ },
+ {
+  "slug": "cuotiben-shiyong-jindu-celue-fa",
+  "category": "education",
+  "name": "错题本使用进度策略法",
+  "description": "错题本使用进度策略法：分类标注+复习周期+重复犯错算例。可执行操作路径+精确金额算例+合规红线，一次见效。",
+  "tier": "quality",
+  "source_batch": "biz-P41l"
+ },
+ {
+  "slug": "shubao-beifu-shiyong-hongxian-fa",
+  "category": "education",
+  "name": "书包背负使用红线法",
+  "description": "书包背负使用红线法：重量上限+肩带调节+脊柱风险算例。可执行操作路径+精确金额算例+合规红线，一次见效。",
+  "tier": "quality",
+  "source_batch": "biz-P41l"
+ },
+ {
+  "slug": "xiaofu-xidi-cunfang-liucheng-fa",
+  "category": "education",
+  "name": "校服洗涤存放流程法",
+  "description": "校服洗涤存放流程法：洗标判读+晾晒方式+缩水算例。可执行操作路径+精确金额算例+合规红线，一次见效。",
+  "tier": "quality",
+  "source_batch": "biz-P41l"
+ },
+ {
+  "slug": "xuexi-jiandang-shiyong-celue-fa",
+  "category": "education",
+  "name": "学习建档使用策略法",
+  "description": "学习建档使用策略法：资料分类+学期归档+找不回算例。可执行操作路径+精确金额算例+合规红线，一次见效。",
+  "tier": "quality",
+  "source_batch": "biz-P41l"
  }
 ]
