@@ -300727,5 +300727,53 @@
   "source_batch": "biz-P33w",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "songli-huili-jiazhi-duicheng-fa",
+  "category": "family",
+  "name": "送礼回礼价值对成法",
+  "description": "送礼回礼价值对成法——回礼价值区间+送礼时机+失礼风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P38k"
+ },
+ {
+  "slug": "bainian-liwu-daidui-liyi",
+  "category": "family",
+  "name": "拜年礼物搭配礼仪",
+  "description": "拜年礼物搭配礼仪——长辈/晚辈分档+避讳清单+预算分配算例",
+  "tier": "quality",
+  "source_batch": "biz-P38k"
+ },
+ {
+  "slug": "guanxi-qinshu-dianhua-bainian-muban",
+  "category": "family",
+  "name": "关系亲属电话拜年模板",
+  "description": "关系亲属电话拜年模板——称呼对照+话术结构+遗忘补救算例",
+  "tier": "quality",
+  "source_batch": "biz-P38k"
+ },
+ {
+  "slug": "chunqian-zhunbei-shijianbiao-paiban",
+  "category": "family",
+  "name": "春前准备时间表排班",
+  "description": "春前准备时间表排班——采买/打扫/做油倒计时+分工+延误风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P38k"
+ },
+ {
+  "slug": "hongbao-feng-e-fenji-celue",
+  "category": "family",
+  "name": "红包封额分级策略",
+  "description": "红包封额分级策略——亲疏分档+封数测算+逐年通胀调档算例",
+  "tier": "quality",
+  "source_batch": "biz-P38k"
+ },
+ {
+  "slug": "hai-zi-yasuiqian-jiaoyu-guizhe",
+  "category": "family",
+  "name": "孩子压岁钱教育规则",
+  "description": "孩子压岁钱教育规则——保管方式+财商引导+挪用边界算例",
+  "tier": "quality",
+  "source_batch": "biz-P38k"
  }
 ]
