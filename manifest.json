@@ -303358,5 +303358,53 @@
   "description": "按智能温控、睡眠模式与噪音三件事选联动机型，教你用「睡眠模式夜间电费账」算清静音省电回本线并避开噪音营销虚标。",
   "tier": "quality",
   "source_batch": "biz-P39y"
+ },
+ {
+  "slug": "xigan-jieri-guizhe-fa",
+  "category": "home",
+  "name": "洗浴节奏规则法",
+  "description": "洗浴节奏+保暖窗+感冒就医算例",
+  "tier": "quality",
+  "source_batch": "biz-P39x"
+ },
+ {
+  "slug": "matong-shuyu-shiyong-hongxian-fa",
+  "category": "home",
+  "name": "马桶浴室使用红线法",
+  "description": "防滑垫+燃气警示+中毒就医算例",
+  "tier": "quality",
+  "source_batch": "biz-P39x"
+ },
+ {
+  "slug": "yushuiqi-jiashui-shiyong-celue-fa",
+  "category": "home",
+  "name": "热水器补水使用策略法",
+  "description": "注水步骤+泄压+干烧代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P39x"
+ },
+ {
+  "slug": "sancjian-jiejing-xiaoshou-guizhe-fa",
+  "category": "home",
+  "name": "浴室洁镜收纳规则法",
+  "description": "镜柜收纳+防雾+返潮发霉算例",
+  "tier": "quality",
+  "source_batch": "biz-P39x"
+ },
+ {
+  "slug": "yushi-shouna-guizhe-fa",
+  "category": "home",
+  "name": "浴室收纳规则法",
+  "description": "干湿分区+置物架承重+坠落代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P39x"
+ },
+ {
+  "slug": "xinyeji-xishui-fa",
+  "category": "home",
+  "name": "吸水机吸水法",
+  "description": "吸水机选购+地漏排水+漫水损失算例",
+  "tier": "quality",
+  "source_batch": "biz-P39x"
  }
 ]
