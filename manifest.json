@@ -305578,5 +305578,53 @@
   "description": "预算阈值+临时冻结+破窗算例",
   "tier": "quality",
   "source_batch": "biz-P41i"
+ },
+ {
+  "slug": "chaocai-huohou-kongzhi-celue-fa",
+  "category": "home",
+  "name": "炒菜火候控制策略法",
+  "description": "炒菜火候控制策略法：油温分档判断、下菜顺序规则与糊锅成本算例，家用炒锅一次到位不翻车。",
+  "tier": "quality",
+  "source_batch": "biz-P41j"
+ },
+ {
+  "slug": "duntang-shijian-huohou-hongxian-fa",
+  "category": "home",
+  "name": "炖汤时间火候红线法",
+  "description": "炖汤时间火候红线法：食材分时下锅顺序表、大火转小火切换点与营养/燃气损失算例，家用炖汤不踩坑。",
+  "tier": "quality",
+  "source_batch": "biz-P41j"
+ },
+ {
+  "slug": "jiachang-caipu-xuangou-guizhe-fa",
+  "category": "home",
+  "name": "家常菜谱选购规则法",
+  "description": "家常菜谱选购规则法：难度分级挑选、一周食材重合设计与浪费金额算例，买菜做饭少浪费一半。",
+  "tier": "quality",
+  "source_batch": "biz-P41j"
+ },
+ {
+  "slug": "liangcai-banliao-shiyong-guizhe-fa",
+  "category": "home",
+  "name": "凉菜拌料使用规则法",
+  "description": "凉菜拌料使用规则法：调料黄金配比、隔夜凉菜风险红线与变质判定算例，夏天拌凉菜不踩坑不浪费。",
+  "tier": "quality",
+  "source_batch": "biz-P41j"
+ },
+ {
+  "slug": "jiaozi-baoxian-cunfang-liucheng-fa",
+  "category": "home",
+  "name": "饺子保鲜存放流程法",
+  "description": "饺子保鲜存放流程法：生熟分存流程、冷冻间隔摆放与开裂粘连算例，包一次饺子零浪费。",
+  "tier": "quality",
+  "source_batch": "biz-P41j"
+ },
+ {
+  "slug": "shaokao-yanrou-shijian-celue-fa",
+  "category": "home",
+  "name": "烧烤腌肉时间策略法",
+  "description": "烧烤腌肉时间策略法：腌制时长对照、刷油刷酱时机与烤焦损失算例，家庭烧烤一次烤对不翻车。",
+  "tier": "quality",
+  "source_batch": "biz-P41j"
  }
 ]
