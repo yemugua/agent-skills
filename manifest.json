@@ -303036,6 +303036,10 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P39j"
+
+ },
+ {
+  "source_batch": "biz-P39l"
  },
  {
   "slug": "jing-hua-qi-shi-yong-yu-huan-qi",
@@ -303044,7 +303048,11 @@
   "description": "按档位搭配、换季摆放与设备联动三件事组织使用，教你用档位电费算清冬季运行成本并避开摆放误区。",
   "tier": "quality",
   "version": "2.0.0",
+<<<<<<< HEAD
   "source_batch": "biz-P39j"
+=======
+  "source_batch": "biz-P39l"
+>>>>>>> 53e995a (精品P39l: 6条（净化器批：批号修正P39k->P39l避让床品批+STATS补行）)
  },
  {
   "slug": "jing-hua-qi-yu-ce-yue-yu-pei-jian",
@@ -303053,7 +303061,11 @@
   "description": "按整机与滤芯年账两本账做预算，教你用「整机价 + 滤芯年耗」算清真实持有成本并避开配件陷阱。",
   "tier": "quality",
   "version": "2.0.0",
+<<<<<<< HEAD
   "source_batch": "biz-P39j"
+=======
+  "source_batch": "biz-P39l"
+>>>>>>> 53e995a (精品P39l: 6条（净化器批：批号修正P39k->P39l避让床品批+STATS补行）)
  },
  {
   "slug": "jing-hua-qi-huan-mai-yu-wu-yin",
@@ -303062,7 +303074,11 @@
   "description": "按滤芯寿命与夜间档噪音两件事组织换膜，教你用分层更换时间表算清年成本并避开静音误区。",
   "tier": "quality",
   "version": "2.0.0",
+<<<<<<< HEAD
   "source_batch": "biz-P39j"
+=======
+  "source_batch": "biz-P39l"
+>>>>>>> 53e995a (精品P39l: 6条（净化器批：批号修正P39k->P39l避让床品批+STATS补行）)
  },
  {
   "slug": "zhi-neng-jing-hua-qi-wen-shi",
@@ -303071,7 +303087,11 @@
   "description": "按冬季制热联动与传感器读数两件事组织智能使用，教你用联动档位算清电费并避开传感器误区。",
   "tier": "quality",
   "version": "2.0.0",
+<<<<<<< HEAD
   "source_batch": "biz-P39j"
+=======
+  "source_batch": "biz-P39l"
+>>>>>>> 53e995a (精品P39l: 6条（净化器批：批号修正P39k->P39l避让床品批+STATS补行）)
  },
  {
   "slug": "dong-ji-jing-hua-qi-lv-mian",
@@ -303080,6 +303100,10 @@
   "description": "按初效、HEPA、活性炭三层滤面组织管理，教你用水洗与分层更换算清年成本并避开滤面误区。",
   "tier": "quality",
   "version": "2.0.0",
+<<<<<<< HEAD
   "source_batch": "biz-P39j"
+=======
+  "source_batch": "biz-P39l"
+>>>>>>> 53e995a (精品P39l: 6条（净化器批：批号修正P39k->P39l避让床品批+STATS补行）)
  }
 ]

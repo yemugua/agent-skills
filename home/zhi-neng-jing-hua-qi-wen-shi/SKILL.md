@@ -1,7 +1,7 @@
 ---
 name: 智能净化器温控
 description: 按冬季制热联动与传感器读数两件事组织智能使用，教你用联动档位算清电费并避开传感器误区。
-source_batch: biz-P39j
+source_batch: biz-P39l
 tier: quality
 version: 2.0.0
 ---
