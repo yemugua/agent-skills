@@ -1,7 +1,7 @@
 ---
 name: 空气净化器使用与换季
 description: 按档位搭配、换季摆放与设备联动三件事组织使用，教你用档位电费算清冬季运行成本并避开摆放误区。
-source_batch: biz-P39l
+source_batch: biz-P39u
 tier: quality
 version: 2.0.0
 ---

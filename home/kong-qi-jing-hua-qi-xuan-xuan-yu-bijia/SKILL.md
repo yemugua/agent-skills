@@ -1,7 +1,7 @@
 ---
 name: 空气净化器选购与比价
 description: 按 CADR 档、适用面积与能效三件事比价，教你用「元每立方米每小时」算清每档实付价并避开虚标参数。
-source_batch: biz-P39l
+source_batch: biz-P39u
 tier: quality
 version: 2.0.0
 ---

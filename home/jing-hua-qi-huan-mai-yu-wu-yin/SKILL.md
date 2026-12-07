@@ -1,7 +1,7 @@
 ---
 name: 空气净化器换膜与静音
 description: 按滤芯寿命与夜间档噪音两件事组织换膜，教你用分层更换时间表算清年成本并避开静音误区。
-source_batch: biz-P39l
+source_batch: biz-P39u
 tier: quality
 version: 2.0.0
 ---

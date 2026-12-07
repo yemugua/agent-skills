@@ -1,7 +1,7 @@
 ---
 name: 冬季净化器滤面管理
 description: 按初效、HEPA、活性炭三层滤面组织管理，教你用水洗与分层更换算清年成本并避开滤面误区。
-source_batch: biz-P39l
+source_batch: biz-P39u
 tier: quality
 version: 2.0.0
 ---

@@ -1,7 +1,7 @@
 ---
 name: 空气净化器预算与配件
 description: 按整机与滤芯年账两本账做预算，教你用「整机价 + 滤芯年耗」算清真实持有成本并避开配件陷阱。
-source_batch: biz-P39l
+source_batch: biz-P39u
 tier: quality
 version: 2.0.0
 ---
