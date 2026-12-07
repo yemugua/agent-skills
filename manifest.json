@@ -308128,5 +308128,59 @@
   "source_batch": "biz-P42n",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-zhu-liang-sui-pin-xuan-gou-yu-pei-fang",
+  "category": "health",
+  "name": "宠物主粮选购与配方",
+  "description": "宠物主粮怎么选：配料表、肉含量、粗蛋白、适口性，教你按宠物年龄挑对主粮，不买毒粮不花冤枉钱。",
+  "source_batch": "biz-P42o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-liao-shi-yu-jin-ji-shu-mu",
+  "category": "health",
+  "name": "宠物零食与禁忌食物",
+  "description": "宠物零食怎么选：冻干、肉干、磨牙棒、罐头，教你按用途挑零食+记住禁忌食物，不喂错不中毒。",
+  "source_batch": "biz-P42o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-yang-pu-bu-chong-yu-wei-yuan-sheng-wu",
+  "category": "health",
+  "name": "宠物营养补充与维生素",
+  "description": "宠物营养补充怎么做：钙、卵磷脂、鱼油、益生菌、微量元素，教你按宠物年龄症状补，不滥补不花冤枉钱。",
+  "source_batch": "biz-P42o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-huan-liang-yu-wu-gui-huan",
+  "category": "health",
+  "name": "宠物换粮与喂量规则",
+  "description": "宠物换粮怎么做：7 天过渡、喂量计算、体重监控，教你安全换粮不拉稀，按体重算喂量不胖不瘦。",
+  "source_batch": "biz-P42o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-yin-shui-yu-yin-shui-ji",
+  "category": "health",
+  "name": "宠物饮水与饮水机",
+  "description": "宠物饮水怎么保障：饮水机、活水、过滤、每日水量，教你按宠物体型配饮水设备，防泌尿问题。",
+  "source_batch": "biz-P42o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-jin-shi-shu-mu-yu-su",
+  "category": "health",
+  "name": "宠物禁食物清单与急救",
+  "description": "宠物误食禁食物怎么办：禁食物清单、误食症状、就医时机，教你识别中毒+黄金急救，不慌乱不延误。",
+  "source_batch": "biz-P42o",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
