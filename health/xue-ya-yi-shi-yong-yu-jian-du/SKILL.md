@@ -1,7 +1,7 @@
 ---
 name: 血压计使用与测量
 description: 用「测量规范+体位+频次」三步规范家用血压测量，教你按静坐五分钟、坐位平臂、隔日复测的口径测出可信读数，一次测对整冬不返工。
-source_batch: biz-P40e
+source_batch: biz-P40f
 tier: quality
 version: 2.0.0
 ---

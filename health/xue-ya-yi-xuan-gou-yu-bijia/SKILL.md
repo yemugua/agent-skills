@@ -1,7 +1,7 @@
 ---
 name: 血压计选购与比价
 description: 按臂式/腕式、认证与记忆组数三把尺子给家用血压计比价，教你算清臂式与腕式的价差与认证核验成本，一次选对不返工。
-source_batch: biz-P40e
+source_batch: biz-P40f
 tier: quality
 version: 2.0.0
 ---

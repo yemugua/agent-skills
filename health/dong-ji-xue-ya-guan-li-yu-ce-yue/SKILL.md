@@ -1,7 +1,7 @@
 ---
 name: 冬季血压管理与预算
 description: 用「冬季波动+监测计划+就医指征」三步管理冬季家庭血压，教你按降温波动加测、按指征就医，一次管好整个寒冬。
-source_batch: biz-P40e
+source_batch: biz-P40f
 tier: quality
 version: 2.0.0
 ---

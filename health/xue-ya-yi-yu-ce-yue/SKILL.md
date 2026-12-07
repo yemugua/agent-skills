@@ -1,7 +1,7 @@
 ---
 name: 血压计预算
 description: 用「整机+校验+多用户账」三张表给家用血压计做整年预算，教你按人数配机器、按年摊校验费，一次算清总账不超支。
-source_batch: biz-P40e
+source_batch: biz-P40f
 tier: quality
 version: 2.0.0
 ---
