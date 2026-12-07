@@ -307102,5 +307102,59 @@
   "source_batch": "biz-P40w",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "jin-ma-qi-xuan-gou-yu-bijia",
+  "category": "health",
+  "name": "筋膜枪选购与比价",
+  "description": "筋膜枪怎么选：振幅、扭矩、档位、噪音、重量五维参数对照，教你按需求选对档位，避免买错闲置或受伤。",
+  "source_batch": "biz-P41aa",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jin-ma-qi-shi-yong-yu-biao-zhun",
+  "category": "health",
+  "name": "筋膜枪使用与放松标准",
+  "description": "筋膜枪怎么打才有效：每个部位打多久、什么角度、多大力度，教你按标准流程放松，避免乱打一通没效果还受伤。",
+  "source_batch": "biz-P41aa",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jin-ma-qi-an-quan-yu-jin-jie",
+  "category": "health",
+  "name": "筋膜枪安全与禁忌部位",
+  "description": "筋膜枪哪些部位绝对不能打、哪些人不能用、什么情况要就医，教你避开雷区，安全使用不受伤。",
+  "source_batch": "biz-P41aa",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jin-ma-qi-yu-ce-yue",
+  "category": "health",
+  "name": "筋膜枪预算与选购组合",
+  "description": "筋膜枪怎么配预算：整机、按摩头、收纳包、延保分项算账，教你按需组合不花冤枉钱，家庭/健身两档方案。",
+  "source_batch": "biz-P41aa",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jin-ma-qi-wu-yi-yu-pei-jian",
+  "category": "health",
+  "name": "筋膜枪异响与配件维护",
+  "description": "筋膜枪异响、不转、发热、按摩头松怎么排查：常见故障对照表+配件更换周期，教你自己处理小问题，延长机器寿命。",
+  "source_batch": "biz-P41aa",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-jin-ma-qi-yu-ce-yue",
+  "category": "health",
+  "name": "冬季筋膜枪使用与预算",
+  "description": "冬天筋膜枪使用注意事项：低温续航、肌肉僵硬档位调整、户外健身后放松安排，教你冬季安全用械和预算规划。",
+  "source_batch": "biz-P41aa",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
