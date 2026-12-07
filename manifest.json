@@ -303544,12 +303544,6 @@
   "source_batch": "biz-P39z"
  },
  {
-  "slug": "gaolou-shichuang-qingjie-anquan-fa",
-  "category": "home",
-  "name": "高楼擦窗清洁安全法",
-  "description": "高层擦窗工具选择、高空作业规范与坠落风险算例，一次布置即见效",
-  "tier": "quality",
-  "source_batch": "biz-P39z",
   "slug": "dian-re-di-dian-xuan-xuan-yu-bijia",
   "category": "home",
   "name": "电热地垫选购与比价",
@@ -303597,7 +303591,8 @@
   "tier": "quality",
   "source_batch": "biz-P40c"
  },
- {  "slug": "gaolou-shichuang-qingjie-anquan-fa",
+ {
+  "slug": "gaolou-shichuang-qingjie-anquan-fa",
   "category": "home",
   "name": "高楼擦窗清洁安全法",
   "description": "高层擦窗工具选择、高空作业规范与坠落风险算例，一次布置即见效",
@@ -303747,5 +303742,53 @@
   "description": "入职材料清单、社保衔接与断缴代价算例，一天办完不返工不断缴",
   "tier": "quality",
   "source_batch": "biz-P40c"
+ },
+ {
+  "slug": "tianzige-lianzi-shiyong-guizhe-fa",
+  "category": "family",
+  "name": "田字格练字使用规则法",
+  "description": "字帖选购+每日字量+报班费用算例，用田字格规范小学生练字流程与成本对照",
+  "tier": "quality",
+  "source_batch": "biz-P40d"
+ },
+ {
+  "slug": "yingbi-shuxie-jiegou-lianxi-fa",
+  "category": "family",
+  "name": "硬笔书写结构练习法",
+  "description": "笔画顺序+间架结构+返工代价算例，居家纠正小学生写字歪斜的具体步骤",
+  "tier": "quality",
+  "source_batch": "biz-P40d"
+ },
+ {
+  "slug": "kousuan-sudu-dabiao-jihua-fa",
+  "category": "family",
+  "name": "口算速度达标计划法",
+  "description": "分级题量+每日10分钟+教辅费算例，居家把小学生口算提到达标线以上的执行方案",
+  "tier": "quality",
+  "source_batch": "biz-P40d"
+ },
+ {
+  "slug": "pinyin-gonggu-youxi-celue-fa",
+  "category": "family",
+  "name": "拼音巩固游戏策略法",
+  "description": "游戏化练习+难点清零+补课费用算例，一年级拼音薄弱期居家追赶方案",
+  "tier": "quality",
+  "source_batch": "biz-P40d"
+ },
+ {
+  "slug": "zuowen-suxie-mulu-fa",
+  "category": "family",
+  "name": "作文速写积累法",
+  "description": "素材库+段落模板+报班代价算例，居家帮小学生建立作文素材与段落套路",
+  "tier": "quality",
+  "source_batch": "biz-P40d"
+ },
+ {
+  "slug": "shuxue-yuti-jie-ti-celue-fa",
+  "category": "family",
+  "name": "数学应用题解题策略法",
+  "description": "审题步骤+错题归因+辅导费算例，居家教会小学生拆解应用题的固定流程",
+  "tier": "quality",
+  "source_batch": "biz-P40d"
  }
 ]
