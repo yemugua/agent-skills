@@ -306760,5 +306760,53 @@
   "description": "湿度温度窗口标准+通风时长规则+起皮返工算例",
   "tier": "quality",
   "source_batch": "biz-P42g"
+ },
+ {
+  "slug": "liuliang-chaoe-jiezhuan-hongxian-fa",
+  "category": "finance",
+  "name": "流量超额截断红线法",
+  "description": "达量限速+超额单价+月账单算例",
+  "tier": "quality",
+  "source_batch": "biz-P42h"
+ },
+ {
+  "slug": "xiehao-zhuanwang-liucheng-celue-fa",
+  "category": "finance",
+  "name": "携号转网流程策略法",
+  "description": "转网窗口+在网合约+话费差算例",
+  "tier": "quality",
+  "source_batch": "biz-P42h"
+ },
+ {
+  "slug": "fuka-gongxiang-hecha-guizhe-fa",
+  "category": "finance",
+  "name": "副卡共享核查规则法",
+  "description": "月费叠加+流量分摊+多余副卡算例",
+  "tier": "quality",
+  "source_batch": "biz-P42h"
+ },
+ {
+  "slug": "heyue-daoqi-chuzhi-celue-fa",
+  "category": "finance",
+  "name": "合约到期处置策略法",
+  "description": "续约优惠对比+违约金+跳档算例",
+  "tier": "quality",
+  "source_batch": "biz-P42h"
+ },
+ {
+  "slug": "xiaohao-yuefei-jiesuan-liucheng-fa",
+  "category": "finance",
+  "name": "销号话费结算流程法",
+  "description": "余额退还+合约尾款+话费损算例",
+  "tier": "quality",
+  "source_batch": "biz-P42h"
+ },
+ {
+  "slug": "taocan-jiangdang-goutong-guizhe-fa",
+  "category": "finance",
+  "name": "套餐降档沟通规则法",
+  "description": "客服话术+绑定业务拆解+降档折扣算例",
+  "tier": "quality",
+  "source_batch": "biz-P42h"
  }
 ]
