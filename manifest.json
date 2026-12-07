@@ -302730,5 +302730,53 @@
   "description": "推酒话术+代驾安排+酒后责任算例",
   "tier": "quality",
   "source_batch": "biz-P39n"
+ },
+ {
+  "slug": "saodijiqiren-jihua-chengshu-fa",
+  "category": "home",
+  "name": "扫地机器人计划成熟法",
+  "description": "清扫分区+耗材更换+误用损坏算例，让扫地机器人真正省心不出事故",
+  "tier": "quality",
+  "source_batch": "biz-P39o"
+ },
+ {
+  "slug": "xichengji-bisheng-bijia-fa",
+  "category": "home",
+  "name": "洗地机避坑比价法",
+  "description": "滚刷类型+污水箱+配件年耗算例，买前算清总持有成本不被参数忽悠",
+  "tier": "quality",
+  "source_batch": "biz-P39o"
+ },
+ {
+  "slug": "chenmanji-shiyong-zhouqi-guizhe",
+  "category": "home",
+  "name": "除螨仪使用周期规则",
+  "description": "除螨频次+床品处理+过敏代价算例，按周期用才有效不被智商税绑架",
+  "tier": "quality",
+  "source_batch": "biz-P39o"
+ },
+ {
+  "slug": "muban-diban-daguan-liucheng-fa",
+  "category": "home",
+  "name": "木地板打蜡流程法",
+  "description": "打蜡周期+蜡选择+返工成本算例，一次打对不花冤枉钱",
+  "tier": "quality",
+  "source_batch": "biz-P39o"
+ },
+ {
+  "slug": "xiashuidao-fanzhi-paicha-liucheng",
+  "category": "home",
+  "name": "下水道返味排查流程",
+  "description": "异味来源+疏通工具+拆管代价算例，按流程定位不用拆管就解决",
+  "tier": "quality",
+  "source_batch": "biz-P39o"
+ },
+ {
+  "slug": "chuanglian-shafa-xidi-shiyong-celue",
+  "category": "home",
+  "name": "窗纱沙发清洗实用策略",
+  "description": "水洗标判读+拆洗费用+变形代价算例，洗对方式不报废",
+  "tier": "quality",
+  "source_batch": "biz-P39o"
  }
 ]
