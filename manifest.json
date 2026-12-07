@@ -302874,5 +302874,53 @@
   "description": "耳液选择+清洁深度+耳螨就医算例",
   "tier": "quality",
   "source_batch": "biz-P39q"
+ },
+ {
+  "slug": "qiangmian-famei-chuli-liucheng-fa",
+  "category": "home",
+  "name": "墙面发霉处理流程法",
+  "description": "霉源排查+除霉剂+返工代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P39r"
+ },
+ {
+  "slug": "qiangzhi-xuangou-bijia-fa",
+  "category": "home",
+  "name": "墙纸墙布选购比价法",
+  "description": "材质单价+施工费+胶水加价算例",
+  "tier": "quality",
+  "source_batch": "biz-P39r"
+ },
+ {
+  "slug": "rugao-qi-huandeng-xuangou-celue",
+  "category": "home",
+  "name": "乳胶漆环保选购策略",
+  "description": "VOC标准+色号调色+掉粉返工算例",
+  "tier": "quality",
+  "source_batch": "biz-P39r"
+ },
+ {
+  "slug": "qiangmian-liefeng-xiubu-liucheng-fa",
+  "category": "home",
+  "name": "墙面裂缝修补流程法",
+  "description": "裂缝分级+填缝材料+扩大代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P39r"
+ },
+ {
+  "slug": "tijiaoxian-shigong-yanpan-fa",
+  "category": "home",
+  "name": "踢脚线施工验收法",
+  "description": "材质单价+接缝验收+返修成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P39r"
+ },
+ {
+  "slug": "qiangmian-guni-fanxin-shengshi-fa",
+  "category": "home",
+  "name": "墙面翻新省时法",
+  "description": "局部翻新+整体重刷+工费对比算例",
+  "tier": "quality",
+  "source_batch": "biz-P39r"
  }
 ]
