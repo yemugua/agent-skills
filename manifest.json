@@ -301136,15 +301136,6 @@
   "version": "2.0.0"
  },
  {
-  "slug": "dong-ji-da-dan-yu-yu-ce",
-  "category": "home",
-  "name": "冬季打蛋器与燃用",
-  "description": "打蛋器改造缴费报装：改造材料 38 元 + 人工 55 元合计 93 元，报装申请免费，按 41%/59% 拆分缴费。",
-  "source_batch": "biz-P33z",
-  "tier": "quality",
-  "version": "2.0.0"
- },
- {
   "slug": "dian-re-shou-lian-xuan-gou-yu-shi-yong",
   "category": "home",
   "name": "电热毛巾架选购与使用",
