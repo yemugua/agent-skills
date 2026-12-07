@@ -304462,5 +304462,53 @@
   "description": "按冬季僵硬自查、理疗计划与就医指征三步安排，冬季颈肩一冬理疗计划一次做对",
   "tier": "quality",
   "source_batch": "biz-P40n"
+ },
+ {
+  "slug": "ting-zheng-qi-xuan-gou-yu-bijia",
+  "category": "health",
+  "name": "助听器选购与比价",
+  "description": "按通道数、受话器类型与医疗器械认证三要素给助听器比价，教家庭在 3000-15000 元档位做出不踩坑的选购决策。",
+  "tier": "quality",
+  "source_batch": "biz-P40o"
+ },
+ {
+  "slug": "ting-zheng-qi-yan-pei-yu-shi-yong",
+  "category": "health",
+  "name": "助听器验配与使用",
+  "description": "用听力图、验配师资质与调试次数三步检验助听器验配质量，教家庭判断配得对不对、调试够不够。",
+  "tier": "quality",
+  "source_batch": "biz-P40o"
+ },
+ {
+  "slug": "ting-zheng-qi-bao-yang-yu-pei-jian",
+  "category": "health",
+  "name": "助听器保养与配件",
+  "description": "用耳垢防护、电池与出声孔三件事管好助听器日常保养，教家庭算清电池年账、按周做清洁。",
+  "tier": "quality",
+  "source_batch": "biz-P40o"
+ },
+ {
+  "slug": "ting-zheng-qi-yu-ce-yue",
+  "category": "health",
+  "name": "助听器预算",
+  "description": "用整机、验配与电池年账三笔账给家庭助听器做预算，教在第一年总持有成本上选对档位。",
+  "tier": "quality",
+  "source_batch": "biz-P40o"
+ },
+ {
+  "slug": "ting-zheng-qi-an-quan-yu-wu-yi",
+  "category": "health",
+  "name": "助听器安全与误差",
+  "description": "用啸叫排查、佩戴安全与验配误差三步守住助听器使用安全，教家庭听懂反馈声背后的三种原因。",
+  "tier": "quality",
+  "source_batch": "biz-P40o"
+ },
+ {
+  "slug": "dong-ji-ting-lu-yu-ce-yue",
+  "category": "health",
+  "name": "冬季听力管理与预算",
+  "description": "用冬季沟通、听力检查与就医三件事帮老人家庭过好寒冬，教按室内沟通加定期检查加及时就医管理听力健康。",
+  "tier": "quality",
+  "source_batch": "biz-P40o"
  }
 ]
