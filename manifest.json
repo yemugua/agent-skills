@@ -304270,8 +304270,7 @@
   "description": "隔夜时限+加热温度+亚硝酸盐风险算例",
   "tier": "quality",
   "source_batch": "biz-P40k"
- }
-,
+ },
  {
   "slug": "hua-wu-qi-xuan-gou-yu-bijia",
   "category": "health",
@@ -304319,5 +304318,53 @@
   "description": "冬季呼吸道高发期的家庭雾化计划、就医指征与整季预算算例，一冬一账",
   "tier": "quality",
   "source_batch": "biz-P40l"
+ },
+ {
+  "slug": "hui-xi-ji-xuan-gou-yu-bijia",
+  "category": "health",
+  "name": "睡眠呼吸机选购与比价",
+  "description": "按压力档、湿化档与医疗器械认证三把尺子比价，冬季选对家用睡眠呼吸机一次到位",
+  "tier": "quality",
+  "source_batch": "biz-P40m"
+ },
+ {
+  "slug": "hui-xi-ji-shi-yong-yu-mian-shai",
+  "category": "health",
+  "name": "睡眠呼吸机使用与面罩",
+  "description": "按医嘱参数、面罩贴合与漏气三步使用规范，冬季戴好面罩不漏气不压痕",
+  "tier": "quality",
+  "source_batch": "biz-P40m"
+ },
+ {
+  "slug": "hui-xi-ji-bao-yang-yu-pei-jian",
+  "category": "health",
+  "name": "睡眠呼吸机保养与配件",
+  "description": "按管路消毒、滤芯更换与面罩更换三件套保养，冬季保持管路洁净滤芯常新",
+  "tier": "quality",
+  "source_batch": "biz-P40m"
+ },
+ {
+  "slug": "hui-xi-ji-an-quan-yu-wu-yin",
+  "category": "health",
+  "name": "睡眠呼吸机安全与静音",
+  "description": "按断电保护、噪声分贝与报警核对三件套，冬季夜间使用安全安静睡得沉",
+  "tier": "quality",
+  "source_batch": "biz-P40m"
+ },
+ {
+  "slug": "hui-xi-ji-yu-ce-yue",
+  "category": "health",
+  "name": "睡眠呼吸机预算",
+  "description": "按整机价与耗材年账分层算账，冬季把呼吸机三五年总账一次算清",
+  "tier": "quality",
+  "source_batch": "biz-P40m"
+ },
+ {
+  "slug": "dong-ji-shui-mian-hui-xi-yu-ce-yue",
+  "category": "health",
+  "name": "冬季睡眠呼吸管理",
+  "description": "按冬季干燥、湿化设置与监测计划三步管理，冬季一冬一账睡得安稳",
+  "tier": "quality",
+  "source_batch": "biz-P40m"
  }
 ]
