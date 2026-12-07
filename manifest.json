@@ -305722,5 +305722,59 @@
   "description": "学习建档使用策略法：资料分类+学期归档+找不回算例。可执行操作路径+精确金额算例+合规红线，一次见效。",
   "tier": "quality",
   "source_batch": "biz-P41l"
+ },
+ {
+  "slug": "fangchan-guohu-qishui-jisuan-fa",
+  "category": "career",
+  "name": "房产过户契税计算法",
+  "description": "首套二套税率+满五唯一减免+过户税费精确算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P41m"
+ },
+ {
+  "slug": "gongjijin-daikuan-edu-celue-fa",
+  "category": "career",
+  "name": "公积金贷款额度策略法",
+  "description": "缴存基数+贷款上限+月供算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P41m"
+ },
+ {
+  "slug": "ershofang-yanshou-hongxian-fa",
+  "category": "career",
+  "name": "二手房验房红线法",
+  "description": "渗水检查+产权核验+维修基金算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P41m"
+ },
+ {
+  "slug": "xuequfang-bijia-juece-celue-fa",
+  "category": "career",
+  "name": "学区房比价决策策略法",
+  "description": "学位占用+溢价临界+踩坑算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P41m"
+ },
+ {
+  "slug": "ershoufang-quanzheng-chaqu-hongxian-fa",
+  "category": "career",
+  "name": "二手房产权查册红线法",
+  "description": "抵押查封+共有人+毁约算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P41m"
+ },
+ {
+  "slug": "fangchan-jiaoyi-liucheng-jiandu-fa",
+  "category": "career",
+  "name": "房产交易流程监督法",
+  "description": "资金监管+过户节点+违约算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P41m"
  }
 ]
