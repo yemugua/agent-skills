@@ -300775,5 +300775,59 @@
   "description": "孩子压岁钱教育规则——保管方式+财商引导+挪用边界算例",
   "tier": "quality",
   "source_batch": "biz-P38k"
+ },
+ {
+  "slug": "dong-ji-san-ming-bao-yang",
+  "category": "home",
+  "name": "冬季家庭三明治机保养",
+  "description": "冬季三明治机三步自查：整机断电自查+烤盘除垢养护+机身缝隙清洁，除垢剂12元+软毛刷6元+换烤盘55元+抹布5元=78元，一次保养管一冬。",
+  "source_batch": "biz-P33x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-san-ming-yu-ce-yue",
+  "category": "home",
+  "name": "家庭三明治机与预算",
+  "description": "家庭三明治机预算两本账：每周早餐用品预算35元×12周=420元，加改造花费定时器25元+加长电源线18元+收纳架30元=73元，合计493元管一冬。",
+  "source_batch": "biz-P33x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-san-ming-yu-ce-yue",
+  "category": "home",
+  "name": "冬季三明治机与预算",
+  "description": "冬季三明治机改造预算：防烫罩22元+加长线16元+理线槽9元=47元配件，请电工上门检查线路60元，合计107元一次到位。",
+  "source_batch": "biz-P33x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "san-ming-yu-yu-ce-yue",
+  "category": "home",
+  "name": "三明治机燃用与预算",
+  "description": "三明治机燃用三件事：保养换盘48元+清洁10元=58元，冬季每天2次×5分钟×90天约12度电×0.55元=6.6元，合计64.6元管一冬。",
+  "source_batch": "biz-P33x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-san-ming-an-quan",
+  "category": "home",
+  "name": "家庭三明治机安全",
+  "description": "家庭三明治机安全三件套：防烫手套15元+隔热垫12元+漏电保护插座39元=66元，防烫自查+报警识别一次配齐，孩子在家也放心。",
+  "source_batch": "biz-P33x",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-san-ming-yu-yu-ce",
+  "category": "home",
+  "name": "冬季三明治机与燃用",
+  "description": "冬季三明治机改造与用电：改造材料85元+电工上门50元=135元，冬季两月电费8.25元×2=16.5元，合计151.5元，缴费报装一次办妥。",
+  "source_batch": "biz-P33x",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
