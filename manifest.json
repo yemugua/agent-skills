@@ -301530,5 +301530,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P38t"
+ },
+ {
+  "slug": "dong-ji-tou-ying-xuan-xuan-yu-bijia",
+  "category": "home",
+  "name": "冬季投影仪选购与比价",
+  "description": "按流明档、分辨率、投射比三件事选投影仪，含白天拉帘算例与比价话术",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38u"
+ },
+ {
+  "slug": "tou-ying-jia-zhuang-yu-an-quan",
+  "category": "home",
+  "name": "投影仪安装与安全",
+  "description": "吊装承重、散热间距与走线安全清单，含打孔承重与线材算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38u"
+ },
+ {
+  "slug": "tou-ying-mu-bu-xuan-xuan",
+  "category": "home",
+  "name": "投影幕布选购",
+  "description": "按观看距离选尺寸、按遮光条件选材质，含白墙替代算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38u"
+ },
+ {
+  "slug": "tou-ying-yu-ce-yue-yu-shi-yong",
+  "category": "home",
+  "name": "投影仪预算与使用",
+  "description": "整机之外幕布音响电费都要进账，含三档套餐拆解与电费算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38u"
+ },
+ {
+  "slug": "tou-ying-deng-yuan-yu-pei-jian",
+  "category": "home",
+  "name": "投影仪光源与配件",
+  "description": "灯泡与LED寿命摊销每小时成本对比，含更换成本算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38u"
+ },
+ {
+  "slug": "dong-ji-tou-ying-yu-ce-yue",
+  "category": "home",
+  "name": "冬季投影预算",
+  "description": "整机幕布遮光音响套餐组合总账，含冬季观影日算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38u"
  }
 ]
