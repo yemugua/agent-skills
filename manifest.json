@@ -307912,5 +307912,59 @@
   "source_batch": "biz-P41ao",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "jing-hua-qi-xuan-gou-yu-bijia",
+  "category": "health",
+  "name": "宠物空气净化器选购与比价",
+  "description": "宠物空气净化器怎么选：CADR、滤芯、噪音、宠物毛发过滤、除臭，教你按宠物数量挑对型号，避免买错闲置或除不掉毛。",
+  "source_batch": "biz-P41ap",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jing-hua-qi-shi-yong-yu-jia-zao",
+  "category": "health",
+  "name": "宠物空气净化器使用与加装",
+  "description": "宠物空气净化器怎么用才除毛除臭：位置摆放、滤芯管理、宠物适应、噪音控制，教你规范使用不扰民不异味。",
+  "source_batch": "biz-P41ap",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jing-hua-qi-yu-ce-yue",
+  "category": "health",
+  "name": "宠物空气净化器预算与组合方案",
+  "description": "宠物空气净化器怎么配预算：整机、滤芯、遥控器、延保分项算账，单宠/多宠/过敏三档组合方案，教你不花冤枉钱。",
+  "source_batch": "biz-P41ap",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jing-hua-qi-an-quan-yu-wu-yi",
+  "category": "health",
+  "name": "宠物空气净化器安全与异响排查",
+  "description": "宠物空气净化器常见问题排查：CADR 衰减、滤芯异味、异响、不出风，教你自查小问题，安全使用不漏电。",
+  "source_batch": "biz-P41ap",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jing-hua-qi-pei-jian-yu-pei-huan",
+  "category": "health",
+  "name": "宠物空气净化器配件与滤芯维护",
+  "description": "宠物空气净化器滤芯怎么选怎么换：初效、HEPA、活性炭、风扇，教你按宠物数量配滤芯定期维护，年成本可控。",
+  "source_batch": "biz-P41ap",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-jing-hua-qi-yu-ce-yue",
+  "category": "health",
+  "name": "冬季宠物空气净化器使用与预算",
+  "description": "冬天宠物空气净化器使用注意：门窗紧闭毛絮飘多、暖气干燥、年末过敏高发，教你冬季净化安排和预算规划。",
+  "source_batch": "biz-P41ap",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
