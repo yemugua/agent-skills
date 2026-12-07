@@ -303598,5 +303598,53 @@
   "description": "键盘鼠标首验验收法：键位测试+连击检测+退换窗口算例",
   "tier": "quality",
   "source_batch": "biz-P40a"
+ },
+ {
+  "slug": "liugan-jiakojian-shiyong-guizhe-fa",
+  "category": "health",
+  "name": "流感奥司他韦使用规则法",
+  "description": "流感奥司他韦使用规则法：48小时窗+剂量分级+误服代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P40b"
+ },
+ {
+  "slug": "kanmao-yao-zucheng-shibie-fa",
+  "category": "health",
+  "name": "感冒药成分识别法",
+  "description": "感冒药成分识别法：复方成分叠加+重复用药+肝损伤代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P40b"
+ },
+ {
+  "slug": "tuishao-yaowu-jianqie-shiyong-hongxian-fa",
+  "category": "health",
+  "name": "退烧药交替使用红线法",
+  "description": "退烧药交替使用红线法：交替间隔+剂量体重换算+过量就医算例",
+  "tier": "quality",
+  "source_batch": "biz-P40b"
+ },
+ {
+  "slug": "kezhou-huli-jiating-celue-fa",
+  "category": "health",
+  "name": "咳嗽家庭护理策略法",
+  "description": "咳嗽家庭护理策略法：干湿咳分辨+就医信号+迁延代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P40b"
+ },
+ {
+  "slug": "bisai-huli-shiyong-fa",
+  "category": "health",
+  "name": "鼻塞护理实用法",
+  "description": "鼻塞护理实用法：海盐水使用+擤鼻手法+中耳炎风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P40b"
+ },
+ {
+  "slug": "kangshengsu-lanyong-hongxian-fa",
+  "category": "health",
+  "name": "抗生素滥用红线法",
+  "description": "抗生素滥用红线法：细菌/病毒判别+剩药保存+耐药代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P40b"
  }
 ]
