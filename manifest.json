@@ -300355,5 +300355,59 @@
   "source_batch": "biz-P33s",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-yang-sheng-bao-yang",
+  "category": "home",
+  "name": "冬季家庭养生壶保养",
+  "description": "冬季养生壶保养自查：玻璃胆加热盘除垢+电源线检查+底座触点自查，柠檬酸22元+硅胶刷14元+密封圈9元=45元，一次保养管一冬。",
+  "source_batch": "biz-P33t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-yang-sheng-yu-ce-yue",
+  "category": "home",
+  "name": "家庭养生壶与预算",
+  "description": "家庭养生壶用品预算：滤芯70元+花茶包40元+茶方料50元+除垢剂22元+密封圈9元=191元，台面收纳改造70元，合计261元，一次规划管半年。",
+  "source_batch": "biz-P33t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-yang-sheng-yu-ce-yue",
+  "category": "home",
+  "name": "冬季养生壶与预算",
+  "description": "冬季养生壶改造预算：温控配件120元+底座防滑垫45元+除垢耗材36元+人工85元=286元，封顶320元，改造前先自检三项再动工。",
+  "source_batch": "biz-P33t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yang-sheng-yu-yu-ce-yue",
+  "category": "home",
+  "name": "养生壶燃用与预算",
+  "description": "养生壶燃用成本账：年除垢剂154元+冬季电费约60元+滤芯210元=424元/年，月均约35元，保养频次决定燃用成本。",
+  "source_batch": "biz-P33t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-yang-sheng-an-quan",
+  "category": "home",
+  "name": "家庭养生壶安全",
+  "description": "家庭养生壶安全自查：干烧保护测试+漏电保护插头39元+温度保险丝16元+干烧报警器24元+防滑底座12元=91元，安全改造一次到位。",
+  "source_batch": "biz-P33t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-yang-sheng-yu-yu-ce",
+  "category": "home",
+  "name": "冬季养生壶与燃用",
+  "description": "冬季养生壶改造+缴费+报装：电路改造150元+线材40元+报装工料费35元=225元，改造前先确认回路再报装。",
+  "source_batch": "biz-P33t",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
