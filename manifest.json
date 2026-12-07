@@ -301027,5 +301027,59 @@
   "source_batch": "biz-P33y",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-da-dan-bao-yang",
+  "category": "home",
+  "name": "冬季家庭电动打蛋器保养",
+  "description": "冬季打蛋器按自查清单保养：打蛋头自查 0 元，换头 28 元/对，低于整机换新 129 元省 101 元。",
+  "source_batch": "biz-P33z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-da-dan-yu-ce-yue",
+  "category": "home",
+  "name": "家庭打蛋器与预算",
+  "description": "家庭打蛋器用品预算表：食材 93 元/月 + 配件 37 元 + 理线改造 21 元，首月合计 142 元一次配齐。",
+  "source_batch": "biz-P33z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-da-dan-yu-ce-yue",
+  "category": "home",
+  "name": "冬季打蛋器与预算",
+  "description": "冬季打蛋器改造预算：改造材料 32 元 + 打蛋头配件 34 元 + 人工 45 元，合计 105 元一次到位。",
+  "source_batch": "biz-P33z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "da-dan-yu-yu-ce-yue",
+  "category": "home",
+  "name": "打蛋器燃用与预算",
+  "description": "打蛋器保养换头与能耗：换头 28 元 + 半年电费 6.75 元合计 34.75 元，能耗自查一次即见效。",
+  "source_batch": "biz-P33z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-da-dan-an-quan",
+  "category": "home",
+  "name": "家庭打蛋器安全",
+  "description": "打蛋器安全自查：护目镜 15 元 + 售后检测 40 元合计 55 元，低于整机换新 129 元，防割报警一次即见效。",
+  "source_batch": "biz-P33z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-da-dan-yu-yu-ce",
+  "category": "home",
+  "name": "冬季打蛋器与燃用",
+  "description": "打蛋器改造缴费报装：改造材料 38 元 + 人工 55 元合计 93 元，报装申请免费，按 41%/59% 拆分缴费。",
+  "source_batch": "biz-P33z",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
