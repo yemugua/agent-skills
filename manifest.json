@@ -303701,7 +303701,7 @@
   "name": "血压计选购与比价",
   "description": "按臂式/腕式、认证与记忆组数三把尺子给家用血压计比价，教你算清臂式与腕式的价差与认证核验成本，一次选对不返工。",
   "tier": "quality",
-  "source_batch": "biz-P40d"
+  "source_batch": "biz-P40e"
  },
  {
   "slug": "xue-ya-yi-shi-yong-yu-jian-du",
@@ -303709,7 +303709,7 @@
   "name": "血压计使用与测量",
   "description": "用「测量规范+体位+频次」三步规范家用血压测量，教你按静坐五分钟、坐位平臂、隔日复测的口径测出可信读数，一次测对整冬不返工。",
   "tier": "quality",
-  "source_batch": "biz-P40d"
+  "source_batch": "biz-P40e"
  },
  {
   "slug": "xue-ya-yi-jiao-zhun-yu-wu-yi",
@@ -303717,7 +303717,7 @@
   "name": "血压计校准与误差",
   "description": "用「水银柱对照+校准周期+误差范围」三招给家用血压计做校准自查，教你按误差范围判断该不该送检，一次校准全年安心。",
   "tier": "quality",
-  "source_batch": "biz-P40d"
+  "source_batch": "biz-P40e"
  },
  {
   "slug": "xue-ya-yi-yu-ce-yue",
@@ -303725,7 +303725,7 @@
   "name": "血压计预算",
   "description": "用「整机+校验+多用户账」三张表给家用血压计做整年预算，教你按人数配机器、按年摊校验费，一次算清总账不超支。",
   "tier": "quality",
-  "source_batch": "biz-P40d"
+  "source_batch": "biz-P40e"
  },
  {
   "slug": "xue-ya-yi-shu-ju-guan-li",
@@ -303733,13 +303733,109 @@
   "name": "血压计数据管理",
   "description": "用「APP 同步+记录模板+趋势」三步管理家用血压数据，教你用记录模板算趋势、异常早发现，一次管好整冬记录。",
   "tier": "quality",
-  "source_batch": "biz-P40d"
+  "source_batch": "biz-P40e"
  },
  {
   "slug": "dong-ji-xue-ya-guan-li-yu-ce-yue",
   "category": "health",
   "name": "冬季血压管理与预算",
   "description": "用「冬季波动+监测计划+就医指征」三步管理冬季家庭血压，教你按降温波动加测、按指征就医，一次管好整个寒冬。",
+  "tier": "quality",
+  "source_batch": "biz-P40e"
+ },
+ {
+  "slug": "qiuzhi-qudao-zuhe-shiyong-celue-fa",
+  "category": "career",
+  "name": "求职渠道组合实用策略法",
+  "description": "求职网站、内推、猎头三渠道的占比配比与投递节奏，含时间浪费算例，一次排期即可见效",
+  "tier": "quality",
+  "source_batch": "biz-P40c"
+ },
+ {
+  "slug": "mianshi-biyue-huitui-huashu-fa",
+  "category": "career",
+  "name": "面试必备回退话术法",
+  "description": "压力题与薪资预期题的回退话术模板，含答错翻车代价算例，临场可直接套用",
+  "tier": "quality",
+  "source_batch": "biz-P40c"
+ },
+ {
+  "slug": "xinchou-tanpan-qujian-shengshi-fa",
+  "category": "career",
+  "name": "薪酬谈判区间省时法",
+  "description": "offer 谈薪的区间设定、福利折算成现金的方法与让步代价算例，一轮谈完不拉锯",
+  "tier": "quality",
+  "source_batch": "biz-P40c"
+ },
+ {
+  "slug": "laodong-hetong-tiaokuanshengcha-fa",
+  "category": "career",
+  "name": "劳动合同条款省查法",
+  "description": "签劳动合同前 10 分钟查关键条款、违约金与漏签风险的方法，含漏签赔偿算例",
+  "tier": "quality",
+  "source_batch": "biz-P40c"
+ },
+ {
+  "slug": "lixiang-bijiao-juece-fa",
+  "category": "career",
+  "name": "离乡比较决策法",
+  "description": "两份 offer 或去留选择时用城市生活成本、通勤时长与安居代价做量化比较的决策法",
+  "tier": "quality",
+  "source_batch": "biz-P40c"
+ },
+ {
+  "slug": "ruyao-banli-shijian-xiaolv-fa",
+  "category": "career",
+  "name": "入职办理时间效率法",
+  "description": "入职材料清单、社保衔接与断缴代价算例，一天办完不返工不断缴",
+  "tier": "quality",
+  "source_batch": "biz-P40c"
+ },
+ {
+  "slug": "tianzige-lianzi-shiyong-guizhe-fa",
+  "category": "family",
+  "name": "田字格练字使用规则法",
+  "description": "字帖选购+每日字量+报班费用算例，用田字格规范小学生练字流程与成本对照",
+  "tier": "quality",
+  "source_batch": "biz-P40d"
+ },
+ {
+  "slug": "yingbi-shuxie-jiegou-lianxi-fa",
+  "category": "family",
+  "name": "硬笔书写结构练习法",
+  "description": "笔画顺序+间架结构+返工代价算例，居家纠正小学生写字歪斜的具体步骤",
+  "tier": "quality",
+  "source_batch": "biz-P40d"
+ },
+ {
+  "slug": "kousuan-sudu-dabiao-jihua-fa",
+  "category": "family",
+  "name": "口算速度达标计划法",
+  "description": "分级题量+每日10分钟+教辅费算例，居家把小学生口算提到达标线以上的执行方案",
+  "tier": "quality",
+  "source_batch": "biz-P40d"
+ },
+ {
+  "slug": "pinyin-gonggu-youxi-celue-fa",
+  "category": "family",
+  "name": "拼音巩固游戏策略法",
+  "description": "游戏化练习+难点清零+补课费用算例，一年级拼音薄弱期居家追赶方案",
+  "tier": "quality",
+  "source_batch": "biz-P40d"
+ },
+ {
+  "slug": "zuowen-suxie-mulu-fa",
+  "category": "family",
+  "name": "作文速写积累法",
+  "description": "素材库+段落模板+报班代价算例，居家帮小学生建立作文素材与段落套路",
+  "tier": "quality",
+  "source_batch": "biz-P40d"
+ },
+ {
+  "slug": "shuxue-yuti-jie-ti-celue-fa",
+  "category": "family",
+  "name": "数学应用题解题策略法",
+  "description": "审题步骤+错题归因+辅导费算例，居家教会小学生拆解应用题的固定流程",
   "tier": "quality",
   "source_batch": "biz-P40d"
  }

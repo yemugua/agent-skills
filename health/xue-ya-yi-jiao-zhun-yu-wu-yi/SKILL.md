@@ -1,7 +1,7 @@
 ---
 name: 血压计校准与误差
 description: 用「水银柱对照+校准周期+误差范围」三招给家用血压计做校准自查，教你按误差范围判断该不该送检，一次校准全年安心。
-source_batch: biz-P40d
+source_batch: biz-P40e
 tier: quality
 version: 2.0.0
 ---

@@ -1,7 +1,7 @@
 ---
 name: 血压计数据管理
 description: 用「APP 同步+记录模板+趋势」三步管理家用血压数据，教你用记录模板算趋势、异常早发现，一次管好整冬记录。
-source_batch: biz-P40d
+source_batch: biz-P40e
 tier: quality
 version: 2.0.0
 ---
