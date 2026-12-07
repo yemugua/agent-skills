@@ -307858,5 +307858,59 @@
   "source_batch": "biz-P41an",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "si-shi-pen-xuan-gou-yu-bijia",
+  "category": "health",
+  "name": "宠物智能猫砂盆选购与比价",
+  "description": "宠物智能猫砂盆怎么选：自动清洁方式、容量、除臭、噪音、安全，教你按猫咪数量挑对型号，避免买错闲置或卡猫。",
+  "source_batch": "biz-P41ao",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "si-shi-pen-shi-yong-yu-jia-zao",
+  "category": "health",
+  "name": "宠物智能猫砂盆使用与加装",
+  "description": "宠物智能猫砂盆怎么用才不卡猫：猫砂适配、位置放置、加装引导、清洁频率，教你规范使用不卡猫不异味。",
+  "source_batch": "biz-P41ao",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "si-shi-pen-yu-ce-yue",
+  "category": "health",
+  "name": "宠物智能猫砂盆预算与组合方案",
+  "description": "宠物智能猫砂盆怎么配预算：整机、除臭滤芯、清洁剂、延保分项算账，单猫/多猫/异味三档组合方案，教你不花冤枉钱。",
+  "source_batch": "biz-P41ao",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "si-shi-pen-an-quan-yu-wu-yi",
+  "category": "health",
+  "name": "宠物智能猫砂盆安全与异响排查",
+  "description": "宠物智能猫砂盆常见问题排查：卡猫、除臭失效、异响、不清洁，教你自查小问题，安全使用不伤猫。",
+  "source_batch": "biz-P41ao",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "si-shi-pen-pei-jian-yu-pei-huan",
+  "category": "health",
+  "name": "宠物智能猫砂盆配件与耗材维护",
+  "description": "宠物智能猫砂盆配件怎么选怎么养：除臭滤芯、清洁剂、猫砂、滚筒，教你按猫咪数量配配件定期维护，年成本可控。",
+  "source_batch": "biz-P41ao",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-si-shi-pen-yu-ce-yue",
+  "category": "health",
+  "name": "冬季宠物智能猫砂盆使用与预算",
+  "description": "冬天猫砂盆使用注意：低温电机异响、猫砂冻硬、通风除臭变化、年末清洁高峰，教你冬季猫砂安排和预算规划。",
+  "source_batch": "biz-P41ao",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
