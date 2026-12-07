@@ -303989,7 +303989,7 @@
   "name": "制氧机选购与比价",
   "description": "用「流量档+噪声+认证」三关筛制氧机，把整机价和耗材年账一起比，算出三年总成本再下单。",
   "tier": "quality",
-  "source_batch": "biz-P40h"
+  "source_batch": "biz-P40i"
  },
  {
   "slug": "zhi-yang-ji-shi-yong-yu-an-yang",
@@ -303997,7 +303997,7 @@
   "name": "制氧机使用与氧疗",
   "description": "用「医嘱流量+鼻氧管+湿化」三步把氧疗用对，先算清一年耗材要花多少钱，再按规范接氧少走弯路。",
   "tier": "quality",
-  "source_batch": "biz-P40h"
+  "source_batch": "biz-P40i"
  },
  {
   "slug": "zhi-yang-ji-bao-yang-yu-pei-jian",
@@ -304005,7 +304005,7 @@
   "name": "制氧机保养与配件",
   "description": "用「滤芯+湿化瓶+管路消毒」三步保养制氧机，先算清一年配件要花多少钱，再按周期自查不积垢。",
   "tier": "quality",
-  "source_batch": "biz-P40h"
+  "source_batch": "biz-P40i"
  },
  {
   "slug": "zhi-yang-ji-an-quan-yu-yi-yi",
@@ -304013,7 +304013,7 @@
   "name": "制氧机安全与医嘱",
   "description": "用「氧疗医嘱+防火+报警」三关把制氧机用得安全，先算清违规代价，再按医嘱和报警规范自查。",
   "tier": "quality",
-  "source_batch": "biz-P40h"
+  "source_batch": "biz-P40i"
  },
  {
   "slug": "zhi-yang-ji-yu-ce-yue",
@@ -304021,7 +304021,7 @@
   "name": "制氧机预算",
   "description": "用「整机+耗材年账」两本账算清制氧机花销，先算三年总成本再决定买几升档，一次算明白不超标。",
   "tier": "quality",
-  "source_batch": "biz-P40h"
+  "source_batch": "biz-P40i"
  },
  {
   "slug": "dong-ji-yang-liao-yu-ce-yue",
@@ -304029,7 +304029,7 @@
   "name": "冬季氧疗与预算",
   "description": "用「冬季呼吸道+氧疗计划+就医」三步把冬天氧疗管住，先算清冬季多花的钱，再把该花的钱花在刀刃上。",
   "tier": "quality",
-  "source_batch": "biz-P40h"
+  "source_batch": "biz-P40i"
  },
  {
   "slug": "xiangqin-chubian-pinggu-celue-fa",

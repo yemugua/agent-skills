@@ -1,7 +1,7 @@
 ---
 name: 制氧机保养与配件
 description: 用「滤芯+湿化瓶+管路消毒」三步保养制氧机，先算清一年配件要花多少钱，再按周期自查不积垢。
-source_batch: biz-P40h
+source_batch: biz-P40i
 tier: quality
 version: 2.0.0
 ---

@@ -1,7 +1,7 @@
 ---
 name: 制氧机安全与医嘱
 description: 用「氧疗医嘱+防火+报警」三关把制氧机用得安全，先算清违规代价，再按医嘱和报警规范自查。
-source_batch: biz-P40h
+source_batch: biz-P40i
 tier: quality
 version: 2.0.0
 ---

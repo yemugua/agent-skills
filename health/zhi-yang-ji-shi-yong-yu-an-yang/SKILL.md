@@ -1,7 +1,7 @@
 ---
 name: 制氧机使用与氧疗
 description: 用「医嘱流量+鼻氧管+湿化」三步把氧疗用对，先算清一年耗材要花多少钱，再按规范接氧少走弯路。
-source_batch: biz-P40h
+source_batch: biz-P40i
 tier: quality
 version: 2.0.0
 ---

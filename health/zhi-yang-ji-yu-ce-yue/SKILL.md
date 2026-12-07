@@ -1,7 +1,7 @@
 ---
 name: 制氧机预算
 description: 用「整机+耗材年账」两本账算清制氧机花销，先算三年总成本再决定买几升档，一次算明白不超标。
-source_batch: biz-P40h
+source_batch: biz-P40i
 tier: quality
 version: 2.0.0
 ---

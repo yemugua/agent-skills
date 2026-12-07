@@ -1,7 +1,7 @@
 ---
 name: 冬季氧疗与预算
 description: 用「冬季呼吸道+氧疗计划+就医」三步把冬天氧疗管住，先算清冬季多花的钱，再把该花的钱花在刀刃上。
-source_batch: biz-P40h
+source_batch: biz-P40i
 tier: quality
 version: 2.0.0
 ---

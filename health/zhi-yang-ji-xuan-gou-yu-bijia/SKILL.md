@@ -1,7 +1,7 @@
 ---
 name: 制氧机选购与比价
 description: 用「流量档+噪声+认证」三关筛制氧机，把整机价和耗材年账一起比，算出三年总成本再下单。
-source_batch: biz-P40h
+source_batch: biz-P40i
 tier: quality
 version: 2.0.0
 ---
