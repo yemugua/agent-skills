@@ -1,7 +1,7 @@
 ---
 name: 门锁安全与使用
 description: 临时密码按次生成、防胁迫指纹、报警联动，教你锁住家门不锁住自己。
-source_batch: biz-P34e
+source_batch: biz-P38q
 tier: quality
 version: 2.0.0
 ---

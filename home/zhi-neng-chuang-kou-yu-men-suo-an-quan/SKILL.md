@@ -1,7 +1,7 @@
 ---
 name: 智能窗与门锁安全
 description: 窗磁传感器布防、离家布防联动，教你冬天门窗安全不留盲区。
-source_batch: biz-P34e
+source_batch: biz-P38q
 tier: quality
 version: 2.0.0
 ---
