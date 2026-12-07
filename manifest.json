@@ -301986,5 +301986,59 @@
   "description": "长途检查项+应急包清单+抛锚代价算例",
   "tier": "quality",
   "source_batch": "biz-P38z"
+ },
+ {
+  "slug": "haizi-zuoye-pei-du-ce-lue",
+  "category": "family",
+  "name": "孩子作业陪读策略",
+  "description": "学龄家长作业陪读边界、情绪降温流程与鸡飞狗跳时间成本算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P39a"
+ },
+ {
+  "slug": "kehou-fudaoban-bijia-xuangou",
+  "category": "family",
+  "name": "课后辅导班比价选购",
+  "description": "课后辅导班课时单价换算、师资资质核验与退费条款算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P39a"
+ },
+ {
+  "slug": "jiazhang-hui-qian-goutong-zhunbei",
+  "category": "family",
+  "name": "家长会前沟通准备",
+  "description": "家长会前提问清单、老师反馈整理表与会后跟进算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P39a"
+ },
+ {
+  "slug": "xingquban-tuike-tiaojian-guizhe",
+  "category": "family",
+  "name": "兴趣班退课条件规则",
+  "description": "兴趣班试课期、退费比例与课时结转的合同算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P39a"
+ },
+ {
+  "slug": "pingmu-shijian-fenling-hongxian",
+  "category": "family",
+  "name": "屏幕时间分龄红线",
+  "description": "儿童屏幕时间分龄上限、护眼设置清单与近视风险算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P39a"
+ },
+ {
+  "slug": "haizi-lingyongqian-zhoufa-guizhe",
+  "category": "family",
+  "name": "孩子零用钱周发规则",
+  "description": "孩子零用钱分龄金额、记账引导与预支规则的算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P39a"
  }
 ]
