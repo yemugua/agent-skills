@@ -307156,5 +307156,59 @@
   "source_batch": "biz-P41aa",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "shou-biao-xuan-gou-yu-bijia",
+  "category": "health",
+  "name": "智能手表选购与比价",
+  "description": "智能手表怎么选：健康监测、续航、生态、防水四维度对照，教你按需求挑对型号，避免为用不上的功能多花钱。",
+  "source_batch": "biz-P41ab",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shou-biao-shi-yong-yu-jian-kang",
+  "category": "health",
+  "name": "智能手表使用与健康管理",
+  "description": "智能手表拿到手怎么设置：心率监测、血氧、睡眠记录、久坐提醒，教你把数据用起来，真看懂自己的健康趋势。",
+  "source_batch": "biz-P41ab",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shou-biao-yu-ce-yue",
+  "category": "health",
+  "name": "智能手表预算与组合方案",
+  "description": "智能手表怎么配预算：整机、表带、延保、eSIM 卡分项算账，家庭/健康/运动三档组合方案，教你不花冤枉钱。",
+  "source_batch": "biz-P41ab",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shou-biao-an-quan-yu-wu-yi",
+  "category": "health",
+  "name": "智能手表安全与隐私设置",
+  "description": "智能手表隐私怎么设：支付安全、位置共享、应用权限、数据导出，教你把敏感数据锁好，陌生人碰不到你的健康信息。",
+  "source_batch": "biz-P41ab",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shou-biao-pei-jian-yu-pei-bao",
+  "category": "health",
+  "name": "智能手表配件与配表维护",
+  "description": "智能手表配件怎么选：表带材质、表壳保护、充电方式、表盘管理，教你配好戴得舒服、用得省心，延长机器寿命。",
+  "source_batch": "biz-P41ab",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-shou-biao-yu-ce-yue",
+  "category": "health",
+  "name": "冬季智能手表使用与预算",
+  "description": "冬天智能手表使用注意：低温续航、静电触屏、户外运动数据准确性、冬季健康监测，教你冬季用表安排和预算规划。",
+  "source_batch": "biz-P41ab",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
