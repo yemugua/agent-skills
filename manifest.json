@@ -306904,5 +306904,53 @@
   "description": "拼场分摊+闲时优惠+包场浪费算例，帮羽毛球玩家算清场地费怎么花最省，杜绝包场空转浪费",
   "tier": "quality",
   "source_batch": "biz-P42j"
+ },
+ {
+  "slug": "huoguo-shuan-cai-shijian-guizhe-fa",
+  "category": "home",
+  "name": "火锅涮菜时间规则法",
+  "description": "荤素分档+久煮嘌呤+口感翻车算例——火锅涮菜时间规则法，给可执行规则表、精确金额算例、可照抄模板与红线提醒，一次见效。",
+  "tier": "quality",
+  "source_batch": "biz-P42k"
+ },
+ {
+  "slug": "kongqizhaguo-shijian-celue-fa",
+  "category": "home",
+  "name": "空气炸锅时间策略法",
+  "description": "温度时间表+翻面节点+翻车浪费算例——空气炸锅时间策略法，给可执行规则表、精确金额算例、可照抄模板与红线提醒，一次见效。",
+  "tier": "quality",
+  "source_batch": "biz-P42k"
+ },
+ {
+  "slug": "malatang-xuancai-hongxian-fa",
+  "category": "home",
+  "name": "麻辣烫选菜红线法",
+  "description": "称重陷阱+荤素配比+超预算算例——麻辣烫选菜红线法，给可执行规则表、精确金额算例、可照抄模板与红线提醒，一次见效。",
+  "tier": "quality",
+  "source_batch": "biz-P42k"
+ },
+ {
+  "slug": "kaorou-yanzhi-shijian-liucheng-fa",
+  "category": "home",
+  "name": "烤肉腌制时间流程法",
+  "description": "腌料配比+时长分档+入味失败算例——烤肉腌制时间流程法，给可执行规则表、精确金额算例、可照抄模板与红线提醒，一次见效。",
+  "tier": "quality",
+  "source_batch": "biz-P42k"
+ },
+ {
+  "slug": "kaoxiang-wendu-hongxian-fa",
+  "category": "home",
+  "name": "烤箱温度红线法",
+  "description": "预热必要+上下火分档+烤糊浪费算例——烤箱温度红线法，给可执行规则表、精确金额算例、可照抄模板与红线提醒，一次见效。",
+  "tier": "quality",
+  "source_batch": "biz-P42k"
+ },
+ {
+  "slug": "baotang-shicai-dapei-celue-fa",
+  "category": "home",
+  "name": "煲汤食材搭配策略法",
+  "description": "焯水去腥+炖煮时长+翻车浪费算例——煲汤食材搭配策略法，给可执行规则表、精确金额算例、可照抄模板与红线提醒，一次见效。",
+  "tier": "quality",
+  "source_batch": "biz-P42k"
  }
 ]
