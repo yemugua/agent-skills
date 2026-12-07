@@ -300517,5 +300517,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P38i"
+ },
+ {
+  "slug": "dong-ji-dian-tao-bao-yang",
+  "category": "home",
+  "name": "冬季家庭电陶炉保养",
+  "description": "冬季电陶炉保养自查：微晶面板裂纹检查+锅底平整自查+机身散热孔清灰，面板清洁剂18元+超细纤维布10元+锅底防刮垫8元=36元，一次保养管一冬。",
+  "source_batch": "biz-P33u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-dian-tao-yu-ce-yue",
+  "category": "home",
+  "name": "家庭电陶炉与预算",
+  "description": "家庭电陶炉用品预算：主机299元+陶瓷锅89元+烤网45元+防烫手套19元=452元一套围炉煮茶装备，按人数分层加购，一次规划管两年。",
+  "source_batch": "biz-P33u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-dian-tao-yu-ce-yue",
+  "category": "home",
+  "name": "冬季电陶炉与预算",
+  "description": "冬季电陶炉改造预算：16A插座面板25元+明装线槽18元+定时插座39元+电工人工80元=162元，把煮茶位电路改造到能扛2000W炉具，改造一次管多年。",
+  "source_batch": "biz-P33u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dian-tao-yu-yu-ce-yue",
+  "category": "home",
+  "name": "电陶炉燃用与预算",
+  "description": "电陶炉燃用自查：面板焦渍除垢+锅底检查+档位能耗核算，除垢剂15元+柠檬酸8元=23元，1800W档煮茶40分钟约1.2度电≈0.72元，用得明白省得清楚。",
+  "source_batch": "biz-P33u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-dian-tao-an-quan",
+  "category": "home",
+  "name": "家庭电陶炉安全",
+  "description": "家庭电陶炉安全自查：漏电保护检查+防烫装备+报警配置，防烫手套19元+隔热垫12元+独立烟感35元=66元，把烫伤与过热点一次管到位。",
+  "source_batch": "biz-P33u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-dian-tao-yu-yu-ce",
+  "category": "home",
+  "name": "冬季电陶炉与燃用",
+  "description": "冬季电陶炉燃用台账：改造到位后按度数缴费，1800W煮茶1小时×10天=18度电≈9.9元/月，新增大功率需求走供电局报装增容，别私拉乱接。",
+  "source_batch": "biz-P33u",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
