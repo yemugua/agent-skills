@@ -301380,5 +301380,53 @@
   "description": "公共区域费用分摊+卫生值日+纠纷止损算例（biz-P38r 精品技能）",
   "tier": "quality",
   "source_batch": "biz-P38r"
+ },
+ {
+  "slug": "zhi-neng-liang-yi-jia-xuan-xuan",
+  "category": "home",
+  "name": "智能晾衣架选购",
+  "description": "升降行程+照明+烘干功能档三要素核验、价位档算账，教你冬天阴雨天挑一台晾得干、够得着的晾衣架。",
+  "tier": "quality",
+  "source_batch": "biz-P38t"
+ },
+ {
+  "slug": "zhi-neng-liang-yi-jia-shi-yong",
+  "category": "home",
+  "name": "智能晾衣架使用",
+  "description": "遥控/语音操作、风干模式节能、安全承重自查，教你把晾衣架用到不坏、不费电、不塌杆。",
+  "tier": "quality",
+  "source_batch": "biz-P38t"
+ },
+ {
+  "slug": "sao-di-ji-xuan-xuan-yu-bi-jia",
+  "category": "home",
+  "name": "扫地机器人选购与比价",
+  "description": "吸力档+避障方案+基站类型三要素核验、价位档算账，教你冬天挑一台扫得净、撞不坏、不折腾的机器人。",
+  "tier": "quality",
+  "source_batch": "biz-P38t"
+ },
+ {
+  "slug": "zhi-neng-sao-di-ji-bi-zhu-jing",
+  "category": "home",
+  "name": "扫地机器人避障与自洁",
+  "description": "传感器类型+自清洁+耗材三组自查，教你把扫地机从撞来撞去调成绕着走，基站不臭、耗材不贵。",
+  "tier": "quality",
+  "source_batch": "biz-P38t"
+ },
+ {
+  "slug": "zhi-neng-liang-yi-jia-yu-ce-yue",
+  "category": "home",
+  "name": "智能晾衣架预算",
+  "description": "安装费+功能组合账两笔账算清，教你冬天晾衣预算花在刀刃上，不为用不上的功能付费。",
+  "tier": "quality",
+  "source_batch": "biz-P38t"
+ },
+ {
+  "slug": "sao-di-ji-yu-ce-yue-yu-pei-jian",
+  "category": "home",
+  "name": "扫地机器人预算与配件",
+  "description": "整机+耗材年账两笔账算清，教你把扫地机预算算到月，配件钱不花冤枉、不买杂牌。",
+  "tier": "quality",
+  "source_batch": "biz-P38t"
  }
 ]
