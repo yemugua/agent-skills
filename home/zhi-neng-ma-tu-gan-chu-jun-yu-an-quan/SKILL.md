@@ -1,7 +1,7 @@
 ---
 name: 智能马桶盖除菌与安全
 description: 按紫外线、电解水与漏电保护三件事自查，教你核验除菌口径并守住用电安全。
-source_batch: biz-P39h
+source_batch: biz-P39i
 tier: quality
 version: 2.0.0
 ---

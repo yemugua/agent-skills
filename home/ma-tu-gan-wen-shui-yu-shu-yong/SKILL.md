@@ -1,7 +1,7 @@
 ---
 name: 马桶盖水温与用水
 description: 按即热/储热、功率与水费三件事算账，教你自查水温与用水量不花冤枉钱。
-source_batch: biz-P39h
+source_batch: biz-P39i
 tier: quality
 version: 2.0.0
 ---

@@ -302336,13 +302336,67 @@
  "source_batch": "biz-P39g"
 },
 {
+ "slug": "yake-shike-bijia-xuangou-fa",
+ "category": "health",
+ "name": "牙科诊所比价选购法",
+ "description": "项目单价+医保覆盖+跨店差价算例，教你横向比价牙科诊所，避免被报价单刺客收割",
+ "tier": "quality",
+ "version": "2.0.0",
+ "source_batch": "biz-P39h"
+},
+{
+ "slug": "yayin-chuxue-chuli-hongxian",
+ "category": "health",
+ "name": "牙龈出血处理红线",
+ "description": "出血分级+洁牙时机+延误就医算例，分清刷牙出血是先换牙刷还是先挂口腔科",
+ "tier": "quality",
+ "version": "2.0.0",
+ "source_batch": "biz-P39h"
+},
+{
+ "slug": "erke-shuaya-jianshi-fa",
+ "category": "health",
+ "name": "儿童刷牙监督法",
+ "description": "适龄牙刷+含氟量+龋齿治疗费用算例，家长每天 2 分钟监督，省下的是几千块补牙根管钱",
+ "tier": "quality",
+ "version": "2.0.0",
+ "source_batch": "biz-P39h"
+},
+{
+ "slug": "ya-jian-shuang-hua-chuli-fa",
+ "category": "health",
+ "name": "牙缝清理处理法",
+ "description": "牙线使用+冲牙器选购+洗牙周期算例，牙缝清洁双工具组合，一年省出修复费",
+ "tier": "quality",
+ "version": "2.0.0",
+ "source_batch": "biz-P39h"
+},
+{
+ "slug": "laonian-ren-yake-songdong-hongxian",
+ "category": "health",
+ "name": "老年人牙科松动红线",
+ "description": "松动分级+保留/拔除代价+义齿算例，老人牙齿松动手把手判断是保是拔，算清每一档的钱",
+ "tier": "quality",
+ "version": "2.0.0",
+ "source_batch": "biz-P39h"
+},
+{
+ "slug": "yayin-anmo-celue-fa",
+ "category": "health",
+ "name": "牙龈按摩策略法",
+ "description": "按摩手法+敏感护理+复诊间隔算例，正确按摩促牙龈健康，算准复诊节奏不花冤枉钱",
+ "tier": "quality",
+ "version": "2.0.0",
+ "source_batch": "biz-P39h"
+},
+{
  "slug": "zhi-neng-ma-tu-gan-xuan-xuan-yu-bijia",
  "category": "home",
  "name": "智能马桶盖选购与比价",
  "description": "按功能档、坑距与加热方式三件事比价，教你用每功能点单价算清实付价并避开虚标参数。",
  "tier": "quality",
  "version": "2.0.0",
- "source_batch": "biz-P39h"
+ "source_batch": "biz-P39i"
 },
 {
  "slug": "zhi-neng-ma-tu-gan-jia-zhuang-yu-shi-yong",
@@ -302351,7 +302405,7 @@
  "description": "按电源预留、坑距测量与遥控三件事规范安装，教你自查电路与坑距避免返工。",
  "tier": "quality",
  "version": "2.0.0",
- "source_batch": "biz-P39h"
+ "source_batch": "biz-P39i"
 },
 {
  "slug": "zhi-neng-ma-tu-gan-yu-ce-yue",
@@ -302360,7 +302414,7 @@
  "description": "整机、安装与耗材三笔账一次算清，教你按三年总持有成本做冬季购置预算。",
  "tier": "quality",
  "version": "2.0.0",
- "source_batch": "biz-P39h"
+ "source_batch": "biz-P39i"
 },
 {
  "slug": "ma-tu-gan-wen-shui-yu-shu-yong",
@@ -302369,7 +302423,7 @@
  "description": "按即热/储热、功率与水费三件事算账，教你自查水温与用水量不花冤枉钱。",
  "tier": "quality",
  "version": "2.0.0",
- "source_batch": "biz-P39h"
+ "source_batch": "biz-P39i"
 },
 {
  "slug": "zhi-neng-ma-tu-gan-chu-jun-yu-an-quan",
@@ -302378,7 +302432,7 @@
  "description": "按紫外线、电解水与漏电保护三件事自查，教你核验除菌口径并守住用电安全。",
  "tier": "quality",
  "version": "2.0.0",
- "source_batch": "biz-P39h"
+ "source_batch": "biz-P39i"
 },
 {
  "slug": "ma-tu-gan-wu-yin-yu-wen-shi",
@@ -302387,6 +302441,6 @@
  "description": "按夜灯、静音与温控档三件事设置，教你夜间不刺眼、不吵人、温度刚刚好。",
  "tier": "quality",
  "version": "2.0.0",
- "source_batch": "biz-P39h"
+ "source_batch": "biz-P39i"
 }
 ]

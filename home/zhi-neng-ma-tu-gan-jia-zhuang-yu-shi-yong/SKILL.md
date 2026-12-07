@@ -1,7 +1,7 @@
 ---
 name: 智能马桶盖安装与使用
 description: 按电源预留、坑距测量与遥控三件事规范安装，教你自查电路与坑距避免返工。
-source_batch: biz-P39h
+source_batch: biz-P39i
 tier: quality
 version: 2.0.0
 ---
