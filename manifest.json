@@ -306808,5 +306808,53 @@
   "description": "客服话术+绑定业务拆解+降档折扣算例",
   "tier": "quality",
   "source_batch": "biz-P42h"
+ },
+ {
+  "slug": "xinnian-mubiao-fenjie-celue-fa",
+  "category": "career",
+  "name": "新年目标分解策略法",
+  "description": "SMART拆解+季度里程碑+落空算例，把年度愿望变成可执行可验收的计划",
+  "tier": "quality",
+  "source_batch": "biz-P42i"
+ },
+ {
+  "slug": "nianzhong-fupan-shuju-celue-fa",
+  "category": "career",
+  "name": "年终复盘数据策略法",
+  "description": "成果量化+差距归因+述职算例，用数据把一年的工作写成有说服力的年终复盘",
+  "tier": "quality",
+  "source_batch": "biz-P42i"
+ },
+ {
+  "slug": "xiguan-yangcheng-daka-guizhe-fa",
+  "category": "career",
+  "name": "习惯养成打卡规则法",
+  "description": "最小动作+中断重启+放弃算例，用规则而不是意志力把习惯维持住",
+  "tier": "quality",
+  "source_batch": "biz-P42i"
+ },
+ {
+  "slug": "yuedu-jihua-zhixing-celue-fa",
+  "category": "career",
+  "name": "月度计划执行策略法",
+  "description": "三件事原则+周检视+计划失效算例，让月计划真正跑满30天而不是跑满一周",
+  "tier": "quality",
+  "source_batch": "biz-P42i"
+ },
+ {
+  "slug": "richeng-kuaisu-jilu-liucheng-fa",
+  "category": "career",
+  "name": "日程快速记录流程法",
+  "description": "两分钟记录+晚间清空+遗忘损失算例，用最低成本把待办和灵感一个不漏地留住",
+  "tier": "quality",
+  "source_batch": "biz-P42i"
+ },
+ {
+  "slug": "yuedu-fupan-piancha-jiupian-hongxian-fa",
+  "category": "career",
+  "name": "月度复盘偏差纠偏红线法",
+  "description": "偏差归因+计划调整+连续落空算例，每月一次复盘把偏差修回来而不是攒到年底",
+  "tier": "quality",
+  "source_batch": "biz-P42i"
  }
 ]
