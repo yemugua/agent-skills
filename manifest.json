@@ -304798,5 +304798,53 @@
   "description": "按冬季坡道、辅具与出行计划三要素教家庭做无障碍出行规划，教用户用坡道自查清单和辅具预算把冬天出行风险算掉。",
   "tier": "quality",
   "source_batch": "biz-P40t"
+ },
+ {
+  "slug": "lianbu-celiang-shigong-celue-fa",
+  "category": "home",
+  "name": "帘布测量施工策略法",
+  "description": "窗帘帘布测量施工：幅宽折算、褶皱倍数、买多买少代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P40t"
+ },
+ {
+  "slug": "chuanglian-zhongyang-guizhe-fa",
+  "category": "home",
+  "name": "窗帘安装规则法",
+  "description": "窗帘安装规则：悬挂高度、离地距离与漏光算例",
+  "tier": "quality",
+  "source_batch": "biz-P40t"
+ },
+ {
+  "slug": "shalian-xidi-zhouqi-fa",
+  "category": "home",
+  "name": "纱帘清洗周期法",
+  "description": "纱帘清洗周期：材质分类、机洗袋、缩水代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P40t"
+ },
+ {
+  "slug": "baiyechuang-huichen-xuangou-hongxian-fa",
+  "category": "home",
+  "name": "百叶窗防尘选购红线法",
+  "description": "百叶窗防尘选购：叶片宽度、密封性、积尘代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P40t"
+ },
+ {
+  "slug": "dakonglian-anzhuang-guizhe-fa",
+  "category": "home",
+  "name": "打孔帘安装规则法",
+  "description": "打孔帘安装：间距计算、打孔器与偏位代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P40t"
+ },
+ {
+  "slug": "chuanglian-peijian-baoyang-liucheng-fa",
+  "category": "home",
+  "name": "窗帘配件保养流程法",
+  "description": "窗帘配件保养：挂钩更换、滑轮润滑、卡顿代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P40t"
  }
 ]
