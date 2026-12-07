@@ -305194,5 +305194,53 @@
   "description": "预热顺序+骤冷风险+开裂算例",
   "tier": "quality",
   "source_batch": "biz-P41a"
+ },
+ {
+  "slug": "zhuangxiu-baojia-duibi-celue-fa",
+  "category": "home",
+  "name": "装修报价对比策略法",
+  "description": "清包/半包/全包三模式成本拆解、增项识别清单与超支算例",
+  "tier": "quality",
+  "source_batch": "biz-P41b"
+ },
+ {
+  "slug": "cizhuan-shigao-xuangou-hongxian-fa",
+  "category": "home",
+  "name": "瓷砖损耗选购红线法",
+  "description": "瓷砖损耗率预留标准、退补货规则与买少算例",
+  "tier": "quality",
+  "source_batch": "biz-P41b"
+ },
+ {
+  "slug": "diaoding-gongyi-yanshou-guizhe-fa",
+  "category": "home",
+  "name": "吊顶工艺验收规则法",
+  "description": "轻钢龙骨间距标准、石膏板裂缝检查点与返工算例",
+  "tier": "quality",
+  "source_batch": "biz-P41b"
+ },
+ {
+  "slug": "weiyu-fangshui-yanshou-hongxian-fa",
+  "category": "home",
+  "name": "卫浴防水验收红线法",
+  "description": "闭水试验48小时标准、防水高度规范与渗漏代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P41b"
+ },
+ {
+  "slug": "zhuangxiu-gongqi-jiandu-liucheng-fa",
+  "category": "home",
+  "name": "装修工期监工流程法",
+  "description": "关键节点验收清单、工期延期条款与违约金算例",
+  "tier": "quality",
+  "source_batch": "biz-P41b"
+ },
+ {
+  "slug": "zhuangxiu-hetong-tiaokuan-hongxian-fa",
+  "category": "home",
+  "name": "装修合同条款红线法",
+  "description": "增项上限条款、付款比例红线与结算扯皮算例",
+  "tier": "quality",
+  "source_batch": "biz-P41b"
  }
 ]
