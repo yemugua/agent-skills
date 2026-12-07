@@ -302922,5 +302922,59 @@
   "description": "局部翻新+整体重刷+工费对比算例",
   "tier": "quality",
   "source_batch": "biz-P39r"
+ },
+ {
+  "slug": "luzhi-yuantiao-bijia-fa",
+  "category": "home",
+  "name": "绿植苗株比价法",
+  "description": "绿植苗株比价法：植株规格+搭售溢价+死株退换算例，含精确金额算例与可复制话术，家庭绿植养护避坑。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P39s"
+ },
+ {
+  "slug": "shinei-lvzhi-aiwei-paicha-celue",
+  "category": "home",
+  "name": "室内绿植萎蔫排查策略",
+  "description": "室内绿植萎蔫排查策略：黄叶分级+浇水诊断+换株成本算例，含精确金额算例与可复制话术，家庭绿植养护避坑。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P39s"
+ },
+ {
+  "slug": "hua-qi-xiufu-pan-duan-fa",
+  "category": "home",
+  "name": "花期修复判断法",
+  "description": "花期修复判断法：促花条件+修剪时机+空盆代价算例，含精确金额算例与可复制话术，家庭绿植养护避坑。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P39s"
+ },
+ {
+  "slug": "penzai-huantu-dingqi-guizhe",
+  "category": "home",
+  "name": "盆栽换土定期规则",
+  "description": "盆栽换土定期规则：土壤板结判别+配土比价+烂根损失算例，含精确金额算例与可复制话术，家庭绿植养护避坑。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P39s"
+ },
+ {
+  "slug": "lvzhi-guangzhao-weizhi-buju-fa",
+  "category": "home",
+  "name": "绿植光照位置布局法",
+  "description": "绿植光照位置布局法：朝向光照+补光灯+徒长损失算例，含精确金额算例与可复制话术，家庭绿植养护避坑。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P39s"
+ },
+ {
+  "slug": "shinei-lvzhi-songtu-huandai-fa",
+  "category": "home",
+  "name": "室内绿植松土换盆法",
+  "description": "室内绿植松土换盆法：松土手法+换盆时窗+换死代价算例，含精确金额算例与可复制话术，家庭绿植养护避坑。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P39s"
  }
 ]
