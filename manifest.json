@@ -301842,5 +301842,53 @@
   "description": "市场比价+私钓渠道风险+罚则算例",
   "tier": "quality",
   "source_batch": "biz-P38v"
+ },
+ {
+  "slug": "hunli-sheyang-taocan-bijia-fa",
+  "category": "family",
+  "name": "婚礼摄影套餐比价法",
+  "description": "单机/双机差价+精修数量+隐藏收费算例",
+  "tier": "quality",
+  "source_batch": "biz-P38w"
+ },
+ {
+  "slug": "hunli-genpai-jiaofu-shijian-guizhe",
+  "category": "family",
+  "name": "婚礼跟拍交付时间规则",
+  "description": "精修周期+底片归属+拖延追责算例",
+  "tier": "quality",
+  "source_batch": "biz-P38w"
+ },
+ {
+  "slug": "hunli-huazhuang-shi-zhuang-guizhe",
+  "category": "family",
+  "name": "婚礼化妆试妆规则",
+  "description": "试妆费抵扣+换妆次数+当天加项算例",
+  "tier": "quality",
+  "source_batch": "biz-P38w"
+ },
+ {
+  "slug": "banlang-banniang-fengong-celue",
+  "category": "family",
+  "name": "伴郎伴娘分工策略",
+  "description": "堵门配合+红包管理+应急职责算例",
+  "tier": "quality",
+  "source_batch": "biz-P38w"
+ },
+ {
+  "slug": "hunli-zhaopian-houqi-jiaofu-hongxian",
+  "category": "family",
+  "name": "婚礼照片后期交付红线",
+  "description": "精修张数+选片陷阱+二次收费算例",
+  "tier": "quality",
+  "source_batch": "biz-P38w"
+ },
+ {
+  "slug": "hunli-shexiang-jichu-shijiao-celue",
+  "category": "family",
+  "name": "婚礼摄像基础视角策略",
+  "description": "机位布置+关键镜头清单+漏拍风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P38w"
  }
 ]
