@@ -303078,5 +303078,53 @@
   "description": "报销结清+资产盘点+账实差算例",
   "tier": "quality",
   "source_batch": "biz-P39t"
+ },
+ {
+  "slug": "dian-nuan-zhuo-xuan-xuan-yu-bijia",
+  "category": "home",
+  "name": "电暖桌选购与比价",
+  "description": "按功率档、桌面积与防水等级三件事比价，教你用「元每100W」算清每档实付价并避开虚标参数。",
+  "tier": "quality",
+  "source_batch": "biz-P39v"
+ },
+ {
+  "slug": "dian-nuan-zhuo-shi-yong-yu-wen-shi",
+  "category": "home",
+  "name": "电暖桌使用与温控",
+  "description": "按档位搭配、温控与定时三件事省电，教你用「高低搭配」算清每晚电费差并避开整夜高温档。",
+  "tier": "quality",
+  "source_batch": "biz-P39v"
+ },
+ {
+  "slug": "dian-nuan-zhuo-di-xia-qu-shi",
+  "category": "home",
+  "name": "电暖桌桌下取暖",
+  "description": "按桌布隔热、腿部保暖与能耗三件事布置，教你用「桌布降档」算清每天电费差并避开热量闷散。",
+  "tier": "quality",
+  "source_batch": "biz-P39v"
+ },
+ {
+  "slug": "dian-nuan-zhuo-yu-ce-yue",
+  "category": "home",
+  "name": "电暖桌预算",
+  "description": "按整机、桌垫与电费账三笔账做预算，教你用「总持有成本」算清一冬花多少钱并避开漏项陷阱。",
+  "tier": "quality",
+  "source_batch": "biz-P39v"
+ },
+ {
+  "slug": "dian-nuan-zhuo-an-quan-yu-wu-yin",
+  "category": "home",
+  "name": "电暖桌安全与静音",
+  "description": "按漏电保护、过热断电与线缆固定三件事自查，教你用「电流载流量」算清线路是否安全并避开触电与噪音坑。",
+  "tier": "quality",
+  "source_batch": "biz-P39v"
+ },
+ {
+  "slug": "dian-nuan-zhuo-jia-zhuang-yu-pei-jian",
+  "category": "home",
+  "name": "电暖桌安装与配件",
+  "description": "按桌下安装、电源线与支架三件事施工，教你用「承重余量」算清支架选型并避开改线与塌陷坑。",
+  "tier": "quality",
+  "source_batch": "biz-P39v"
  }
 ]
