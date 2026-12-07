@@ -300877,5 +300877,53 @@
   "description": "电子报告下载+重点指标标注+历史对比算例",
   "tier": "quality",
   "source_batch": "biz-P38l"
+ },
+ {
+  "slug": "mianshi-fanwen-tijian-guizhe",
+  "category": "career",
+  "name": "面试反问提效规则",
+  "description": "反问清单+展示动机问题+踩雷问题算例",
+  "tier": "quality",
+  "source_batch": "biz-P38m"
+ },
+ {
+  "slug": "qunmian-juese-dingwei-celue",
+  "category": "career",
+  "name": "群面角色定位策略",
+  "description": "角色选择+发言时机+抢话风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P38m"
+ },
+ {
+  "slug": "zhongmian-gaoguan-duihua-celue",
+  "category": "career",
+  "name": "终面高管对话策略",
+  "description": "业务视野问题+文化匹配表达+越级汇报风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P38m"
+ },
+ {
+  "slug": "xinzi-qiwang-fanwen-huida-muban",
+  "category": "career",
+  "name": "薪资期望反问回答模板",
+  "description": "区间反问法+总包拆解+报低损失算例",
+  "tier": "quality",
+  "source_batch": "biz-P38m"
+ },
+ {
+  "slug": "mianshi-cidao-buyao-liyi",
+  "category": "career",
+  "name": "面试迟到补救礼仪",
+  "description": "提前报备话术+现场补救+迟到淘汰率算例",
+  "tier": "quality",
+  "source_batch": "biz-P38m"
+ },
+ {
+  "slug": "duogongsi-bijiao-shangxuan-celue",
+  "category": "career",
+  "name": "多公司比价商选策略",
+  "description": "offer对比表+谈判筹码+毁约风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P38m"
  }
 ]
