@@ -306112,5 +306112,53 @@
   "description": "最短衔接时间标准、同票/分开购票保障差异与误转损失算例",
   "tier": "quality",
   "source_batch": "biz-P41t"
+ },
+ {
+  "slug": "xianzhi-zhuanrang-dingjia-celue-fa",
+  "category": "life",
+  "name": "闲置转让定价策略法",
+  "description": "成色分档+行情参考+卖不出去降价算例，闲置出手定价一次见效",
+  "tier": "quality",
+  "source_batch": "biz-P41u"
+ },
+ {
+  "slug": "shangmen-huishou-bijia-guizhe-fa",
+  "category": "life",
+  "name": "上门回收比价规则法",
+  "description": "平台比价+拆件压价套路+被坑算例，旧物上门回收不吃亏",
+  "tier": "quality",
+  "source_batch": "biz-P41u"
+ },
+ {
+  "slug": "yijiuhuanxin-butie-jisuan-fa",
+  "category": "life",
+  "name": "以旧换新补贴计算法",
+  "description": "国补上限+到手价公式+跨店拆算例，换新前先算再下单",
+  "tier": "quality",
+  "source_batch": "biz-P41u"
+ },
+ {
+  "slug": "ershou-jiaoyi-huokuan-hongxian-fa",
+  "category": "life",
+  "name": "二手交易收款红线法",
+  "description": "平台担保交易+私下转账风险+被骗算例，二手收款红线不走偏",
+  "tier": "quality",
+  "source_batch": "biz-P41u"
+ },
+ {
+  "slug": "xianzhi-fabu-liucheng-fa",
+  "category": "life",
+  "name": "闲置发布流程法",
+  "description": "实拍图+瑕疵披露+纠纷算例，闲置发布一次过审少纠纷",
+  "tier": "quality",
+  "source_batch": "biz-P41u"
+ },
+ {
+  "slug": "jiuwu-gaizao-anquan-celue-fa",
+  "category": "life",
+  "name": "旧物改造安全策略法",
+  "description": "结构风险+工具防护+受伤算例，旧物改造先看结构再动手",
+  "tier": "quality",
+  "source_batch": "biz-P41u"
  }
 ]
