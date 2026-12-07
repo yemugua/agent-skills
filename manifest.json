@@ -302826,5 +302826,53 @@
   "description": "运动后静态拉伸时序表+泡沫轴筋膜放松顺序+拉伤分级就医算例，一次流程防止拉伸反伤",
   "tier": "quality",
   "source_batch": "biz-P39p"
+ },
+ {
+  "slug": "mao-jiandu-jia-cao-zuo-liucheng-fa",
+  "category": "pet",
+  "name": "猫剪指甲操作流程法",
+  "description": "工具选择+血线识别+剪伤处理算例",
+  "tier": "quality",
+  "source_batch": "biz-P39q"
+ },
+ {
+  "slug": "chongwu-mao-shu-li-jiqiao-fa",
+  "category": "pet",
+  "name": "宠物毛梳理技巧法",
+  "description": "梳子选型+掉毛季频次+毛球症就医算例",
+  "tier": "quality",
+  "source_batch": "biz-P39q"
+ },
+ {
+  "slug": "chongwu-yumu-bijia-xuangou-fa",
+  "category": "pet",
+  "name": "宠物浴液比价选购法",
+  "description": "香波成分+单价对比+劣质代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P39q"
+ },
+ {
+  "slug": "chongwu-xizao-pinlv-jijie-guizhe",
+  "category": "pet",
+  "name": "宠物洗澡频次季节规则",
+  "description": "犬猫差异+冬季频次+皮肤代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P39q"
+ },
+ {
+  "slug": "chongwu-yachi-shuaya-xunlian-fa",
+  "category": "pet",
+  "name": "宠物牙齿刷牙训练法",
+  "description": "牙刷选择+渐进训练+洗牙费用算例",
+  "tier": "quality",
+  "source_batch": "biz-P39q"
+ },
+ {
+  "slug": "chongwu-erji-qingli-guizhe",
+  "category": "pet",
+  "name": "宠物耳道清洁规则",
+  "description": "耳液选择+清洁深度+耳螨就医算例",
+  "tier": "quality",
+  "source_batch": "biz-P39q"
  }
 ]
