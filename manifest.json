@@ -303550,5 +303550,53 @@
   "description": "高层擦窗工具选择、高空作业规范与坠落风险算例，一次布置即见效",
   "tier": "quality",
   "source_batch": "biz-P39z"
+ },
+ {
+  "slug": "xianka-xingneng-bijia-xuangou-fa",
+  "category": "home",
+  "name": "显卡性能比价选购法",
+  "description": "显卡性能比价选购法：型号阶梯+矿卡识别+踩坑算例",
+  "tier": "quality",
+  "source_batch": "biz-P40a"
+ },
+ {
+  "slug": "bijiben-sanre-qingli-liucheng-fa",
+  "category": "home",
+  "name": "笔记本散热清理流程法",
+  "description": "笔记本散热清理流程法：清灰周期+硅脂更换+降频损失算例",
+  "tier": "quality",
+  "source_batch": "biz-P40a"
+ },
+ {
+  "slug": "xianshiqi-jiazhun-shiyong-celue-fa",
+  "category": "home",
+  "name": "显示器校准使用策略法",
+  "description": "显示器校准使用策略法：色彩偏差+校色仪+护眼设置算例",
+  "tier": "quality",
+  "source_batch": "biz-P40a"
+ },
+ {
+  "slug": "wuxian-wangka-xuangou-celue-fa",
+  "category": "home",
+  "name": "无线网卡选购策略法",
+  "description": "无线网卡选购策略法：协议版本+天线增益+断流代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P40a"
+ },
+ {
+  "slug": "dianyuan-angzhuang-anquan-guizhe-fa",
+  "category": "home",
+  "name": "电源安装安全规则法",
+  "description": "电源安装安全规则法：功率余量+接地检查+起火风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P40a"
+ },
+ {
+  "slug": "jianpan-shubiao-shouyan-yanpan-fa",
+  "category": "home",
+  "name": "键盘鼠标首验验收法",
+  "description": "键盘鼠标首验验收法：键位测试+连击检测+退换窗口算例",
+  "tier": "quality",
+  "source_batch": "biz-P40a"
  }
 ]
