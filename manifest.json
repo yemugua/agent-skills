@@ -308074,5 +308074,59 @@
   "source_batch": "biz-P42m",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-xi-zao-ji-xuan-gou-yu-shi-yong",
+  "category": "health",
+  "name": "宠物洗澡机选购与使用",
+  "description": "宠物洗澡机怎么选：容量、静音、水温、烘干联动，教你按宠物体型挑对机器，家洗不累不应激。",
+  "source_batch": "biz-P42n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-fa-shui-ji-shi-yong-yu-pei-zhuang",
+  "category": "health",
+  "name": "宠物吹水机使用与配件",
+  "description": "宠物吹水机怎么用：风速档位、噪音控制、梳毛配合、配件更换，教你吹干不应激不伤皮肤。",
+  "source_batch": "biz-P42n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-jia-ma-jian-yu-xiu-jia",
+  "category": "health",
+  "name": "宠物指甲剪与修甲",
+  "description": "宠物指甲剪怎么选：型号、尺寸、止血粉、安全修剪，教你按宠物体型剪甲不剪到血线。",
+  "source_batch": "biz-P42n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-qia-ke-yu-kou-qiang-hu-li",
+  "category": "health",
+  "name": "宠物洁牙与口腔护理",
+  "description": "宠物洁牙怎么做：牙刷、洁牙零食、洁牙水、洁牙棒，教你按宠物体型配口腔护理，防牙结石口臭。",
+  "source_batch": "biz-P42n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-qu-chong-chong-yu-wai-ti-qu-chong",
+  "category": "health",
+  "name": "宠物驱虫与体外驱虫",
+  "description": "宠物驱虫怎么做：体内驱虫、体外驱虫、驱虫药选择、驱虫频率，教你按宠物年龄体重安全驱虫。",
+  "source_batch": "biz-P42n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-mei-rong-dian-xuan-gou-yu-diy",
+  "category": "health",
+  "name": "宠物美容店选择与DIY",
+  "description": "宠物美容店怎么挑：资质、环境、美容师、价目，教你选对店+哪些项目可DIY，省钱不踩坑。",
+  "source_batch": "biz-P42n",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
