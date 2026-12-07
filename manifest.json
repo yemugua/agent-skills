@@ -304126,5 +304126,53 @@
   "description": "伤风判别+处理步骤+就医边界算例，跑后受寒处理一次走通流程",
   "tier": "quality",
   "source_batch": "biz-P40h"
+ },
+ {
+  "slug": "wangshang-gouyao-pingtailu-bijia-fa",
+  "category": "health",
+  "name": "网上购药平台路径比价法",
+  "description": "平台比价+配送时效+加价陷阱",
+  "tier": "quality",
+  "source_batch": "biz-P40i"
+ },
+ {
+  "slug": "yongyao-youhui-juanshi-bijia-fa",
+  "category": "health",
+  "name": "用药优惠券式比价法",
+  "description": "优惠券叠加+满减临界+囤药浪费",
+  "tier": "quality",
+  "source_batch": "biz-P40i"
+ },
+ {
+  "slug": "baojian-pin-xuangou-hongxian-fa",
+  "category": "health",
+  "name": "保健品选购红线法",
+  "description": "蓝帽子标识+夸大宣传+踩坑算例",
+  "tier": "quality",
+  "source_batch": "biz-P40i"
+ },
+ {
+  "slug": "yiyuan-guahao-shijian-youhua-celue-fa",
+  "category": "health",
+  "name": "医院挂号时间优化策略法",
+  "description": "号源时段+专家/普通比价+请假成本",
+  "tier": "quality",
+  "source_batch": "biz-P40i"
+ },
+ {
+  "slug": "yibao-dingdian-gouyao-liucheng-fa",
+  "category": "health",
+  "name": "医保定点购药流程法",
+  "description": "定点资格+报销比例+自费代价",
+  "tier": "quality",
+  "source_batch": "biz-P40i"
+ },
+ {
+  "slug": "yongyao-jilu-yongxiang-qingdan-fa",
+  "category": "health",
+  "name": "用药记录项目清单法",
+  "description": "用药清单+过敏标注+重复用药风险",
+  "tier": "quality",
+  "source_batch": "biz-P40i"
  }
 ]
