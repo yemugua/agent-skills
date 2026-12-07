@@ -307210,5 +307210,59 @@
   "source_batch": "biz-P41ab",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dian-dong-ya-shua-xuan-gou-yu-bijia",
+  "category": "health",
+  "name": "电动牙刷选购与比价",
+  "description": "电动牙刷怎么选：声波/旋转类型、震频档位、续航、防水、刷头成本五维对照，教你按需求挑对型号，避免买错闲置。",
+  "source_batch": "biz-P41ac",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dian-dong-ya-shua-shi-yong-yu-gai-zao",
+  "category": "health",
+  "name": "电动牙刷使用与洁牙改造",
+  "description": "电动牙刷怎么用才刷得干净：巴氏刷牙法改良、刷头角度、力度控制、计时分区，教你正确用法，避免横刷伤牙龈。",
+  "source_batch": "biz-P41ac",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dian-dong-ya-shua-yu-ce-yue",
+  "category": "health",
+  "name": "电动牙刷预算与组合方案",
+  "description": "电动牙刷怎么配预算：整机、刷头、冲牙器、收纳分项算账，家庭/敏感牙龈/儿童三档组合方案，教你不花冤枉钱。",
+  "source_batch": "biz-P41ac",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dian-dong-ya-shua-an-quan-yu-wu-yi",
+  "category": "health",
+  "name": "电动牙刷安全与异响排查",
+  "description": "电动牙刷常见问题排查：牙龈出血、震感异常、充电故障、刷头松动，教你自查小问题，安全使用不出事。",
+  "source_batch": "biz-P41ac",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ya-shua-pei-jian-yu-pei-huan",
+  "category": "health",
+  "name": "电动牙刷配件与刷头换购",
+  "description": "电动牙刷刷头怎么选怎么换：刷毛材质、磨圆率、软硬档、儿童头、囤货节奏，教你买对刷头不伤牙，年成本可控。",
+  "source_batch": "biz-P41ac",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-ya-shua-yu-ce-yue",
+  "category": "health",
+  "name": "冬季电动牙刷使用与预算",
+  "description": "冬天电动牙刷使用注意：低温续航、牙膏冻硬、刷头潮湿发霉、冬季口腔干燥，教你冬季用牙安排和预算规划。",
+  "source_batch": "biz-P41ac",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
