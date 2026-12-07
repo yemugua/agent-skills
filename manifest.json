@@ -301638,5 +301638,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P38v"
+ },
+ {
+  "slug": "dian-dong-chuang-lian-xuan-xuan",
+  "category": "home",
+  "name": "电动窗帘选购",
+  "description": "按轨道长度、电机类型与静音档三件事选冬季家庭电动窗帘，含分档算例与比价话术",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38w"
+ },
+ {
+  "slug": "dian-dong-chuang-lian-jia-zhuang",
+  "category": "home",
+  "name": "电动窗帘安装",
+  "description": "按罗马杆/暗装、电源预留与测量三件事安排冬季家庭电动窗帘安装，含费用算例与验收清单",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38w"
+ },
+ {
+  "slug": "dian-dong-chuang-lian-dian-ji",
+  "category": "home",
+  "name": "电动窗帘电机",
+  "description": "按扭矩档、断电手拉与电机寿命三件事选冬季家庭电动窗帘电机，含扭矩算例与寿命判断",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38w"
+ },
+ {
+  "slug": "dian-dong-chuang-lian-yu-ce-yue",
+  "category": "home",
+  "name": "电动窗帘预算",
+  "description": "按轨道、电机与安装三笔账算冬季家庭电动窗帘总预算，含预算表与省钱话术",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38w"
+ },
+ {
+  "slug": "dian-dong-chuang-lian-gu-zhang",
+  "category": "home",
+  "name": "电动窗帘故障",
+  "description": "按卡顿排查、限位与复位三件事处理冬季家庭电动窗帘故障，含维修算例与报修话术",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38w"
+ },
+ {
+  "slug": "dian-dong-chuang-lian-zhi-neng-lian-dong",
+  "category": "home",
+  "name": "电动窗帘与智能联动",
+  "description": "按场景模式、语音与定时三件事配置冬季家庭电动窗帘智能联动，含联动算例与设置话术",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38w"
  }
 ]
