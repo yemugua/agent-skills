@@ -305776,5 +305776,53 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P41m"
+ },
+ {
+  "slug": "yashua-genghuan-zhouqi-hongxian-fa",
+  "category": "health",
+  "name": "牙刷更换周期红线法",
+  "description": "三个月换新+刷毛变形+牙龈风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P41n"
+ },
+ {
+  "slug": "ximian-nai-gouxuan-guizhe-fa",
+  "category": "health",
+  "name": "洗面奶选购规则法",
+  "description": "氨基酸vs皂基+早晚分用+烂脸算例",
+  "tier": "quality",
+  "source_batch": "biz-P41n"
+ },
+ {
+  "slug": "shuangfushui-shiyong-shunxu-celue-fa",
+  "category": "health",
+  "name": "爽肤水使用顺序策略法",
+  "description": "洁面后时窗+化妆棉 vs 手拍+浪费算例",
+  "tier": "quality",
+  "source_batch": "biz-P41n"
+ },
+ {
+  "slug": "ruye-baoshi-shiyong-celue-fa",
+  "category": "health",
+  "name": "乳液保湿使用策略法",
+  "description": "肤质分档+用量标准+闷痘算例",
+  "tier": "quality",
+  "source_batch": "biz-P41n"
+ },
+ {
+  "slug": "hushoushuang-shiyong-hongxian-fa",
+  "category": "health",
+  "name": "护手霜使用红线法",
+  "description": "洗手后补涂+夜用厚敷+干裂风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P41n"
+ },
+ {
+  "slug": "xiezhuangshui-shiyong-guizhe-fa",
+  "category": "health",
+  "name": "卸妆水使用规则法",
+  "description": "浓淡妆分档+二次清洁+残留风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P41n"
  }
 ]
