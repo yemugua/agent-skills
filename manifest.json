@@ -305968,5 +305968,53 @@
   "description": "开封分装+湿度分区+受潮算例，零食分位存放策略",
   "tier": "quality",
   "source_batch": "biz-P41q"
+ },
+ {
+  "slug": "bishoutai-shouna-guizhe-fa",
+  "category": "home",
+  "name": "洗手台收纳规则法",
+  "description": "洗手台台面分区+置物架承重+跌落算例，一次整理即见效的浴室收纳规则",
+  "tier": "quality",
+  "source_batch": "biz-P41r"
+ },
+ {
+  "slug": "yujin-huanxin-zhouqi-hongxian-fa",
+  "category": "home",
+  "name": "浴巾换新周期红线法",
+  "description": "浴巾更换频次+晾晒位+螨虫风险算例，用卫生红线与金额算例定换新时点",
+  "tier": "quality",
+  "source_batch": "biz-P41r"
+ },
+ {
+  "slug": "yujin-shiyong-ganxi-liucheng-fa",
+  "category": "home",
+  "name": "浴巾使用洗晒流程法",
+  "description": "浴巾分色洗护+烘晒周期+交叉感染算例，一套可照抄的家庭洗晒流程",
+  "tier": "quality",
+  "source_batch": "biz-P41r"
+ },
+ {
+  "slug": "huasa-shuiliu-shiyong-hongxian-fa",
+  "category": "home",
+  "name": "花洒水流使用红线法",
+  "description": "花洒水压上限+堵孔疏通+漏水算例，一张对照表管住花洒使用与维护",
+  "tier": "quality",
+  "source_batch": "biz-P41r"
+ },
+ {
+  "slug": "shuilongtou-loushui-baoxiu-liucheng-fa",
+  "category": "home",
+  "name": "水龙头漏水报修流程法",
+  "description": "水龙头阀芯判别+自修成本+报修工费算例，先自修后报修的完整流程与省钱账",
+  "tier": "quality",
+  "source_batch": "biz-P41r"
+ },
+ {
+  "slug": "yushi-fanghua-celue-fa",
+  "category": "home",
+  "name": "浴室防滑策略法",
+  "description": "浴室地垫选型+排水坡度+摔伤代价算例，用算例定防滑投入的最优解",
+  "tier": "quality",
+  "source_batch": "biz-P41r"
  }
 ]
