@@ -306412,5 +306412,59 @@
   "description": "涉水深度+通电时机+控制器烧损算例",
   "tier": "quality",
   "source_batch": "biz-P41z"
+ },
+ {
+  "slug": "laoren-fangshuai-jiaju-hongxian-fa",
+  "category": "home",
+  "name": "老人防摔家具红线法",
+  "description": "老人防摔家具红线法：通道清障+地面防滑+髋部骨折费用算例，一条清单防住一次跌倒。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P42a"
+ },
+ {
+  "slug": "weishengjian-fangshua-gaizao-guizhe-fa",
+  "category": "home",
+  "name": "卫生间防滑改造规则法",
+  "description": "卫生间防滑改造规则法：扶手点位+防滑砖替代+改造预算算例，老人浴室改造照单施工不返工。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P42a"
+ },
+ {
+  "slug": "louceng-fushou-anzhuang-hongxian-fa",
+  "category": "home",
+  "name": "楼层扶手安装红线法",
+  "description": "楼层扶手安装红线法：安装高度+承重测试+松脱风险算例，楼梯扶手装对位置才救得了命。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P42a"
+ },
+ {
+  "slug": "duju-laoren-yingji-lianxi-liucheng-fa",
+  "category": "home",
+  "name": "独居老人应急联系流程法",
+  "description": "独居老人应急联系流程法：紧急联系人+定时报平安+失联风险算例，一套流程把独居风险管住。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P42a"
+ },
+ {
+  "slug": "laoren-yongdian-yonghuo-hongxian-fa",
+  "category": "home",
+  "name": "老人用电用火红线法",
+  "description": "老人用电用火红线法：燃气自动断+取暖器距离+火灾风险算例，厨房与取暖季隐患一次排净。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P42a"
+ },
+ {
+  "slug": "shilao-gaizao-zhaoming-celue-fa",
+  "category": "home",
+  "name": "适老改造照明策略法",
+  "description": "适老改造照明策略法：夜间起夜灯+亮度标准+摔倒风险算例，用几百块照明改造换掉最危险的摸黑。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P42a"
  }
 ]
