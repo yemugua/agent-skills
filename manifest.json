@@ -304030,5 +304030,53 @@
   "description": "用「冬季呼吸道+氧疗计划+就医」三步把冬天氧疗管住，先算清冬季多花的钱，再把该花的钱花在刀刃上。",
   "tier": "quality",
   "source_batch": "biz-P40h"
+ },
+ {
+  "slug": "xiangqin-chubian-pinggu-celue-fa",
+  "category": "family",
+  "name": "相亲初见评估策略法",
+  "description": "首次见面的关注点清单、无效信号识别与时间浪费算例，判断是否值得二次见面",
+  "tier": "quality",
+  "source_batch": "biz-P40g"
+ },
+ {
+  "slug": "yuehui-anpai-jiezou-guizhe-fa",
+  "category": "family",
+  "name": "约会安排节奏规则法",
+  "description": "相亲约会的地点选择、时长控制与翻车代价算例，用低成本场次筛掉不合适对象",
+  "tier": "quality",
+  "source_batch": "biz-P40g"
+ },
+ {
+  "slug": "xiansong-liwu-shiyong-guizhe-fa",
+  "category": "family",
+  "name": "相亲送礼实用规则法",
+  "description": "相亲送礼的价位分档、寓意选择与冒犯代价算例，避免送错礼毁掉第一印象",
+  "tier": "quality",
+  "source_batch": "biz-P40g"
+ },
+ {
+  "slug": "liaotian-jinju-huashu-celue-fa",
+  "category": "family",
+  "name": "聊天进阶话术策略法",
+  "description": "相亲聊天的话题储备库、追问边界与冷场补救算例，让线上与线下聊天不冷场不越界",
+  "tier": "quality",
+  "source_batch": "biz-P40g"
+ },
+ {
+  "slug": "jiaren-yijian-goutong-celue-fa",
+  "category": "family",
+  "name": "家人意见沟通策略法",
+  "description": "相亲恋爱中面对父母催婚与意见分歧的偏好表达、底线守住与冲突化解算例",
+  "tier": "quality",
+  "source_batch": "biz-P40g"
+ },
+ {
+  "slug": "xiangqin-huaxiao-shibie-hongxian-fa",
+  "category": "family",
+  "name": "相亲风险识别红线法",
+  "description": "相亲中的信息核实清单、安全边界与被骗代价算例，识别杀猪盘与婚恋诈骗信号",
+  "tier": "quality",
+  "source_batch": "biz-P40g"
  }
 ]
