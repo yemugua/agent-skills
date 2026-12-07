@@ -302094,5 +302094,53 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P39b"
+ },
+ {
+  "slug": "tuoyun-edu-bijia-celue",
+  "category": "travel",
+  "name": "托运额度比价策略",
+  "description": "免费额度+超重费率+分摊代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P39c"
+ },
+ {
+  "slug": "an-jian-liucheng-shijian-anpai-fa",
+  "category": "travel",
+  "name": "安检流程时间安排法",
+  "description": "高峰时段+禁带清单+误机代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P39c"
+ },
+ {
+  "slug": "zhongzhuan-jipiao-jiage-bijia-fa",
+  "category": "travel",
+  "name": "中转机票价格比价法",
+  "description": "直飞/中转差价+中转风险+接续失误算例",
+  "tier": "quality",
+  "source_batch": "biz-P39c"
+ },
+ {
+  "slug": "xiniu-hangban-goumai-liucheng",
+  "category": "travel",
+  "name": "红眼航班购买流程",
+  "description": "夜间到达成本+接驳安排+住宿算例",
+  "tier": "quality",
+  "source_batch": "biz-P39c"
+ },
+ {
+  "slug": "hangban-yanchang-yingdui-suopei",
+  "category": "travel",
+  "name": "航班延误应对索赔",
+  "description": "延误赔偿标准+改签费用+时间损失算例",
+  "tier": "quality",
+  "source_batch": "biz-P39c"
+ },
+ {
+  "slug": "hangkong-jifen-shiyong-celue",
+  "category": "travel",
+  "name": "航空积分使用策略",
+  "description": "积分有效期+兑换价值+过期浪费算例",
+  "tier": "quality",
+  "source_batch": "biz-P39c"
  }
 ]
