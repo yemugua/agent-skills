@@ -306208,5 +306208,59 @@
   "description": "默认密码+固件更新+入侵风险算例",
   "tier": "quality",
   "source_batch": "biz-P41v"
+ },
+ {
+  "slug": "jixiao-ziping-tiaoli-celue-fa",
+  "category": "career",
+  "name": "绩效自评条理策略法",
+  "description": "量化举证+亮点前置+低评算例：绩效自评的量化举证结构、亮点前置写法与低评级应对算例。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P41w"
+ },
+ {
+  "slug": "xiangshang-guanli-yuqi-celue-fa",
+  "category": "career",
+  "name": "向上管理预期策略法",
+  "description": "进度同步+风险预警+信任算例：向上管理的同步节奏、风险预警话术与信任损耗算例。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P41w"
+ },
+ {
+  "slug": "huibao-jiangshu-jiegou-celue-fa",
+  "category": "career",
+  "name": "汇报讲述结构策略法",
+  "description": "结论先行+数据支撑+被打断算例：汇报的结构化讲法、数据层级与被领导打断时的应对算例。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P41w"
+ },
+ {
+  "slug": "zhichang-chuanda-celue-fa",
+  "category": "career",
+  "name": "职场穿搭策略法",
+  "description": "场合分档+预算上限+失仪算例：职场着装的场合分档表、单项预算上限与失仪成本算例。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P41w"
+ },
+ {
+  "slug": "jiuzu-yaobei-baoyang-hongxian-fa",
+  "category": "career",
+  "name": "久坐腰背保养红线法",
+  "description": "起身频次+坐姿调节+颈腰劳损算例：久坐族的起身节律、工位坐姿参数与颈腰劳损成本算例。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P41w"
+ },
+ {
+  "slug": "zhichang-shejiao-bianjie-guizhe-fa",
+  "category": "career",
+  "name": "职场社交边界规则法",
+  "description": "饭局取舍+礼物尺度+风险算例：职场饭局的取舍标准、送礼金额尺度与越界风险算例。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P41w"
  }
 ]
