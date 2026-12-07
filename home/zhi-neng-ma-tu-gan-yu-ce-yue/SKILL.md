@@ -1,7 +1,7 @@
 ---
 name: 智能马桶盖预算
 description: 整机、安装与耗材三笔账一次算清，教你按三年总持有成本做冬季购置预算。
-source_batch: biz-P38y
+source_batch: biz-P39h
 tier: quality
 version: 2.0.0
 ---

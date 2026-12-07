@@ -1,7 +1,7 @@
 ---
 name: 马桶盖无声与温控
 description: 按夜灯、静音与温控档三件事设置，教你夜间不刺眼、不吵人、温度刚刚好。
-source_batch: biz-P38y
+source_batch: biz-P39h
 tier: quality
 version: 2.0.0
 ---

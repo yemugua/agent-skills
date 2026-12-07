@@ -1,7 +1,7 @@
 ---
 name: 智能马桶盖选购与比价
 description: 按功能档、坑距与加热方式三件事比价，教你用每功能点单价算清实付价并避开虚标参数。
-source_batch: biz-P38y
+source_batch: biz-P39h
 tier: quality
 version: 2.0.0
 ---
