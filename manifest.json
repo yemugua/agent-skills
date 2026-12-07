@@ -300673,5 +300673,59 @@
   "description": "腊肠/腊肉判别+悬挂保存+变质风险算例，买到好腊味并守住发霉变质的临界时间。",
   "tier": "quality",
   "source_batch": "biz-P38j"
+ },
+ {
+  "slug": "dong-ji-dian-bing-bao-yang",
+  "category": "home",
+  "name": "冬季家庭电饼铛保养",
+  "description": "冬季电饼铛三步自查：整机断电自查+烤盘除垢养护+机身缝隙清洁，烤盘除垢剂15元+换烤盘45元+清洁用品10元=70元，一次保养管一冬。",
+  "source_batch": "biz-P33w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-dian-bing-yu-ce-yue",
+  "category": "home",
+  "name": "家庭电饼铛与预算",
+  "description": "家庭电饼铛用品预算规划：收纳架25元+备用烤盘96元+防烫改造68元=189元，一次规划全家用一冬，不花冤枉钱。",
+  "source_batch": "biz-P33w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-dian-bing-yu-ce-yue",
+  "category": "home",
+  "name": "冬季电饼铛与预算",
+  "description": "冬季电饼铛电路改造预算：16A空开39元+线路材料52元+电工人工120元=211元，入冬前不跳闸、不断电，改造一次管多年。",
+  "source_batch": "biz-P33w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dian-bing-yu-yu-ce-yue",
+  "category": "home",
+  "name": "电饼铛燃用与预算",
+  "description": "电饼铛燃用成本自查：换烤盘38元+除垢剂24元+每餐电费0.83元，全冬30餐约86.9元，账算清楚才不心疼。",
+  "source_batch": "biz-P33w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-dian-bing-an-quan",
+  "category": "home",
+  "name": "家庭电饼铛安全",
+  "description": "家庭电饼铛安全自查：防烫手套18元+过热报警插头22元+漏电保护插头42元=82元，防烫防漏电一次配齐，全家用得安心。",
+  "source_batch": "biz-P33w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-dian-bing-yu-yu-ce",
+  "category": "home",
+  "name": "冬季电饼铛与燃用",
+  "description": "冬季电饼铛改造与燃用台账：线路改造材料85元+人工110元=195元，按阶梯电价全冬电费118.8元，改造缴费报装一次说清。",
+  "source_batch": "biz-P33w",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
