@@ -301238,6 +301238,54 @@
   "source_batch": "biz-P38p"
  },
  {
+  "slug": "lpr-dingfu-xuanze-bijiao-fa",
+  "category": "life",
+  "name": "LPR定价选择比价法",
+  "description": "固定/浮动利率对比+临界利率点+重定价周期算例",
+  "tier": "quality",
+  "source_batch": "biz-P38q"
+ },
+ {
+  "slug": "fangdai-yuegong-jiangli-jisuan-fa",
+  "category": "life",
+  "name": "房贷月供压力计算法",
+  "description": "收入占比红线+月供测算+断供风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P38q"
+ },
+ {
+  "slug": "gongjijin-chonghuan-yuegong-liucheng",
+  "category": "life",
+  "name": "公积金冲还月供流程",
+  "description": "月冲/年冲选择+办理材料+利息节省算例",
+  "tier": "quality",
+  "source_batch": "biz-P38q"
+ },
+ {
+  "slug": "shoufu-fankuan-yusuan-juece-fa",
+  "category": "life",
+  "name": "首付分款预算决策法",
+  "description": "首付比例利弊+资金机会成本+月供差额算例",
+  "tier": "quality",
+  "source_batch": "biz-P38q"
+ },
+ {
+  "slug": "fangdai-qiandian-bijiao-shengxi-fa",
+  "category": "life",
+  "name": "房贷提前还款比价省息法",
+  "description": "缩期/减月供对比+最佳时点+违约金算例",
+  "tier": "quality",
+  "source_batch": "biz-P38q"
+ },
+ {
+  "slug": "weiyue-jiaonajin-tiaokuan-shiyong-fa",
+  "category": "life",
+  "name": "违约金条款适用规则",
+  "description": "常见违约场景+赔付上限+协商空间算例",
+  "tier": "quality",
+  "source_batch": "biz-P38q"
+ },
+ {
   "slug": "zhi-neng-men-suo-xuan-xuan-yu-bijia",
   "category": "home",
   "name": "智能门锁选购与比价",
