@@ -307588,5 +307588,59 @@
   "source_batch": "biz-P41ai",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "hong-jiu-gui-xuan-gou-yu-bijia",
+  "category": "health",
+  "name": "红酒柜选购与比价",
+  "description": "红酒柜怎么选：制冷方式、温区、容量、避光、噪音，教你按藏酒量挑对型号，避免买错温度不稳或电费惊人。",
+  "source_batch": "biz-P41aj",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hong-jiu-gui-shi-yong-yu-wen-shi",
+  "category": "health",
+  "name": "红酒柜使用与温控管理",
+  "description": "红酒柜怎么用才存得好酒：温度分区、湿度调节、避光通风、酒摆放，教你按品种分区存酒不坏不陈。",
+  "source_batch": "biz-P41aj",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hong-jiu-gui-yu-ce-yue",
+  "category": "health",
+  "name": "红酒柜预算与组合方案",
+  "description": "红酒柜怎么配预算：整机、除湿器、酒架、温控计分项算账，入门/家庭/收藏三档组合方案，教你不花冤枉钱。",
+  "source_batch": "biz-P41aj",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hong-jiu-gui-an-quan-yu-wu-yi",
+  "category": "health",
+  "name": "红酒柜安全与异响排查",
+  "description": "红酒柜常见问题排查：温度不稳、湿度异常、异响、不制冷，教你自查小问题，安全使用不漏电。",
+  "source_batch": "biz-P41aj",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "hong-jiu-gui-pei-jian-yu-pei-huan",
+  "category": "health",
+  "name": "红酒柜配件与耗材维护",
+  "description": "红酒柜配件怎么选怎么养：除湿器、风扇、门封、温控计，教你按柜型配配件定期保养，机器用十年不坏。",
+  "source_batch": "biz-P41aj",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-hong-jiu-gui-yu-ce-yue",
+  "category": "health",
+  "name": "冬季红酒柜使用与预算",
+  "description": "冬天红酒柜使用注意：低温压缩机启动频繁、室内干燥湿度、年末家宴取酒频繁，教你冬季存酒安排和预算规划。",
+  "source_batch": "biz-P41aj",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
