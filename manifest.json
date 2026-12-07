@@ -305242,5 +305242,53 @@
   "description": "增项上限条款、付款比例红线与结算扯皮算例",
   "tier": "quality",
   "source_batch": "biz-P41b"
+ },
+ {
+  "slug": "yimaojian-fenqu-guihua-celue-fa",
+  "category": "home",
+  "name": "衣帽间分区规划策略法",
+  "description": "衣帽间分区规划：挂叠配比、抽屉深度与返工成本算例，一次规划到位避免二次拆改",
+  "tier": "quality",
+  "source_batch": "biz-P41c"
+ },
+ {
+  "slug": "xiegui-neibuguihua-guizhe-fa",
+  "category": "home",
+  "name": "鞋柜内部规划规则法",
+  "description": "鞋柜层高设计、换季轮换规则与爆柜临界算例，避免鞋柜做深了装不下穿不了",
+  "tier": "quality",
+  "source_batch": "biz-P41c"
+ },
+ {
+  "slug": "xuanguan-shouna-baijian-celue-fa",
+  "category": "home",
+  "name": "玄关收纳摆件策略法",
+  "description": "玄关出门动线规划、雨伞钥匙固定位设计与寻物时间算例，告别出门前翻箱倒柜",
+  "tier": "quality",
+  "source_batch": "biz-P41c"
+ },
+ {
+  "slug": "shufang-shouna-zhengli-hongxian-fa",
+  "category": "home",
+  "name": "书房收纳整理红线法",
+  "description": "书房分区标签体系、线缆管理规范与重物坠落风险算例，防隐患一次整改到位",
+  "tier": "quality",
+  "source_batch": "biz-P41c"
+ },
+ {
+  "slug": "chuwujian-huanxin-shengji-celue-fa",
+  "category": "home",
+  "name": "储物间换新升级策略法",
+  "description": "储物间层架选型对比、承重上限计算与坍塌风险算例，按真实荷载选架子不花冤枉钱",
+  "tier": "quality",
+  "source_batch": "biz-P41c"
+ },
+ {
+  "slug": "huanxin-shouna-xiang-bijia-fa",
+  "category": "home",
+  "name": "换新收纳箱比价法",
+  "description": "收纳箱材质分级对比、叠压上限规则与开裂更换算例，按使用寿命算单价而不是看标价",
+  "tier": "quality",
+  "source_batch": "biz-P41c"
  }
 ]
