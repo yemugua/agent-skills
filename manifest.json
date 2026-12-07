@@ -302238,5 +302238,53 @@
   "description": "护眼照度+夜灯安排+近视风险算例",
   "tier": "quality",
   "source_batch": "biz-P39e"
+ },
+ {
+  "slug": "qixie-xunlian-xinshou-kebiao-fa",
+  "category": "sports",
+  "name": "器械训练新手课表法",
+  "description": "分化安排+动作选择+私教费算例",
+  "tier": "quality",
+  "source_batch": "biz-P39f"
+ },
+ {
+  "slug": "fenshu-xunlian-jihua-dingzhi-fa",
+  "category": "sports",
+  "name": "分组训练计划定制法",
+  "description": "组次重量+渐进超负荷+误练代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P39f"
+ },
+ {
+  "slug": "jianshenfang-duifeng-baoxiang-celue",
+  "category": "sports",
+  "name": "健身房高峰避峰策略",
+  "description": "时段人流+器械等待+时间成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P39f"
+ },
+ {
+  "slug": "jianshen-canka-jilufa",
+  "category": "sports",
+  "name": "健身餐卡记录法",
+  "description": "三大营养素配比+外食选择+超支算例",
+  "tier": "quality",
+  "source_batch": "biz-P39f"
+ },
+ {
+  "slug": "lali-shifu-guanli-fa",
+  "category": "sports",
+  "name": "拉力带辅助训练法",
+  "description": "阻力选择+进阶安排+受伤代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P39f"
+ },
+ {
+  "slug": "jianshen-jiepai-yufang-hongxian",
+  "category": "sports",
+  "name": "健身节拍预防红线",
+  "description": "热身流程+组间休息+受伤就医算例",
+  "tier": "quality",
+  "source_batch": "biz-P39f"
  }
 ]
