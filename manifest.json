@@ -307318,5 +307318,59 @@
   "source_batch": "biz-P41ad",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "feng-zheng-ji-xuan-gou-yu-bijia",
+  "category": "health",
+  "name": "家用缝纫机选购与比价",
+  "description": "家用缝纫机怎么选：机械/电子类型、针距线迹、电机功率、扩展台、噪音对照，教你按需求挑对型号，避免买错闲置。",
+  "source_batch": "biz-P41ae",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "feng-zheng-ji-shi-yong-yu-zhi-zuo",
+  "category": "health",
+  "name": "家用缝纫机使用与裁剪制作",
+  "description": "缝纫机到手怎么用：穿线绕线、面料分档、针号选择、缝纫顺序，教你从穿线到出第一针不出错，缝出能穿的衣服。",
+  "source_batch": "biz-P41ae",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "feng-zheng-ji-yu-ce-yue",
+  "category": "health",
+  "name": "家用缝纫机预算与组合方案",
+  "description": "缝纫机怎么配预算：整机、裁床、配件包、缝纫课分项算账，入门/家庭/工作室三档组合方案，教你不花冤枉钱。",
+  "source_batch": "biz-P41ae",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "feng-zheng-ji-an-quan-yu-wu-yi",
+  "category": "health",
+  "name": "家用缝纫机安全与异响排查",
+  "description": "缝纫机常见问题排查：跳线、断针、面料卡死、噪音异响、电机不转，教你自查小问题，安全使用不伤手。",
+  "source_batch": "biz-P41ae",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "feng-zheng-ji-pei-jian-yu-pei-huan",
+  "category": "health",
+  "name": "家用缝纫机配件与耗材维护",
+  "description": "缝纫机配件怎么选怎么养：针号、梭芯、机油、压脚、皮带，教你按面料配针、定期保养，机器用十年不坏。",
+  "source_batch": "biz-P41ae",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-feng-zheng-ji-yu-ce-yue",
+  "category": "health",
+  "name": "冬季家用缝纫机使用与预算",
+  "description": "冬天缝纫机使用注意：低温机油变稠、面料静电、厚冬装缝纫难点、年末改衣高峰，教你冬季缝纫安排和预算规划。",
+  "source_batch": "biz-P41ae",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
