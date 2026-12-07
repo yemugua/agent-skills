@@ -306664,5 +306664,53 @@
   "description": "居家热敷的温度分档红线法：急性期冷敷规则+温度分档+低温烫伤算例，含就医边界。",
   "tier": "quality",
   "source_batch": "biz-P42e"
+ },
+ {
+  "slug": "xueqi-kecheng-jihua-celue-fa",
+  "category": "education",
+  "name": "学期课程计划策略法",
+  "description": "强弱科配比+周计划排布+偏科代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P42f"
+ },
+ {
+  "slug": "kaixue-xinshu-yuxi-guizhe-fa",
+  "category": "education",
+  "name": "开学新书预习规则法",
+  "description": "预习深度+标记体系+开学掉队算例",
+  "tier": "quality",
+  "source_batch": "biz-P42f"
+ },
+ {
+  "slug": "hanjia-zuoye-paicheng-celue-fa",
+  "category": "education",
+  "name": "寒假作业排程策略法",
+  "description": "均摊排期+前紧后松+赶工代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P42f"
+ },
+ {
+  "slug": "buxiban-xuanze-bijia-celue-fa",
+  "category": "education",
+  "name": "补习班选择比价策略法",
+  "description": "师资试听+退费条款+退班算例",
+  "tier": "quality",
+  "source_batch": "biz-P42f"
+ },
+ {
+  "slug": "jiazhanghui-goutong-zhunbei-liucheng-fa",
+  "category": "education",
+  "name": "家长会沟通准备流程法",
+  "description": "问题清单+沟通记录+错失信息算例",
+  "tier": "quality",
+  "source_batch": "biz-P42f"
+ },
+ {
+  "slug": "zuoye-fudao-jiaocuo-hongxian-fa",
+  "category": "education",
+  "name": "作业辅导纠错红线法",
+  "description": "代写禁区+引导式提问+依赖风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P42f"
  }
 ]
