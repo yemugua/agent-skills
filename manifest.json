@@ -303026,3 +303026,60 @@
   "source_batch": "biz-P39t"
  }
 ]
+
+ },
+ {
+  "slug": "kong-qi-jing-hua-qi-xuan-xuan-yu-bijia",
+  "category": "home",
+  "name": "空气净化器选购与比价",
+  "description": "按 CADR 档、适用面积与能效三件事比价，教你用「元每立方米每小时」算清每档实付价并避开虚标参数。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P39j"
+ },
+ {
+  "slug": "jing-hua-qi-shi-yong-yu-huan-qi",
+  "category": "home",
+  "name": "空气净化器使用与换季",
+  "description": "按档位搭配、换季摆放与设备联动三件事组织使用，教你用档位电费算清冬季运行成本并避开摆放误区。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P39j"
+ },
+ {
+  "slug": "jing-hua-qi-yu-ce-yue-yu-pei-jian",
+  "category": "home",
+  "name": "空气净化器预算与配件",
+  "description": "按整机与滤芯年账两本账做预算，教你用「整机价 + 滤芯年耗」算清真实持有成本并避开配件陷阱。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P39j"
+ },
+ {
+  "slug": "jing-hua-qi-huan-mai-yu-wu-yin",
+  "category": "home",
+  "name": "空气净化器换膜与静音",
+  "description": "按滤芯寿命与夜间档噪音两件事组织换膜，教你用分层更换时间表算清年成本并避开静音误区。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P39j"
+ },
+ {
+  "slug": "zhi-neng-jing-hua-qi-wen-shi",
+  "category": "home",
+  "name": "智能净化器温控",
+  "description": "按冬季制热联动与传感器读数两件事组织智能使用，教你用联动档位算清电费并避开传感器误区。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P39j"
+ },
+ {
+  "slug": "dong-ji-jing-hua-qi-lv-mian",
+  "category": "home",
+  "name": "冬季净化器滤面管理",
+  "description": "按初效、HEPA、活性炭三层滤面组织管理，教你用水洗与分层更换算清年成本并避开滤面误区。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P39j"
+ }
+]
