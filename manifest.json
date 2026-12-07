@@ -303886,5 +303886,53 @@
   "description": "押金分算+新室友筛选+空置损失算例",
   "tier": "quality",
   "source_batch": "biz-P40e"
+ },
+ {
+  "slug": "xue-tang-yi-xuan-gou-yu-bijia",
+  "category": "health",
+  "name": "血糖仪选购与比价",
+  "description": "用「采血量+试纸兼容+认证」三关筛血糖仪，把整机价和试纸年账一起比，算出三年总成本再下单。",
+  "tier": "quality",
+  "source_batch": "biz-P40g"
+ },
+ {
+  "slug": "xue-tang-yi-shi-yong-yu-ce-yue",
+  "category": "health",
+  "name": "血糖仪使用与预算",
+  "description": "用「测量规范+试纸年账」把血糖仪用对用好，先算清一年要花多少钱，再按规范测量少走弯路。",
+  "tier": "quality",
+  "source_batch": "biz-P40g"
+ },
+ {
+  "slug": "xue-tang-yi-shi-zhi-yu-jiao-zhun",
+  "category": "health",
+  "name": "血糖仪试纸与校准",
+  "description": "用「试纸保存+质控液+校准周期」三步把血糖仪校得准，先算清校准要花多少钱，再按周期自查。",
+  "tier": "quality",
+  "source_batch": "biz-P40g"
+ },
+ {
+  "slug": "xue-tang-yi-an-quan-yu-wu-yi",
+  "category": "health",
+  "name": "血糖仪安全与误差",
+  "description": "用「采血安全+误差范围+干扰因素」三关把血糖仪用得安全，读数偏差大先查干扰再判断。",
+  "tier": "quality",
+  "source_batch": "biz-P40g"
+ },
+ {
+  "slug": "xue-tang-yi-wu-yin-yu-shu-ju",
+  "category": "health",
+  "name": "血糖仪静音与数据",
+  "description": "用「语音播报+APP同步+记录」把血糖数据管起来，夜里测不吵、记录不丢，趋势一眼看清。",
+  "tier": "quality",
+  "source_batch": "biz-P40g"
+ },
+ {
+  "slug": "dong-ji-xue-tang-guan-li-yu-ce-yue",
+  "category": "health",
+  "name": "冬季血糖管理与预算",
+  "description": "用「冬季饮食+监测频次+就医指征」把冬天管住，火锅季多测几次，把该花的钱花在刀刃上。",
+  "tier": "quality",
+  "source_batch": "biz-P40g"
  }
 ]
