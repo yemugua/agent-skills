@@ -301197,5 +301197,53 @@
   "source_batch": "biz-P34d",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chunqian-fancheng-xingli-dabao-celue",
+  "category": "travel",
+  "name": "返程行李打包策略",
+  "description": "特产打包防震+托运限重+超重费算例",
+  "tier": "quality",
+  "source_batch": "biz-P38p"
+ },
+ {
+  "slug": "fancheng-chepiao-houdu-shiji-celue",
+  "category": "travel",
+  "name": "返程车票候补时机策略",
+  "description": "候补下单窗口+成功率曲线+改签代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P38p"
+ },
+ {
+  "slug": "zijiache-fancheng-luxian-guihua",
+  "category": "travel",
+  "name": "自驾返程路线规划",
+  "description": "错峰时段+备选路线+过路费算例",
+  "tier": "quality",
+  "source_batch": "biz-P38p"
+ },
+ {
+  "slug": "fancheng-youliang-jiahua-guizhe",
+  "category": "travel",
+  "name": "返程油量加注规则",
+  "description": "加油时机+油价对比+半路抛锚代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P38p"
+ },
+ {
+  "slug": "fuwuqu-tingkao-celue-hongxian",
+  "category": "travel",
+  "name": "服务区停留策略红线",
+  "description": "疲劳驾驶间隔+停留时长+占位风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P38p"
+ },
+ {
+  "slug": "jiehou-shouxin-zhuangtai-tiaozheng-fa",
+  "category": "travel",
+  "name": "节后收心状态调整法",
+  "description": "作息回调+工作切入+状态低谷损失算例",
+  "tier": "quality",
+  "source_batch": "biz-P38p"
  }
 ]
