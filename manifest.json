@@ -301428,5 +301428,59 @@
   "description": "电动车冬季续航策略：低温衰减+充电时机+续航打折算例",
   "tier": "quality",
   "source_batch": "biz-P38s"
+ },
+ {
+  "slug": "xianjin-liudong-beiyong-jin-guizhe",
+  "category": "home",
+  "name": "现金流动备用金规则",
+  "description": "家庭备用金3-6个月支出法、存放分层与动用边界算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38t"
+ },
+ {
+  "slug": "cunkuan-fengdan-bijia-lilv-duibi",
+  "category": "home",
+  "name": "存款风扇比价利率对比",
+  "description": "大额/普通存单差价、到期续存与提前支取损失算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38t"
+ },
+ {
+  "slug": "lingqian-xiaofei-jilu-xiguan-fa",
+  "category": "home",
+  "name": "零钱消费记录习惯法",
+  "description": "随手记法、归类颗粒度与漏记率算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38t"
+ },
+ {
+  "slug": "jiangjin-daozhang-yusuan-hua-fen-celue",
+  "category": "home",
+  "name": "奖金到账预算划分策略",
+  "description": "四账户分配、冲动消费拦截与复利差距算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38t"
+ },
+ {
+  "slug": "jiating-yujin-tiqu-guizhe-hongxian",
+  "category": "home",
+  "name": "家庭预算提取规则红线",
+  "description": "固定比例、浮动预算与超支处罚算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38t"
+ },
+ {
+  "slug": "dazhang-yongjin-yongtu-jilu-guizhe",
+  "category": "home",
+  "name": "大额用金用途记录规则",
+  "description": "大额门槛线、用途台账与回看周期算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38t"
  }
 ]
