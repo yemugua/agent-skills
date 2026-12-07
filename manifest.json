@@ -305920,5 +305920,53 @@
   "description": "通话频次表+话题库+疏远风险算例",
   "tier": "quality",
   "source_batch": "biz-P41p"
+ },
+ {
+  "slug": "jianguo-cunfang-fangfu-hongxian-fa",
+  "category": "home",
+  "name": "坚果存放防腐红线法",
+  "description": "密封罐+冷藏分档+哈味算例，坚果防氧化酸败存放红线",
+  "tier": "quality",
+  "source_batch": "biz-P41q"
+ },
+ {
+  "slug": "kafeidou-cunfang-baoxiang-guizhe-fa",
+  "category": "home",
+  "name": "咖啡豆存放保鲜规则法",
+  "description": "单向阀袋+分装冻存+风味损失算例，咖啡豆保鲜规则",
+  "tier": "quality",
+  "source_batch": "biz-P41q"
+ },
+ {
+  "slug": "fengmi-jingzhuang-shiyong-guizhe-fa",
+  "category": "home",
+  "name": "蜂蜜罐装使用规则法",
+  "description": "结晶处理+取用工具+掺假算例，蜂蜜罐装使用规则",
+  "tier": "quality",
+  "source_batch": "biz-P41q"
+ },
+ {
+  "slug": "guantou-shiyong-hongxian-fa",
+  "category": "home",
+  "name": "罐头使用红线法",
+  "description": "开罐时限+胀罐判别+肉毒风险算例，罐头开封红线",
+  "tier": "quality",
+  "source_batch": "biz-P41q"
+ },
+ {
+  "slug": "mianfen-cunfang-liucheng-fa",
+  "category": "home",
+  "name": "面粉存放流程法",
+  "description": "防潮层+生虫判别+报废算例，面粉存放流程",
+  "tier": "quality",
+  "source_batch": "biz-P41q"
+ },
+ {
+  "slug": "lingshi-fenwei-cunfang-celue-fa",
+  "category": "home",
+  "name": "零食分位存放策略法",
+  "description": "开封分装+湿度分区+受潮算例，零食分位存放策略",
+  "tier": "quality",
+  "source_batch": "biz-P41q"
  }
 ]
