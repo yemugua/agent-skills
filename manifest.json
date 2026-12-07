@@ -306064,5 +306064,53 @@
   "description": "设定回撤阈值+补仓临界点+止损线的完整规则：用最大可承受亏损反推操作点，附精确金额算例。",
   "tier": "quality",
   "source_batch": "biz-P41s"
+ },
+ {
+  "slug": "dengji-liucheng-shijian-celue-fa",
+  "category": "travel",
+  "name": "登机流程时间策略法",
+  "description": "机场登机时间窗规划：值机截止、登机口关闭、误机损失算例与提前到达公式",
+  "tier": "quality",
+  "source_batch": "biz-P41t"
+ },
+ {
+  "slug": "zhiji-fangshi-xuangou-guizhe-fa",
+  "category": "travel",
+  "name": "值机方式选购规则法",
+  "description": "线上值机选座、柜台排队与付费选座费的临界点比较与算例",
+  "tier": "quality",
+  "source_batch": "biz-P41t"
+ },
+ {
+  "slug": "anjian-xiedai-jinji-hongxian-fa",
+  "category": "travel",
+  "name": "安检携带禁忌红线法",
+  "description": "安检液体容量、充电宝限制、刀具打火机禁带清单与丢弃/寄存代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P41t"
+ },
+ {
+  "slug": "xingli-tuoyun-chaozhong-celue-fa",
+  "category": "travel",
+  "name": "行李托运超重策略法",
+  "description": "免费托运额度规则、超重拆分分装决策与超重费算例",
+  "tier": "quality",
+  "source_batch": "biz-P41t"
+ },
+ {
+  "slug": "yanwu-suopei-jindu-celue-fa",
+  "category": "travel",
+  "name": "延误索赔跟进策略法",
+  "description": "航班延误赔付标准、理赔材料清单与错过申请窗口的损失算例",
+  "tier": "quality",
+  "source_batch": "biz-P41t"
+ },
+ {
+  "slug": "zhuanji-shijian-xianjie-celue-fa",
+  "category": "travel",
+  "name": "转机时间衔接策略法",
+  "description": "最短衔接时间标准、同票/分开购票保障差异与误转损失算例",
+  "tier": "quality",
+  "source_batch": "biz-P41t"
  }
 ]
