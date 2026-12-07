@@ -301938,5 +301938,53 @@
   "description": "体况评分+减重节奏+减肥开支算例",
   "tier": "quality",
   "source_batch": "biz-P38y"
+ },
+ {
+  "slug": "luntai-yali-jiancha-shiyong-celue",
+  "category": "life",
+  "name": "轮胎胎压检查实用策略",
+  "description": "标准胎压+季节调整+亏气风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P38z"
+ },
+ {
+  "slug": "dianping-kuidian-yingdui-liucheng",
+  "category": "life",
+  "name": "电瓶亏电应对流程",
+  "description": "搭电步骤+救援比价+换电瓶成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P38z"
+ },
+ {
+  "slug": "beiyungai-genghuan-shiyong-fa",
+  "category": "life",
+  "name": "备胎更换实用法",
+  "description": "千斤顶操作+换胎步骤+补胎比价算例",
+  "tier": "quality",
+  "source_batch": "biz-P38z"
+ },
+ {
+  "slug": "chenei-changyong-yongpin-qingdan",
+  "category": "life",
+  "name": "车内常用用品清单",
+  "description": "应急四件套+购置预算+缺项风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P38z"
+ },
+ {
+  "slug": "boli-shui-xuangou-tianjia-celue",
+  "category": "life",
+  "name": "玻璃水选购添加策略",
+  "description": "四季配方+自制风险+防冻失效算例",
+  "tier": "quality",
+  "source_batch": "biz-P38z"
+ },
+ {
+  "slug": "zijiayou-yingji-wupin-qingdan",
+  "category": "life",
+  "name": "自驾游应急物品清单",
+  "description": "长途检查项+应急包清单+抛锚代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P38z"
  }
 ]
