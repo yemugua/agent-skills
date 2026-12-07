@@ -303406,5 +303406,53 @@
   "description": "吸水机选购+地漏排水+漫水损失算例",
   "tier": "quality",
   "source_batch": "biz-P39x"
+ },
+ {
+  "slug": "mopan-dao-xuangou-bijia-fa",
+  "category": "home",
+  "name": "磨盘刀具选购比价法",
+  "description": "刀具钢种+套装溢价+钝刀隐患算例",
+  "tier": "quality",
+  "source_batch": "biz-P39y"
+ },
+ {
+  "slug": "kefei-ji-dou-jingji-hesuan-fa",
+  "category": "home",
+  "name": "咖啡机豆经济核算法",
+  "description": "咖啡机回本周期+豆单价+闲置浪费算例",
+  "tier": "quality",
+  "source_batch": "biz-P39y"
+ },
+ {
+  "slug": "dangqi-ji-qingxi-zhouqi-guizhe-fa",
+  "category": "home",
+  "name": "豆浆机清洗周期规则法",
+  "description": "滤网清理+干豆预泡+糊底代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P39y"
+ },
+ {
+  "slug": "nailao-ji-shiyong-anquan-hongxian-fa",
+  "category": "home",
+  "name": "牛奶加热机安全红线法",
+  "description": "温度上限+干烧防护+溢出代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P39y"
+ },
+ {
+  "slug": "suliao-ji-pinqing-jiayong-guizhe-fa",
+  "category": "home",
+  "name": "破壁机频率家用规则法",
+  "description": "杯量适配+清洗时机+噪音代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P39y"
+ },
+ {
+  "slug": "youbian-ji-chaju-shiyong-celue-fa",
+  "category": "home",
+  "name": "养生壶茶具使用策略法",
+  "description": "蒸茶水量+茶垢清理+干烧风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P39y"
  }
 ]
