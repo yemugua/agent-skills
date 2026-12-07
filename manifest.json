@@ -307426,5 +307426,59 @@
   "source_batch": "biz-P41af",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "da-dan-qi-xuan-gou-yu-bijia",
+  "category": "health",
+  "name": "电动打蛋器选购与比价",
+  "description": "电动打蛋器怎么选：功率档位、搅拌桨类型、噪音、续航、易清洗五维对照，教你按需求挑对型号，避免买错闲置或打发失败。",
+  "source_batch": "biz-P41ag",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "da-dan-qi-shi-yong-yu-fen-xiang",
+  "category": "health",
+  "name": "电动打蛋器使用与打发技巧",
+  "description": "电动打蛋器怎么用才打得好：蛋白打发判断、奶油打发程度、面糊搅拌手法，教你打发出硬性发泡不塌陷。",
+  "source_batch": "biz-P41ag",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "da-dan-qi-yu-ce-yue",
+  "category": "health",
+  "name": "电动打蛋器预算与组合方案",
+  "description": "电动打蛋器怎么配预算：整机、搅拌碗、烤盘、烘焙书分项算账，入门/家庭/工作室三档组合方案，教你不花冤枉钱。",
+  "source_batch": "biz-P41ag",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "da-dan-qi-an-quan-yu-wu-yi",
+  "category": "health",
+  "name": "电动打蛋器安全与异响排查",
+  "description": "电动打蛋器常见问题排查：打发失败、桨卡住、机身发热、异响，教你自查小问题，安全使用不伤人。",
+  "source_batch": "biz-P41ag",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "da-dan-qi-pei-jian-yu-pei-huan",
+  "category": "health",
+  "name": "电动打蛋器配件与桨叶维护",
+  "description": "电动打蛋器桨叶怎么选怎么养：桨型、材质、密封、清洁，教你按食材配桨延长寿命，年成本可控。",
+  "source_batch": "biz-P41ag",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-da-dan-qi-yu-ce-yue",
+  "category": "health",
+  "name": "冬季电动打蛋器使用与预算",
+  "description": "冬天电动打蛋器使用注意：低温奶油难打发、室内干燥静电、年末烘焙高峰，教你冬季打发安排和预算规划。",
+  "source_batch": "biz-P41ag",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
