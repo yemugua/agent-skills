@@ -304800,6 +304800,54 @@
   "source_batch": "biz-P40t"
  },
  {
+  "slug": "hu-li-chuang-xuan-gou-yu-bijia",
+  "category": "health",
+  "name": "护理床选购与比价",
+  "description": "按电动/手动档位、背腿角度与承重三要素给护理床比价，教家庭在 1500-6500 元档位做出不踩坑的选购决策。",
+  "tier": "quality",
+  "source_batch": "biz-P40u"
+ },
+ {
+  "slug": "hu-li-chuang-shi-yong-yu-fan-shen",
+  "category": "health",
+  "name": "护理床使用与翻身",
+  "description": "按翻身角度、护理垫与压疮预防三要素教家庭正确使用护理床，教用户用翻身频次表把卧床压疮风险算掉。",
+  "tier": "quality",
+  "source_batch": "biz-P40u"
+ },
+ {
+  "slug": "hu-li-chuang-an-quan-yu-di-yong",
+  "category": "health",
+  "name": "护理床安全与地面用电",
+  "description": "按护栏高度、漏电保护与地面固定三要素教家庭排查护理床安全隐患，教用户用十分钟自查清单把坠床与触电风险算掉。",
+  "tier": "quality",
+  "source_batch": "biz-P40u"
+ },
+ {
+  "slug": "hu-li-chuang-yu-ce-yue",
+  "category": "health",
+  "name": "护理床预算",
+  "description": "按整机、护理垫与配件三本账教家庭做护理床全周期预算，教用户用分档算例把首年总开销算到个位数。",
+  "tier": "quality",
+  "source_batch": "biz-P40u"
+ },
+ {
+  "slug": "hu-li-chuang-wu-yi-yu-pei-jian",
+  "category": "health",
+  "name": "护理床静音与配件",
+  "description": "按电机噪音分档、床垫软硬与扶手稳固三要素教家庭选护理床静音方案，教用户用噪音算例把全家睡眠质量算清楚。",
+  "tier": "quality",
+  "source_batch": "biz-P40u"
+ },
+ {
+  "slug": "dong-ji-lu-qi-hu-li-yu-ce-yue",
+  "category": "health",
+  "name": "冬季卧床护理与预算",
+  "description": "按冬季保暖、压疮预防与护理计划三要素教家庭做卧床老人冬季护理，教用户用保暖成本算例把低温烫伤风险算掉。",
+  "tier": "quality",
+  "source_batch": "biz-P40u"
+ },
+ {
   "slug": "lianbu-celiang-shigong-celue-fa",
   "category": "home",
   "name": "帘布测量施工策略法",
