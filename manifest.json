@@ -304846,5 +304846,53 @@
   "description": "窗帘配件保养：挂钩更换、滑轮润滑、卡顿代价算例",
   "tier": "quality",
   "source_batch": "biz-P40t"
+ },
+ {
+  "slug": "lvxingxiang-bijiao-shengming-celue-fa",
+  "category": "travel",
+  "name": "行李箱比价选型策略法",
+  "description": "行李箱选购按尺寸分档对照航司托运额度，算清轮子拉杆寿命折算成本，买贵买便宜都有一笔账",
+  "tier": "quality",
+  "source_batch": "biz-P40u"
+ },
+ {
+  "slug": "dabao-jiandan-quzhong-fa",
+  "category": "travel",
+  "name": "打包清单去重法",
+  "description": "多类别分袋打包清单模板，按超重临界点精简携带量，算清托运一件行李的真实代价",
+  "tier": "quality",
+  "source_batch": "biz-P40u"
+ },
+ {
+  "slug": "hudiaofan-bijia-dingfang-celue-fa",
+  "category": "travel",
+  "name": "酒店平台比价订房策略法",
+  "description": "OTA比价直连价对照法，取消条款分级解读，差价与取消损失的精确算例与话术",
+  "tier": "quality",
+  "source_batch": "biz-P40u"
+ },
+ {
+  "slug": "minsu-pingjia-xuangou-hongxian-fa",
+  "category": "travel",
+  "name": "民宿评价选购红线法",
+  "description": "民宿按评价样本量与位置权重筛选，逐条踩坑信号排查，算清差评价背后的真实损失",
+  "tier": "quality",
+  "source_batch": "biz-P40u"
+ },
+ {
+  "slug": "qianzheng-cailiao-anzhang-liucheng-fa",
+  "category": "travel",
+  "name": "签证材料办理流程法",
+  "description": "按签证类型列材料清单，掐送签时窗避免旺季排队，拒签风险与损失的算例与应对",
+  "tier": "quality",
+  "source_batch": "biz-P40u"
+ },
+ {
+  "slug": "lvxingbaoxian-licheng-bijia-fa",
+  "category": "travel",
+  "name": "旅行保险理赔比价法",
+  "description": "按保障范围与免赔额比价旅行险，用理赔算例算清保额陷阱，买前对比出险时到手金额",
+  "tier": "quality",
+  "source_batch": "biz-P40u"
  }
 ]
