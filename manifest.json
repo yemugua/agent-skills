@@ -301332,5 +301332,53 @@
   "description": "窗磁传感器布防、离家布防联动，教你冬天门窗安全不留盲区。",
   "tier": "quality",
   "source_batch": "biz-P34e"
+ },
+ {
+  "slug": "tuizu-liucheng-shijianbiao-guizhe",
+  "category": "life",
+  "name": "退租流程时间表规则",
+  "description": "提前告知期+房屋复原标准+押金扣减算例（biz-P38r 精品技能）",
+  "tier": "quality",
+  "source_batch": "biz-P38r"
+ },
+ {
+  "slug": "fangzu-bijia-qudao-duibi-fa",
+  "category": "life",
+  "name": "房租比价渠道对比法",
+  "description": "平台/中介/直租差价+虚假房源识别+省费算例（biz-P38r 精品技能）",
+  "tier": "quality",
+  "source_batch": "biz-P38r"
+ },
+ {
+  "slug": "fangwu-weixiu-zeren-huafen-hongxian",
+  "category": "life",
+  "name": "房屋维修责任划分红线",
+  "description": "自然损耗/人为损坏+维修时效+拒修风险算例（biz-P38r 精品技能）",
+  "tier": "quality",
+  "source_batch": "biz-P38r"
+ },
+ {
+  "slug": "zulin-zhongjiefei-bijia-mitao-fa",
+  "category": "life",
+  "name": "租房中介费比价避坑法",
+  "description": "费率区间+打包收费+可谈空间算例（biz-P38r 精品技能）",
+  "tier": "quality",
+  "source_batch": "biz-P38r"
+ },
+ {
+  "slug": "tui-fangjia-jin-jiaose-yaoju-guizhe",
+  "category": "life",
+  "name": "退房押金交涉举证规则",
+  "description": "入住影像存证+扣项清单+小额仲裁算例（biz-P38r 精品技能）",
+  "tier": "quality",
+  "source_batch": "biz-P38r"
+ },
+ {
+  "slug": "hezu-shiyongqu-huafen-xieyi-fa",
+  "category": "life",
+  "name": "合租使用区分协议法",
+  "description": "公共区域费用分摊+卫生值日+纠纷止损算例（biz-P38r 精品技能）",
+  "tier": "quality",
+  "source_batch": "biz-P38r"
  }
 ]
