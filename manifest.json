@@ -300925,5 +300925,59 @@
   "description": "offer对比表+谈判筹码+毁约风险算例",
   "tier": "quality",
   "source_batch": "biz-P38m"
+ },
+ {
+  "slug": "dong-ji-zhu-dan-bao-yang",
+  "category": "home",
+  "name": "冬季家庭煮蛋器保养",
+  "description": "冬季煮蛋器按自查清单保养：柠檬酸除垢 16 元/500g 每次 0.8 元，一年 9.6 元，比换内胆 59 元省 49.4 元。",
+  "source_batch": "biz-P33y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-zhu-dan-yu-ce-yue",
+  "category": "home",
+  "name": "家庭煮蛋器与预算",
+  "description": "家庭煮蛋器用品预算表：鸡蛋 72 元/月 + 配件 37.4 元 + 定时插座改造 26 元，首月合计 63.4 元一次配齐。",
+  "source_batch": "biz-P33y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-zhu-dan-yu-ce-yue",
+  "category": "home",
+  "name": "冬季煮蛋器与预算",
+  "description": "冬季煮蛋器改造预算：电源线 18 元 + 面板 22 元 + 人工 55 元合计 95 元，分摊 5 个冬天 19 元/冬。",
+  "source_batch": "biz-P33y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhu-dan-yu-yu-ce-yue",
+  "category": "home",
+  "name": "煮蛋器燃用与预算",
+  "description": "煮蛋器保养换胆与能耗：换内胆 45 元 + 半年电费 10.8 元合计 55.8 元，能耗自查一次即见效。",
+  "source_batch": "biz-P33y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jia-ting-zhu-dan-an-quan",
+  "category": "home",
+  "name": "家庭煮蛋器安全",
+  "description": "煮蛋器安全自查：干烧保护检测 35 元低于换新 79 元，3C 铭牌与说明书核对一次即见效。",
+  "source_batch": "biz-P33y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-zhu-dan-yu-yu-ce",
+  "category": "home",
+  "name": "冬季煮蛋器与燃用",
+  "description": "煮蛋器改造缴费报装：材料 40 元 + 人工 60 元合计 100 元，报装申请免费，按 40%/60% 拆分缴费。",
+  "source_batch": "biz-P33y",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
