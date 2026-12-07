@@ -307534,5 +307534,59 @@
   "source_batch": "biz-P41ah",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dian-dong-kai-ping-qi-xuan-gou-yu-bijia",
+  "category": "health",
+  "name": "电动开瓶器选购与比价",
+  "description": "电动开瓶器怎么选：电动/手动类型、开瓶方式、充电续航、材质清洁，教你按需求挑对型号，避免买错闲置或开坏酒。",
+  "source_batch": "biz-P41ai",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dian-dong-kai-ping-qi-shi-yong-yu-an-quan",
+  "category": "health",
+  "name": "电动开瓶器使用与安全规范",
+  "description": "电动开瓶器怎么用才不拔断塞子、不伤瓶：刀箔手法、螺旋入塞、拔塞力度、开瓶后处理，教你规范操作一次到位。",
+  "source_batch": "biz-P41ai",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dian-dong-kai-ping-qi-yu-ce-yue",
+  "category": "health",
+  "name": "电动开瓶器预算与组合方案",
+  "description": "电动开瓶器怎么配预算：整机、醒酒器、倒酒嘴、收纳分项算账，家庭/红酒爱好者/宴席三档组合方案，教你不花冤枉钱。",
+  "source_batch": "biz-P41ai",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dian-dong-kai-ping-qi-an-quan-yu-wu-yi",
+  "category": "health",
+  "name": "电动开瓶器安全与异响排查",
+  "description": "电动开瓶器常见问题排查：拔不动、塞碎、电机不转、螺旋松，教你自查小问题，安全使用不伤手。",
+  "source_batch": "biz-P41ai",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "kai-ping-qi-pei-jian-yu-pei-huan",
+  "category": "health",
+  "name": "电动开瓶器配件与螺旋维护",
+  "description": "电动开瓶器螺旋怎么选怎么养：螺旋材质、刀箔、密封、清洁，教你按酒型配螺旋延长寿命，年成本可控。",
+  "source_batch": "biz-P41ai",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-kai-ping-qi-yu-ce-yue",
+  "category": "health",
+  "name": "冬季电动开瓶器使用与预算",
+  "description": "冬天电动开瓶器使用注意：低温电池衰减、老酒软木塞脆、年末家宴开瓶高峰，教你冬季开瓶安排和预算规划。",
+  "source_batch": "biz-P41ai",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
