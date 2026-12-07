@@ -306616,5 +306616,53 @@
   "description": "宠物称重频次、体况评分BCS对照与肥胖相关医疗费用算例。",
   "tier": "quality",
   "source_batch": "biz-P42d"
+ },
+ {
+  "slug": "zhongyao-jianzhu-huohou-hongxian-fa",
+  "category": "health",
+  "name": "中药煎煮火候红线法",
+  "description": "居家煎中药的红线操作法：先煎后下分类表+水量火候参数+煎糊重煎算例，含就医边界与费用对照。",
+  "tier": "quality",
+  "source_batch": "biz-P42e"
+ },
+ {
+  "slug": "zhongyao-cunfang-bianzhi-hongxian-fa",
+  "category": "health",
+  "name": "中药存放变质红线法",
+  "description": "中药饮片与代煎药液的红线存放法：冷藏期限表+结块霉变识别+误服风险算例，含就医边界。",
+  "tier": "quality",
+  "source_batch": "biz-P42e"
+ },
+ {
+  "slug": "zhongyao-jikou-dapei-guizhe-fa",
+  "category": "health",
+  "name": "中药忌口搭配规则法",
+  "description": "服中药期间的忌口与药食冲突红线：萝卜浓茶禁忌+西药冲突+药效折扣算例，含就医边界。",
+  "tier": "quality",
+  "source_batch": "biz-P42e"
+ },
+ {
+  "slug": "aizhu-shiyong-shijian-hongxian-fa",
+  "category": "health",
+  "name": "艾灸施用时间红线法",
+  "description": "居家艾灸的红线时长与距离法：单穴时长+距离分档+烫伤处理+禁忌人群算例，含就医边界。",
+  "tier": "quality",
+  "source_batch": "biz-P42e"
+ },
+ {
+  "slug": "paopao-yaobao-shiyong-hongxian-fa",
+  "category": "health",
+  "name": "泡脚药包使用红线法",
+  "description": "药包泡脚的红线用法：水温时长分档+糖尿病足禁区+破皮风险算例，含就医边界。",
+  "tier": "quality",
+  "source_batch": "biz-P42e"
+ },
+ {
+  "slug": "refu-shiyong-wendu-hongxian-fa",
+  "category": "health",
+  "name": "热敷施用温度红线法",
+  "description": "居家热敷的温度分档红线法：急性期冷敷规则+温度分档+低温烫伤算例，含就医边界。",
+  "tier": "quality",
+  "source_batch": "biz-P42e"
  }
 ]
