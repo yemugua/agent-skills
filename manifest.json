@@ -303454,5 +303454,53 @@
   "description": "蒸茶水量+茶垢清理+干烧风险算例",
   "tier": "quality",
   "source_batch": "biz-P39y"
+ },
+ {
+  "slug": "dian-re-tan-xuan-gou-yu-bijia",
+  "category": "home",
+  "name": "电热毯选购与比价",
+  "description": "按功率档、尺寸与 3C 认证三把尺子给电热毯比价，教你用「每晚电费差 × 使用月数」算清多花功率的钱，一次选对不返工。",
+  "tier": "quality",
+  "source_batch": "biz-P39z"
+ },
+ {
+  "slug": "dian-re-tan-shi-yong-yu-wen-shi",
+  "category": "home",
+  "name": "电热毯使用与温控",
+  "description": "用「预热档→恒温档→睡前断电」三段式流程使用电热毯，附折叠禁忌自查清单，教你把低温烫伤风险和电费一起管住。",
+  "tier": "quality",
+  "source_batch": "biz-P39z"
+ },
+ {
+  "slug": "dian-re-tan-an-quan-yu-chu-man",
+  "category": "home",
+  "name": "电热毯安全与除螨",
+  "description": "用过热保护自检、水洗禁忌和除螨方式三件事守住电热毯安全底线，重点防火灾与低温烫伤，除螨算得出每次成本。",
+  "tier": "quality",
+  "source_batch": "biz-P39z"
+ },
+ {
+  "slug": "dian-re-tan-yu-ce-yue",
+  "category": "home",
+  "name": "电热毯预算",
+  "description": "按单人/双人、多件组合和冬季电费三笔账做电热毯预算，算得出首年总支出，帮你在「买毯」和「开暖气」之间选对花钱顺序。",
+  "tier": "quality",
+  "source_batch": "biz-P39z"
+ },
+ {
+  "slug": "dian-re-tan-wu-yin-yu-wen-shi",
+  "category": "home",
+  "name": "电热毯静音与温控",
+  "description": "从恒温档、分区控温和噪音三个维度判断电热毯睡着舒不舒服，算得出恒温档与档位波动的电费差，帮浅眠人群选对毯。",
+  "tier": "quality",
+  "source_batch": "biz-P39z"
+ },
+ {
+  "slug": "zhi-neng-dian-re-tan-lian-dong",
+  "category": "home",
+  "name": "智能电热毯联动",
+  "description": "用 APP 定时、语音控制和睡眠曲线三件套把电热毯接入智能家居，算得出睡眠曲线相对整夜高档的电费差，一次设置整冬省心。",
+  "tier": "quality",
+  "source_batch": "biz-P39z"
  }
 ]
