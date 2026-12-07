@@ -303699,5 +303699,53 @@
   "description": "抗生素滥用红线法：细菌/病毒判别+剩药保存+耐药代价算例",
   "tier": "quality",
   "source_batch": "biz-P40b"
+ },
+ {
+  "slug": "qiuzhi-qudao-zuhe-shiyong-celue-fa",
+  "category": "career",
+  "name": "求职渠道组合实用策略法",
+  "description": "求职网站、内推、猎头三渠道的占比配比与投递节奏，含时间浪费算例，一次排期即可见效",
+  "tier": "quality",
+  "source_batch": "biz-P40c"
+ },
+ {
+  "slug": "mianshi-biyue-huitui-huashu-fa",
+  "category": "career",
+  "name": "面试必备回退话术法",
+  "description": "压力题与薪资预期题的回退话术模板，含答错翻车代价算例，临场可直接套用",
+  "tier": "quality",
+  "source_batch": "biz-P40c"
+ },
+ {
+  "slug": "xinchou-tanpan-qujian-shengshi-fa",
+  "category": "career",
+  "name": "薪酬谈判区间省时法",
+  "description": "offer 谈薪的区间设定、福利折算成现金的方法与让步代价算例，一轮谈完不拉锯",
+  "tier": "quality",
+  "source_batch": "biz-P40c"
+ },
+ {
+  "slug": "laodong-hetong-tiaokuanshengcha-fa",
+  "category": "career",
+  "name": "劳动合同条款省查法",
+  "description": "签劳动合同前 10 分钟查关键条款、违约金与漏签风险的方法，含漏签赔偿算例",
+  "tier": "quality",
+  "source_batch": "biz-P40c"
+ },
+ {
+  "slug": "lixiang-bijiao-juece-fa",
+  "category": "career",
+  "name": "离乡比较决策法",
+  "description": "两份 offer 或去留选择时用城市生活成本、通勤时长与安居代价做量化比较的决策法",
+  "tier": "quality",
+  "source_batch": "biz-P40c"
+ },
+ {
+  "slug": "ruyao-banli-shijian-xiaolv-fa",
+  "category": "career",
+  "name": "入职办理时间效率法",
+  "description": "入职材料清单、社保衔接与断缴代价算例，一天办完不返工不断缴",
+  "tier": "quality",
+  "source_batch": "biz-P40c"
  }
 ]
