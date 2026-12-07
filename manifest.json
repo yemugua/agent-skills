@@ -303310,5 +303310,53 @@
   "description": "按供电方式、适配器功率与桌面固定三件事施工，教你用「供电功率上限」选配件并避开改线、塌陷与悬空走线。",
   "tier": "quality",
   "source_batch": "biz-P39x"
+ },
+ {
+  "slug": "kong-tiao-zhi-nuan-xuan-xuan-yu-bijia",
+  "category": "home",
+  "name": "空调制热选购与比价",
+  "description": "按制热量档、APF 能效与电辅热三件事选机比价，教你用「制热季电费差」算清一级能效回本线并避开虚标制热量。",
+  "tier": "quality",
+  "source_batch": "biz-P39y"
+ },
+ {
+  "slug": "kong-tiao-zhi-nuan-shi-yong-yu-wen-shi",
+  "category": "home",
+  "name": "空调制热使用与温控",
+  "description": "按制热模式、风向向下与除湿联动三件事用好制热，教你用「设定温度下调+回南天除湿」算清每月电费并避开整夜空烧。",
+  "tier": "quality",
+  "source_batch": "biz-P39y"
+ },
+ {
+  "slug": "kong-tiao-xun-huan-yu-xing-neng",
+  "category": "home",
+  "name": "空调循环与能效",
+  "description": "按循环风量、电辅热取舍与电费账三件事跑好循环，教你用「电辅热启用条件」算清每月电费并避开低温滥用电辅热。",
+  "tier": "quality",
+  "source_batch": "biz-P39y"
+ },
+ {
+  "slug": "kong-tiao-zhi-nuan-qing-jie-yu-an-quan",
+  "category": "home",
+  "name": "空调制热清洗与安全",
+  "description": "按滤网清洗、外机除霜与漏电三件事保命自查，教你用「风量下降电费账」算清清洗回本线并避开漏电与化霜误判。",
+  "tier": "quality",
+  "source_batch": "biz-P39y"
+ },
+ {
+  "slug": "kong-tiao-zhi-nuan-yu-ce-yue",
+  "category": "home",
+  "name": "空调制热预算",
+  "description": "按整机、安装与电费三本账做预算，教你用「整机价差÷年电费差」算清一级能效回本线并避开安装加价与电费超支。",
+  "tier": "quality",
+  "source_batch": "biz-P39y"
+ },
+ {
+  "slug": "kong-tiao-zhi-nuan-lian-dong-yu-wu-yin",
+  "category": "home",
+  "name": "空调制热联动与静音",
+  "description": "按智能温控、睡眠模式与噪音三件事选联动机型，教你用「睡眠模式夜间电费账」算清静音省电回本线并避开噪音营销虚标。",
+  "tier": "quality",
+  "source_batch": "biz-P39y"
  }
- ]
+]
