@@ -305482,5 +305482,53 @@
   "description": "车辆替代使用策略：地铁vs租车通勤成本与停车费算例——车停着不开，哪个月账最优",
   "tier": "quality",
   "source_batch": "biz-P41g"
+ },
+ {
+  "slug": "shouji-sanre-shiyong-guizhe-fa",
+  "category": "tech",
+  "name": "手机散热使用规则法",
+  "description": "手机散热使用规则法：壳膜影响+充电时机+降频算例。可执行规则+精确算例+红线清单。",
+  "tier": "quality",
+  "source_batch": "biz-P41h"
+ },
+ {
+  "slug": "chongdianbao-dianchi-baoyang-hongxian-fa",
+  "category": "tech",
+  "name": "充电宝电池养护红线法",
+  "description": "充电宝电池养护红线法：电量区间+高温存放+鼓包风险算例。可执行规则+精确算例+红线清单。",
+  "tier": "quality",
+  "source_batch": "biz-P41h"
+ },
+ {
+  "slug": "xiangji-jingtou-qingjie-guizhe-fa",
+  "category": "tech",
+  "name": "相机镜头清洁规则法",
+  "description": "相机镜头清洁规则法：吹球优先+擦拭方向+镀膜损伤算例。可执行规则+精确算例+红线清单。",
+  "tier": "quality",
+  "source_batch": "biz-P41h"
+ },
+ {
+  "slug": "erji-dianchi-shouming-celue-fa",
+  "category": "tech",
+  "name": "耳机电池寿命策略法",
+  "description": "耳机电池寿命策略法：充电区间+存放电量+换机算例。可执行规则+精确算例+红线清单。",
+  "tier": "quality",
+  "source_batch": "biz-P41h"
+ },
+ {
+  "slug": "shouji-kelan-xuangou-celue-fa",
+  "category": "tech",
+  "name": "手机壳膜选购策略法",
+  "description": "手机壳膜选购策略法：防护等级+散热取舍+摔机算例。可执行规则+精确算例+红线清单。",
+  "tier": "quality",
+  "source_batch": "biz-P41h"
+ },
+ {
+  "slug": "gaohuamo-tiemo-shigong-liucheng-fa",
+  "category": "tech",
+  "name": "钢化膜贴膜施工流程法",
+  "description": "钢化膜贴膜施工流程法：除尘步骤+对位技巧+气泡算例。可执行规则+精确算例+红线清单。",
+  "tier": "quality",
+  "source_batch": "biz-P41h"
  }
 ]
