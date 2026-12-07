@@ -1,7 +1,7 @@
 ---
 name: 雾化器使用与药液
 description: 医嘱药液、面罩贴合与雾化频次时长的操作规范算例，雾化一次做对不返工
-source_batch: biz-P40k
+source_batch: biz-P40l
 tier: quality
 version: 2.0.0
 ---

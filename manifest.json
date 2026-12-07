@@ -304222,6 +304222,54 @@
   "description": "卡券选择+停车规范+罚款算例",
   "tier": "quality",
   "source_batch": "biz-P40j"
+ },
+ {
+  "slug": "ganshi-cunfang-fangchao-guizhe-fa",
+  "category": "home",
+  "name": "干货存放防潮规则法",
+  "description": "分装密封+霉变判别+丢弃代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P40k"
+ },
+ {
+  "slug": "jidan-cunfang-weizhi-guizhe-fa",
+  "category": "home",
+  "name": "鸡蛋存放位置规则法",
+  "description": "大头朝上+温度窗口+变质风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P40k"
+ },
+ {
+  "slug": "shengxian-kuai-song-shiyong-celue-fa",
+  "category": "home",
+  "name": "生鲜冷冻分装使用策略法",
+  "description": "分装克重+解冻方式+反复冻损失算例",
+  "tier": "quality",
+  "source_batch": "biz-P40k"
+ },
+ {
+  "slug": "lengdong-shicai-jiepi-liucheng-fa",
+  "category": "home",
+  "name": "冷冻食材解冻流程法",
+  "description": "冷藏解冻+微波档位+口感损失算例",
+  "tier": "quality",
+  "source_batch": "biz-P40k"
+ },
+ {
+  "slug": "bingxiang-shendu-qingjie-zhouqi-fa",
+  "category": "home",
+  "name": "冰箱深度清洁周期法",
+  "description": "断电步骤+除霜+异味代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P40k"
+ },
+ {
+  "slug": "shengcai-zaire-guizhe-hongxian-fa",
+  "category": "home",
+  "name": "剩菜再热规则红线法",
+  "description": "隔夜时限+加热温度+亚硝酸盐风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P40k"
  }
 ,
  {
@@ -304230,7 +304278,7 @@
   "name": "雾化器选购与比价",
   "description": "压缩式与超声式的颗粒度、噪音与整机耗材比价算例，一次比价选对家用雾化器",
   "tier": "quality",
-  "source_batch": "biz-P40k"
+  "source_batch": "biz-P40l"
  },
  {
   "slug": "hua-wu-qi-shi-yong-yu-yi-yong",
@@ -304238,7 +304286,7 @@
   "name": "雾化器使用与药液",
   "description": "医嘱药液、面罩贴合与雾化频次时长的操作规范算例，雾化一次做对不返工",
   "tier": "quality",
-  "source_batch": "biz-P40k"
+  "source_batch": "biz-P40l"
  },
  {
   "slug": "hua-wu-qi-qing-jie-yu-pei-jian",
@@ -304246,7 +304294,7 @@
   "name": "雾化器清洁与配件",
   "description": "管路、面罩、雾化杯与滤芯的清洗消毒周期和年耗材账，交叉感染一次防住",
   "tier": "quality",
-  "source_batch": "biz-P40k"
+  "source_batch": "biz-P40l"
  },
  {
   "slug": "hua-wu-qi-an-quan-yu-wu-yi",
@@ -304254,7 +304302,7 @@
   "name": "雾化器安全与噪音",
   "description": "儿童锁、断电保护与报警功能的核对清单和夜间噪音算例，孩子在家雾化一次配齐",
   "tier": "quality",
-  "source_batch": "biz-P40k"
+  "source_batch": "biz-P40l"
  },
  {
   "slug": "hua-wu-qi-shi-wu-yu-yu-ce-yue",
@@ -304262,7 +304310,7 @@
   "name": "雾化器药液与预算",
   "description": "雾化药液月耗与雾化杯规格的对照算例，雾化最大持续开销一次算清",
   "tier": "quality",
-  "source_batch": "biz-P40k"
+  "source_batch": "biz-P40l"
  },
  {
   "slug": "dong-ji-hua-wu-zhi-liao-yu-ce-yue",
@@ -304270,6 +304318,6 @@
   "name": "冬季雾化治疗与预算",
   "description": "冬季呼吸道高发期的家庭雾化计划、就医指征与整季预算算例，一冬一账",
   "tier": "quality",
-  "source_batch": "biz-P40k"
+  "source_batch": "biz-P40l"
  }
 ]

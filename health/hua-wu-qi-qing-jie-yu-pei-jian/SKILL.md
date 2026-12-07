@@ -1,7 +1,7 @@
 ---
 name: 雾化器清洁与配件
 description: 管路、面罩、雾化杯与滤芯的清洗消毒周期和年耗材账，交叉感染一次防住
-source_batch: biz-P40k
+source_batch: biz-P40l
 tier: quality
 version: 2.0.0
 ---
