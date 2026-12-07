@@ -306952,5 +306952,53 @@
   "description": "焯水去腥+炖煮时长+翻车浪费算例——煲汤食材搭配策略法，给可执行规则表、精确金额算例、可照抄模板与红线提醒，一次见效。",
   "tier": "quality",
   "source_batch": "biz-P42k"
+ },
+ {
+  "slug": "qinqi-gongzi-wenda-huibi-hongxian-fa",
+  "category": "life",
+  "name": "亲戚问工资回避红线法",
+  "description": "走亲访友被追问工资奖金的分档话术+反问转移+失言算例",
+  "tier": "quality",
+  "source_batch": "biz-P42l"
+ },
+ {
+  "slug": "qinqi-haizi-hongbao-dindang-guizhe-fa",
+  "category": "life",
+  "name": "亲戚孩子红包定档规则法",
+  "description": "关系分档定档表+总额封顶公式+包错补救算例",
+  "tier": "quality",
+  "source_batch": "biz-P42l"
+ },
+ {
+  "slug": "tuanfan-zuowei-anpai-guizhe-fa",
+  "category": "life",
+  "name": "团圆饭座位安排规则法",
+  "description": "主次序位+面门为尊+坐错补救算例",
+  "tier": "quality",
+  "source_batch": "biz-P42l"
+ },
+ {
+  "slug": "qinqi-zhuxiu-zhunbei-liucheng-fa",
+  "category": "life",
+  "name": "亲戚留宿准备流程法",
+  "description": "客房配置清单+作息边界三约定+抱怨补救算例",
+  "tier": "quality",
+  "source_batch": "biz-P42l"
+ },
+ {
+  "slug": "tuanju-beicai-shijian-celue-fa",
+  "category": "life",
+  "name": "团聚备菜时间策略法",
+  "description": "菜单倒排时间表+提前预制清单+手忙脚乱算例",
+  "tier": "quality",
+  "source_batch": "biz-P42l"
+ },
+ {
+  "slug": "qinqi-songli-huili-bijiao-celue-fa",
+  "category": "life",
+  "name": "亲戚送礼回礼比价策略法",
+  "description": "送礼回礼档位对照+人情记账+失衡降档算例",
+  "tier": "quality",
+  "source_batch": "biz-P42l"
  }
 ]
