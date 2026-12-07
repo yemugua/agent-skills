@@ -305824,5 +305824,53 @@
   "description": "浓淡妆分档+二次清洁+残留风险算例",
   "tier": "quality",
   "source_batch": "biz-P41n"
+ },
+ {
+  "slug": "maoliang-peifang-bijia-celue-fa",
+  "category": "pet",
+  "name": "猫粮配方比价策略法",
+  "description": "用蛋白含量、进口国产价差和踩坑算例给猫粮做每公斤蛋白单价对比，避免为营销溢价买单",
+  "tier": "quality",
+  "source_batch": "biz-P41o"
+ },
+ {
+  "slug": "chongwu-shuaya-zhouqi-guizhe-fa",
+  "category": "pet",
+  "name": "宠物刷牙周期规则法",
+  "description": "按犬猫年龄与牙结石进度分档定刷牙频率，配合专用牙膏与牙结石算例守住口腔健康",
+  "tier": "quality",
+  "source_batch": "biz-P41o"
+ },
+ {
+  "slug": "chongwu-xizao-shuiwen-hongxian-fa",
+  "category": "pet",
+  "name": "宠物洗澡水温红线法",
+  "description": "用体温临界值定洗澡水温与吹干标准，算清感冒风险与洗护费用账",
+  "tier": "quality",
+  "source_batch": "biz-P41o"
+ },
+ {
+  "slug": "chongwu-tijian-zhouqi-celue-fa",
+  "category": "pet",
+  "name": "宠物体检周期策略法",
+  "description": "按宠物年龄分档定体检周期与必查项，用漏检算例说明早筛比治病省多少钱",
+  "tier": "quality",
+  "source_batch": "biz-P41o"
+ },
+ {
+  "slug": "chongwu-jiyang-jiaojie-liucheng-fa",
+  "category": "pet",
+  "name": "宠物寄养交接流程法",
+  "description": "用物品清单、应激观察表和纠纷算例把宠物寄养交接做成可留痕的流程，避免押金扯皮",
+  "tier": "quality",
+  "source_batch": "biz-P41o"
+ },
+ {
+  "slug": "chongwu-yongyao-jiliang-hongxian-fa",
+  "category": "pet",
+  "name": "宠物用药剂量红线法",
+  "description": "按体重换算宠物用药剂量，划清人药禁区，附中毒就医算例与急救流程",
+  "tier": "quality",
+  "source_batch": "biz-P41o"
  }
 ]
