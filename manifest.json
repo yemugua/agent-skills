@@ -304894,5 +304894,53 @@
   "description": "按保障范围与免赔额比价旅行险，用理赔算例算清保额陷阱，买前对比出险时到手金额",
   "tier": "quality",
   "source_batch": "biz-P40u"
+ },
+ {
+  "slug": "fangfeng-waitao-tiang-celue-fa",
+  "category": "life",
+  "name": "防风外套挑选策略法",
+  "description": "防风外套挑选策略法：用防水指数+缝条密封+透气代价三表一次选对",
+  "tier": "quality",
+  "source_batch": "biz-P40v"
+ },
+ {
+  "slug": "yurongfu-chongrong-pengzhang-fa",
+  "category": "life",
+  "name": "羽绒服充绒膨胀法",
+  "description": "羽绒服充绒膨胀法：充绒量分层+蓬松度定价+买贵算例",
+  "tier": "quality",
+  "source_batch": "biz-P40v"
+ },
+ {
+  "slug": "maoyi-qiuqi-xiuhu-hongxian-fa",
+  "category": "life",
+  "name": "毛衣起球修护红线法",
+  "description": "毛衣起球修护红线法：修剪工具+洗涤频次+变形代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P40v"
+ },
+ {
+  "slug": "shoutao-fengzhi-xuangou-guizhe-fa",
+  "category": "life",
+  "name": "手套防寒选购规则法",
+  "description": "手套防寒选购规则法：填充克重+触屏指尖+冻手风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P40v"
+ },
+ {
+  "slug": "nuanbaobao-shiyong-shijian-fa",
+  "category": "life",
+  "name": "暖宝宝使用时长法",
+  "description": "暖宝宝使用时长法：低温烫伤临界+隔层使用+灼伤代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P40v"
+ },
+ {
+  "slug": "xuedixue-fanghua-xingzou-hongxian-fa",
+  "category": "life",
+  "name": "雪地靴防滑行走红线法",
+  "description": "雪地靴防滑行走红线法：鞋底纹路+步态调整+摔伤算例",
+  "tier": "quality",
+  "source_batch": "biz-P40v"
  }
 ]
