@@ -307966,5 +307966,59 @@
   "source_batch": "biz-P41ap",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "xiang-pen-xuan-gou-yu-bijia",
+  "category": "health",
+  "name": "宠物智能项圈选购与比价",
+  "description": "宠物智能项圈怎么选：GPS 定位、健康监测、续航、防水、材质，教你按宠物需求挑对型号，避免买错闲置或定位不准。",
+  "source_batch": "biz-P41aq",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xiang-pen-shi-yong-yu-gps",
+  "category": "health",
+  "name": "宠物智能项圈使用与 GPS 设置",
+  "description": "宠物智能项圈怎么设置才定位准：App 配网、电子围栏、轨迹查看、电量管理，教你规范设置不丢宠不费电。",
+  "source_batch": "biz-P41aq",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xiang-pen-yu-ce-yue",
+  "category": "health",
+  "name": "宠物智能项圈预算与组合方案",
+  "description": "宠物智能项圈怎么配预算：整机、App 会员、备用项圈、延保分项算账，小型犬/中大型犬/户外三档组合方案，教你不花冤枉钱。",
+  "source_batch": "biz-P41aq",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xiang-pen-an-quan-yu-wu-yi",
+  "category": "health",
+  "name": "宠物智能项圈安全与异响排查",
+  "description": "宠物智能项圈常见问题排查：定位不准、续航短、项圈松脱、充电故障，教你自查小问题，安全使用不勒宠。",
+  "source_batch": "biz-P41aq",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xiang-pen-pei-jian-yu-pei-huan",
+  "category": "health",
+  "name": "宠物智能项圈配件与耗材维护",
+  "description": "宠物智能项圈配件怎么选怎么养：硅胶套、扣具、充电座、备用项圈，教你按宠物体型配配件定期检查，年成本可控。",
+  "source_batch": "biz-P41aq",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-xiang-pen-yu-ce-yue",
+  "category": "health",
+  "name": "冬季宠物智能项圈使用与预算",
+  "description": "冬天宠物智能项圈使用注意：低温电池衰减、GPS 信号变化、年末遛狗高峰，教你冬季项圈安排和预算规划。",
+  "source_batch": "biz-P41aq",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
