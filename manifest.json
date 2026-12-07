@@ -305626,5 +305626,53 @@
   "description": "烧烤腌肉时间策略法：腌制时长对照、刷油刷酱时机与烤焦损失算例，家庭烧烤一次烤对不翻车。",
   "tier": "quality",
   "source_batch": "biz-P41j"
+ },
+ {
+  "slug": "shuangshi-gouwu-jianhuo-celue-fa",
+  "category": "life",
+  "name": "大促购物减法策略法",
+  "description": "双11等大促前用需求清单+囤货上限+退货成本算例把购物车砍到只剩真需要的，当场算出省了多少钱",
+  "tier": "quality",
+  "source_batch": "biz-P41k"
+ },
+ {
+  "slug": "yushou-weikuan-jiaofei-hongxian-fa",
+  "category": "life",
+  "name": "预售尾款缴费红线法",
+  "description": "大促预售用定金不退规则+尾款时窗+超时算例守住定金和尾款两个钱包关口，避免白扔定金",
+  "tier": "quality",
+  "source_batch": "biz-P41k"
+ },
+ {
+  "slug": "zhibo-gouwu-lengjing-xuangou-fa",
+  "category": "life",
+  "name": "直播购物冷静选购法",
+  "description": "直播间用限量话术识别+比价基准+冲动算例拆穿\"最后一单\"套路，下单前算出多花多少钱",
+  "tier": "quality",
+  "source_batch": "biz-P41k"
+ },
+ {
+  "slug": "coudan-tuikuo-shijian-liucheng-fa",
+  "category": "life",
+  "name": "凑单退货时间流程法",
+  "description": "大促凑单用\"退款再减\"时序+凑单品处理+拆单算例把凑单差额变成可退回的部分款，不白花凑单价",
+  "tier": "quality",
+  "source_batch": "biz-P41k"
+ },
+ {
+  "slug": "bijia-chajian-shiyong-guizhe-fa",
+  "category": "life",
+  "name": "比价插件使用规则法",
+  "description": "用历史价曲线+假促销识别+买贵算例把比价插件从\"看着玩\"变成下单前的硬规则，每次买前算出差价",
+  "tier": "quality",
+  "source_batch": "biz-P41k"
+ },
+ {
+  "slug": "yugao-dan-lengjing-qingdan-celue-fa",
+  "category": "life",
+  "name": "预购冷静清单策略法",
+  "description": "想买的先写进预购单静置期+必要性评分+后悔算例，72小时后再决定买不买，当场算出省下的冲动钱",
+  "tier": "quality",
+  "source_batch": "biz-P41k"
  }
 ]
