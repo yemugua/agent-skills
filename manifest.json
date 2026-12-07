@@ -303934,5 +303934,53 @@
   "description": "用「冬季饮食+监测频次+就医指征」把冬天管住，火锅季多测几次，把该花的钱花在刀刃上。",
   "tier": "quality",
   "source_batch": "biz-P40g"
+ },
+ {
+  "slug": "niancai-tuogong-hesuan-bijiao-celue-fa",
+  "category": "home",
+  "name": "年菜外购核账比价策略法",
+  "description": "年夜饭半成品/成品/自做三路核账比价，含翻车代价精确算例与验收话术，一次用即省",
+  "tier": "quality",
+  "source_batch": "biz-P40f"
+ },
+ {
+  "slug": "fengwei-niannan-zizhi-liucheng-fa",
+  "category": "home",
+  "name": "风味年糕自制流程法",
+  "description": "年糕糯米配比+蒸制火候全流程，含翻车代价精确算例，一次上手不翻车",
+  "tier": "quality",
+  "source_batch": "biz-P40f"
+ },
+ {
+  "slug": "luwei-shengshi-liucheng-fa",
+  "category": "home",
+  "name": "卤味省时流程法",
+  "description": "老汤养护+卤包配置+浪费算例，在家卤味一次配齐全年复用，省下卤味店溢价",
+  "tier": "quality",
+  "source_batch": "biz-P40f"
+ },
+ {
+  "slug": "zhengyu-shichang-xuangou-fa",
+  "category": "home",
+  "name": "蒸鱼市场选购法",
+  "description": "鲜活判别+时价浮动+踩坑算例，买蒸鱼食材不再被坑，一次用即省",
+  "tier": "quality",
+  "source_batch": "biz-P40f"
+ },
+ {
+  "slug": "jiaozi-xian-liao-peibi-celue-fa",
+  "category": "home",
+  "name": "饺子馅料配比策略法",
+  "description": "三三三配比+出水防制+浪费算例，调馅一次到位不缩水不报废",
+  "tier": "quality",
+  "source_batch": "biz-P40f"
+ },
+ {
+  "slug": "tangyuan-xianshi-guizhe-fa",
+  "category": "home",
+  "name": "汤圆现食规则法",
+  "description": "汤圆糖分控制+煮制火候+积食代价算例，过节吃汤圆不翻车不超糖，一次看清",
+  "tier": "quality",
+  "source_batch": "biz-P40f"
  }
 ]
