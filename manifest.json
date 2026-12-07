@@ -302490,5 +302490,53 @@
   "description": "维修时限+梯费分摊+出行代价算例。biz-P39i精品。",
   "tier": "quality",
   "source_batch": "biz-P39i"
+ },
+ {
+  "slug": "jianli-yaoxiu-gaoxiao-fa",
+  "category": "career",
+  "name": "简历修改高效法",
+  "description": "岗位关键词匹配+投递转化+误投浪费算例",
+  "tier": "quality",
+  "source_batch": "biz-P39j"
+ },
+ {
+  "slug": "mianshi-fupan-gaijin-jilufa",
+  "category": "career",
+  "name": "面试复盘改进记录法",
+  "description": "问题清单+话术迭代+二面通过算例",
+  "tier": "quality",
+  "source_batch": "biz-P39j"
+ },
+ {
+  "slug": "tiaocao-juece-shijian-chuang-fa",
+  "category": "career",
+  "name": "跳槽决策时间窗法",
+  "description": "涨薪幅度+风险成本+时机算例",
+  "tier": "quality",
+  "source_batch": "biz-P39j"
+ },
+ {
+  "slug": "shiyongqi-mubiao-goudui-fa",
+  "category": "career",
+  "name": "试用期目标沟通法",
+  "description": "考核标准确认+转正材料+延后代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P39j"
+ },
+ {
+  "slug": "xin-gongsi-wenhua-shiping-fa",
+  "category": "career",
+  "name": "新公司文化试评法",
+  "description": "隐形规则观察+融入成本+误判代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P39j"
+ },
+ {
+  "slug": "zhichang-shifu-guanxi-chuli-fa",
+  "category": "career",
+  "name": "职场师徒关系处理法",
+  "description": "请教边界+回报分寸+人情代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P39j"
  }
 ]
