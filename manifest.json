@@ -304942,5 +304942,53 @@
   "description": "雪地靴防滑行走红线法：鞋底纹路+步态调整+摔伤算例",
   "tier": "quality",
   "source_batch": "biz-P40v"
+ },
+ {
+  "slug": "chencu-shiyong-hongxian-fa",
+  "category": "home",
+  "name": "陈醋使用红线法",
+  "description": "酸度分档+用量临界+串味算例，厨房调味细分类带。",
+  "tier": "quality",
+  "source_batch": "biz-P40w"
+ },
+ {
+  "slug": "liaojiu-xuangou-guizhe-fa",
+  "category": "home",
+  "name": "料酒选购规则法",
+  "description": "度数+去腥临界+翻车代价算例，厨房调味细分类带。",
+  "tier": "quality",
+  "source_batch": "biz-P40w"
+ },
+ {
+  "slug": "weijing-shiyong-guizhe-fa",
+  "category": "home",
+  "name": "味精使用规则法",
+  "description": "出锅温度+用量上限+口感算例，厨房调味细分类带。",
+  "tier": "quality",
+  "source_batch": "biz-P40w"
+ },
+ {
+  "slug": "yongyou-yongliang-kongzhi-celue-fa",
+  "category": "home",
+  "name": "蚝油用量控制策略法",
+  "description": "泵头瓶+勺量标准化+浪费算例，厨房调味细分类带。",
+  "tier": "quality",
+  "source_batch": "biz-P40w"
+ },
+ {
+  "slug": "shaqijiang-shiyong-baocun-guizhe-fa",
+  "category": "home",
+  "name": "沙拉酱保存规则法",
+  "description": "开封时限+冷藏位次+变质风险算例，厨房调味细分类带。",
+  "tier": "quality",
+  "source_batch": "biz-P40w"
+ },
+ {
+  "slug": "diaowei-pintong-jianbie-celue-fa",
+  "category": "home",
+  "name": "调味品瓶辨别策略法",
+  "description": "标签识别+临期判断+买错算例，厨房调味细分类带。",
+  "tier": "quality",
+  "source_batch": "biz-P40w"
  }
 ]
