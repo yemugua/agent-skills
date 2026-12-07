@@ -304702,5 +304702,53 @@
   "description": "温控档位+木铲使用+换锅算例。早餐小厨电精品技能，含精确算例与红线。",
   "tier": "quality",
   "source_batch": "biz-P40r"
+ },
+ {
+  "slug": "tijian-taocan-bijia-celue-fa",
+  "category": "health",
+  "name": "体检套餐比价策略法",
+  "description": "基础项vs升级项+机构价差+踩坑算例",
+  "tier": "quality",
+  "source_batch": "biz-P40s"
+ },
+ {
+  "slug": "tijianqian-jinshi-hongxian-fa",
+  "category": "health",
+  "name": "体检前禁食红线法",
+  "description": "禁食时长+服药规则+复检代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P40s"
+ },
+ {
+  "slug": "tijianbaogao-zhibiao-jiedu-fa",
+  "category": "health",
+  "name": "体检报告指标解读法",
+  "description": "箭头含义+复查边界+过度焦虑算例",
+  "tier": "quality",
+  "source_batch": "biz-P40s"
+ },
+ {
+  "slug": "zhongliu-biaozhiwu-shaicha-quxian-fa",
+  "category": "health",
+  "name": "肿瘤标志物筛查区间法",
+  "description": "筛查年龄+假阳性+误诊代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P40s"
+ },
+ {
+  "slug": "yimiao-jiezhong-shijian-guizhe-fa",
+  "category": "health",
+  "name": "疫苗接种时间规则法",
+  "description": "间隔期+补种方案+延误风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P40s"
+ },
+ {
+  "slug": "youmenluoganjun-shaicha-jiucan-fa",
+  "category": "health",
+  "name": "幽门螺杆菌筛查就餐法",
+  "description": "检测方式+分餐边界+治疗费用算例",
+  "tier": "quality",
+  "source_batch": "biz-P40s"
  }
 ]
