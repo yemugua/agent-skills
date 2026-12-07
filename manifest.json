@@ -307696,5 +307696,59 @@
   "source_batch": "biz-P41ak",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "yin-shui-ji-xuan-gou-yu-bijia",
+  "category": "health",
+  "name": "宠物饮水机选购与比价",
+  "description": "宠物饮水机怎么选：活水/静水、过滤方式、容量、噪音、材质，教你按宠物数量挑对型号，避免买错闲置或水不洁。",
+  "source_batch": "biz-P41al",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yin-shui-ji-shi-yong-yu-jia-zao",
+  "category": "health",
+  "name": "宠物饮水机使用与加装维护",
+  "description": "宠物饮水机怎么用才水洁：加装位置、换水频率、滤芯更换、清洗消毒，教你规范维护不积菌，宠物爱喝水不生病。",
+  "source_batch": "biz-P41al",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yin-shui-ji-yu-ce-yue",
+  "category": "health",
+  "name": "宠物饮水机预算与组合方案",
+  "description": "宠物饮水机怎么配预算：整机、滤芯、替换水壶、消毒剂分项算账，单宠/多宠/黑下巴三档组合方案，教你不花冤枉钱。",
+  "source_batch": "biz-P41al",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yin-shui-ji-an-quan-yu-wu-yi",
+  "category": "health",
+  "name": "宠物饮水机安全与异响排查",
+  "description": "宠物饮水机常见问题排查：不流水、水泵异响、漏水、不启动，教你自查小问题，安全使用不漏电。",
+  "source_batch": "biz-P41al",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yin-shui-ji-pei-jian-yu-pei-huan",
+  "category": "health",
+  "name": "宠物饮水机配件与滤芯维护",
+  "description": "宠物饮水机滤芯怎么选怎么换：滤芯材质、活性炭时效、水垢管理、水泵保养，教你按时换滤芯不积菌，年成本可控。",
+  "source_batch": "biz-P41al",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-yin-shui-ji-yu-ce-yue",
+  "category": "health",
+  "name": "冬季宠物饮水机使用与预算",
+  "description": "冬天宠物饮水机使用注意：低温水管冻结、宠物喝温水偏好、水垢冬季更易沉积、年末换水频率，教你冬季饮水安排和预算规划。",
+  "source_batch": "biz-P41al",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
