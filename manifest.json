@@ -304414,5 +304414,53 @@
   "description": "按冬季干燥、湿化设置与监测计划三步管理，冬季一冬一账睡得安稳",
   "tier": "quality",
   "source_batch": "biz-P40m"
+ },
+ {
+  "slug": "zhen-jiu-yi-xuan-gou-yu-bijia",
+  "category": "health",
+  "name": "理疗仪选购与比价",
+  "description": "按电疗/热敷/按摩三类型、医疗器械认证与档位三把尺子比价，冬季选对家用理疗仪一次到位",
+  "tier": "quality",
+  "source_batch": "biz-P40n"
+ },
+ {
+  "slug": "zhen-jiu-yi-shi-yong-yu-lei-xing",
+  "category": "health",
+  "name": "理疗仪使用与类型",
+  "description": "按类型选择、部位匹配与使用频次三步规范，冬季理疗仪用对类型用对部位",
+  "tier": "quality",
+  "source_batch": "biz-P40n"
+ },
+ {
+  "slug": "zhen-jiu-yi-an-quan-yu-wu-yi",
+  "category": "health",
+  "name": "理疗仪安全与禁忌",
+  "description": "按禁忌人群、皮肤自查与过热三关把关，冬季理疗仪用得安全不出事",
+  "tier": "quality",
+  "source_batch": "biz-P40n"
+ },
+ {
+  "slug": "zhen-jiu-yi-yu-ce-yue",
+  "category": "health",
+  "name": "理疗仪预算",
+  "description": "按整机价与多配件账分层算账，冬季把理疗仪首年总账一次算清",
+  "tier": "quality",
+  "source_batch": "biz-P40n"
+ },
+ {
+  "slug": "zhen-jiu-yi-jia-zhuang-yu-pei-jian",
+  "category": "health",
+  "name": "理疗仪安装与配件",
+  "description": "按固定方式、电极片贴放与加热垫铺设三步安装，冬季理疗仪装得稳用得顺",
+  "tier": "quality",
+  "source_batch": "biz-P40n"
+ },
+ {
+  "slug": "dong-ji-jing-jian-yu-zhen-liao-yu-ce-yue",
+  "category": "health",
+  "name": "冬季颈肩理疗与预算",
+  "description": "按冬季僵硬自查、理疗计划与就医指征三步安排，冬季颈肩一冬理疗计划一次做对",
+  "tier": "quality",
+  "source_batch": "biz-P40n"
  }
 ]
