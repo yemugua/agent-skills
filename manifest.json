@@ -302286,5 +302286,53 @@
   "description": "热身流程+组间休息+受伤就医算例",
   "tier": "quality",
   "source_batch": "biz-P39f"
+ },
+ {
+  "slug": "kongtiao-zaosheng-paicha-liucheng",
+  "category": "home",
+  "name": "空调噪音排查流程",
+  "description": "空调异响来源判别流程：风扇/压缩机/支架/管路逐项听诊定位，附维修报价区间与换件成本算例。",
+  "tier": "quality",
+  "source_batch": "biz-P39g"
+ },
+ {
+  "slug": "kongtiao-haoshidian-jisuan-fa",
+  "category": "home",
+  "name": "空调耗电计算法",
+  "description": "按能效等级×运行时长算空调月电费，一二级能效与旧机对比算例，教你看铭牌算出每年差多少钱。",
+  "tier": "quality",
+  "source_batch": "biz-P39g"
+ },
+ {
+  "slug": "shangu-kongtiao-shiyong-hongxian",
+  "category": "home",
+  "name": "空调频繁启停使用红线",
+  "description": "空调频繁启停与滤网堵塞的使用红线，压缩机损坏代价算例与正确使用温度设定，一次看懂省下几千维修费。",
+  "tier": "quality",
+  "source_batch": "biz-P39g"
+ },
+ {
+  "slug": "kongtiao-baoxiu-hetong-shengshi-fa",
+  "category": "home",
+  "name": "空调保修合同省时法",
+  "description": "空调保修合同关键条款核对：保修范围、上门费、加氟/换件是否免费，超保报价算例与省时话术。",
+  "tier": "quality",
+  "source_batch": "biz-P39g"
+ },
+ {
+  "slug": "chufang-kongtiao-shiyou-paichu-fa",
+  "category": "home",
+  "name": "厨房空调油烟排出法",
+  "description": "厨房空调安装位置选择与油烟排出方案，清洗频次表与油污堵塞损失算例，避免油烟倒灌损坏内机。",
+  "tier": "quality",
+  "source_batch": "biz-P39g"
+ },
+ {
+  "slug": "kongtiao-wendu-fenshi-guizhe",
+  "category": "home",
+  "name": "空调温度分时规则",
+  "description": "空调分时段温度设定规则：睡眠曲线+儿童房温差要点，附电费差异算例，照着设定每月省电费。",
+  "tier": "quality",
+  "source_batch": "biz-P39g"
  }
 ]
