@@ -304270,6 +304270,54 @@
   "description": "隔夜时限+加热温度+亚硝酸盐风险算例",
   "tier": "quality",
   "source_batch": "biz-P40k"
+ },
+ {
+  "slug": "mao-wanju-anquan-xuangou-hongxian-fa",
+  "category": "pet",
+  "name": "猫玩具安全选购红线法",
+  "description": "零件脱落排查、误食风险分级、手术费用算例",
+  "tier": "quality",
+  "source_batch": "biz-P40l"
+ },
+ {
+  "slug": "gou-wanju-naiyao-celue-fa",
+  "category": "pet",
+  "name": "狗玩具耐咬策略法",
+  "description": "材质分级、尺寸适配、吞咽就医算例",
+  "tier": "quality",
+  "source_batch": "biz-P40l"
+ },
+ {
+  "slug": "chongwu-dianwo-shiyong-guizhe-fa",
+  "category": "pet",
+  "name": "宠物垫窝使用规则法",
+  "description": "材质安全、清洗频次、皮肤代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P40l"
+ },
+ {
+  "slug": "chongwu-shuiwan-shiliao-fenwei-fa",
+  "category": "pet",
+  "name": "宠物水碗食碗分位法",
+  "description": "碗位布置、材质选择、细菌代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P40l"
+ },
+ {
+  "slug": "chongwu-hangli-bao-shiyong-fa",
+  "category": "pet",
+  "name": "宠物航空包使用法",
+  "description": "透气性、尺寸合规、应激风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P40l"
+ },
+ {
+  "slug": "chongwu-lvyou-zhuangbei-qingdan-fa",
+  "category": "pet",
+  "name": "宠物旅行装备清单法",
+  "description": "证件备齐、应急包、遗落风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P40l"
  }
 ,
  {
