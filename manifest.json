@@ -304558,5 +304558,53 @@
   "description": "谈薪话术边界、薪资信息保密义务与踩线代价算例。",
   "tier": "quality",
   "source_batch": "biz-P40m"
+ },
+ {
+  "slug": "niandehua-caigou-zonghe-bijia-fa",
+  "category": "life",
+  "name": "年货采购综合比价法",
+  "description": "年货采购综合比价法：线上vs线下+囤货上限+浪费代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P40p"
+ },
+ {
+  "slug": "bainian-lipin-bijia-celue-fa",
+  "category": "life",
+  "name": "拜年礼品比价策略法",
+  "description": "拜年礼品比价策略法：预算分档+对象差异化+失礼代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P40p"
+ },
+ {
+  "slug": "chunjie-fanxiang-piao-bijia-fa",
+  "category": "life",
+  "name": "春节返乡车票比价法",
+  "description": "春节返乡车票比价法：抢票时窗+中转方案+黄牛风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P40p"
+ },
+ {
+  "slug": "jiaren-jucan-caidan-guihua-fa",
+  "category": "life",
+  "name": "家人聚餐菜单规划法",
+  "description": "家人聚餐菜单规划法：人数配菜+预算控制+浪费代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P40p"
+ },
+ {
+  "slug": "qinqi-xiangchu-bianjie-guizhe-fa",
+  "category": "life",
+  "name": "亲戚相处边界规则法",
+  "description": "亲戚相处边界规则法：话题回避+随份子+冲突代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P40p"
+ },
+ {
+  "slug": "yasuiqian-jine-guizhe-fa",
+  "category": "life",
+  "name": "压岁钱金额规则法",
+  "description": "压岁钱金额规则法：亲疏分档+预算总量+回礼算例",
+  "tier": "quality",
+  "source_batch": "biz-P40p"
  }
 ]
