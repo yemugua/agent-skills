@@ -302040,5 +302040,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P39a"
+ },
+ {
+  "slug": "zheliu-chuanglian-bijia-fa",
+  "category": "home",
+  "name": "褶皱窗帘比价法",
+  "description": "褶皱倍数+面料克重+安装费的窗帘报价拆解与临界点算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P39b"
+ },
+ {
+  "slug": "lianbuliao-tuxing-gongyi-pinggu",
+  "category": "home",
+  "name": "窗帘布料图案工艺评估",
+  "description": "色牢度+缩水率+图案对花的窗帘布料质量评估与退货风险算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P39b"
+ },
+ {
+  "slug": "chuanglian-banshi-ceguang-celue",
+  "category": "home",
+  "name": "窗帘款式遮光策略",
+  "description": "遮光率等级+配件加价+漏光成本的窗帘款式选择与算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P39b"
+ },
+ {
+  "slug": "dianji-chuanglian-baoxiu-guizhe",
+  "category": "home",
+  "name": "电机窗帘保修规则",
+  "description": "电动窗帘保修范围+换电机报价+超保维修成本的算例与谈判要点",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P39b"
+ },
+ {
+  "slug": "chufang-chuiliansha-xuangou",
+  "category": "home",
+  "name": "厨房窗纱选购法",
+  "description": "阻燃等级+油污耐受+更换周期的厨房窗纱选择与成本算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P39b"
+ },
+ {
+  "slug": "wanshi-chuanglian-anquan-guizhe",
+  "category": "home",
+  "name": "卧室窗帘安全规则",
+  "description": "拉绳危害+轨道加固+隐患整改的卧室窗帘安全检查与算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P39b"
  }
 ]
