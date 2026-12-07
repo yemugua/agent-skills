@@ -302976,5 +302976,53 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P39s"
+ },
+ {
+  "slug": "nianmo-gongzuo-jiaojie-wendang-fa",
+  "category": "career",
+  "name": "年末工作交接文档法",
+  "description": "交接清单+权限移交+返工代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P39t"
+ },
+ {
+  "slug": "niandu-mubiao-dingzhi-wanchai-fa",
+  "category": "career",
+  "name": "年度目标制定闭环法",
+  "description": "SMART拆解+季度检查+落空成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P39t"
+ },
+ {
+  "slug": "chunjie-fangjia-zhifu-shijian-celue",
+  "category": "career",
+  "name": "春节放假值班时间策略",
+  "description": "放假申请+值班补贴+误报算例",
+  "tier": "quality",
+  "source_batch": "biz-P39t"
+ },
+ {
+  "slug": "nianhou-kaigong-shouxin-guizhe",
+  "category": "career",
+  "name": "年后开工收心规则",
+  "description": "返岗首周节奏+任务重启+拖延代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P39t"
+ },
+ {
+  "slug": "chunjie-huixiang-liwu-daigou-fa",
+  "category": "career",
+  "name": "春节回乡礼物代购法",
+  "description": "预算分配+避坑清单+送礼失当算例",
+  "tier": "quality",
+  "source_batch": "biz-P39t"
+ },
+ {
+  "slug": "niandui-duizhang-pandian-fa",
+  "category": "career",
+  "name": "年终对账盘点法",
+  "description": "报销结清+资产盘点+账实差算例",
+  "tier": "quality",
+  "source_batch": "biz-P39t"
  }
 ]
