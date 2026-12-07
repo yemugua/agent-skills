@@ -1,7 +1,7 @@
 ---
 name: 智能门锁选购与比价
 description: 指纹/密码/NFC 三方式核验、价位档算账、防撬认证，教你冬天挑一把不冻手、不撬开的锁。
-source_batch: biz-P38q
+source_batch: biz-P38r
 tier: quality
 version: 2.0.0
 ---

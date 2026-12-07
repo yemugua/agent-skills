@@ -301238,12 +301238,60 @@
   "source_batch": "biz-P38p"
  },
  {
+  "slug": "lpr-dingfu-xuanze-bijiao-fa",
+  "category": "life",
+  "name": "LPR定价选择比价法",
+  "description": "固定/浮动利率对比+临界利率点+重定价周期算例",
+  "tier": "quality",
+  "source_batch": "biz-P38q"
+ },
+ {
+  "slug": "fangdai-yuegong-jiangli-jisuan-fa",
+  "category": "life",
+  "name": "房贷月供压力计算法",
+  "description": "收入占比红线+月供测算+断供风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P38q"
+ },
+ {
+  "slug": "gongjijin-chonghuan-yuegong-liucheng",
+  "category": "life",
+  "name": "公积金冲还月供流程",
+  "description": "月冲/年冲选择+办理材料+利息节省算例",
+  "tier": "quality",
+  "source_batch": "biz-P38q"
+ },
+ {
+  "slug": "shoufu-fankuan-yusuan-juece-fa",
+  "category": "life",
+  "name": "首付分款预算决策法",
+  "description": "首付比例利弊+资金机会成本+月供差额算例",
+  "tier": "quality",
+  "source_batch": "biz-P38q"
+ },
+ {
+  "slug": "fangdai-qiandian-bijiao-shengxi-fa",
+  "category": "life",
+  "name": "房贷提前还款比价省息法",
+  "description": "缩期/减月供对比+最佳时点+违约金算例",
+  "tier": "quality",
+  "source_batch": "biz-P38q"
+ },
+ {
+  "slug": "weiyue-jiaonajin-tiaokuan-shiyong-fa",
+  "category": "life",
+  "name": "违约金条款适用规则",
+  "description": "常见违约场景+赔付上限+协商空间算例",
+  "tier": "quality",
+  "source_batch": "biz-P38q"
+ },
+ {
   "slug": "zhi-neng-men-suo-xuan-xuan-yu-bijia",
   "category": "home",
   "name": "智能门锁选购与比价",
   "description": "指纹/密码/NFC 三方式核验、价位档算账、防撬认证，教你冬天挑一把不冻手、不撬开的锁。",
   "tier": "quality",
-  "source_batch": "biz-P38q"
+  "source_batch": "biz-P38r"
  },
  {
   "slug": "zhi-neng-mao-yan-xuan-xuan-yu-shi-yong",
@@ -301251,7 +301299,7 @@
   "name": "智能猫眼选购与使用",
   "description": "可视范围核验、夜视实测、续航算账、隐私自查，教你冬天看清新来的快递和陌生人。",
   "tier": "quality",
-  "source_batch": "biz-P38q"
+  "source_batch": "biz-P38r"
  },
  {
   "slug": "men-suo-an-quan-yu-shi-kai",
@@ -301259,7 +301307,7 @@
   "name": "门锁安全与使用",
   "description": "临时密码按次生成、防胁迫指纹、报警联动，教你锁住家门不锁住自己。",
   "tier": "quality",
-  "source_batch": "biz-P38q"
+  "source_batch": "biz-P38r"
  },
  {
   "slug": "zhi-neng-men-suo-jia-zhuang-yu-wen-shi",
@@ -301267,7 +301315,7 @@
   "name": "智能门锁安装与识别",
   "description": "门体厚度适配、开孔尺寸核验、指纹录入三步，教你冬天装锁不返工。",
   "tier": "quality",
-  "source_batch": "biz-P38q"
+  "source_batch": "biz-P38r"
  },
  {
   "slug": "men-suo-qi-ta-gong-neng-yu-ce-yue",
@@ -301275,7 +301323,7 @@
   "name": "门锁其他功能与预算",
   "description": "联网/猫眼/门铃组合算账，教你冬天门锁预算不花冤枉钱。",
   "tier": "quality",
-  "source_batch": "biz-P38q"
+  "source_batch": "biz-P38r"
  },
  {
   "slug": "zhi-neng-chuang-kou-yu-men-suo-an-quan",
@@ -301283,6 +301331,6 @@
   "name": "智能窗与门锁安全",
   "description": "窗磁传感器布防、离家布防联动，教你冬天门窗安全不留盲区。",
   "tier": "quality",
-  "source_batch": "biz-P38q"
+  "source_batch": "biz-P38r"
  }
 ]
