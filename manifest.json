@@ -303549,6 +303549,59 @@
   "name": "高楼擦窗清洁安全法",
   "description": "高层擦窗工具选择、高空作业规范与坠落风险算例，一次布置即见效",
   "tier": "quality",
+  "source_batch": "biz-P39z",
+  "slug": "dian-re-di-dian-xuan-xuan-yu-bijia",
+  "category": "home",
+  "name": "电热地垫选购与比价",
+  "description": "按功率档、尺寸与防水等级三把尺子给电热地垫比价，教你用「瓦数 × 使用时长」算清多花功率的钱，一次选对不返工。",
+  "tier": "quality",
+  "source_batch": "biz-P40c"
+ },
+ {
+  "slug": "dian-re-di-dian-shi-yong-yu-fang-hua",
+  "category": "home",
+  "name": "电热地垫使用与防滑",
+  "description": "用「档位 + 铺设位置 + 防滑底」三步把电热地垫用得安全又防滑，教你按场景选档位、按面积定铺设，一次铺对整冬不返工。",
+  "tier": "quality",
+  "source_batch": "biz-P40c"
+ },
+ {
+  "slug": "dian-re-di-dian-an-quan-yu-di-yong",
+  "category": "home",
+  "name": "电热地垫安全与地面用电",
+  "description": "用漏电保护、过热断电、地面防潮三道防线自查电热地垫安全，教你按电流算保护配置、按周期做试验，一次排查整冬安心。",
+  "tier": "quality",
+  "source_batch": "biz-P40c"
+ },
+ {
+  "slug": "dian-re-di-dian-yu-ce-yue",
+  "category": "home",
+  "name": "电热地垫预算",
+  "description": "用「整机价 + 多块账 + 电费账」三张表给电热地垫做整冬预算，教你按位置配垫、按瓦数算电费，一次算清整冬总账不超支。",
+  "tier": "quality",
+  "source_batch": "biz-P40c"
+ },
+ {
+  "slug": "dian-re-di-dian-wen-shu-yu-wu-yin",
+  "category": "home",
+  "name": "电热地垫温控与静音",
+  "description": "用「恒温档 + 分区控温 + 噪音自查」三招调好电热地垫的温与静，教你按恒温档算电费、按分区选垫，一次调好整冬舒适。",
+  "tier": "quality",
+  "source_batch": "biz-P40c"
+ },
+ {
+  "slug": "dian-re-di-dian-jia-zhuang-yu-pei-jian",
+  "category": "home",
+  "name": "电热地垫安装与配件",
+  "description": "用「电源线长度 + 固定方式 + 踢脚线适配」三步装好电热地垫，教你量好门净宽再下单、按线长配延长线，一次装对整冬不掉垫。",
+  "tier": "quality",
+  "source_batch": "biz-P40c"
+ },
+ {  "slug": "gaolou-shichuang-qingjie-anquan-fa",
+  "category": "home",
+  "name": "高楼擦窗清洁安全法",
+  "description": "高层擦窗工具选择、高空作业规范与坠落风险算例，一次布置即见效",
+  "tier": "quality",
   "source_batch": "biz-P39z"
  },
  {
