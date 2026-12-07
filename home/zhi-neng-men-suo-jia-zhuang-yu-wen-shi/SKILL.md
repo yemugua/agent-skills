@@ -1,7 +1,7 @@
 ---
 name: 智能门锁安装与识别
 description: 门体厚度适配、开孔尺寸核验、指纹录入三步，教你冬天装锁不返工。
-source_batch: biz-P38r
+source_batch: biz-P38s
 tier: quality
 version: 2.0.0
 ---

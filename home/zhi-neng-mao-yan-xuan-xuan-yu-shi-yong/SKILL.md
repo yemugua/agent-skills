@@ -1,7 +1,7 @@
 ---
 name: 智能猫眼选购与使用
 description: 可视范围核验、夜视实测、续航算账、隐私自查，教你冬天看清新来的快递和陌生人。
-source_batch: biz-P38r
+source_batch: biz-P38s
 tier: quality
 version: 2.0.0
 ---
