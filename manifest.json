@@ -306514,5 +306514,59 @@
   "description": "衣物变形脱水红线法：高速脱水禁区+平铺晾晒+缩水算例，含可执行操作表、精确金额算例与避坑红线。",
   "tier": "quality",
   "source_batch": "biz-P42b"
+ },
+ {
+  "slug": "paomian-shengji-peiliao-celue-fa",
+  "category": "home",
+  "name": "泡面升级配料策略法",
+  "description": "泡面加蛋加菜顺序、钠摄入红线与单餐成本算例，一包面吃出正餐水平",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P42c"
+ },
+ {
+  "slug": "zireguo-shiyong-hongxian-fa",
+  "category": "home",
+  "name": "自热锅使用红线法",
+  "description": "发热包处置、通风要求与烫伤风险算例，一次吃对不进急诊",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P42c"
+ },
+ {
+  "slug": "guamian-zhuzhi-shijian-guizhe-fa",
+  "category": "home",
+  "name": "挂面煮制时间规则法",
+  "description": "宽窄厚薄煮制时间表、软硬口感调控与坨面补救算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P42c"
+ },
+ {
+  "slug": "sudong-shijia-tiaoxuan-guizhe-fa",
+  "category": "home",
+  "name": "速冻食品挑选规则法",
+  "description": "配料表判读、解冻禁忌与性价比算例，挑得对吃得省",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P42c"
+ },
+ {
+  "slug": "weibo-recai-shijian-hongxian-fa",
+  "category": "home",
+  "name": "微波热菜时间红线法",
+  "description": "带壳禁入清单、加热分档时间表与炸开风险算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P42c"
+ },
+ {
+  "slug": "sushi-tunhuo-zhouzhuan-celue-fa",
+  "category": "home",
+  "name": "速食囤货周转策略法",
+  "description": "保质期排序、囤量上限公式与过期浪费算例，囤得省不吃亏",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P42c"
  }
 ]
