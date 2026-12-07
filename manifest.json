@@ -303214,5 +303214,53 @@
   "description": "换气路径+对流组织+闷热代价算例",
   "tier": "quality",
   "source_batch": "biz-P39v"
+ },
+ {
+  "slug": "chongwu-ling-shi-jieliang-guizhe-fa",
+  "category": "pet",
+  "name": "宠物零食计量规则法",
+  "description": "零食占比上限+热量折算+肥胖代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P39w"
+ },
+ {
+  "slug": "gouliang-shenggu-shiyong-hongxian-fa",
+  "category": "pet",
+  "name": "狗粮生骨使用红线法",
+  "description": "生骨风险+消毒处理+寄生虫就医算例",
+  "tier": "quality",
+  "source_batch": "biz-P39w"
+ },
+ {
+  "slug": "maoliang-jiaoshui-pipei-celue-fa",
+  "category": "pet",
+  "name": "猫粮干湿匹配策略法",
+  "description": "干湿粮配比+换粮过渡+挑食代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P39w"
+ },
+ {
+  "slug": "chongwu-lingshi-shixun-huajiang-fa",
+  "category": "pet",
+  "name": "宠物零食适训奖励法",
+  "description": "训练奖励节奏+热量预算+训练班费用算例",
+  "tier": "quality",
+  "source_batch": "biz-P39w"
+ },
+ {
+  "slug": "chongwu-shiliang-cunfang-fangchao-fa",
+  "category": "pet",
+  "name": "宠物食粮存放防潮法",
+  "description": "密封保存+开封效期+霉变丢弃算例",
+  "tier": "quality",
+  "source_batch": "biz-P39w"
+ },
+ {
+  "slug": "chongwu-shiqi-shiyong-guizhe-fa",
+  "category": "pet",
+  "name": "宠物食器使用规则法",
+  "description": "碗具选型+清洗频次+下巴炎就医算例",
+  "tier": "quality",
+  "source_batch": "biz-P39w"
  }
 ]
