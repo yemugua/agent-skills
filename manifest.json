@@ -305386,5 +305386,53 @@
   "description": "上门寄件时段安排：上门时段/预约时效/误件算例",
   "tier": "quality",
   "source_batch": "biz-P41e"
+ },
+ {
+  "slug": "jianyue-fuzhuang-xuangou-guizhe-fa",
+  "category": "sports",
+  "name": "健身服装选购规则法",
+  "description": "面料透气度+尺码合身+磨伤风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P41f"
+ },
+ {
+  "slug": "yujia-dian-shiyong-hongxian-fa",
+  "category": "sports",
+  "name": "瑜伽垫使用红线法",
+  "description": "厚度分档+防滑面+滑倒风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P41f"
+ },
+ {
+  "slug": "tiaosheng-shiyong-yaoxi-hongxian-fa",
+  "category": "sports",
+  "name": "跳绳使用腰膝红线法",
+  "description": "落地缓冲+时长上限+膝盖磨损算例",
+  "tier": "quality",
+  "source_batch": "biz-P41f"
+ },
+ {
+  "slug": "daiya-juli-shiyong-liucheng-fa",
+  "category": "sports",
+  "name": "哑铃力量使用流程法",
+  "description": "重量进阶+动作标准+拉伤算例",
+  "tier": "quality",
+  "source_batch": "biz-P41f"
+ },
+ {
+  "slug": "jinmoqiang-shiyong-celue-fa",
+  "category": "sports",
+  "name": "筋膜枪使用策略法",
+  "description": "档位选择+部位避开+淤青风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P41f"
+ },
+ {
+  "slug": "donggandanche-shiyong-shijian-celue-fa",
+  "category": "sports",
+  "name": "动感单车使用时间策略法",
+  "description": "阻力调节+骑行时长+膝伤算例",
+  "tier": "quality",
+  "source_batch": "biz-P41f"
  }
 ]
