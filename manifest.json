@@ -302190,5 +302190,53 @@
   "description": "档案内容与跨院调阅互认",
   "tier": "quality",
   "source_batch": "biz-P39d"
+ },
+ {
+  "slug": "quanshi-dengju-bijia-xuangou-fa",
+  "category": "home",
+  "name": "全屋灯具比价选购法",
+  "description": "单间预算+灯具寿命+漏项加价算例",
+  "tier": "quality",
+  "source_batch": "biz-P39e"
+ },
+ {
+  "slug": "dengpao-sewen-pipei-celue",
+  "category": "home",
+  "name": "灯泡色温匹配策略",
+  "description": "各房间色温+显色指数+返工代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P39e"
+ },
+ {
+  "slug": "kongtiao-deng-weizhi-buju-fa",
+  "category": "home",
+  "name": "空调灯位布置法",
+  "description": "风口避让+照度需求+改线成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P39e"
+ },
+ {
+  "slug": "dengju-pindian-jiancha-liucheng",
+  "category": "home",
+  "name": "灯具频闪检查流程",
+  "description": "手机检测法+护眼标准+伤眼代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P39e"
+ },
+ {
+  "slug": "ershoudengju-shouhu-yanpan-fa",
+  "category": "home",
+  "name": "二手灯具收货验盘法",
+  "description": "驱动检测+拆装费+踩坑损失算例",
+  "tier": "quality",
+  "source_batch": "biz-P39e"
+ },
+ {
+  "slug": "er-tong-fang-jian-dengguang-buju-celue",
+  "category": "home",
+  "name": "儿童房间灯光布局策略",
+  "description": "护眼照度+夜灯安排+近视风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P39e"
  }
 ]
