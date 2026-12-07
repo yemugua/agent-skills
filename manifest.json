@@ -306316,5 +306316,53 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P41x"
+ },
+ {
+  "slug": "menpiao-bijia-goumai-celue-fa",
+  "category": "travel",
+  "name": "门票比价购买策略法",
+  "description": "官方渠道与联票组合优先级、溢价场景识别与临界点算例。",
+  "tier": "quality",
+  "source_batch": "biz-P41y"
+ },
+ {
+  "slug": "baoyou-gouwu-fankeng-hongxian-fa",
+  "category": "travel",
+  "name": "报团购物防坑红线法",
+  "description": "购物店识别信号、拒绝话术与退款损失算例。",
+  "tier": "quality",
+  "source_batch": "biz-P41y"
+ },
+ {
+  "slug": "ziyouxing-yucheng-xianlu-celue-fa",
+  "category": "travel",
+  "name": "自由行预成线路策略法",
+  "description": "景点串联顺序、体力分配与返程误点临界算例。",
+  "tier": "quality",
+  "source_batch": "biz-P41y"
+ },
+ {
+  "slug": "lvpai-yuyue-shijian-liucheng-fa",
+  "category": "travel",
+  "name": "旅拍预约时间流程法",
+  "description": "旅拍黄金时段选择、档期锁定节点与爽约定金损失算例。",
+  "tier": "quality",
+  "source_batch": "biz-P41y"
+ },
+ {
+  "slug": "jingqu-zhusu-dingfang-hongxian-fa",
+  "category": "travel",
+  "name": "景区住宿订房红线法",
+  "description": "景区住宿距离悖论识别、取消条款审查与踩坑算例。",
+  "tier": "quality",
+  "source_batch": "biz-P41y"
+ },
+ {
+  "slug": "gaofeng-renliu-cuofeng-celue-fa",
+  "category": "travel",
+  "name": "高峰人流错峰策略法",
+  "description": "节假日景区开门档、午间反向与排队时长算例。",
+  "tier": "quality",
+  "source_batch": "biz-P41y"
  }
 ]
