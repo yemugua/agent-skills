@@ -306466,5 +306466,53 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P42a"
+ },
+ {
+  "slug": "xiyiji-neitong-baoyang-hongxian-fa",
+  "category": "home",
+  "name": "洗衣机内桶保养红线法",
+  "description": "洗衣机内桶保养红线法：胶圈霉斑+清洁剂剂量+维修费算例，含可执行操作表、精确金额算例与避坑红线。",
+  "tier": "quality",
+  "source_batch": "biz-P42b"
+ },
+ {
+  "slug": "hongganji-lvwang-qingxi-guizhe-fa",
+  "category": "home",
+  "name": "烘干机滤网清洁规则法",
+  "description": "烘干机滤网清洁规则法：清理频次+绒毛堆积+能耗上升算例，含可执行操作表、精确金额算例与避坑红线。",
+  "tier": "quality",
+  "source_batch": "biz-P42b"
+ },
+ {
+  "slug": "xiyiji-yixiang-paicha-liucheng-fa",
+  "category": "home",
+  "name": "洗衣机异响排查流程法",
+  "description": "洗衣机异响排查流程法：异响分型+平衡调整+误判换件算例，含可执行操作表、精确金额算例与避坑红线。",
+  "tier": "quality",
+  "source_batch": "biz-P42b"
+ },
+ {
+  "slug": "xidiyongliang-kongzhi-guizhe-fa",
+  "category": "home",
+  "name": "洗涤用量控制规则法",
+  "description": "洗涤用量控制规则法：投放刻度+过量残留+浪费算例，含可执行操作表、精确金额算例与避坑红线。",
+  "tier": "quality",
+  "source_batch": "biz-P42b"
+ },
+ {
+  "slug": "yiwu-fenlei-xidi-guizhe-fa",
+  "category": "home",
+  "name": "衣物分类洗涤规则法",
+  "description": "衣物分类洗涤规则法：色牢度分档+温度选择+染色损失算例，含可执行操作表、精确金额算例与避坑红线。",
+  "tier": "quality",
+  "source_batch": "biz-P42b"
+ },
+ {
+  "slug": "yiwu-bianxing-tuoshui-hongxian-fa",
+  "category": "home",
+  "name": "衣物变形脱水红线法",
+  "description": "衣物变形脱水红线法：高速脱水禁区+平铺晾晒+缩水算例，含可执行操作表、精确金额算例与避坑红线。",
+  "tier": "quality",
+  "source_batch": "biz-P42b"
  }
 ]
