@@ -303502,5 +303502,53 @@
   "description": "用 APP 定时、语音控制和睡眠曲线三件套把电热毯接入智能家居，算得出睡眠曲线相对整夜高档的电费差，一次设置整冬省心。",
   "tier": "quality",
   "source_batch": "biz-P39z"
+ },
+ {
+  "slug": "chufang-yaoguan-shiyong-hongxian-fa",
+  "category": "home",
+  "name": "厨房烟管使用红线法",
+  "description": "油烟排放合规、烟道清理周期与火灾风险金额算例，一次排查即见效",
+  "tier": "quality",
+  "source_batch": "biz-P39z"
+ },
+ {
+  "slug": "yuanqiang-menlin-baoxiu-guizhe-fa",
+  "category": "home",
+  "name": "院墙门铃报修规则法",
+  "description": "门铃故障排查顺序、维修报价核对与失效代价算例，一次排查即见效",
+  "tier": "quality",
+  "source_batch": "biz-P39z"
+ },
+ {
+  "slug": "wudong-tianchuang-jiancha-liucheng-fa",
+  "category": "home",
+  "name": "屋顶天窗检查流程法",
+  "description": "天窗密封老化判断、漏雨排查步骤与渗水代价算例，一次检查即见效",
+  "tier": "quality",
+  "source_batch": "biz-P39z"
+ },
+ {
+  "slug": "wuzi-geyun-fangshui-pancha-fa",
+  "category": "home",
+  "name": "屋顶隔层防水排查法",
+  "description": "防水层寿命判断、补漏报价核对与楼板渗漏算例，一次排查即见效",
+  "tier": "quality",
+  "source_batch": "biz-P39z"
+ },
+ {
+  "slug": "chewu-shouza-shiyong-guizhe-fa",
+  "category": "home",
+  "name": "车库杂物堆放规则法",
+  "description": "车库消防通道规则、分区收纳方案与扣分罚款算例，一次整理即见效",
+  "tier": "quality",
+  "source_batch": "biz-P39z"
+ },
+ {
+  "slug": "gaolou-shichuang-qingjie-anquan-fa",
+  "category": "home",
+  "name": "高楼擦窗清洁安全法",
+  "description": "高层擦窗工具选择、高空作业规范与坠落风险算例，一次布置即见效",
+  "tier": "quality",
+  "source_batch": "biz-P39z"
  }
 ]
