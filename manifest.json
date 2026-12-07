@@ -308020,5 +308020,59 @@
   "source_batch": "biz-P41aq",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "gou-pen-tui-che-xuan-gou-yu-bijia",
+  "category": "health",
+  "name": "宠物推车选购与比价",
+  "description": "宠物推车怎么选：承重、避震、折叠、车轮、遮阳，教你按宠物体型和城市路况挑对型号，买前比价不花冤枉钱。",
+  "source_batch": "biz-P42m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "gou-pen-hang-kong-xiang-yu-an-quan",
+  "category": "health",
+  "name": "宠物航空箱与出行安全",
+  "description": "宠物航空箱怎么选怎么用：尺寸、通风、牢固、合规，教你按航司标准备箱，出行不折腾宠物不应激。",
+  "source_batch": "biz-P42m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "gou-pen-che-zai-an-quan-yu-pei-zhuang",
+  "category": "health",
+  "name": "宠物车载安全与配件",
+  "description": "宠物坐车怎么安全：安全带、车载垫、隔离网、晕车应对，教你按宠物体型配车载装备，开车不分心宠物不受伤。",
+  "source_batch": "biz-P42m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "gou-pen-bei-bao-yu-xing-cheng",
+  "category": "health",
+  "name": "宠物背包与短途出行",
+  "description": "宠物背包怎么选怎么用：透气、承重、肩带、适应训练，教你按宠物体型挑对背包，短途出行不累不闷。",
+  "source_batch": "biz-P42m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "gou-pen-yu-yi-yu-fang-yu",
+  "category": "health",
+  "name": "宠物雨衣与雨雪防护",
+  "description": "宠物雨衣怎么选怎么用：防水、尺寸、透气、反光，教你按宠物体型配雨衣，雨天遛狗不感冒不脏车。",
+  "source_batch": "biz-P42m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "gou-pen-yan-lao-yu-fang-diu-si",
+  "category": "health",
+  "name": "宠物牵引绳与防丢",
+  "description": "宠物牵引绳怎么选：长度、材质、防挣脱、反光，教你按宠物体型和城市遛狗场景挑绳，防挣脱防走失。",
+  "source_batch": "biz-P42m",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
