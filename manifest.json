@@ -305530,5 +305530,53 @@
   "description": "钢化膜贴膜施工流程法：除尘步骤+对位技巧+气泡算例。可执行规则+精确算例+红线清单。",
   "tier": "quality",
   "source_batch": "biz-P41h"
+ },
+ {
+  "slug": "yuedu-jizhang-jiandang-guizhe-fa",
+  "category": "finance",
+  "name": "月度记账建档规则法",
+  "description": "科目设置+录入频次+漏记算例",
+  "tier": "quality",
+  "source_batch": "biz-P41i"
+ },
+ {
+  "slug": "xiaofei-fenlei-biaozhu-celue-fa",
+  "category": "finance",
+  "name": "消费分类标注策略法",
+  "description": "大中小类+备注规范+误归类算例",
+  "tier": "quality",
+  "source_batch": "biz-P41i"
+ },
+ {
+  "slug": "zhangdan-fenxi-yuedu-fupan-fa",
+  "category": "finance",
+  "name": "账单分析月度复盘法",
+  "description": "占比排序+异常检出+削减算例",
+  "tier": "quality",
+  "source_batch": "biz-P41i"
+ },
+ {
+  "slug": "jizhang-ruanjian-xuangou-bijia-fa",
+  "category": "finance",
+  "name": "记账软件选购比价法",
+  "description": "免费vs付费+导出能力+踩坑算例",
+  "tier": "quality",
+  "source_batch": "biz-P41i"
+ },
+ {
+  "slug": "cunqian-mubiao-fenjie-celue-fa",
+  "category": "finance",
+  "name": "存钱目标分解策略法",
+  "description": "月度拆分+自动划转+中断算例",
+  "tier": "quality",
+  "source_batch": "biz-P41i"
+ },
+ {
+  "slug": "chaozhi-xiaofei-yujing-hongxian-fa",
+  "category": "finance",
+  "name": "超支消费预警红线法",
+  "description": "预算阈值+临时冻结+破窗算例",
+  "tier": "quality",
+  "source_batch": "biz-P41i"
  }
 ]
