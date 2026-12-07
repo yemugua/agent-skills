@@ -302682,5 +302682,53 @@
   "description": "通知分级+免打扰+误漏代价算例。手机日常维护实用技能，含精确金额算例与可复制操作模板。",
   "tier": "quality",
   "source_batch": "biz-P39m"
+ },
+ {
+  "slug": "shaokao-juhui-cailiao-qingdan",
+  "category": "family",
+  "name": "烧烤聚会材料清单",
+  "description": "食材用量+炭具采购+缺项代价算例，8人人均22元备齐",
+  "tier": "quality",
+  "source_batch": "biz-P39n"
+ },
+ {
+  "slug": "huoguo-juhui-guodi-bijia-fa",
+  "category": "family",
+  "name": "火锅聚会锅底比价法",
+  "description": "锅底类型比价+人均成本核算+点菜浪费算例",
+  "tier": "quality",
+  "source_batch": "biz-P39n"
+ },
+ {
+  "slug": "jiari-jucai-yusuan-guizhe",
+  "category": "family",
+  "name": "节日家宴预算规则",
+  "description": "菜品配比公式+采购时机+超支算例",
+  "tier": "quality",
+  "source_batch": "biz-P39n"
+ },
+ {
+  "slug": "jia-yan-yaoqing-liyi-celue",
+  "category": "family",
+  "name": "家宴邀请礼仪策略",
+  "description": "邀请时序+备菜余量+冷场风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P39n"
+ },
+ {
+  "slug": "juhui-fentan-shoukuan-liucheng-fa",
+  "category": "family",
+  "name": "聚会分摊收款流程法",
+  "description": "AA方式选择+记账工具+催款尴尬算例",
+  "tier": "quality",
+  "source_batch": "biz-P39n"
+ },
+ {
+  "slug": "jiu-ju-quanshen-celue-fa",
+  "category": "family",
+  "name": "酒局劝酒应对策略法",
+  "description": "推酒话术+代驾安排+酒后责任算例",
+  "tier": "quality",
+  "source_batch": "biz-P39n"
  }
 ]
