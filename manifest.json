@@ -302586,5 +302586,53 @@
   "description": "起夜照明+护栏+跌倒风险算例，给老人夜间安全立三条硬线，一次改造管十年。",
   "tier": "quality",
   "source_batch": "biz-P39k"
+ },
+ {
+  "slug": "douchi-fuqiao-tiaoyong-celue",
+  "category": "home",
+  "name": "豆豉腐乳调味策略",
+  "description": "发酵制品用量换算+钠摄入上限+开封保存期限的精确算例",
+  "tier": "quality",
+  "source_batch": "biz-P39l"
+ },
+ {
+  "slug": "jiangyou-fenlei-yongtu-guizhe",
+  "category": "home",
+  "name": "酱油分类用途规则",
+  "description": "生抽老抽蒸鱼豉油的成分对比与买错浪费的金额算例",
+  "tier": "quality",
+  "source_batch": "biz-P39l"
+ },
+ {
+  "slug": "cu-dengji-xuangou-shiyong-fa",
+  "category": "home",
+  "name": "醋等级选购使用法",
+  "description": "醋的总酸度选购标准+酿造周期+用途匹配的算例",
+  "tier": "quality",
+  "source_batch": "biz-P39l"
+ },
+ {
+  "slug": "yan-liang-kongzhi-pengren-celue",
+  "category": "home",
+  "name": "盐量控制烹调策略",
+  "description": "每日盐上限+替代减盐法+健康代价的精确算例",
+  "tier": "quality",
+  "source_batch": "biz-P39l"
+ },
+ {
+  "slug": "xiangliao-cunfang-fangchao-hongxian",
+  "category": "home",
+  "name": "香料存放防潮红线",
+  "description": "香料受潮判别+分装保存+霉变丢弃的金额算例",
+  "tier": "quality",
+  "source_batch": "biz-P39l"
+ },
+ {
+  "slug": "tangse-jiaochao-shangse-liucheng-fa",
+  "category": "home",
+  "name": "糖色焦炒上色流程法",
+  "description": "糖色火候四阶段判断+失败重做成本+糖耗算例",
+  "tier": "quality",
+  "source_batch": "biz-P39l"
  }
 ]
