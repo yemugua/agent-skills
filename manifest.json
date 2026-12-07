@@ -304510,5 +304510,53 @@
   "description": "用冬季沟通、听力检查与就医三件事帮老人家庭过好寒冬，教按室内沟通加定期检查加及时就医管理听力健康。",
   "tier": "quality",
   "source_batch": "biz-P40o"
+ },
+ {
+  "slug": "nianzhongjiang-gefangshi-zuiyou-cele-fa",
+  "category": "career",
+  "name": "年终奖个税方式最优策略法",
+  "description": "单独计税vs并入综合所得的最优选择策略，含临界点测算与精确算例。",
+  "tier": "quality",
+  "source_batch": "biz-P40m"
+ },
+ {
+  "slug": "xinbuhui-tanshi-jisuan-fa",
+  "category": "career",
+  "name": "新岗位薪资探底计算法",
+  "description": "换岗谈薪时测算期望区间、底牌报价与被低估的损失算例。",
+  "tier": "quality",
+  "source_batch": "biz-P40m"
+ },
+ {
+  "slug": "gangwei-xinbi-bijia-celue-fa",
+  "category": "career",
+  "name": "多offer岗位新比价策略法",
+  "description": "多offer总包折算、隐藏福利比较与选offer踩坑算例。",
+  "tier": "quality",
+  "source_batch": "biz-P40m"
+ },
+ {
+  "slug": "beidiao-yingdui-liucheng-fa",
+  "category": "career",
+  "name": "入职背调应对流程法",
+  "description": "背调材料准备、风险点坦白策略与掉offer算例。",
+  "tier": "quality",
+  "source_batch": "biz-P40m"
+ },
+ {
+  "slug": "ruzhi-shouyue-qingdan-fa",
+  "category": "career",
+  "name": "入职首月清单法",
+  "description": "入职首月社保接续、试用期条款核查与断缴代价算例。",
+  "tier": "quality",
+  "source_batch": "biz-P40m"
+ },
+ {
+  "slug": "gongzi-jinpan-hongxian-fa",
+  "category": "career",
+  "name": "薪资禁区谈判红线法",
+  "description": "谈薪话术边界、薪资信息保密义务与踩线代价算例。",
+  "tier": "quality",
+  "source_batch": "biz-P40m"
  }
 ]
