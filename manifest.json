@@ -305338,5 +305338,53 @@
   "description": "R1-R5分级对照+问卷适配规则+违规销售追责亏损算例",
   "tier": "quality",
   "source_batch": "biz-P41d"
+ },
+ {
+  "slug": "kuaidi-bijia-shizhong-celue-fa",
+  "category": "life",
+  "name": "快递比价适重策略法",
+  "description": "快递比价适重策略法｜# 快递比价适重策略法\n\n寄件省钱的核心是先算重量账再选渠道：快递按「首重+续重」计费，同城件首重8元/续重2元、省内首",
+  "tier": "quality",
+  "source_batch": "biz-P41e"
+ },
+ {
+  "slug": "baozhuang-jidi-shuoceng-hongxian-fa",
+  "category": "life",
+  "name": "包装寄递破损红线法",
+  "description": "包装寄递破损红线法｜# 包装寄递破损红线法\n\n破损件是快递纠纷大户，核心是「包装层数够不够+保价临界算不算+证据存没存」。缓冲层数规则：易碎",
+  "tier": "quality",
+  "source_batch": "biz-P41e"
+ },
+ {
+  "slug": "lenglian-kuaidi-xuangou-guizhe-fa",
+  "category": "life",
+  "name": "冷链快递选购规则法",
+  "description": "冷链快递选购规则法｜# 冷链快递选购规则法\n\n生鲜寄递选错温层=到货变质全损。温层规则：冷冻品（肉/海鲜/冰淇淋）选-18℃冷冻件（顺丰冷运",
+  "tier": "quality",
+  "source_batch": "biz-P41e"
+ },
+ {
+  "slug": "yizhan-daiqu-guizhe-fa",
+  "category": "life",
+  "name": "驿站取件规则法",
+  "description": "驿站取件规则：取件码丢失/超时滞留/错领风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P41e"
+ },
+ {
+  "slug": "tuikuo-jihui-kuaidi-liucheng-fa",
+  "category": "life",
+  "name": "退货寄回快递流程法",
+  "description": "退货寄回流程：运费险/寄回时限/自费算例",
+  "tier": "quality",
+  "source_batch": "biz-P41e"
+ },
+ {
+  "slug": "duijian-shijian-anpai-celue-fa",
+  "category": "life",
+  "name": "上门寄件时间安排策略法",
+  "description": "上门寄件时段安排：上门时段/预约时效/误件算例",
+  "tier": "quality",
+  "source_batch": "biz-P41e"
  }
 ]
