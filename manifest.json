@@ -305434,5 +305434,53 @@
   "description": "阻力调节+骑行时长+膝伤算例",
   "tier": "quality",
   "source_batch": "biz-P41f"
+ },
+ {
+  "slug": "chebao-xubao-shijian-celue-fa",
+  "category": "auto",
+  "name": "车保续保时间策略法",
+  "description": "续保时窗、脱保风险与涨价算例——什么时候报价、什么时候出手，脱保一天都是裸奔",
+  "tier": "quality",
+  "source_batch": "biz-P41g"
+ },
+ {
+  "slug": "jiaoqiangxian-guizhe-hongxian-fa",
+  "category": "auto",
+  "name": "交强险规则红线法",
+  "description": "交强险裸奔风险、过期后果与赔偿额度算例——950 元的险别，赔的是别人 20 万的窟窿",
+  "tier": "quality",
+  "source_batch": "biz-P41g"
+ },
+ {
+  "slug": "daibuche-shiyong-bianli-celue-fa",
+  "category": "auto",
+  "name": "代步车使用便利策略法",
+  "description": "代步车短租vs长租比价、保险责任与花费算例——修车期/事故期没车用的代步账怎么算",
+  "tier": "quality",
+  "source_batch": "biz-P41g"
+ },
+ {
+  "slug": "tuosou-jiuyuan-liucheng-fa",
+  "category": "auto",
+  "name": "拖车救援流程法",
+  "description": "拖车救援渠道比价、里程计费规则与被宰算例——高速上叫拖车，先问价再上车",
+  "tier": "quality",
+  "source_batch": "biz-P41g"
+ },
+ {
+  "slug": "shigu-xianchang-paizhao-liucheng-fa",
+  "category": "auto",
+  "name": "事故现场拍照流程法",
+  "description": "事故现场拍照顺序、证据完整性与定责算例——拍对 8 张照片，定责不吃亏",
+  "tier": "quality",
+  "source_batch": "biz-P41g"
+ },
+ {
+  "slug": "cheliang-tidai-shiyong-celue-fa",
+  "category": "auto",
+  "name": "车辆替代使用策略法",
+  "description": "车辆替代使用策略：地铁vs租车通勤成本与停车费算例——车停着不开，哪个月账最优",
+  "tier": "quality",
+  "source_batch": "biz-P41g"
  }
 ]
