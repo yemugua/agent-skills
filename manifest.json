@@ -301692,5 +301692,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P38w"
+ },
+ {
+  "slug": "ti-zhi-chi-xuan-xuan-yu-bijia",
+  "category": "home",
+  "name": "体脂秤选购与比价",
+  "description": "按电极片数、APP联动与精度档三档比价，教你在促销期算清实付价并避开虚标参数。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38x"
+ },
+ {
+  "slug": "ti-zhi-chi-shi-yong-yu-shu-ju",
+  "category": "home",
+  "name": "体脂秤使用与数据",
+  "description": "用空腹、固定体位与晨起三要素规范测量，教你读懂体重、体脂率与波动区间。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38x"
+ },
+ {
+  "slug": "ti-zhi-chi-yu-ce-yue-yu-jia-zhuang",
+  "category": "home",
+  "name": "体脂秤预算与校准",
+  "description": "整机、APP会员与校准砝码三笔账一次算清，教你用已知重物自检秤的准确度。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38x"
+ },
+ {
+  "slug": "ti-zhi-chi-wu-yi-yu-jian-du",
+  "category": "home",
+  "name": "体脂秤误差与监督",
+  "description": "讲清生物电阻抗原理与官方误差口径，教你用趋势解读和交叉验证监督读数可信度。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38x"
+ },
+ {
+  "slug": "ti-zhi-chi-wen-shi-yu-ce-yue",
+  "category": "home",
+  "name": "体脂秤温度与预算",
+  "description": "冬季温差如何漂移体脂秤读数，教你恒温测量保一致性，并按促销节点做冬季购置预算。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38x"
+ },
+ {
+  "slug": "dong-ji-ti-zhong-guan-li-yu-ce-yue",
+  "category": "home",
+  "name": "冬季体重管理与预算",
+  "description": "用记录模板与目标拆解管住冬季体重，给一份含秤、APP与装备的全年预算表。",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38x"
  }
 ]
