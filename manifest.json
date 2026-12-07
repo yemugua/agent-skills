@@ -306262,5 +306262,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P41w"
+ },
+ {
+  "slug": "nianhuo-jianguo-baocun-celue-fa",
+  "category": "home",
+  "name": "年货坚果保存策略法",
+  "description": "密封分装+临期处理+受潮算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P41x"
+ },
+ {
+  "slug": "chunlian-xuangou-tiefa-guizhe-fa",
+  "category": "home",
+  "name": "春联选购贴法规则法",
+  "description": "尺寸匹配+左右分序+贴错算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P41x"
+ },
+ {
+  "slug": "denglong-shiyong-yongdian-hongxian-fa",
+  "category": "home",
+  "name": "灯笼使用用电红线法",
+  "description": "防水等级+线路负载+火灾风险算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P41x"
+ },
+ {
+  "slug": "fuzi-chenlie-jieqi-celue-fa",
+  "category": "home",
+  "name": "福字陈列节日策略法",
+  "description": "正贴倒贴分场景+组合布置+失礼算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P41x"
+ },
+ {
+  "slug": "yancai-shicun-jiankang-hongxian-fa",
+  "category": "home",
+  "name": "腌菜食存健康红线法",
+  "description": "亚硝酸盐窗口+取用卫生+食用风险算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P41x"
+ },
+ {
+  "slug": "lawei-cunfang-shiyong-guizhe-fa",
+  "category": "home",
+  "name": "腊味存放使用规则法",
+  "description": "通风悬挂+表面白霜+变质算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P41x"
  }
 ]
