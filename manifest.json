@@ -307804,5 +307804,59 @@
   "source_batch": "biz-P41am",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "si-shi-qi-xuan-gou-yu-bijia",
+  "category": "health",
+  "name": "宠物智能喂食器选购与比价",
+  "description": "宠物智能喂食器怎么选：喂食方式、容量、定时、手机控制、材质，教你按宠物数量挑对型号，避免买错闲置或卡粮。",
+  "source_batch": "biz-P41an",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "si-shi-qi-shi-yong-yu-fen-ce",
+  "category": "health",
+  "name": "宠物智能喂食器使用与分餐设置",
+  "description": "宠物智能喂食器怎么设置才不卡粮：粮颗粒适配、分餐计划、手机 App 加餐、防潮，教你规范设置不卡顿不浪费。",
+  "source_batch": "biz-P41an",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "si-shi-qi-yu-ce-yue",
+  "category": "health",
+  "name": "宠物智能喂食器预算与组合方案",
+  "description": "宠物智能喂食器怎么配预算：整机、储粮桶、App 会员、延保分项算账，单宠/多宠/上班族三档组合方案，教你不花冤枉钱。",
+  "source_batch": "biz-P41an",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "si-shi-qi-an-quan-yu-wu-yi",
+  "category": "health",
+  "name": "宠物智能喂食器安全与异响排查",
+  "description": "宠物智能喂食器常见问题排查：卡粮、定时不准、电机异响、不出粮，教你自查小问题，安全使用不伤宠物。",
+  "source_batch": "biz-P41an",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "si-shi-qi-pei-jian-yu-pei-huan",
+  "category": "health",
+  "name": "宠物智能喂食器配件与耗材维护",
+  "description": "宠物智能喂食器配件怎么选怎么养：储粮桶、干燥剂、出粮口、食盘，教你按宠物体型配配件定期清洁，年成本可控。",
+  "source_batch": "biz-P41an",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-si-shi-qi-yu-ce-yue",
+  "category": "health",
+  "name": "冬季宠物智能喂食器使用与预算",
+  "description": "冬天宠物智能喂食器使用注意：低温电池、粮易受潮、年末出差喂食高峰，教你冬季喂食安排和预算规划。",
+  "source_batch": "biz-P41an",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
