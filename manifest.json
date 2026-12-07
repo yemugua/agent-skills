@@ -307642,5 +307642,59 @@
   "source_batch": "biz-P41aj",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-dan-hong-gang-xuan-gou-yu-bijia",
+  "category": "health",
+  "name": "宠物烘干箱选购与比价",
+  "description": "宠物烘干箱怎么选：烘干方式、容量、功率、噪音、恒温，教你按宠物体型挑对型号，避免买错闲置或烘干不匀。",
+  "source_batch": "biz-P41ak",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-dan-hong-gang-shi-yong-yu-an-quan",
+  "category": "health",
+  "name": "宠物烘干箱使用与安全规范",
+  "description": "宠物烘干箱怎么用才烘得干不烫伤：温度设置、时长控制、宠物适应、烘干后检查，教你规范操作不应激不烫伤。",
+  "source_batch": "biz-P41ak",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-dan-hong-gang-yu-ce-yue",
+  "category": "health",
+  "name": "宠物烘干箱预算与组合方案",
+  "description": "宠物烘干箱怎么配预算：整机、烘干垫、清洁剂、延保分项算账，小型/中型/大型三档组合方案，教你不花冤枉钱。",
+  "source_batch": "biz-P41ak",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-dan-hong-gang-an-quan-yu-wu-yi",
+  "category": "health",
+  "name": "宠物烘干箱安全与异响排查",
+  "description": "宠物烘干箱常见问题排查：温度不稳、噪音大、不启动、过热保护频繁，教你自查小问题，安全使用不烫伤宠物。",
+  "source_batch": "biz-P41ak",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-dan-hong-gang-pei-jian-yu-pei-huan",
+  "category": "health",
+  "name": "宠物烘干箱配件与耗材维护",
+  "description": "宠物烘干箱配件怎么选怎么养：烘干垫、清洁剂、风扇、温控，教你按宠物体型配配件定期清洁，年成本可控。",
+  "source_batch": "biz-P41ak",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-chong-wu-dan-hong-yu-ce-yue",
+  "category": "health",
+  "name": "冬季宠物烘干箱使用与预算",
+  "description": "冬天宠物烘干箱使用注意：低温烘干慢、宠物应激高、年末洗护高峰，教你冬季烘干安排和预算规划。",
+  "source_batch": "biz-P41ak",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
