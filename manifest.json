@@ -306016,5 +306016,53 @@
   "description": "浴室地垫选型+排水坡度+摔伤代价算例，用算例定防滑投入的最优解",
   "tier": "quality",
   "source_batch": "biz-P41r"
+ },
+ {
+  "slug": "jijin-chicang-fensan-guizhe-fa",
+  "category": "finance",
+  "name": "基金持仓分散规则法",
+  "description": "用持仓只数上限+同类去重规则管理基金组合，避免\"看似分散实则重仓同板块\"，附风险集中度算例与调仓临界点。",
+  "tier": "quality",
+  "source_batch": "biz-P41s"
+ },
+ {
+  "slug": "jijin-jingli-genghuan-hongxian-fa",
+  "category": "finance",
+  "name": "基金经理更换红线法",
+  "description": "基金经理离任后的观望期与赎回判断规则：用业绩归因+回撤变化做决策，附赎回时机与费用算例。",
+  "tier": "quality",
+  "source_batch": "biz-P41s"
+ },
+ {
+  "slug": "hunhejijin-xuangou-bijia-celue-fa",
+  "category": "finance",
+  "name": "混合基金选购比价策略法",
+  "description": "用股债配比+最大回撤+费率三指标比价混合基金，附收益-回撤对照算例与选购决策表。",
+  "tier": "quality",
+  "source_batch": "biz-P41s"
+ },
+ {
+  "slug": "zhaiquan-jijin-shouyi-celue-fa",
+  "category": "finance",
+  "name": "债券基金收益策略法",
+  "description": "用久期判断债基风险与替代方案：利率风险+净值波动算例，附股债跷跷板下的替代配置临界点。",
+  "tier": "quality",
+  "source_batch": "biz-P41s"
+ },
+ {
+  "slug": "jijin-feilv-bijia-jisuan-fa",
+  "category": "finance",
+  "name": "基金费率比价计算法",
+  "description": "管理费+申购赎回费+销售服务费的长期差额算例：同样两只基金10年差出上万元，附费率临界点计算模板。",
+  "tier": "quality",
+  "source_batch": "biz-P41s"
+ },
+ {
+  "slug": "jijin-jingzhi-huiche-hongxian-fa",
+  "category": "finance",
+  "name": "基金净值回撤红线法",
+  "description": "设定回撤阈值+补仓临界点+止损线的完整规则：用最大可承受亏损反推操作点，附精确金额算例。",
+  "tier": "quality",
+  "source_batch": "biz-P41s"
  }
 ]
