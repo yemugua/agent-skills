@@ -305146,5 +305146,53 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P40z"
+ },
+ {
+  "slug": "wanbaoshouna-cifenlei-guizhe-fa",
+  "category": "home",
+  "name": "碗筷收纳分类规则法",
+  "description": "沥水架选位+分格收纳+交叉污染算例，一次见效的家庭碗筷收纳分类规则",
+  "tier": "quality",
+  "source_batch": "biz-P41a"
+ },
+ {
+  "slug": "kuaizi-famei-fangzhi-hongxian-fa",
+  "category": "home",
+  "name": "筷子发霉防制红线法",
+  "description": "换新周期+材质分档+黄曲霉素风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P41a"
+ },
+ {
+  "slug": "zhanban-caizhi-shiyong-guizhe-fa",
+  "category": "home",
+  "name": "砧板材质使用规则法",
+  "description": "生熟分板+养护油+换板代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P41a"
+ },
+ {
+  "slug": "buchanguo-tuceng-shiyong-hongxian-fa",
+  "category": "home",
+  "name": "不粘锅涂层使用红线法",
+  "description": "温度上限+铲具选择+换锅算例",
+  "tier": "quality",
+  "source_batch": "biz-P41a"
+ },
+ {
+  "slug": "tieguo-kaiyang-yangguo-liucheng-fa",
+  "category": "home",
+  "name": "铁锅开锅养锅流程法",
+  "description": "开锅步骤+洗锅方式+生锈算例",
+  "tier": "quality",
+  "source_batch": "biz-P41a"
+ },
+ {
+  "slug": "shaguo-wencha-shiyong-guizhe-fa",
+  "category": "home",
+  "name": "砂锅温差使用规则法",
+  "description": "预热顺序+骤冷风险+开裂算例",
+  "tier": "quality",
+  "source_batch": "biz-P41a"
  }
 ]
