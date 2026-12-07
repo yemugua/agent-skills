@@ -305872,5 +305872,53 @@
   "description": "按体重换算宠物用药剂量，划清人药禁区，附中毒就医算例与急救流程",
   "tier": "quality",
   "source_batch": "biz-P41o"
+ },
+ {
+  "slug": "tanqin-lipin-bijia-celue-fa",
+  "category": "family",
+  "name": "探亲礼品比价策略法",
+  "description": "亲疏分档预算+高铁航空携带限制+失礼补救算例",
+  "tier": "quality",
+  "source_batch": "biz-P41p"
+ },
+ {
+  "slug": "zhangbei-jiankang-guanhu-guizhe-fa",
+  "category": "family",
+  "name": "长辈健康关顾规则法",
+  "description": "体检陪同节点+用药提醒排班+疏忽风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P41p"
+ },
+ {
+  "slug": "jiating-huiyi-zhuchi-celue-fa",
+  "category": "family",
+  "name": "家庭会议主持策略法",
+  "description": "议题设置模板+发言均衡规则+冷战僵局算例",
+  "tier": "quality",
+  "source_batch": "biz-P41p"
+ },
+ {
+  "slug": "xiongdi-meimei-wanglai-guizhe-fa",
+  "category": "family",
+  "name": "兄弟姐妹往来规则法",
+  "description": "金钱往来边界+照护分摊公式+翻脸算例",
+  "tier": "quality",
+  "source_batch": "biz-P41p"
+ },
+ {
+  "slug": "jiatingqun-fayan-bianjie-hongxian-fa",
+  "category": "family",
+  "name": "家庭群发言边界红线法",
+  "description": "话题禁忌+辟谣边界+争吵止损算例",
+  "tier": "quality",
+  "source_batch": "biz-P41p"
+ },
+ {
+  "slug": "daiji-goutong-shijian-celue-fa",
+  "category": "family",
+  "name": "代际沟通时间策略法",
+  "description": "通话频次表+话题库+疏远风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P41p"
  }
 ]
