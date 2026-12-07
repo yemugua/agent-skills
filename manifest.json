@@ -305290,5 +305290,53 @@
   "description": "收纳箱材质分级对比、叠压上限规则与开裂更换算例，按使用寿命算单价而不是看标价",
   "tier": "quality",
   "source_batch": "biz-P41c"
+ },
+ {
+  "slug": "yidi-cunkuan-lilv-bijia-celue-fa",
+  "category": "finance",
+  "name": "异地存款利率比价策略法",
+  "description": "用利率价差+存款上限+资金安全三步比价，附比价表模板与50万红线",
+  "tier": "quality",
+  "source_batch": "biz-P41d"
+ },
+ {
+  "slug": "cunkuan-baoxian-wushi-hongxian-fa",
+  "category": "finance",
+  "name": "存款保险五十万红线法",
+  "description": "单家银行50万本息上限+分散存法+超限风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P41d"
+ },
+ {
+  "slug": "zidong-zhuancun-guizhe-fa",
+  "category": "finance",
+  "name": "自动转存规则法",
+  "description": "转存按挂牌利率执行陷阱+档期选择+利息损失算例",
+  "tier": "quality",
+  "source_batch": "biz-P41d"
+ },
+ {
+  "slug": "dingqi-tiqianzhiqu-sunshi-jisuan-fa",
+  "category": "finance",
+  "name": "定期提前支取损失计算法",
+  "description": "提前支取全部按活期计息+利息蒸发算例+分单存法",
+  "tier": "quality",
+  "source_batch": "biz-P41d"
+ },
+ {
+  "slug": "guozhai-goumai-shijian-celue-fa",
+  "category": "finance",
+  "name": "国债购买时窗策略法",
+  "description": "发行日8:30抢购+额度分配+踏空算例+全年时窗策略",
+  "tier": "quality",
+  "source_batch": "biz-P41d"
+ },
+ {
+  "slug": "licai-fengxian-shipei-guizhe-fa",
+  "category": "finance",
+  "name": "理财风险适配规则法",
+  "description": "R1-R5分级对照+问卷适配规则+违规销售追责亏损算例",
+  "tier": "quality",
+  "source_batch": "biz-P41d"
  }
 ]
