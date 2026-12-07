@@ -306712,5 +306712,53 @@
   "description": "代写禁区+引导式提问+依赖风险算例",
   "tier": "quality",
   "source_batch": "biz-P42f"
+ },
+ {
+  "slug": "dianwei-buju-jiaodian-celue-fa",
+  "category": "home",
+  "name": "点位布局交底策略法",
+  "description": "家具定稿先行+插座点位预留+返工费用算例，水电开槽前一次交底到位",
+  "tier": "quality",
+  "source_batch": "biz-P42g"
+ },
+ {
+  "slug": "shuidian-yincang-baoxiu-hongxian-fa",
+  "category": "home",
+  "name": "水电隐蔽检修红线法",
+  "description": "检修口预留+打压试验标准+后期砸墙代价算例，隐蔽工程一次做对",
+  "tier": "quality",
+  "source_batch": "biz-P42g"
+ },
+ {
+  "slug": "cizhuan-konggu-jiancha-hongxian-fa",
+  "category": "home",
+  "name": "瓷砖空鼓检查红线法",
+  "description": "小锤敲击听音法+空鼓率验收上限+返工责任划分算例",
+  "tier": "quality",
+  "source_batch": "biz-P42g"
+ },
+ {
+  "slug": "dianxian-guige-xuanze-guizhe-fa",
+  "category": "home",
+  "name": "电线规格选择规则法",
+  "description": "回路功率与平方数匹配表+跳闸算例+改线代价核算",
+  "tier": "quality",
+  "source_batch": "biz-P42g"
+ },
+ {
+  "slug": "mugong-dagui-yanshou-hongxian-fa",
+  "category": "home",
+  "name": "木工柜体验收红线法",
+  "description": "平整度误差标准+封边检查法+返修算例，柜体验收一次到位",
+  "tier": "quality",
+  "source_batch": "biz-P42g"
+ },
+ {
+  "slug": "youqi-shigong-wendu-celue-fa",
+  "category": "home",
+  "name": "油漆施工温度策略法",
+  "description": "湿度温度窗口标准+通风时长规则+起皮返工算例",
+  "tier": "quality",
+  "source_batch": "biz-P42g"
  }
 ]
