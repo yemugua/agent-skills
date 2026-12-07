@@ -300463,5 +300463,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P38h"
+ },
+ {
+  "slug": "nianzhong-jixiao-shuzhong-yingdui",
+  "category": "career",
+  "name": "年终绩效述中应对",
+  "description": "自评结构+量化成果写法+绩效结果申诉算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38i"
+ },
+ {
+  "slug": "jinsheng-dabian-huida-muban",
+  "category": "career",
+  "name": "晋升答辩回答模板",
+  "description": "高频问题清单+项目陈述法+失败案例回应算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38i"
+ },
+ {
+  "slug": "tongshi-hunli-suijin-guizhe",
+  "category": "career",
+  "name": "同事婚宴随礼规则",
+  "description": "随礼档位+回礼平衡+集体随礼算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38i"
+ },
+ {
+  "slug": "chunqian-jiangpin-fangfa-guizhe",
+  "category": "career",
+  "name": "年前奖罚方式规则",
+  "description": "奖金发放红线+扣罚合规边界+仲裁风险算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38i"
+ },
+ {
+  "slug": "shengzhi-taolun-timing-celue",
+  "category": "career",
+  "name": "涨薪谈判时机策略",
+  "description": "谈判窗口+筹码盘点+加薪幅度算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38i"
+ },
+ {
+  "slug": "kuannian-xiangmu-fanpan-fa",
+  "category": "career",
+  "name": "跨年项目复盘法",
+  "description": "复盘框架+责任划分+来年目标定立算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38i"
  }
 ]
