@@ -303080,6 +303080,54 @@
   "source_batch": "biz-P39t"
  },
  {
+  "slug": "qiantui-shijian-celue-fenxian-fa",
+  "category": "travel",
+  "name": "抢退时间策略避险法",
+  "description": "长途客运退改签阶梯规则+抢票时窗选择+误购损失精确算例，一次决策避免退票费打水漂",
+  "tier": "quality",
+  "source_batch": "biz-P39u"
+ },
+ {
+  "slug": "changtu-daba-shuibei-shiyong-fa",
+  "category": "travel",
+  "name": "长途大巴随备使用法",
+  "description": "长途大巴随身物品携带规则+乘车时长安排+遗失赔偿算例，一次上车前清单避免物品丢失白花钱",
+  "tier": "quality",
+  "source_batch": "biz-P39u"
+ },
+ {
+  "slug": "daba-anquan-ceng-jiancha-fa",
+  "category": "travel",
+  "name": "大巴安全检查法",
+  "description": "长途大巴安全带/逃生窗/安全锤使用检查+应急演练要点+事故代价算例，上车两分钟自查保命",
+  "tier": "quality",
+  "source_batch": "biz-P39u"
+ },
+ {
+  "slug": "changtu-zijia-cheguan-jiancha-fa",
+  "category": "travel",
+  "name": "长途自驾车况检查法",
+  "description": "长途自驾出发前检查单+救援备援安排+半路抛锚算例，一次 30 分钟检查省下数千元拖车费",
+  "tier": "quality",
+  "source_batch": "biz-P39u"
+ },
+ {
+  "slug": "shunfengche-pinche-hetong-guizhe",
+  "category": "travel",
+  "name": "顺风车拼车合乘规则",
+  "description": "顺风车平台/私下拼车比价+保险覆盖差别+事故赔偿算例，一次分清合乘与营运的责任边界",
+  "tier": "quality",
+  "source_batch": "biz-P39u"
+ },
+ {
+  "slug": "nianhuo-kuaidi-jicang-guizhe",
+  "category": "travel",
+  "name": "年货快递寄仓规则",
+  "description": "年货快递运费比价+保价额度选择+丢失赔偿算例，寄前 5 分钟算清保价账避免丢件只赔运费三倍",
+  "tier": "quality",
+  "source_batch": "biz-P39u"
+ },
+ {
   "slug": "dian-nuan-zhuo-xuan-xuan-yu-bijia",
   "category": "home",
   "name": "电暖桌选购与比价",
