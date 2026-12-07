@@ -1,7 +1,7 @@
 ---
 name: 冬季雾化治疗与预算
 description: 冬季呼吸道高发期的家庭雾化计划、就医指征与整季预算算例，一冬一账
-source_batch: biz-P40j
+source_batch: biz-P40k
 tier: quality
 version: 2.0.0
 ---

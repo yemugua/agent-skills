@@ -304126,6 +304126,102 @@
   "description": "伤风判别+处理步骤+就医边界算例，跑后受寒处理一次走通流程",
   "tier": "quality",
   "source_batch": "biz-P40h"
+ },
+ {
+  "slug": "wangshang-gouyao-pingtailu-bijia-fa",
+  "category": "health",
+  "name": "网上购药平台路径比价法",
+  "description": "平台比价+配送时效+加价陷阱",
+  "tier": "quality",
+  "source_batch": "biz-P40i"
+ },
+ {
+  "slug": "yongyao-youhui-juanshi-bijia-fa",
+  "category": "health",
+  "name": "用药优惠券式比价法",
+  "description": "优惠券叠加+满减临界+囤药浪费",
+  "tier": "quality",
+  "source_batch": "biz-P40i"
+ },
+ {
+  "slug": "baojian-pin-xuangou-hongxian-fa",
+  "category": "health",
+  "name": "保健品选购红线法",
+  "description": "蓝帽子标识+夸大宣传+踩坑算例",
+  "tier": "quality",
+  "source_batch": "biz-P40i"
+ },
+ {
+  "slug": "yiyuan-guahao-shijian-youhua-celue-fa",
+  "category": "health",
+  "name": "医院挂号时间优化策略法",
+  "description": "号源时段+专家/普通比价+请假成本",
+  "tier": "quality",
+  "source_batch": "biz-P40i"
+ },
+ {
+  "slug": "yibao-dingdian-gouyao-liucheng-fa",
+  "category": "health",
+  "name": "医保定点购药流程法",
+  "description": "定点资格+报销比例+自费代价",
+  "tier": "quality",
+  "source_batch": "biz-P40i"
+ },
+ {
+  "slug": "yongyao-jilu-yongxiang-qingdan-fa",
+  "category": "health",
+  "name": "用药记录项目清单法",
+  "description": "用药清单+过敏标注+重复用药风险",
+  "tier": "quality",
+  "source_batch": "biz-P40i"
+ },
+ {
+  "slug": "banshi-tongqin-jiancha-anquan-fa",
+  "category": "travel",
+  "name": "班车通勤检查安全法",
+  "description": "班次时刻+座位规则+误车代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P40j"
+ },
+ {
+  "slug": "gongjiao-shibiao-zhengwo-celue-fa",
+  "category": "travel",
+  "name": "公交时刻掌握策略法",
+  "description": "时刻表用法+换乘衔接+误车代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P40j"
+ },
+ {
+  "slug": "tongqin-yongpin-suibao-qingdan-fa",
+  "category": "travel",
+  "name": "通勤用品随包清单法",
+  "description": "随身四件套+采购预算+缺项代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P40j"
+ },
+ {
+  "slug": "cuofeng-chufa-shijian-jisuan-fa",
+  "category": "travel",
+  "name": "错峰出发时间计算法",
+  "description": "高峰区间+提前量+迟到风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P40j"
+ },
+ {
+  "slug": "dache-yueshang-bijia-celue-fa",
+  "category": "travel",
+  "name": "打车月账比价策略法",
+  "description": "平台比价+会员卡+超支算例",
+  "tier": "quality",
+  "source_batch": "biz-P40j"
+ },
+ {
+  "slug": "gongxiang-danche-shiyong-guizhe-fa",
+  "category": "travel",
+  "name": "共享单车使用规则法",
+  "description": "卡券选择+停车规范+罚款算例",
+  "tier": "quality",
+  "source_batch": "biz-P40j"
  }
 ,
  {
@@ -304134,7 +304230,7 @@
   "name": "雾化器选购与比价",
   "description": "压缩式与超声式的颗粒度、噪音与整机耗材比价算例，一次比价选对家用雾化器",
   "tier": "quality",
-  "source_batch": "biz-P40j"
+  "source_batch": "biz-P40k"
  },
  {
   "slug": "hua-wu-qi-shi-yong-yu-yi-yong",
@@ -304142,7 +304238,7 @@
   "name": "雾化器使用与药液",
   "description": "医嘱药液、面罩贴合与雾化频次时长的操作规范算例，雾化一次做对不返工",
   "tier": "quality",
-  "source_batch": "biz-P40j"
+  "source_batch": "biz-P40k"
  },
  {
   "slug": "hua-wu-qi-qing-jie-yu-pei-jian",
@@ -304150,7 +304246,7 @@
   "name": "雾化器清洁与配件",
   "description": "管路、面罩、雾化杯与滤芯的清洗消毒周期和年耗材账，交叉感染一次防住",
   "tier": "quality",
-  "source_batch": "biz-P40j"
+  "source_batch": "biz-P40k"
  },
  {
   "slug": "hua-wu-qi-an-quan-yu-wu-yi",
@@ -304158,7 +304254,7 @@
   "name": "雾化器安全与噪音",
   "description": "儿童锁、断电保护与报警功能的核对清单和夜间噪音算例，孩子在家雾化一次配齐",
   "tier": "quality",
-  "source_batch": "biz-P40j"
+  "source_batch": "biz-P40k"
  },
  {
   "slug": "hua-wu-qi-shi-wu-yu-yu-ce-yue",
@@ -304166,7 +304262,7 @@
   "name": "雾化器药液与预算",
   "description": "雾化药液月耗与雾化杯规格的对照算例，雾化最大持续开销一次算清",
   "tier": "quality",
-  "source_batch": "biz-P40j"
+  "source_batch": "biz-P40k"
  },
  {
   "slug": "dong-ji-hua-wu-zhi-liao-yu-ce-yue",
@@ -304174,6 +304270,6 @@
   "name": "冬季雾化治疗与预算",
   "description": "冬季呼吸道高发期的家庭雾化计划、就医指征与整季预算算例，一冬一账",
   "tier": "quality",
-  "source_batch": "biz-P40j"
+  "source_batch": "biz-P40k"
  }
 ]

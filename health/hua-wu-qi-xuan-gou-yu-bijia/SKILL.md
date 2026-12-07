@@ -1,7 +1,7 @@
 ---
 name: 雾化器选购与比价
 description: 压缩式与超声式的颗粒度、噪音与整机耗材比价算例，一次比价选对家用雾化器
-source_batch: biz-P40j
+source_batch: biz-P40k
 tier: quality
 version: 2.0.0
 ---

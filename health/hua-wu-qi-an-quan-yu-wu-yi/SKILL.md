@@ -1,7 +1,7 @@
 ---
 name: 雾化器安全与噪音
 description: 儿童锁、断电保护与报警功能的核对清单和夜间噪音算例，孩子在家雾化一次配齐
-source_batch: biz-P40j
+source_batch: biz-P40k
 tier: quality
 version: 2.0.0
 ---

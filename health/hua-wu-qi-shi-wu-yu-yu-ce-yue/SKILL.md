@@ -1,7 +1,7 @@
 ---
 name: 雾化器药液与预算
 description: 雾化药液月耗与雾化杯规格的对照算例，雾化最大持续开销一次算清
-source_batch: biz-P40j
+source_batch: biz-P40k
 tier: quality
 version: 2.0.0
 ---
