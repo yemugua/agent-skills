@@ -307048,5 +307048,59 @@
   "description": "送礼回礼档位对照+人情记账+失衡降档算例",
   "tier": "quality",
   "source_batch": "biz-P42l"
+ },
+ {
+  "slug": "shi-lao-shou-ji-xuan-gou-yu-bijia",
+  "category": "health",
+  "name": "老年智能手机选购与比价",
+  "description": "给家里老人选手机：屏幕大、字大、声音大、简单耐用，教你怎么按需求挑机型和比价，避免为用不上的功能多花钱。",
+  "source_batch": "biz-P40w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shi-lao-shou-ji-shi-yong-yu-guo-da",
+  "category": "health",
+  "name": "老年智能手机使用与放大设置",
+  "description": "教家里老人把手机调成看得清的状态：字体放大、桌面简化、语音播报、紧急呼叫，一次设置好长期受用，子女远程也能帮调。",
+  "source_batch": "biz-P40w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shi-lao-shou-ji-yu-ce-yue",
+  "category": "health",
+  "name": "老年智能手机预算与话费管理",
+  "description": "帮老人管好手机钱：选合适套餐、防乱扣费、话费账单核对，教你怎么给老人配一个花得明白的手机账，避免每月稀里糊涂扣钱。",
+  "source_batch": "biz-P40w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shi-lao-shou-ji-an-quan-yu-fang-pian",
+  "category": "health",
+  "name": "老年智能手机安全与防骗设置",
+  "description": "教老人手机防骗：骚扰电话拦截、验证码不外传、支付限额、紧急联系人，把骗子挡在门外，子女远程也能帮设。",
+  "source_batch": "biz-P40w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shi-lao-shou-ji-wu-yi-yu-pei-jian",
+  "category": "health",
+  "name": "老年智能手机误触与配件选购",
+  "description": "解决老人手机乱点、误触、找不到功能的痛点：大图标贴膜、防误触设置、常用功能快捷入口，搭配防滑配件，让老人用得顺。",
+  "source_batch": "biz-P40w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-shi-lao-shou-ji-yu-ce-yue",
+  "category": "health",
+  "name": "冬季老年手机使用与预算管理",
+  "description": "冬天老人手机使用痛点：低温掉电快、触屏戴手套失灵、户外看不清屏幕，教你怎么帮老人做好冬季手机使用安排和预算，别让冷天耽误联系。",
+  "source_batch": "biz-P40w",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
