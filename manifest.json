@@ -302538,5 +302538,53 @@
   "description": "请教边界+回报分寸+人情代价算例",
   "tier": "quality",
   "source_batch": "biz-P39j"
+ },
+ {
+  "slug": "zhenluan-xuangou-gao-du-guizhe",
+  "category": "home",
+  "name": "枕芯选购高度规则",
+  "description": "按睡姿匹配枕芯高度，结合材质寿命与颈椎代价算例，一次选对不花冤枉钱。",
+  "tier": "quality",
+  "source_batch": "biz-P39k"
+ },
+ {
+  "slug": "zhen-tao-mianliao-bijia-fa",
+  "category": "home",
+  "name": "床套面料比价法",
+  "description": "支数密度+起球测试+更换周期算例，一套方法看清四件套真实价值差。",
+  "tier": "quality",
+  "source_batch": "biz-P39k"
+ },
+ {
+  "slug": "banshi-shuimian-kongtiao-celue",
+  "category": "home",
+  "name": "伴睡睡眠空调策略",
+  "description": "睡眠温度曲线+除湿+电费算例，把整夜空调从「一直开」改成「分段控」，一晚省下看得见的电费。",
+  "tier": "quality",
+  "source_batch": "biz-P39k"
+ },
+ {
+  "slug": "qinhuang-shuimian-shijian-guizhe",
+  "category": "home",
+  "name": "就寝睡眠时间规则",
+  "description": "就寝时窗+蓝光限制+误睡代价算例，把「几点睡」从感觉问题变成有账可算的规则。",
+  "tier": "quality",
+  "source_batch": "biz-P39k"
+ },
+ {
+  "slug": "shuimian-haozhuan-chaji-fa",
+  "category": "home",
+  "name": "睡眠好转拆解法",
+  "description": "环境变量排查+改进清单+复购浪费算例，睡不好先拆变量再花钱，不做无谓复购。",
+  "tier": "quality",
+  "source_batch": "biz-P39k"
+ },
+ {
+  "slug": "laonian-ren-qiye-shuimian-hongxian",
+  "category": "home",
+  "name": "老人起夜安全睡眠红线",
+  "description": "起夜照明+护栏+跌倒风险算例，给老人夜间安全立三条硬线，一次改造管十年。",
+  "tier": "quality",
+  "source_batch": "biz-P39k"
  }
 ]
