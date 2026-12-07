@@ -302778,5 +302778,53 @@
   "description": "水洗标判读+拆洗费用+变形代价算例，洗对方式不报废",
   "tier": "quality",
   "source_batch": "biz-P39o"
+ },
+ {
+  "slug": "yongju-xuangou-taocan-bijia-fa",
+  "category": "sports",
+  "name": "泳具选购套餐比价法",
+  "description": "游泳入门装备按\"基础三件+升级件\"分层选购，用单价与闲置浪费算例判断该买什么、不该买什么",
+  "tier": "quality",
+  "source_batch": "biz-P39p"
+ },
+ {
+  "slug": "yongchi-gongyong-weisheng-guizhe",
+  "category": "sports",
+  "name": "泳池公共卫生规则",
+  "description": "游泳池水质观察三查+自护装备清单+感染后就医费用算例，把泳池卫生风险降到可控",
+  "tier": "quality",
+  "source_batch": "biz-P39p"
+ },
+ {
+  "slug": "youyong-chuxue-kecheng-bijia-fa",
+  "category": "sports",
+  "name": "游泳初学课程比价法",
+  "description": "游泳班按班型单价拆解对比私教差价，用总课时成本和退课条款算例选出最划算方案",
+  "tier": "quality",
+  "source_batch": "biz-P39p"
+ },
+ {
+  "slug": "yundong-shuihu-xuangou-celue",
+  "category": "sports",
+  "name": "运动水壶选购策略",
+  "description": "运动水壶按材质安全分级+保温性能实测标准选购，用踩坑算例避免买错材质多花钱",
+  "tier": "quality",
+  "source_batch": "biz-P39p"
+ },
+ {
+  "slug": "yundong-huxi-jiezou-lianxi-fa",
+  "category": "sports",
+  "name": "运动呼吸节奏练习法",
+  "description": "有氧心率区间对应的呼吸节奏训练法+换气失误判断算例，让跑步游泳呼吸从憋气变节奏",
+  "tier": "quality",
+  "source_batch": "biz-P39p"
+ },
+ {
+  "slug": "yundong-hou-lashen-liucheng-fa",
+  "category": "sports",
+  "name": "运动后拉伸流程法",
+  "description": "运动后静态拉伸时序表+泡沫轴筋膜放松顺序+拉伤分级就医算例，一次流程防止拉伸反伤",
+  "tier": "quality",
+  "source_batch": "biz-P39p"
  }
 ]
