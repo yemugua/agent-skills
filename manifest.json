@@ -301380,5 +301380,53 @@
   "description": "公共区域费用分摊+卫生值日+纠纷止损算例（biz-P38r 精品技能）",
   "tier": "quality",
   "source_batch": "biz-P38r"
+ },
+ {
+  "slug": "xiaoqu-chongdianzhuang-shiyong-bijia-fa",
+  "category": "life",
+  "name": "小区充电桩使用比价法",
+  "description": "小区充电桩使用比价法：桩费/家用电费对比+会员卡+排队成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P38s"
+ },
+ {
+  "slug": "feixian-chongdian-annquan-hongxian",
+  "category": "life",
+  "name": "飞线充电安全红线",
+  "description": "飞线充电安全红线：火灾风险+物业处置+罚则算例",
+  "tier": "quality",
+  "source_batch": "biz-P38s"
+ },
+ {
+  "slug": "dianchi-gubao-shibie-chuli-fa",
+  "category": "life",
+  "name": "电池鼓包识别处理法",
+  "description": "电池鼓包识别处理法：鼓包征兆+停用标准+换电池成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P38s"
+ },
+ {
+  "slug": "dianping-huanxin-shiji-bijiao-fa",
+  "category": "life",
+  "name": "电瓶换新时机比较法",
+  "description": "电瓶换新时机比较法：续航衰减判据+修复vs换新+残值算例",
+  "tier": "quality",
+  "source_batch": "biz-P38s"
+ },
+ {
+  "slug": "chongdian-guoye-annquan-hongxian",
+  "category": "life",
+  "name": "充电过夜安全红线",
+  "description": "充电过夜安全红线：自动断电+满电滞留+起火风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P38s"
+ },
+ {
+  "slug": "dianche-dongji-xudian-celue",
+  "category": "life",
+  "name": "电动车冬季续航策略",
+  "description": "电动车冬季续航策略：低温衰减+充电时机+续航打折算例",
+  "tier": "quality",
+  "source_batch": "biz-P38s"
  }
 ]
