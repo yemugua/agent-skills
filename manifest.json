@@ -304654,5 +304654,53 @@
   "description": "定投月度预算配比与仓位上限规则：收入四分法、仓位上限公式、超支自查算例",
   "tier": "quality",
   "source_batch": "biz-P40q"
+ },
+ {
+  "slug": "miantiaoji-shiyong-mianfen-guizhe-fa",
+  "category": "home",
+  "name": "面条机使用面粉规则法",
+  "description": "面粉配比+醒面时长+报废算例。早餐小厨电精品技能，含精确算例与红线。",
+  "tier": "quality",
+  "source_batch": "biz-P40r"
+ },
+ {
+  "slug": "duogongnengguo-fenqu-pengren-celue-fa",
+  "category": "home",
+  "name": "多功能锅分区烹饪策略法",
+  "description": "温区分工+涂层保养+糊底代价算例。早餐小厨电精品技能，含精确算例与红线。",
+  "tier": "quality",
+  "source_batch": "biz-P40r"
+ },
+ {
+  "slug": "doujiangji-shiyong-paomo-hongxian-fa",
+  "category": "home",
+  "name": "豆浆机使用泡沫红线法",
+  "description": "豆水配比+溢锅防范+清洗代价算例。早餐小厨电精品技能，含精确算例与红线。",
+  "tier": "quality",
+  "source_batch": "biz-P40r"
+ },
+ {
+  "slug": "suanaiji-jiandang-jiaojiao-celue-fa",
+  "category": "home",
+  "name": "酸奶机档位发酵策略法",
+  "description": "温度档位+发酵时长+失败算例。早餐小厨电精品技能，含精确算例与红线。",
+  "tier": "quality",
+  "source_batch": "biz-P40r"
+ },
+ {
+  "slug": "zhudanqi-qingjie-shuigu-hongxian-fa",
+  "category": "home",
+  "name": "煮蛋器清洗水垢红线法",
+  "description": "除垢周期+水量刻度+干烧风险算例。早餐小厨电精品技能，含精确算例与红线。",
+  "tier": "quality",
+  "source_batch": "biz-P40r"
+ },
+ {
+  "slug": "dianbingcheng-tuceng-baoyang-guizhe-fa",
+  "category": "home",
+  "name": "电饼铛涂层保养规则法",
+  "description": "温控档位+木铲使用+换锅算例。早餐小厨电精品技能，含精确算例与红线。",
+  "tier": "quality",
+  "source_batch": "biz-P40r"
  }
 ]
