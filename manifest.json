@@ -302334,5 +302334,59 @@
   "description": "空调分时段温度设定规则：睡眠曲线+儿童房温差要点，附电费差异算例，照着设定每月省电费。",
   "tier": "quality",
   "source_batch": "biz-P39g"
+ },
+ {
+  "slug": "yake-shike-bijia-xuangou-fa",
+  "category": "health",
+  "name": "牙科诊所比价选购法",
+  "description": "项目单价+医保覆盖+跨店差价算例，教你横向比价牙科诊所，避免被报价单刺客收割",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P39h"
+ },
+ {
+  "slug": "yayin-chuxue-chuli-hongxian",
+  "category": "health",
+  "name": "牙龈出血处理红线",
+  "description": "出血分级+洁牙时机+延误就医算例，分清刷牙出血是先换牙刷还是先挂口腔科",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P39h"
+ },
+ {
+  "slug": "erke-shuaya-jianshi-fa",
+  "category": "health",
+  "name": "儿童刷牙监督法",
+  "description": "适龄牙刷+含氟量+龋齿治疗费用算例，家长每天 2 分钟监督，省下的是几千块补牙根管钱",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P39h"
+ },
+ {
+  "slug": "ya-jian-shuang-hua-chuli-fa",
+  "category": "health",
+  "name": "牙缝清理处理法",
+  "description": "牙线使用+冲牙器选购+洗牙周期算例，牙缝清洁双工具组合，一年省出修复费",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P39h"
+ },
+ {
+  "slug": "laonian-ren-yake-songdong-hongxian",
+  "category": "health",
+  "name": "老年人牙科松动红线",
+  "description": "松动分级+保留/拔除代价+义齿算例，老人牙齿松动手把手判断是保是拔，算清每一档的钱",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P39h"
+ },
+ {
+  "slug": "yayin-anmo-celue-fa",
+  "category": "health",
+  "name": "牙龈按摩策略法",
+  "description": "按摩手法+敏感护理+复诊间隔算例，正确按摩促牙龈健康，算准复诊节奏不花冤枉钱",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P39h"
  }
 ]
