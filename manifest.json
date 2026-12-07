@@ -303544,12 +303544,6 @@
   "source_batch": "biz-P39z"
  },
  {
-  "slug": "gaolou-shichuang-qingjie-anquan-fa",
-  "category": "home",
-  "name": "高楼擦窗清洁安全法",
-  "description": "高层擦窗工具选择、高空作业规范与坠落风险算例，一次布置即见效",
-  "tier": "quality",
-  "source_batch": "biz-P39z",
   "slug": "dian-re-di-dian-xuan-xuan-yu-bijia",
   "category": "home",
   "name": "电热地垫选购与比价",
@@ -303597,7 +303591,8 @@
   "tier": "quality",
   "source_batch": "biz-P40c"
  },
- {  "slug": "gaolou-shichuang-qingjie-anquan-fa",
+ {
+  "slug": "gaolou-shichuang-qingjie-anquan-fa",
   "category": "home",
   "name": "高楼擦窗清洁安全法",
   "description": "高层擦窗工具选择、高空作业规范与坠落风险算例，一次布置即见效",
@@ -303699,5 +303694,53 @@
   "description": "抗生素滥用红线法：细菌/病毒判别+剩药保存+耐药代价算例",
   "tier": "quality",
   "source_batch": "biz-P40b"
+ },
+ {
+  "slug": "xue-ya-yi-xuan-gou-yu-bijia",
+  "category": "health",
+  "name": "血压计选购与比价",
+  "description": "按臂式/腕式、认证与记忆组数三把尺子给家用血压计比价，教你算清臂式与腕式的价差与认证核验成本，一次选对不返工。",
+  "tier": "quality",
+  "source_batch": "biz-P40d"
+ },
+ {
+  "slug": "xue-ya-yi-shi-yong-yu-jian-du",
+  "category": "health",
+  "name": "血压计使用与测量",
+  "description": "用「测量规范+体位+频次」三步规范家用血压测量，教你按静坐五分钟、坐位平臂、隔日复测的口径测出可信读数，一次测对整冬不返工。",
+  "tier": "quality",
+  "source_batch": "biz-P40d"
+ },
+ {
+  "slug": "xue-ya-yi-jiao-zhun-yu-wu-yi",
+  "category": "health",
+  "name": "血压计校准与误差",
+  "description": "用「水银柱对照+校准周期+误差范围」三招给家用血压计做校准自查，教你按误差范围判断该不该送检，一次校准全年安心。",
+  "tier": "quality",
+  "source_batch": "biz-P40d"
+ },
+ {
+  "slug": "xue-ya-yi-yu-ce-yue",
+  "category": "health",
+  "name": "血压计预算",
+  "description": "用「整机+校验+多用户账」三张表给家用血压计做整年预算，教你按人数配机器、按年摊校验费，一次算清总账不超支。",
+  "tier": "quality",
+  "source_batch": "biz-P40d"
+ },
+ {
+  "slug": "xue-ya-yi-shu-ju-guan-li",
+  "category": "health",
+  "name": "血压计数据管理",
+  "description": "用「APP 同步+记录模板+趋势」三步管理家用血压数据，教你用记录模板算趋势、异常早发现，一次管好整冬记录。",
+  "tier": "quality",
+  "source_batch": "biz-P40d"
+ },
+ {
+  "slug": "dong-ji-xue-ya-guan-li-yu-ce-yue",
+  "category": "health",
+  "name": "冬季血压管理与预算",
+  "description": "用「冬季波动+监测计划+就医指征」三步管理冬季家庭血压，教你按降温波动加测、按指征就医，一次管好整个寒冬。",
+  "tier": "quality",
+  "source_batch": "biz-P40d"
  }
 ]
