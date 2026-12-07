@@ -301584,5 +301584,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P38u"
+ },
+ {
+  "slug": "zhi-neng-yin-xiang-xuan-xuan-yu-bijia",
+  "category": "home",
+  "name": "智能音箱选购与比价",
+  "description": "按音质档、远场识别与生态兼容三件事选智能音箱，含分档算例与比价话术",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38v"
+ },
+ {
+  "slug": "zhi-neng-yin-xiang-qi-ta-gong-neng",
+  "category": "home",
+  "name": "智能音箱其他功能",
+  "description": "用好多房间组网、闹钟与通话三个被忽视的功能，含组网成本算例与功能确认清单",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38v"
+ },
+ {
+  "slug": "zhi-neng-yin-xiang-yu-ce-yue",
+  "category": "home",
+  "name": "智能音箱预算",
+  "description": "把整机、会员订阅与电费一起算进总账，含三档套餐拆解与订阅减免算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38v"
+ },
+ {
+  "slug": "zhi-neng-yin-xiang-yin-zhi-an-quan",
+  "category": "home",
+  "name": "智能音箱音质与安全",
+  "description": "通过摆放位置、防拆检查与隐私开关三步自查音质与安全，含摆放距离算例与隐私清单",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38v"
+ },
+ {
+  "slug": "zhi-neng-yin-xiang-shi-yong-yu-yu-yin",
+  "category": "home",
+  "name": "智能音箱使用与语音",
+  "description": "用语音指令模板与场景联动把音箱变成冬季生活遥控器，含指令成功率自查与联动配置算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38v"
+ },
+ {
+  "slug": "zhi-neng-yin-xiang-wu-yin-yu-yu-yin",
+  "category": "home",
+  "name": "智能音箱无声与语音故障",
+  "description": "音箱突然没声音或听不见你说话时，按无声排查、重置与售后三步走，含排查时间账与报修话术",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38v"
  }
 ]
