@@ -306856,5 +306856,53 @@
   "description": "偏差归因+计划调整+连续落空算例，每月一次复盘把偏差修回来而不是攒到年底",
   "tier": "quality",
   "source_batch": "biz-P42i"
+ },
+ {
+  "slug": "yumaoqiu-xie-xuangou-guizhe-fa",
+  "category": "sports",
+  "name": "羽毛球鞋选购规则法",
+  "description": "防滑底+缓震等级+崴脚代价算例，帮羽毛球新手一次买对鞋、避开崴脚与重复购鞋浪费",
+  "tier": "quality",
+  "source_batch": "biz-P42j"
+ },
+ {
+  "slug": "yumaoqiu-pashu-chuanxian-celue-fa",
+  "category": "sports",
+  "name": "羽毛球磅数穿线策略法",
+  "description": "磅数选择+断线临界+换线费用算例，帮羽毛球玩家按水平定穿线磅数、算清换线成本不花冤枉钱",
+  "tier": "quality",
+  "source_batch": "biz-P42j"
+ },
+ {
+  "slug": "yumaoqiu-baoju-shiyong-hongxian-fa",
+  "category": "sports",
+  "name": "羽毛球护具使用红线法",
+  "description": "护膝护腕+佩戴时机+带伤硬打算例，教羽毛球玩家正确用护具、算清带伤上场的真实代价",
+  "tier": "quality",
+  "source_batch": "biz-P42j"
+ },
+ {
+  "slug": "yumaoqiu-reshen-liucheng-fa",
+  "category": "sports",
+  "name": "羽毛球热身流程法",
+  "description": "动态拉伸顺序+肩踝激活+拉伤算例，给羽毛球玩家一套10分钟标准热身流程，算清省掉热身的受伤账",
+  "tier": "quality",
+  "source_batch": "biz-P42j"
+ },
+ {
+  "slug": "yumaoqiu-shuangda-zhanwei-celue-fa",
+  "category": "sports",
+  "name": "羽毛球双打站位策略法",
+  "description": "前后轮转+补位默契+撞拍算例，教业余双打按站位规则分工，算清抢拍与空当丢分的真实代价",
+  "tier": "quality",
+  "source_batch": "biz-P42j"
+ },
+ {
+  "slug": "yumaoqiu-changdi-feiyong-celue-fa",
+  "category": "sports",
+  "name": "羽毛球场地费用策略法",
+  "description": "拼场分摊+闲时优惠+包场浪费算例，帮羽毛球玩家算清场地费怎么花最省，杜绝包场空转浪费",
+  "tier": "quality",
+  "source_batch": "biz-P42j"
  }
 ]
