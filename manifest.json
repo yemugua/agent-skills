@@ -306568,5 +306568,53 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P42c"
+ },
+ {
+  "slug": "chongwu-jianzhi-xuejian-hongxian-fa",
+  "category": "pet",
+  "name": "宠物剪趾血线红线法",
+  "description": "宠物剪趾血线识别与止血处理，含血线位置判断、出血分级处置与感染就医金额算例。",
+  "tier": "quality",
+  "source_batch": "biz-P42d"
+ },
+ {
+  "slug": "chongwu-shugou-zhouqi-guizhe-fa",
+  "category": "pet",
+  "name": "宠物梳毛周期规则法",
+  "description": "宠物梳毛频次按换毛季分级，含打结处理流程、化毛与皮肤问题就医算例。",
+  "tier": "quality",
+  "source_batch": "biz-P42d"
+ },
+ {
+  "slug": "chongwu-erdao-jiancha-hongxian-fa",
+  "category": "pet",
+  "name": "宠物耳道检查红线法",
+  "description": "宠物耳道异味信号分级、棉签禁区与耳螨就医算例。",
+  "tier": "quality",
+  "source_batch": "biz-P42d"
+ },
+ {
+  "slug": "chongwu-quchong-shijian-hongxian-fa",
+  "category": "pet",
+  "name": "宠物驱虫时间红线法",
+  "description": "宠物体内外驱虫周期表、体重剂量红线与漏驱风险金额算例。",
+  "tier": "quality",
+  "source_batch": "biz-P42d"
+ },
+ {
+  "slug": "chongwu-kouqiang-shuaya-liucheng-fa",
+  "category": "pet",
+  "name": "宠物口腔刷牙流程法",
+  "description": "宠物牙刷选型、刷牙频率递进计划与牙结石洗牙就医算例。",
+  "tier": "quality",
+  "source_batch": "biz-P42d"
+ },
+ {
+  "slug": "chongwu-tizhong-jiankong-celue-fa",
+  "category": "pet",
+  "name": "宠物体重监控策略法",
+  "description": "宠物称重频次、体况评分BCS对照与肥胖相关医疗费用算例。",
+  "tier": "quality",
+  "source_batch": "biz-P42d"
  }
 ]
