@@ -301020,11 +301020,64 @@
   "version": "2.0.0"
  },
  {
+  "slug": "gouliang-bijia-chengfen-duibi",
+  "category": "pet",
+  "name": "狗粮比价成分对比",
+  "description": "单价/蛋白比法+批次差价+换粮成本算例",
+  "source_batch": "biz-P38o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "maosha-bijia-jie-tuan-celue",
+  "category": "pet",
+  "name": "猫砂比价结团策略",
+  "description": "结团测试法+单猫月耗+除臭剂搭配算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38o"
+ },
+ {
+  "slug": "chongwu-wanju-anquan-xuangou-hongxian",
+  "category": "pet",
+  "name": "宠物玩具安全选购红线",
+  "description": "小零件风险+材质判别+误食代价算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38o"
+ },
+ {
+  "slug": "chongwu-yongpin-tunhuo-shiji",
+  "category": "pet",
+  "name": "宠物用品囤货时机",
+  "description": "大促折扣率+保质期红线+囤多浪费算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38o"
+ },
+ {
+  "slug": "quchongyao-bijia-goumai-qudao",
+  "category": "pet",
+  "name": "驱虫药比价购买渠道",
+  "description": "体内外套餐+官方/电商差价+假药风险算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38o"
+ },
+ {
+  "slug": "chongwu-jiuzhen-feiyong-yusuan-bijia",
+  "category": "pet",
+  "name": "宠物就诊费用预算比价",
+  "description": "门诊/急诊差价+宠物医院比价+住院费用算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P38o"
+ },
+ {
   "slug": "dong-ji-zhu-dan-yu-yu-ce",
   "category": "home",
   "name": "冬季煮蛋器与燃用",
   "description": "煮蛋器改造缴费报装：材料 40 元 + 人工 60 元合计 100 元，报装申请免费，按 40%/60% 拆分缴费。",
-  "source_batch": "biz-P33y",
   "tier": "quality",
   "version": "2.0.0"
  },
@@ -301078,7 +301131,7 @@
   "category": "home",
   "name": "冬季打蛋器与燃用",
   "description": "打蛋器改造缴费报装：改造材料 38 元 + 人工 55 元合计 93 元，报装申请免费，按 41%/59% 拆分缴费。",
-  "source_batch": "biz-P33z",
+  "source_batch": "biz-P33y",
   "tier": "quality",
   "version": "2.0.0"
  }
