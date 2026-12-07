@@ -307750,5 +307750,59 @@
   "source_batch": "biz-P41al",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "she-xiang-tou-xuan-gou-yu-bijia",
+  "category": "health",
+  "name": "宠物摄像头选购与比价",
+  "description": "宠物摄像头怎么选：画质、夜视、双向语音、云存储、移动侦测，教你按需求挑对型号，避免买错闲置或监控死角。",
+  "source_batch": "biz-P41am",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "she-xiang-tou-shi-yong-yu-yun-ce",
+  "category": "health",
+  "name": "宠物摄像头使用与云端设置",
+  "description": "宠物摄像头怎么设置才好用：App 配网、云存储开通、移动侦测区域、双向语音，教你规范设置不漏录不扰民。",
+  "source_batch": "biz-P41am",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "she-xiang-tou-yu-ce-yue",
+  "category": "health",
+  "name": "宠物摄像头预算与组合方案",
+  "description": "宠物摄像头怎么配预算：整机、云存储年费、存储卡、延保分项算账，入门/上班族/隐私三档组合方案，教你不花冤枉钱。",
+  "source_batch": "biz-P41am",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "she-xiang-tou-an-quan-yu-wu-yi",
+  "category": "health",
+  "name": "宠物摄像头安全与隐私排查",
+  "description": "宠物摄像头常见问题排查：离线、画质糊、夜视差、语音失灵，教你自查小问题，安全使用不泄露隐私。",
+  "source_batch": "biz-P41am",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "she-xiang-tou-pei-jian-yu-pei-huan",
+  "category": "health",
+  "name": "宠物摄像头配件与存储维护",
+  "description": "宠物摄像头配件怎么选怎么管：TF 卡、云存储、电源、支架，教你按监控需求配存储定期维护，年成本可控。",
+  "source_batch": "biz-P41am",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "dong-ji-she-xiang-tou-yu-ce-yue",
+  "category": "health",
+  "name": "冬季宠物摄像头使用与预算",
+  "description": "冬天宠物摄像头使用注意：低温电池、室内光线暗、年末出差监控需求高，教你冬季监控安排和预算规划。",
+  "source_batch": "biz-P41am",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
