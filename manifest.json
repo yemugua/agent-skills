@@ -306160,5 +306160,53 @@
   "description": "结构风险+工具防护+受伤算例，旧物改造先看结构再动手",
   "tier": "quality",
   "source_batch": "biz-P41u"
+ },
+ {
+  "slug": "guangmao-baoyang-baoxiu-hongxian-fa",
+  "category": "tech",
+  "name": "光猫保养报修红线法",
+  "description": "重启顺序+报修话术+上门费算例，自检省上门费",
+  "tier": "quality",
+  "source_batch": "biz-P41v"
+ },
+ {
+  "slug": "luyouqi-baiwei-xinhao-guizhe-fa",
+  "category": "tech",
+  "name": "路由器摆位信号规则法",
+  "description": "中心位+避障面+死角算例，挪位免购放大器",
+  "tier": "quality",
+  "source_batch": "biz-P41v"
+ },
+ {
+  "slug": "luyouqi-guzhang-paicha-liucheng-fa",
+  "category": "tech",
+  "name": "路由器故障排查流程法",
+  "description": "断网分级+重启间隔+误判算例，十分钟定位",
+  "tier": "quality",
+  "source_batch": "biz-P41v"
+ },
+ {
+  "slug": "kuandai-xufei-baojia-celue-fa",
+  "category": "tech",
+  "name": "宽带续费比价策略法",
+  "description": "合约到期+降价谈判+转网算例，一年省数百元",
+  "tier": "quality",
+  "source_batch": "biz-P41v"
+ },
+ {
+  "slug": "jidinghe-shiyong-shengji-celue-fa",
+  "category": "tech",
+  "name": "机顶盒使用升级策略法",
+  "description": "套餐裁剪+投屏替代+年费算例，电视账单砍半",
+  "tier": "quality",
+  "source_batch": "biz-P41v"
+ },
+ {
+  "slug": "neiwang-shebei-anquan-hongxian-fa",
+  "category": "tech",
+  "name": "内网设备安全红线法",
+  "description": "默认密码+固件更新+入侵风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P41v"
  }
 ]
