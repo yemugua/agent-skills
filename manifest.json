@@ -305092,5 +305092,59 @@
   "tier": "quality",
   "version": "2.0.0",
   "source_batch": "biz-P40y"
+ },
+ {
+  "slug": "shouchong-kafei-shuibi-celue-fa",
+  "category": "home",
+  "name": "手冲咖啡水比策略法",
+  "description": "手冲咖啡粉水比与水温区间选择方法，含过度萃取算例与冲煮参数表",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P40z"
+ },
+ {
+  "slug": "baowenbei-shuigou-qingjie-guizhe-fa",
+  "category": "home",
+  "name": "保温杯水垢清洗规则法",
+  "description": "保温杯水垢与茶垢的除垢周期、食醋浓度配比及残留风险算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P40z"
+ },
+ {
+  "slug": "beigai-mifeng-jiancha-hongxian-fa",
+  "category": "home",
+  "name": "杯盖密封检查红线法",
+  "description": "保温杯盖胶圈老化判断、漏水测试步骤及烫伤风险算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P40z"
+ },
+ {
+  "slug": "chapian-cunfang-shouchao-liucheng-fa",
+  "category": "home",
+  "name": "茶叶存放受潮流程法",
+  "description": "茶叶密封罐与干燥剂存放规则、受潮判断及报废临界算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P40z"
+ },
+ {
+  "slug": "yangshenghu-shiyong-shijian-guizhe-fa",
+  "category": "home",
+  "name": "养生壶使用时间规则法",
+  "description": "养生壶各食材煮制时长、功率档位选择及干烧风险算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P40z"
+ },
+ {
+  "slug": "shuibei-caizhi-xuangou-hongxian-fa",
+  "category": "home",
+  "name": "水杯材质选购红线法",
+  "description": "水杯食品级标识识别、耐热温度对照及材质析出风险算例",
+  "tier": "quality",
+  "version": "2.0.0",
+  "source_batch": "biz-P40z"
  }
 ]
