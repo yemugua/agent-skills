@@ -303838,5 +303838,53 @@
   "description": "审题步骤+错题归因+辅导费算例，居家教会小学生拆解应用题的固定流程",
   "tier": "quality",
   "source_batch": "biz-P40d"
+ },
+ {
+  "slug": "hezu-dianfei-fentan-guizhe-fa",
+  "category": "home",
+  "name": "合租电费分摊规则法",
+  "description": "分摊方式+空调使用+纠纷代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P40e"
+ },
+ {
+  "slug": "hezu-gongyongqu-weisheng-paiban-fa",
+  "category": "home",
+  "name": "合租公区卫生排班法",
+  "description": "轮值表+验收标准+请人保洁算例",
+  "tier": "quality",
+  "source_batch": "biz-P40e"
+ },
+ {
+  "slug": "hezu-fangke-laifang-guizhe-fa",
+  "category": "home",
+  "name": "合租访客来访规则法",
+  "description": "过夜报备+公共空间+矛盾代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P40e"
+ },
+ {
+  "slug": "weisheng-jian-zenyang-shiyong-hongxian-fa",
+  "category": "home",
+  "name": "卫生间占用使用红线法",
+  "description": "早晚高峰+时长约定+迟到代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P40e"
+ },
+ {
+  "slug": "chufang-fentan-caigou-celue-fa",
+  "category": "home",
+  "name": "厨房分摊采购策略法",
+  "description": "油盐共用+标签存放+扯皮代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P40e"
+ },
+ {
+  "slug": "hezu-tuizu-jiema-liucheng-fa",
+  "category": "home",
+  "name": "合租退租交接流程法",
+  "description": "押金分算+新室友筛选+空置损失算例",
+  "tier": "quality",
+  "source_batch": "biz-P40e"
  }
 ]
