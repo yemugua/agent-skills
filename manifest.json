@@ -301794,5 +301794,53 @@
   "description": "首日海拔红线+休整日安排+赶路代价算例",
   "tier": "quality",
   "source_batch": "biz-P38u"
+ },
+ {
+  "slug": "yedi-diaoyu-jinqu-hongxian-guizhe",
+  "category": "sports",
+  "name": "野钓禁区红线规则",
+  "description": "禁钓区识别+许可证要求+罚没代价算例",
+  "tier": "quality",
+  "source_batch": "biz-P38v"
+ },
+ {
+  "slug": "diaoyu-xianzu-taocan-bijia-fa",
+  "category": "sports",
+  "name": "钓具套餐比价法",
+  "description": "入门/进阶套差价+单件搭配+闲置浪费算例",
+  "tier": "quality",
+  "source_batch": "biz-P38v"
+ },
+ {
+  "slug": "haishui-diaoyu-chaoxi-shijian-guizhe",
+  "category": "sports",
+  "name": "海钓潮汐时间规则",
+  "description": "潮汐窗口+风浪等级+空军成本算例",
+  "tier": "quality",
+  "source_batch": "biz-P38v"
+ },
+ {
+  "slug": "diaoyu-anquan-anbiangu-yu-fang-hongxian",
+  "category": "sports",
+  "name": "钓鱼岸边防坠红线",
+  "description": "湿滑判别+救生装备+坠水风险算例",
+  "tier": "quality",
+  "source_batch": "biz-P38v"
+ },
+ {
+  "slug": "diaoyu-shouhuo-chuli-fenxiang-liyi",
+  "category": "sports",
+  "name": "钓鱼收货处理分享礼仪",
+  "description": "鱼获保鲜+放流礼仪+邻里分鲜算例",
+  "tier": "quality",
+  "source_batch": "biz-P38v"
+ },
+ {
+  "slug": "yeshi-shibie-fangdiao-qudao-dabao",
+  "category": "sports",
+  "name": "野食识别防钓渠道打包",
+  "description": "市场比价+私钓渠道风险+罚则算例",
+  "tier": "quality",
+  "source_batch": "biz-P38v"
  }
 ]
