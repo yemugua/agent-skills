@@ -308290,5 +308290,59 @@
   "source_batch": "biz-P42q",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "lao-nian-gou-mao-yin-shi-yu-ying-yang",
+  "category": "health",
+  "name": "老年犬猫饮食与营养",
+  "description": "老年犬猫怎么吃：低脂易消化、关节成分、少量多餐、体重监控，教你按老年宠物调整饮食，延长健康寿命。",
+  "source_batch": "biz-P42r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "lao-nian-qu-jie-yu-gu-jie-hu-zhu",
+  "category": "health",
+  "name": "老年关节与骨骼护理",
+  "description": "老年宠物关节怎么护：氨糖软骨素、适度运动、保暖、防滑，教你延缓关节退化，保老年宠物行动力。",
+  "source_batch": "biz-P42r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "lao-nian-ren-zhi-yu-xing-wei-bian-hua",
+  "category": "health",
+  "name": "老年认知与行为变化",
+  "description": "老年宠物认知怎么识别：定向障碍、夜叫、迷路、烦躁，教你识别老年认知障碍，延缓退化+安抚情绪。",
+  "source_batch": "biz-P42r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "lao-nian-ti-jian-yu-jian-kang-guan-cha",
+  "category": "health",
+  "name": "老年体检与健康观察",
+  "description": "老年宠物怎么体检：频率、项目、居家观察，教你按老年宠物体检节奏+居家观察，早发现早干预。",
+  "source_batch": "biz-P42r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "lao-nian-yong-yao-yu-yi-liao-gu-zhen",
+  "category": "health",
+  "name": "老年用药与医疗决策",
+  "description": "老年宠物用药怎么做：多重用药、副作用、止痛、决策，教你按老年肝肾调整用药，不滥用药不延误。",
+  "source_batch": "biz-P42r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "lin-zhong-guan-huai-yu-xin-li",
+  "category": "health",
+  "name": "临终关怀与心理",
+  "description": "宠物临终怎么陪：安宁疗护、疼痛管理、告别、心理，教你陪宠物走完最后一程，不留遗憾不慌乱。",
+  "source_batch": "biz-P42r",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
