@@ -308938,5 +308938,59 @@
   "source_batch": "biz-P43c",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-yuan-cheng-yi-shi-yu-zai-xian-wen-zhen",
+  "category": "health",
+  "name": "远程医疗与在线问诊",
+  "description": "宠物远程医疗怎么用：在线问诊、视频就诊、电子处方、购药，教你按远程医疗流程，不踩坑不延误。",
+  "source_batch": "biz-P43d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-man-bing-guan-li-yu-yong-ya",
+  "category": "health",
+  "name": "慢病管理与用药",
+  "description": "宠物慢病怎么管：糖尿病、肾病、心脏病、用药管理，教你按慢病管理流程，不踩坑不延误。",
+  "source_batch": "biz-P43d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-ya-kou-qiang-jin-jie-yu-chu-shi",
+  "category": "health",
+  "name": "牙科与口腔进阶",
+  "description": "宠物牙科怎么做：洁牙、拔牙、牙结石、口腔手术，教你按牙科进阶护理，不踩坑不延误。",
+  "source_batch": "biz-P43d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-yan-yan-bing-yu-yan-biao",
+  "category": "health",
+  "name": "眼科与眼表",
+  "description": "宠物眼科怎么做：白内障、结膜炎、青光眼、干眼，教你按眼科护理，不踩坑不延误。",
+  "source_batch": "biz-P43d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-pifu-shen-jing-bing-yu-zhen-jun",
+  "category": "health",
+  "name": "皮肤科与真菌",
+  "description": "宠物皮肤科怎么做：真菌、细菌、过敏、寄生虫，教你按皮肤科护理，不踩坑不传染。",
+  "source_batch": "biz-P43d",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-kang-fu-yu-li-liao",
+  "category": "health",
+  "name": "康复与理疗",
+  "description": "宠物康复怎么做：术后、关节、神经、物理治疗，教你按康复理疗流程，不踩坑不复发。",
+  "source_batch": "biz-P43d",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
