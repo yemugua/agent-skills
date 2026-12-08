@@ -308506,5 +308506,59 @@
   "source_batch": "biz-P42u",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "liu-lang-dong-wu-jiu-zhu-yu-chu-zhi",
+  "category": "health",
+  "name": "流浪动物救助与处置",
+  "description": "流浪动物怎么救助：发现、救助、送医、处置，教你按救助流程帮流浪动物，不踩坑不违法。",
+  "source_batch": "biz-P42v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ling-yang-shen-he-yu-ai-xing",
+  "category": "health",
+  "name": "领养审核与爱心",
+  "description": "宠物领养怎么审：审核条件、家访、协议、回访，教你按领养流程审核，不领错不遗弃。",
+  "source_batch": "biz-P42v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jue-yu-fang-gui-yu-tnr",
+  "category": "health",
+  "name": "绝育放归与TNR",
+  "description": "流浪动物TNR怎么做：捕捉、绝育、放归、教社区，教你按TNR流程控制流浪，不踩坑不违法。",
+  "source_batch": "biz-P42v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "liu-lang-quan-chong-jiu-zhu-yu-fang-yi",
+  "category": "health",
+  "name": "流浪犬救助与防疫",
+  "description": "流浪犬怎么救助防疫：捕捉、疫苗、驱虫、隔离，教你按流浪犬救助流程防疫，不踩坑不传染。",
+  "source_batch": "biz-P42v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jiu-zhu-zhan-yun-ying-yu-zhi-yuan-zhe",
+  "category": "health",
+  "name": "救助站运营与志愿者",
+  "description": "救助站怎么运营：场地、资金、志愿者、领养，教你按救助站运营模式帮流浪，不踩坑不枯竭。",
+  "source_batch": "biz-P42v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ling-yang-hou-guan-huai-yu-xin-li",
+  "category": "health",
+  "name": "领养后关怀与心理",
+  "description": "领养后怎么关怀：适应期、行为、健康、心理，教你按领养后阶段关怀，不弃养不踩坑。",
+  "source_batch": "biz-P42v",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
