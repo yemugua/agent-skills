@@ -308776,5 +308776,59 @@
   "source_batch": "biz-P42z",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-hui-su-qiang-hua-yu-xun-lian",
+  "category": "health",
+  "name": "召回强化与训练",
+  "description": "宠物召回怎么强化：奖励、距离、干扰、召回信号，教你按召回强化训练，召回率高不跑丢。",
+  "source_batch": "biz-P43a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-xing-wei-zheng-zhi-yu-fang-shi",
+  "category": "health",
+  "name": "行为矫正与方式",
+  "description": "宠物行为怎么矫正：拆家、扑人、抢食、护食，教你按行为矫正方式，不踩坑不打骂。",
+  "source_batch": "biz-P43a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-fen-bao-kong-zhi-yu-xun-lian",
+  "category": "health",
+  "name": "吠叫控制与训练",
+  "description": "宠物吠叫怎么控制：识别原因、正向训练、安静口令、环境，教你按吠叫控制训练，不踩坑不扰民。",
+  "source_batch": "biz-P43a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-ge-bing-you-jing-yu-an-jie",
+  "category": "health",
+  "name": "分离焦虑与安抚",
+  "description": "宠物分离焦虑怎么缓解：独处训练、安抚玩具、脱敏、渐进，教你按分离焦虑缓解训练，不踩坑不拆家。",
+  "source_batch": "biz-P43a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-gong-ji-xing-wei-yu-zheng-zhi",
+  "category": "health",
+  "name": "攻击行为与矫正",
+  "description": "宠物攻击行为怎么矫正：识别诱因、正向训练、脱敏、专业求助，教你按攻击行为矫正，不踩坑不伤人。",
+  "source_batch": "biz-P43a",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-xing-wei-xun-lian-yu-zheng-ming",
+  "category": "health",
+  "name": "行为训练与证明",
+  "description": "宠物行为训练怎么证明：训练记录、行为证明、犬证、比赛，教你按行为训练证明，不踩坑不纠纷。",
+  "source_batch": "biz-P43a",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
