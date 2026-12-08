@@ -308722,5 +308722,59 @@
   "source_batch": "biz-P42y",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-zi-zhi-liang-yu-pei-fang",
+  "category": "health",
+  "name": "自制粮与配比",
+  "description": "宠物自制粮怎么做：原料、配比、营养补充、保存，教你按自制粮配方做，不踩坑不营养不良。",
+  "source_batch": "biz-P42z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-sheng-gu-rou-yu-yang-shi",
+  "category": "health",
+  "name": "生骨肉与喂养",
+  "description": "生骨肉怎么喂：原料、配比、寄生虫、营养，教你按生骨肉喂养规范，不踩坑不感染。",
+  "source_batch": "biz-P42z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-shi-pin-yu-fu-shi",
+  "category": "health",
+  "name": "辅食与营养",
+  "description": "宠物辅食怎么做：蛋黄、奶酪、蔬果、自制，教你按辅食添加规范喂，不踩坑不肠胃紊乱。",
+  "source_batch": "biz-P42z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-yin-shi-jin-ji-yu-bian-geng",
+  "category": "health",
+  "name": "饮食禁忌与变更",
+  "description": "宠物饮食禁忌怎么记：禁食物清单、过敏、变更流程，教你按饮食禁忌规范喂，不踩坑不过敏。",
+  "source_batch": "biz-P42z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-zi-zhi-liao-shi-yu-shi-pin",
+  "category": "health",
+  "name": "自制零食与辅食",
+  "description": "宠物自制零食怎么做：冻干、肉干、磨牙、洁齿，教你按自制零食配方做，不踩坑不浪费。",
+  "source_batch": "biz-P42z",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-yin-shi-an-quan-yu-jian-kang",
+  "category": "health",
+  "name": "饮食安全与健康",
+  "description": "宠物饮食怎么保安全：食材、储存、餐具、饮水，教你按饮食安全规范喂，不踩坑不生病。",
+  "source_batch": "biz-P42z",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
