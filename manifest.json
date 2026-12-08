@@ -308560,5 +308560,59 @@
   "source_batch": "biz-P42v",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-bin-zang-yu-huo-yan",
+  "category": "health",
+  "name": "宠物殡葬与火化",
+  "description": "宠物殡葬怎么选：资质、火化方式、骨灰、告别，教你按殡葬流程送宠物最后一程，不踩坑不纠纷。",
+  "source_batch": "biz-P42w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-gu-hui-yu-fen-sa",
+  "category": "health",
+  "name": "宠物骨灰与分撒",
+  "description": "宠物骨灰怎么安置：骨灰罐、寄存、分撒、树葬，教你按骨灰安置方案选，不踩坑不违规。",
+  "source_batch": "biz-P42w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-ji-nian-wu-yu-ji-nian",
+  "category": "health",
+  "name": "宠物纪念品与纪念",
+  "description": "宠物纪念品怎么选：毛发纪念品、爪印、相框、影像，教你按纪念品方案留纪念，不踩坑不闲置。",
+  "source_batch": "biz-P42w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-ai-jing-si-yu-yi-bei",
+  "category": "health",
+  "name": "宠物爱与思念",
+  "description": "宠物离世后怎么思念：仪式感、回忆、写信、允许悲伤，教你按思念方式疗愈，不压抑不遗憾。",
+  "source_batch": "biz-P42w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-bin-zang-li-yi-yu-xu-qiu",
+  "category": "health",
+  "name": "宠物殡葬礼仪与需求",
+  "description": "宠物殡葬礼仪怎么做：临终关怀、遗体告别、火化仪式、家属心理，教你按殡葬礼仪送宠物，不踩坑不仓促。",
+  "source_batch": "biz-P42w",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-ai-xing-yu-xin-li-yu-shan",
+  "category": "health",
+  "name": "宠物爱与心理疗愈",
+  "description": "宠物离世后心理怎么疗愈：哀伤阶段、允许悲伤、专业求助、重建生活，教你按疗愈阶段走，不压抑不抑郁。",
+  "source_batch": "biz-P42w",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
