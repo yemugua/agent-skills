@@ -308398,5 +308398,59 @@
   "source_batch": "biz-P42s",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "dao-mang-quan-yu-ban-fa",
+  "category": "health",
+  "name": "导盲犬与伴行",
+  "description": "导盲犬怎么选怎么陪：品种、性格、训练、随行礼仪，教你认识导盲犬+正确伴行，不打扰不误解。",
+  "source_batch": "biz-P42t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "sou-zhuang-quan-yu-sou-ji",
+  "category": "health",
+  "name": "搜救犬与搜爆",
+  "description": "搜救犬怎么选怎么训：品种、嗅觉、训练、耐力，教你认识搜救犬+搜爆犬的工作价值，不误解不干扰。",
+  "source_batch": "biz-P42t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-liao-quan-yu-xin-li-zhi-liao",
+  "category": "health",
+  "name": "治疗犬与心理疗愈",
+  "description": "治疗犬怎么选怎么陪：品种、性格、认证、陪伴礼仪，教你认识治疗犬+正确互动，不误解不干扰疗愈。",
+  "source_batch": "biz-P42t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jing-quan-yu-jing-du",
+  "category": "health",
+  "name": "警犬与缉毒",
+  "description": "警犬怎么选怎么训：品种、任务、训练、执法礼仪，教你认识警犬+配合执法，不误解不干扰。",
+  "source_batch": "biz-P42t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "mu-quan-yu-mu-ye",
+  "category": "health",
+  "name": "牧羊犬与牧业",
+  "description": "牧羊犬怎么选怎么训：品种、牧羊本能、训练、畜牧管理，教你认识牧羊犬+科学放牧，不误解不乱放。",
+  "source_batch": "biz-P42t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "gong-zuo-quan-xun-lian-yu-pei-yang",
+  "category": "health",
+  "name": "工作犬训练与培养",
+  "description": "工作犬怎么训：选拔、服从、专项、耐力，教你按工作犬标准选拔+训练，不选错不训废。",
+  "source_batch": "biz-P42t",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
