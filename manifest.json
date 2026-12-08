@@ -308884,5 +308884,59 @@
   "source_batch": "biz-P43b",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-men-yu-zi-dong-men",
+  "category": "health",
+  "name": "智能门与自动门",
+  "description": "宠物智能门怎么选：芯片识别、自动开合、防逃、安全，教你按智能门配置，不踩坑不逃跑。",
+  "source_batch": "biz-P43c",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-shi-wei-jin-jie-yu-duo-chong",
+  "category": "health",
+  "name": "智能喂食进阶与多宠",
+  "description": "智能喂食器进阶怎么选：多宠识别、分时喂食、份量控制、App，教你按进阶喂食配置，不踩坑不争抢。",
+  "source_batch": "biz-P43c",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-wan-ju-yu-hu-dong",
+  "category": "health",
+  "name": "智能玩具与互动",
+  "description": "智能玩具怎么选：互动、远程、益智、陪伴，教你按智能玩具配置，不踩坑不闲置。",
+  "source_batch": "biz-P43c",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-jian-kang-jian-ce-yu-yuan-cheng",
+  "category": "health",
+  "name": "智能健康监测与远程",
+  "description": "智能健康监测怎么选：心率、体温、活动、App、教你按健康监测配置，不踩坑不延误。",
+  "source_batch": "biz-P43c",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-she-xiang-tou-jin-jie-yu-ai",
+  "category": "health",
+  "name": "智能摄像头进阶与AI识别",
+  "description": "智能摄像头进阶怎么选：AI 识别、行为分析、异常报警、远程，教你按进阶摄像头配置，不踩坑不漏看。",
+  "source_batch": "biz-P43c",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-she-bei-wang-luo-yu-an-quan",
+  "category": "health",
+  "name": "智能设备网络与安全",
+  "description": "智能设备网络怎么管：Wi-Fi、密码、固件、隐私，教你按智能设备网络安全，不踩坑不泄露。",
+  "source_batch": "biz-P43c",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
