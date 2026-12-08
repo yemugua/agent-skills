@@ -308344,5 +308344,59 @@
   "source_batch": "biz-P42r",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "fan-ye-xuan-zhong-yu-jie-shou",
+  "category": "health",
+  "name": "选种与接宠",
+  "description": "宠物怎么选种：血统、健康、性格、繁殖者，教你选对健康宠物+靠谱繁殖者，不买到病宠不踩坑。",
+  "source_batch": "biz-P42s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "yun-qi-yang-hu-yu-yun-qi-ying-yang",
+  "category": "health",
+  "name": "孕期护理与孕期营养",
+  "description": "宠物孕期怎么护：孕期阶段、营养调整、运动限制、产检，教你按孕期阶段护理，保母子平安。",
+  "source_batch": "biz-P42s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "jie-sheng-an-quan-yu-jie-sheng-pei-bei",
+  "category": "health",
+  "name": "接生安全与准备",
+  "description": "宠物怎么接生：产兆识别、接生准备、难产处理、新生护理，教你按接生流程保母子平安，不慌乱不延误。",
+  "source_batch": "biz-P42s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "you-chong-yang-shi-yu-wu-yang-ying",
+  "category": "health",
+  "name": "幼宠喂养与营养",
+  "description": "幼宠怎么喂：母乳、断奶、幼宠粮、少量多餐，教你按幼宠月龄调整喂养，不腹泻不长不好。",
+  "source_batch": "biz-P42s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "you-chong-yi-miao-yu-jie-miao",
+  "category": "health",
+  "name": "幼宠疫苗与免疫",
+  "description": "幼宠疫苗怎么打：疫苗种类、接种时间、抗体检测、禁忌，教你按免疫程序打疫苗，不漏打不打错。",
+  "source_batch": "biz-P42s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "you-chong-she-hui-hua-yu-xing-wei-xun-lian",
+  "category": "health",
+  "name": "幼宠社会化与行为训练",
+  "description": "幼宠怎么训练社会化：社会化窗口、接触训练、基本指令、正向强化，教你按幼宠期做社会化，不胆小不攻击。",
+  "source_batch": "biz-P42s",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
