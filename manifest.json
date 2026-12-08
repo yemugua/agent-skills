@@ -308668,5 +308668,59 @@
   "source_batch": "biz-P42x",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-ji-jie-yang-hu-yu-fang-shu",
+  "category": "health",
+  "name": "宠物季节养护与防暑",
+  "description": "宠物怎么防暑：降温、补水、防晒、中暑识别，教你按夏季养护宠物，不踩坑不中暑。",
+  "source_batch": "biz-P42y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-bao-nuan-yu-fang-dong",
+  "category": "health",
+  "name": "宠物保暖与防寒",
+  "description": "宠物怎么保暖：保暖衣、室内温度、防冻、冬季遛狗，教你按冬季养护宠物，不踩坑不感冒。",
+  "source_batch": "biz-P42y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-jie-jie-yu-ji-jie-yang",
+  "category": "health",
+  "name": "宠物节日与季节寄养",
+  "description": "宠物节日怎么安排：返乡寄养、节日出行、寄养店、节假日护理，教你按节日安排宠物，不踩坑不应激。",
+  "source_batch": "biz-P42y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-huan-jing-yu-qi-hou",
+  "category": "health",
+  "name": "宠物环境与气候",
+  "description": "宠物环境怎么调：温湿度、通风、光照、季节，教你按气候调整宠物环境，不踩坑不生病。",
+  "source_batch": "biz-P42y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-lv-you-yu-jie-jia",
+  "category": "health",
+  "name": "宠物旅游与节假",
+  "description": "宠物怎么旅行：自驾、航空、寄养、证件，教你按节假日安排宠物旅行，不踩坑不应激。",
+  "source_batch": "biz-P42y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-xia-shi-yu-bing-yu",
+  "category": "health",
+  "name": "宠物中暑与病预防",
+  "description": "宠物中暑怎么识别急救：症状识别、降温、就医、预防，教你按中暑急救流程，不踩坑不延误。",
+  "source_batch": "biz-P42y",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
