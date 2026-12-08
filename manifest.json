@@ -308236,5 +308236,59 @@
   "source_batch": "biz-P42p",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "ji-yang-dian-xuan-gou-yu-jian-cha",
+  "category": "health",
+  "name": "寄养店选择与检查",
+  "description": "宠物寄养店怎么选：资质、环境、看护、价目，教你选对寄养店，出门放心宠物不应激。",
+  "source_batch": "biz-P42q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "shang-men-gai-yang-xuan-gou-yu-an-quan",
+  "category": "health",
+  "name": "上门喂养选择与安全",
+  "description": "上门喂养怎么选：平台、看护、钥匙、监控，教你选对上门喂养，出门放心宠物不应激。",
+  "source_batch": "biz-P42q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-hang-kong-yun-shu-yu-an-quan",
+  "category": "health",
+  "name": "航空托运与安全",
+  "description": "宠物航空托运怎么做：航司政策、笼具、检疫、应激，教你按航司标准备托运，出行不折腾宠物不应激。",
+  "source_batch": "biz-P42q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-zi-jia-chuan-gan-yu-pei-zhuang",
+  "category": "health",
+  "name": "自驾携带与装备",
+  "description": "宠物自驾怎么带：安全带、车载垫、隔离网、晕车，教你配齐自驾装备，开车不分心宠物不受伤。",
+  "source_batch": "biz-P42q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-yi-di-jiu-yi-yu-yi-liao",
+  "category": "health",
+  "name": "异地就医与疫苗",
+  "description": "宠物异地就医怎么做：疫苗本、医院查询、医保、急诊，教你按异地就医流程看病，不慌乱不延误。",
+  "source_batch": "biz-P42q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-lv-xing-bao-xian-yu-xing-liang",
+  "category": "health",
+  "name": "旅行保险与行李",
+  "description": "宠物旅行保险怎么买：保障范围、理赔、行李清单，教你按出行场景配保险+行李，不慌不漏。",
+  "source_batch": "biz-P42q",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
