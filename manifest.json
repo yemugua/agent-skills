@@ -308830,5 +308830,59 @@
   "source_batch": "biz-P43a",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "duo-chong-wu-jia-ru-yu-xiang-chu",
+  "category": "health",
+  "name": "多宠引入与相处",
+  "description": "新宠物怎么引入多宠家庭：隔离、交换气味、渐进接触、监控，教你按引入流程让新宠融入，不踩坑不冲突。",
+  "source_batch": "biz-P43b",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "mao-gou-gong-chu-yu-chong-tu-guan-li",
+  "category": "health",
+  "name": "猫狗共处与冲突管理",
+  "description": "猫狗怎么共处：引入、空间分离、资源分置、冲突识别，教你按猫狗共处管理，不踩坑不打架。",
+  "source_batch": "biz-P43b",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-she-hui-yu-bian-gou-she-hui",
+  "category": "health",
+  "name": "宠物社交与遛狗社交",
+  "description": "宠物怎么社交：遛狗社交、宠物聚会、社交礼仪，教你按宠物社交方式，不踩坑不冲突。",
+  "source_batch": "biz-P43b",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "duo-chong-zi-yuan-fen-pei-yu-gong-ping",
+  "category": "health",
+  "name": "多宠资源分配与公平",
+  "description": "多宠家庭资源怎么分：食水、玩具、注意力、空间，教你按多宠资源分配，不踩坑不争抢。",
+  "source_batch": "biz-P43b",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-she-hui-jiao-lu-yu-tuo-min",
+  "category": "health",
+  "name": "宠物社交焦虑与脱敏",
+  "description": "宠物社交焦虑怎么缓解：识别焦虑、渐进脱敏、奖励、求助，教你按社交焦虑脱敏训练，不踩坑不压抑。",
+  "source_batch": "biz-P43b",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "duo-chong-jia-ting-jian-kang-guan-li",
+  "category": "health",
+  "name": "多宠家庭健康管理",
+  "description": "多宠家庭怎么管健康：交叉感染、分开食水、独立就医、疫苗同步，教你按多宠健康管理，不踩坑不传染。",
+  "source_batch": "biz-P43b",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
