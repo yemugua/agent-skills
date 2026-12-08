@@ -308452,5 +308452,59 @@
   "source_batch": "biz-P42t",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "cang-shu-xuan-gou-yu-shi-yong",
+  "category": "health",
+  "name": "仓鼠选购与使用",
+  "description": "仓鼠怎么选：品种、笼具、饮食、运动，教你按仓鼠习性养，不踩坑不长不好。",
+  "source_batch": "biz-P42u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "tu-zi-yang-hu-yu-yi-chang",
+  "category": "health",
+  "name": "兔子饲养与异宠",
+  "description": "兔子怎么养：笼具、饮食、磨牙、运动，教你按兔子习性养，不踩坑不长不好。",
+  "source_batch": "biz-P42u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "long-mao-yang-hu-yu-jiao-nang",
+  "category": "health",
+  "name": "龙猫饲养与交配",
+  "description": "龙猫怎么养：笼具、饮食、沙浴、温度，教你按龙猫习性养，不踩坑不长不好。",
+  "source_batch": "biz-P42u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "wu-gui-yang-hu-yu-tai-wen",
+  "category": "health",
+  "name": "乌龟饲养与温度",
+  "description": "乌龟怎么养：水质、温度、晒背、喂食，教你按乌龟习性养，不踩坑不长不好。",
+  "source_batch": "biz-P42u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ying-wu-yang-hu-yu-jiao-nang",
+  "category": "health",
+  "name": "鹦鹉饲养与教你",
+  "description": "鹦鹉怎么养：笼具、饮食、社交、训练，教你按鹦鹉习性养，不踩坑不咬人不抑郁。",
+  "source_batch": "biz-P42u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "pao-chong-yang-hu-yu-huan-jing",
+  "category": "health",
+  "name": "爬宠饲养与环境",
+  "description": "爬宠怎么养：温度、湿度、躲避、喂食，教你按爬宠习性造环境，不踩坑不长不好。",
+  "source_batch": "biz-P42u",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
