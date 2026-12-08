@@ -308182,5 +308182,59 @@
   "source_batch": "biz-P42o",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "lou-shi-wan-ju-xuan-gou-yu-shi-yong",
+  "category": "health",
+  "name": "漏食玩具选购与使用",
+  "description": "漏食玩具怎么选：难度、材质、清洗、适配，教你按宠物年龄智力挑对漏食玩具，减肥+动脑两不误。",
+  "source_batch": "biz-P42p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhuo-ma-bang-yu-ma-ma-shi",
+  "category": "health",
+  "name": "逗猫棒与逗猫技巧",
+  "description": "逗猫棒怎么选怎么逗：材质、长度、节奏、技巧，教你按猫的捕猎本能逗猫，不累不伤猫不腻。",
+  "source_batch": "biz-P42p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ma-hua-ban-yu-ma-shao",
+  "category": "health",
+  "name": "猫抓板与磨爪",
+  "description": "猫抓板怎么选：材质、尺寸、位置、替换，教你按猫的抓挠习惯放对位置，保沙发不伤猫爪。",
+  "source_batch": "biz-P42p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-wan-ju-yu-nao-hui",
+  "category": "health",
+  "name": "益智玩具与脑锻炼",
+  "description": "宠物益智玩具怎么选：藏食、拼图、嗅闻垫，教你按宠物智力挑对玩具，减肥+动脑防拆家。",
+  "source_batch": "biz-P42p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ken-shao-wan-ju-yu-feng-rong",
+  "category": "health",
+  "name": "啃咬玩具与犬类丰容",
+  "description": "犬类啃咬玩具怎么选：材质、硬度、尺寸、安全，教你按犬体型和咬合力挑对玩具，防误吞+护牙。",
+  "source_batch": "biz-P42p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "feng-rong-diy-yu-chong-wu-xiu-shi",
+  "category": "health",
+  "name": "丰容DIY与宠物消遣",
+  "description": "宠物丰容DIY怎么做：纸箱隧道、嗅闻垫、藏食游戏，教你低成本做丰容，保宠物精神健康不拆家。",
+  "source_batch": "biz-P42p",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
