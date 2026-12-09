@@ -309802,5 +309802,59 @@
   "source_batch": "biz-P43s",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-yan-yan-jin-jie-yu-shi-wu",
+  "category": "health",
+  "name": "眼科进阶与视物",
+  "description": "宠物眼科进阶怎么做：筛查、手术、术后、视物，教你按眼科进阶，不踩坑不延误。",
+  "source_batch": "biz-P43t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-pifu-jin-jie-yu-zhen-jun-2",
+  "category": "health",
+  "name": "皮肤进阶与真菌2",
+  "description": "宠物皮肤进阶怎么做：筛查、药浴、免疫、过敏，教你按皮肤进阶，不踩坑不延误。",
+  "source_batch": "biz-P43t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-kou-qiang-jin-jie-yu-chu-shi-2",
+  "category": "health",
+  "name": "口腔进阶与出视",
+  "description": "宠物口腔进阶怎么做：洁牙、拔牙、口腔手术、出视，教你按口腔进阶，不踩坑不延误。",
+  "source_batch": "biz-P43t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-lao-nian-jian-kang-yu-jian-kang-guan",
+  "category": "health",
+  "name": "老年健康与健康管",
+  "description": "老年宠物健康怎么做：体检、慢病、用药、营养，教你按老年健康，不踩坑不延误。",
+  "source_batch": "biz-P43t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-zhi-neng-zhen-duan-yu-ai-yi-liao",
+  "category": "health",
+  "name": "智能诊断与AI医疗",
+  "description": "宠物智能诊断怎么做：AI 辅助、影像、预警、远程，教你按智能诊断，不踩坑不延误。",
+  "source_batch": "biz-P43t",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-yuan-cheng-yi-liao-jin-jie-yu-shi-wu",
+  "category": "health",
+  "name": "远程医疗进阶与视物",
+  "description": "宠物远程医疗进阶怎么做：视频、电子处方、转诊、视物，教你按远程进阶，不踩坑不延误。",
+  "source_batch": "biz-P43t",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
