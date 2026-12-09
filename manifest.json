@@ -309100,5 +309100,59 @@
   "source_batch": "biz-P43f",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-bao-xian-pei-zhi-yu-li-pei",
+  "category": "health",
+  "name": "宠物保险配置与理赔",
+  "description": "宠物保险怎么配：医疗、意外、责任、第三方，教你按宠物保险配置，不踩坑不白买。",
+  "source_batch": "biz-P43g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-dai-kou-yu-fen-qi",
+  "category": "health",
+  "name": "宠物贷款与分期",
+  "description": "宠物贷款与分期怎么做：医疗贷、购买贷、利率、还款，教你按宠物贷款流程，不踩坑不违约。",
+  "source_batch": "biz-P43g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-xin-tu-yu-yi-zhu",
+  "category": "health",
+  "name": "宠物信托与遗嘱",
+  "description": "宠物信托与遗嘱怎么做：信托设立、受益人、财产归属、教你按宠物信托流程，不踩坑不纠纷。",
+  "source_batch": "biz-P43g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-zhu-bao-yu-pei-shi",
+  "category": "health",
+  "name": "宠物珠宝与配饰",
+  "description": "宠物珠宝与配饰怎么选：项圈、铭牌、饰品、安全，教你按宠物配饰配置，不踩坑不丢失。",
+  "source_batch": "biz-P43g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-fang-chan-yu-tuo-guan",
+  "category": "health",
+  "name": "宠物房产与托管",
+  "description": "宠物房产与托管怎么做：房产归属、托管协议、寄养、教你按宠物房产托管流程，不踩坑不纠纷。",
+  "source_batch": "biz-P43g",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-shui-wu-yu-cai-wu-gui-hua",
+  "category": "health",
+  "name": "宠物税务与财务规划",
+  "description": "宠物税务与财务怎么做：宠物支出、税务扣除、财务规划，教你按宠物财务流程，不踩坑不超支。",
+  "source_batch": "biz-P43g",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
