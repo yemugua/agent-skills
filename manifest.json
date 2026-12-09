@@ -309424,5 +309424,59 @@
   "source_batch": "biz-P43l",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-xiang-pen-jin-jie-yu-duo-neng",
+  "category": "health",
+  "name": "智能项圈进阶与多能",
+  "description": "智能项圈进阶怎么选：多模定位、健康、活动、续航，教你按智能项圈进阶配置，不踩坑不闲置。",
+  "source_batch": "biz-P43m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-fu-zhuang-yu-ti-yan",
+  "category": "health",
+  "name": "智能服装与体验",
+  "description": "智能服装怎么选：体温、心率、定位、舒适，教你按智能服装配置，不踩坑不应激。",
+  "source_batch": "biz-P43m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-jian-kang-jian-ce-jin-jie-yu-yu-jing",
+  "category": "health",
+  "name": "健康监测进阶与预警",
+  "description": "宠物健康监测进阶怎么做：预警、慢病、远程、数据，教你按健康监测进阶，不踩坑不延误。",
+  "source_batch": "biz-P43m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-huan-jing-chuangan-yu-zhi-neng",
+  "category": "health",
+  "name": "环境传感与智能",
+  "description": "宠物环境传感怎么做：温湿度、空气、水质、噪音，教你按环境传感配置，不踩坑不生病。",
+  "source_batch": "biz-P43m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-ding-wei-zhui-zong-yu-an-quan",
+  "category": "health",
+  "name": "智能定位追踪与安全",
+  "description": "宠物智能定位追踪怎么做：GPS、围栏、轨迹、续航，教你按智能定位追踪，不踩坑不丢失。",
+  "source_batch": "biz-P43m",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhi-neng-ban-jian-ji-qi-ren-yu-tong-ban",
+  "category": "health",
+  "name": "智能陪伴机器人与同班",
+  "description": "智能陪伴机器人怎么选：互动、陪伴、远程、健康，教你按智能陪伴机器人配置，不踩坑不闲置。",
+  "source_batch": "biz-P43m",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
