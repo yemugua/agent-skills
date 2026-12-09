@@ -309262,5 +309262,59 @@
   "source_batch": "biz-P43i",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "duo-chong-chong-tu-guan-li-yu-xie-tong",
+  "category": "health",
+  "name": "冲突管理与协调",
+  "description": "多宠冲突怎么管理：识别、调解、隔离、预防，教你按多宠冲突管理，不踩坑不打架。",
+  "source_batch": "biz-P43j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-te-ding-guan-xi-yu-an-jie",
+  "category": "health",
+  "name": "特殊关系与安结",
+  "description": "特殊关系宠物怎么安结：跨物种、特殊配对、长期陪伴，教你按特殊关系安结，不踩坑不冲突。",
+  "source_batch": "biz-P43j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "duo-chong-jia-ting-kong-jian-yu-qu-fen",
+  "category": "health",
+  "name": "多宠家庭空间与分区",
+  "description": "多宠家庭空间怎么分区：活动区、休息区、食水区、隔离，教你按多宠空间分区，不踩坑不冲突。",
+  "source_batch": "biz-P43j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "duo-chong-jian-kang-ge-li-yu-fang-zhuan",
+  "category": "health",
+  "name": "多宠健康隔离与防疫",
+  "description": "多宠健康怎么隔离防疫：新宠、隔离、消毒、疫苗，教你按多宠健康隔离，不踩坑不传染。",
+  "source_batch": "biz-P43j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "duo-chong-zi-yuan-jin-jie-yu-fen-pei",
+  "category": "health",
+  "name": "多宠资源进阶与分配",
+  "description": "多宠资源怎么进阶分配：食水、玩具、注意力、空间，教你按多宠资源进阶，不踩坑不争抢。",
+  "source_batch": "biz-P43j",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "duo-chong-she-hui-jin-jie-yu-rong-he",
+  "category": "health",
+  "name": "多宠社交进阶与融合",
+  "description": "多宠社交怎么进阶：融合、脱敏、社交活动、监控，教你按多宠社交进阶，不踩坑不冲突。",
+  "source_batch": "biz-P43j",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
