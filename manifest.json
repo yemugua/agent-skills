@@ -309748,5 +309748,59 @@
   "source_batch": "biz-P43r",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-zhi-neng-jia-ju-yu-lian-dong",
+  "category": "health",
+  "name": "智能家居与联动",
+  "description": "宠物智能家居怎么做：联动、自动化、场景、安全，教你按智能家居联动，不踩坑不失控。",
+  "source_batch": "biz-P43s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-huan-jing-zhi-neng-jin-jie-yu-yu-jing",
+  "category": "health",
+  "name": "环境智能进阶与预警",
+  "description": "宠物环境智能进阶怎么做：传感、预警、联动、App，教你按环境智能进阶，不踩坑不延误。",
+  "source_batch": "biz-P43s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-zi-dong-hua-yu-yi-ren-zhi-neng",
+  "category": "health",
+  "name": "自动化与认知智能",
+  "description": "宠物自动化怎么做：喂食、清洁、环境、识别，教你按自动化流程，不踩坑不失控。",
+  "source_batch": "biz-P43s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-yu-yin-kong-zhi-yu-tong-yi",
+  "category": "health",
+  "name": "语音控制与统一",
+  "description": "宠物语音控制怎么做：语音、识别、指令、统一，教你按语音控制，不踩坑不失控。",
+  "source_batch": "biz-P43s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-zhi-neng-shi-wei-zi-dong-yu-guan-kong",
+  "category": "health",
+  "name": "智能喂食自动化与管控",
+  "description": "智能喂食自动化怎么做：定时、定量、记录、管控，教你按喂食自动化，不踩坑不断粮。",
+  "source_batch": "biz-P43s",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-zhi-neng-qing-jie-yu-zi-dong-hua",
+  "category": "health",
+  "name": "智能清洁与自动化",
+  "description": "宠物智能清洁怎么做：自动铲屎、除味、消毒、自动化，教你按清洁自动化，不踩坑不异味。",
+  "source_batch": "biz-P43s",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
