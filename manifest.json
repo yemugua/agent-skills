@@ -310990,5 +310990,59 @@
   "source_batch": "biz-P44o",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-cai-lu-ying-jin-jie-7-yu-pei-zhuang",
+  "category": "health",
+  "name": "露营进阶7与装备",
+  "description": "露营进阶7怎么做：装备、安全、水、急救，教你按露营进阶7，不踩坑不应激。",
+  "source_batch": "biz-P44p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-tu-bu-jin-jie-7-yu-an-quan",
+  "category": "health",
+  "name": "徒步进阶7与安全",
+  "description": "徒步进阶7怎么做：路线、装备、体力、急救，教你按徒步进阶7，不踩坑不累伤。",
+  "source_batch": "biz-P44p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-shui-shang-jin-jie-7-yu-xia-shui",
+  "category": "health",
+  "name": "水上进阶7与下水",
+  "description": "水上进阶7怎么做：救生衣、水域、游泳、急救，教你按水上进阶7，不踩坑不溺水。",
+  "source_batch": "biz-P44p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-qi-xing-jin-jie-7-yu-xing-cheng",
+  "category": "health",
+  "name": "骑行进阶7与行程",
+  "description": "骑行进阶7怎么做：宠物车、头盔、路线、速度，教你按骑行进阶7，不踩坑不摔伤。",
+  "source_batch": "biz-P44p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-fang-che-jin-jie-13-yu-huan-jing",
+  "category": "health",
+  "name": "房车进阶13与环境",
+  "description": "房车进阶13怎么做：分区、用品、停靠、温控，教你按房车进阶13，不踩坑不应激。",
+  "source_batch": "biz-P44p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-hu-wai-jiu-jin-jie-8-yu-yuan-cheng",
+  "category": "health",
+  "name": "户外急救进阶8与远程",
+  "description": "户外急救进阶8怎么做：外伤、蛇咬、中暑、骨折、远程，教你按急救进阶8，不踩坑不延误。",
+  "source_batch": "biz-P44p",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
