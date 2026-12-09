@@ -309316,5 +309316,59 @@
   "source_batch": "biz-P43j",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-mei-yu-jie-yu-fang-shu",
+  "category": "health",
+  "name": "梅雨季与防霉",
+  "description": "梅雨季宠物怎么防霉：除湿、防潮、皮肤、霉菌，教你按梅雨季防护，不踩坑不皮肤病。",
+  "source_batch": "biz-P43k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-tai-feng-ji-yu-an-quan",
+  "category": "health",
+  "name": "台风季与安全",
+  "description": "台风季宠物怎么安全：避险、避难、物资、应急，教你按台风季安全，不踩坑不受伤。",
+  "source_batch": "biz-P43k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-gao-wen-jin-jie-yu-fang-shu",
+  "category": "health",
+  "name": "高温进阶与防暑",
+  "description": "高温进阶怎么防暑：降温、补水、防晒、中暑急救，教你按高温进阶防护，不踩坑不中暑。",
+  "source_batch": "biz-P43k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-han-chao-jin-jie-yu-fang-shu",
+  "category": "health",
+  "name": "寒潮进阶与防寒",
+  "description": "寒潮进阶怎么防寒：保暖、温度、防冻、关节，教你按寒潮进阶防护，不踩坑不冻伤。",
+  "source_batch": "biz-P43k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-wu-mai-ji-yu-huan-jing",
+  "category": "health",
+  "name": "雾霾季与环境",
+  "description": "雾霾季宠物怎么防护：空气净化、口罩、减少外出、呼吸道，教你按雾霾季防护，不踩坑不呼吸道病。",
+  "source_batch": "biz-P43k",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-hui-nan-tian-yu-fang-shu",
+  "category": "health",
+  "name": "回南天与防潮",
+  "description": "回南天宠物怎么防潮：除湿、防潮、霉菌、皮肤，教你按回南天防潮，不踩坑不皮肤病。",
+  "source_batch": "biz-P43k",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
