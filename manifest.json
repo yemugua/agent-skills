@@ -308992,5 +308992,59 @@
   "source_batch": "biz-P43d",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-cai-lu-ying-pei-zhuang-yu-an-quan",
+  "category": "health",
+  "name": "露营装备与安全",
+  "description": "宠物露营怎么带：帐篷、垫子、牵引、水、急救，教你按露营装备清单带宠物，不踩坑不应激。",
+  "source_batch": "biz-P43e",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-tu-bu-yu-hua-sen-xun-huan",
+  "category": "health",
+  "name": "徒步与森林环",
+  "description": "宠物徒步怎么带：路线、装备、体力、急救，教你按徒步流程带宠物，不踩坑不累伤。",
+  "source_batch": "biz-P43e",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-shui-shang-yu-xia-shui-an-quan",
+  "category": "health",
+  "name": "水上与下水安全",
+  "description": "宠物水上活动怎么做：救生衣、水域识别、游泳训练、急救，教你按水上安全带宠物，不踩坑不溺水。",
+  "source_batch": "biz-P43e",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-qi-xing-yu-xing-cheng-an-quan",
+  "category": "health",
+  "name": "骑行与行程安全",
+  "description": "宠物骑行怎么带：宠物车、头盔、路线、速度，教你按骑行安全带宠物，不踩坑不摔伤。",
+  "source_batch": "biz-P43e",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-fang-che-yang-yu-lu-xing-pei-zhuang",
+  "category": "health",
+  "name": "房车养宠与旅行装备",
+  "description": "房车带宠物怎么安排：车内分区、用品、停靠、户外，教你按房车养宠流程，不踩坑不应激。",
+  "source_batch": "biz-P43e",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-hu-wai-jiu-yu-yuan-cheng",
+  "category": "health",
+  "name": "户外急救与远程",
+  "description": "宠物户外急救怎么做：外伤、蛇咬、中暑、骨折，教你按户外急救流程，不踩坑不延误。",
+  "source_batch": "biz-P43e",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
