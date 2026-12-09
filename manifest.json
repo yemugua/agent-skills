@@ -310072,5 +310072,59 @@
   "source_batch": "biz-P43x",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "mei-rong-gong-ju-jin-jie-yu-an-quan",
+  "category": "health",
+  "name": "美容工具进阶与安全",
+  "description": "美容工具进阶怎么做：安全、选型、维护、消毒，教你按美容工具进阶，不踩坑不伤宠。",
+  "source_batch": "biz-P43y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "mei-rong-ke-cheng-jin-jie-yu-shi-pin",
+  "category": "health",
+  "name": "美容课程进阶与视屏",
+  "description": "美容课程进阶怎么做：体系、实操、直播、视屏，教你按美容课程进阶，不踩坑不超卖。",
+  "source_batch": "biz-P43y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "mei-rong-dian-jin-jie-2-yu-zhi-neng",
+  "category": "health",
+  "name": "美容店进阶2与智能",
+  "description": "美容店进阶怎么做：智能、监控、健康、预约，教你按美容店进阶，不踩坑不纠纷。",
+  "source_batch": "biz-P43y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "mei-rong-yong-pin-jin-jie-yu-lao-hua",
+  "category": "health",
+  "name": "美容用品进阶与老化",
+  "description": "美容用品进阶怎么做：成分、保质、老化、适配，教你按美容用品进阶，不踩坑不过敏。",
+  "source_batch": "biz-P43y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "mei-rong-sha-long-jin-jie-2-yu-hui-yuan",
+  "category": "health",
+  "name": "美容沙龙进阶2与会员",
+  "description": "美容沙龙进阶怎么做：环境、服务、会员、续费，教你按沙龙进阶，不踩坑不流失。",
+  "source_batch": "biz-P43y",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "mei-rong-shi-jin-jie-2-yu-zhi-ye",
+  "category": "health",
+  "name": "美容师进阶2与职业",
+  "description": "美容师进阶怎么做：培训、认证、实践、进阶，教你按美容师进阶，不踩坑不伤宠。",
+  "source_batch": "biz-P43y",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
