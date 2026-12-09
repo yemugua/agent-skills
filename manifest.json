@@ -309532,5 +309532,59 @@
   "source_batch": "biz-P43n",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "quan-lei-xing-wei-jin-jie-yu-zheng-zhi",
+  "category": "health",
+  "name": "犬类行为进阶与矫正",
+  "description": "犬类行为进阶怎么矫正：拆家、吠叫、攻击、焦虑，教你按犬类行为进阶，不踩坑不打骂。",
+  "source_batch": "biz-P43o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "mao-lei-xing-wei-xun-lian-yu-gui-ze",
+  "category": "health",
+  "name": "猫类行为训练与规则",
+  "description": "猫类行为怎么训练：抓家具、咬人、乱尿、夜间，教你按猫类行为训练，不踩坑不惩罚。",
+  "source_batch": "biz-P43o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xun-lian-gong-ju-jin-jie-yu-xuan-xuan",
+  "category": "health",
+  "name": "训练工具进阶与选型",
+  "description": "训练工具进阶怎么选：响片、零食、牵引、益智，教你按训练工具进阶，不踩坑不闲置。",
+  "source_batch": "biz-P43o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "xun-lian-ke-cheng-jin-jie-yu-zhi-bo",
+  "category": "health",
+  "name": "训练课程进阶与直播",
+  "description": "训练课程进阶怎么做：体系、实操、直播、复购，教你按训练课程进阶，不踩坑不超卖。",
+  "source_batch": "biz-P43o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "quan-lei-fu-cong-jin-jie-yu-kao-he",
+  "category": "health",
+  "name": "犬类服从进阶与考核",
+  "description": "犬类服从进阶怎么训：基础、进阶、考核、赛事，教你按犬类服从进阶，不踩坑不犯规。",
+  "source_batch": "biz-P43o",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "mao-lei-she-hui-xun-lian-yu-tu-min",
+  "category": "health",
+  "name": "猫类社交训练与脱敏",
+  "description": "猫类社交怎么训练：脱敏、社交、适应、规则，教你按猫类社交训练，不踩坑不应激。",
+  "source_batch": "biz-P43o",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
