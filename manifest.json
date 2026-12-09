@@ -309478,5 +309478,59 @@
   "source_batch": "biz-P43m",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-shi-xiang-jian-jie-yu-bian-pian",
+  "category": "health",
+  "name": "膳食纤维与便秘",
+  "description": "宠物膳食纤维怎么做：纤维来源、比例、便秘、粪便，教你按膳食纤维配置，不踩坑不便秘。",
+  "source_batch": "biz-P43n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-yu-sheng-jun-yu-gan-jian-wei",
+  "category": "health",
+  "name": "益生菌与肠道健康",
+  "description": "宠物益生菌怎么用：菌株、剂量、适用、调理，教你按益生菌配置，不踩坑不紊乱。",
+  "source_batch": "biz-P43n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-omega-3-yu-yang-fu-shi",
+  "category": "health",
+  "name": "Omega-3与营养补充",
+  "description": "宠物 Omega-3 怎么做：鱼油、EPA/DHA、皮肤、毛发，教你按 Omega-3 补充，不踩坑不缺乏。",
+  "source_batch": "biz-P43n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-wei-liang-yuan-su-yu-bu-chong",
+  "category": "health",
+  "name": "微量元素与补充",
+  "description": "宠物微量元素怎么做：锌、铁、铜、锰，教你按微量元素补充，不踩坑不缺乏。",
+  "source_batch": "biz-P43n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-chu-fang-liang-jin-jie-yu-yi-zheng",
+  "category": "health",
+  "name": "处方粮进阶与医嘱",
+  "description": "处方粮进阶怎么选：肾病、肝病、糖尿病、过敏，教你按处方粮进阶，不踩坑不延误。",
+  "source_batch": "biz-P43n",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-gan-po-yu-xiao-hua-jian-kang",
+  "category": "health",
+  "name": "肠道与消化健康",
+  "description": "宠物肠道消化怎么做：菌群、屏障、消化酶、粪便，教你按肠道健康，不踩坑不紊乱。",
+  "source_batch": "biz-P43n",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
