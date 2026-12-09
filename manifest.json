@@ -309694,5 +309694,59 @@
   "source_batch": "biz-P43q",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-mei-rong-jin-jie-yu-zhuang-bei",
+  "category": "health",
+  "name": "美容进阶与装备",
+  "description": "宠物美容进阶怎么做：造型、护毛、皮肤、用品，教你按美容进阶，不踩坑不伤宠。",
+  "source_batch": "biz-P43r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-ji-yang-jin-jie-yu-zhi-neng",
+  "category": "health",
+  "name": "寄养进阶与智能",
+  "description": "宠物寄养进阶怎么做：智能、监控、健康、接送，教你按寄养进阶，不踩坑不应激。",
+  "source_batch": "biz-P43r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-xun-lian-fu-wu-yu-zhi-yuan-zhe",
+  "category": "health",
+  "name": "训练服务与志愿者",
+  "description": "宠物训练服务怎么做：训犬师、课程、上门、志愿者，教你按训练服务，不踩坑不变现。",
+  "source_batch": "biz-P43r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-tuo-guan-jin-jie-yu-xu-pei",
+  "category": "health",
+  "name": "托管进阶与预案",
+  "description": "宠物托管进阶怎么做：预案、备用、监控、交接，教你按托管进阶，不踩坑不丢失。",
+  "source_batch": "biz-P43r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-she-qun-fu-wu-yu-yun-ying",
+  "category": "health",
+  "name": "社群服务与运营",
+  "description": "宠物社群服务怎么做：运营、活动、转化、分层，教你按社群服务，不踩坑不流失。",
+  "source_batch": "biz-P43r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-bao-xian-jin-jie-yu-yao-qiu",
+  "category": "health",
+  "name": "保险进阶与要求",
+  "description": "宠物保险进阶怎么做：条款、理赔、覆盖、续保，教你按保险进阶，不踩坑不白买。",
+  "source_batch": "biz-P43r",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
