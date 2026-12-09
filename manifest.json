@@ -309640,5 +309640,59 @@
   "source_batch": "biz-P43p",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-zhong-liu-yu-ai-zheng",
+  "category": "health",
+  "name": "肿瘤与癌症",
+  "description": "宠物肿瘤怎么做：筛查、诊断、治疗、姑息，教你按肿瘤流程，不踩坑不延误。",
+  "source_batch": "biz-P43q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-xin-zang-bing-yu-xin-zang-guan",
+  "category": "health",
+  "name": "心脏病与心衰管理",
+  "description": "宠物心脏病怎么做：筛查、诊断、治疗、监测，教你按心脏病流程，不踩坑不延误。",
+  "source_batch": "biz-P43q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-shen-bing-jin-jie-yu-shi-mo",
+  "category": "health",
+  "name": "肾病进阶与透析",
+  "description": "宠物肾病进阶怎么做：筛查、诊断、治疗、透析，教你按肾病进阶，不踩坑不延误。",
+  "source_batch": "biz-P43q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-nei-fen-mi-yu-jia-za",
+  "category": "health",
+  "name": "内分泌与甲减甲亢",
+  "description": "宠物内分泌怎么做：甲减、甲亢、糖尿病、库兴，教你按内分泌流程，不踩坑不延误。",
+  "source_batch": "biz-P43q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-tong-tong-yu-zhen-tong-yu-guan-li",
+  "category": "health",
+  "name": "疼痛管理与镇痛",
+  "description": "宠物疼痛怎么管理：识别、评估、镇痛、姑息，教你按疼痛管理流程，不踩坑不延误。",
+  "source_batch": "biz-P43q",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-lao-nian-man-bing-jin-jie-yu-yang-hu",
+  "category": "health",
+  "name": "老年慢病进阶与养护",
+  "description": "老年慢病进阶怎么养护：管理、用药、饮食、监测，教你按老年慢病进阶，不踩坑不延误。",
+  "source_batch": "biz-P43q",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
