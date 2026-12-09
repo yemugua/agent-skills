@@ -309370,5 +309370,59 @@
   "source_batch": "biz-P43k",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-chu-guo-jie-jing-yu-jian-yi",
+  "category": "health",
+  "name": "出入境检疫与隔离",
+  "description": "宠物出入境检疫怎么做：检疫证明、隔离、芯片、疫苗，教你按出入境检疫流程，不踩坑不延误。",
+  "source_batch": "biz-P43l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-hai-guan-tong-guan-yu-wen-zheng",
+  "category": "health",
+  "name": "海关通关与证件",
+  "description": "宠物海关通关怎么做：报关、证件、查验、免税，教你按海关通关流程，不踩坑不扣留。",
+  "source_batch": "biz-P43l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-qian-zheng-hu-zhao-yu-jie-jie",
+  "category": "health",
+  "name": "签证护照与接续",
+  "description": "宠物签证护照怎么做：签证、护照、接续、续签，教你按签证护照流程，不踩坑不延误。",
+  "source_batch": "biz-P43l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-kua-jing-bao-xian-yu-yi-pei",
+  "category": "health",
+  "name": "跨境保险与医赔",
+  "description": "跨境宠物保险怎么配：医疗、意外、第三方、责任，教你按跨境保险配置，不踩坑不白买。",
+  "source_batch": "biz-P43l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-te-shu-jiao-tong-yu-yun-shu",
+  "category": "health",
+  "name": "特殊交通与运输",
+  "description": "宠物特殊交通怎么做：航空、铁路、公路、水运，教你按特殊交通运输，不踩坑不延误。",
+  "source_batch": "biz-P43l",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-kua-jing-ji-yang-yu-song-gu",
+  "category": "health",
+  "name": "跨境寄养与送归",
+  "description": "跨境宠物怎么寄养送归：寄养、送归、检疫、交接，教你按跨境寄养送归流程，不踩坑不丢失。",
+  "source_batch": "biz-P43l",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
