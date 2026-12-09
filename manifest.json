@@ -309586,5 +309586,59 @@
   "source_batch": "biz-P43o",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-tie-lu-che-jian-yu-xu-kao",
+  "category": "health",
+  "name": "铁路车厢与许考",
+  "description": "宠物铁路车厢怎么考：证件、车厢、检疫、乘车，教你按铁路车厢流程，不踩坑不拒载。",
+  "source_batch": "biz-P43p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-shui-yun-cang-yu-yun-shu-jin-jie",
+  "category": "health",
+  "name": "水运舱与运输进阶",
+  "description": "宠物水运舱怎么进阶：舱位、检疫、笼具、监控，教你按水运舱流程，不踩坑不延误。",
+  "source_batch": "biz-P43p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-zi-jia-chu-xing-jin-jie-yu-an-quan",
+  "category": "health",
+  "name": "自驾出行进阶与安全",
+  "description": "宠物自驾进阶怎么安全：装备、路线、晕车、急救，教你按自驾进阶，不踩坑不摔伤。",
+  "source_batch": "biz-P43p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-fang-che-yang-hu-jin-jie-yu-huan-jing",
+  "category": "health",
+  "name": "房车养宠进阶与环境",
+  "description": "房车养宠进阶怎么安排：分区、用品、停靠、温控，教你按房车养宠进阶，不踩坑不应激。",
+  "source_batch": "biz-P43p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-hu-wai-xing-dong-jin-jie-yu-jiu",
+  "category": "health",
+  "name": "户外行动进阶与急救",
+  "description": "宠物户外进阶怎么做：路线、装备、急救、避险，教你按户外进阶，不踩坑不受伤。",
+  "source_batch": "biz-P43p",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-kua-jing-chu-xing-jin-jie-yu-jian-yi",
+  "category": "health",
+  "name": "跨境出行进阶与检疫",
+  "description": "宠物跨境进阶怎么做：检疫、通关、签证、保险，教你按跨境进阶，不踩坑不拒载。",
+  "source_batch": "biz-P43p",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
