@@ -309208,5 +309208,59 @@
   "source_batch": "biz-P43h",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "tui-xiu-quan-mao-yang-shi-yu-jian-kang",
+  "category": "health",
+  "name": "退休犬猫饮食与健康",
+  "description": "退休犬猫怎么饮食：老年粮、低脂、关节、体重，教你按退休犬猫饮食调整，延长健康寿命。",
+  "source_batch": "biz-P43i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-yang-lao-pei-ban-yu-tong-ban",
+  "category": "health",
+  "name": "退休陪伴与同班",
+  "description": "退休宠物怎么陪伴：陪伴时间、安抚玩具、仪式感、同伴，教你按退休陪伴方式，不踩坑不抑郁。",
+  "source_batch": "biz-P43i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-tui-xiu-an-zhi-yu-chong-wu",
+  "category": "health",
+  "name": "退休安置与宠物",
+  "description": "退休宠物怎么安置：领养、寄养、救助、托付，教你按退休宠物安置流程，不踩坑不遗弃。",
+  "source_batch": "biz-P43i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-yang-lao-gui-hua-yu-cai-wu",
+  "category": "health",
+  "name": "退休规划与财务",
+  "description": "退休宠物怎么规划：预算、医疗、应急、身后，教你按退休宠物财务规划，不踩坑不遗憾。",
+  "source_batch": "biz-P43i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-lao-nian-kang-fu-yu-zhen-jiu",
+  "category": "health",
+  "name": "老年康复与针灸",
+  "description": "老年宠物康复怎么做：理疗、针灸、水疗、运动，教你按老年康复流程，不踩坑不复发。",
+  "source_batch": "biz-P43i",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-lin-zhong-guan-huai-jin-jie",
+  "category": "health",
+  "name": "临终关怀进阶",
+  "description": "宠物临终怎么关怀进阶：安宁疗护、疼痛管理、告别、心理、教你按临终关怀进阶，不踩坑不遗憾。",
+  "source_batch": "biz-P43i",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
