@@ -309910,5 +309910,59 @@
   "source_batch": "biz-P43u",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "mei-rong-gong-ju-yu-xuan-xuan",
+  "category": "health",
+  "name": "美容工具与选型",
+  "description": "美容工具怎么选：梳子、剪刀、电推、吹水，教你按美容工具选型，不踩坑不伤宠。",
+  "source_batch": "biz-P43v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "mei-rong-ke-cheng-yu-zhi-bo",
+  "category": "health",
+  "name": "美容课程与直播",
+  "description": "美容课程怎么做：体系、实操、直播、复购，教你按美容课程，不踩坑不超卖。",
+  "source_batch": "biz-P43v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "mei-rong-dian-jin-jie-yu-yun-ying",
+  "category": "health",
+  "name": "美容店进阶与运营",
+  "description": "美容店进阶怎么做：资质、环境、美容师、价目，教你按美容店进阶，不踩坑不纠纷。",
+  "source_batch": "biz-P43v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "mei-rong-yong-pin-yu-pei-shi",
+  "category": "health",
+  "name": "美容用品与配饰",
+  "description": "美容用品怎么选：浴液、护毛、香水、服饰，教你按美容用品，不踩坑不过敏。",
+  "source_batch": "biz-P43v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "mei-rong-sha-long-yu-hui-yuan",
+  "category": "health",
+  "name": "美容沙龙与会员",
+  "description": "美容沙龙怎么做：环境、服务、会员、续费，教你按美容沙龙，不踩坑不流失。",
+  "source_batch": "biz-P43v",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "mei-rong-shi-yu-zhi-ye",
+  "category": "health",
+  "name": "美容师与职业",
+  "description": "宠物美容师怎么做：培训、认证、实践、进阶，教你按美容师职业，不踩坑不伤宠。",
+  "source_batch": "biz-P43v",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
