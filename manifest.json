@@ -309856,5 +309856,59 @@
   "source_batch": "biz-P43t",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-fan-ye-guan-li-yu-jian-cha",
+  "category": "health",
+  "name": "繁育管理与检查",
+  "description": "宠物繁育管理怎么做：记录、健康、检疫、档案，教你按繁育管理，不踩坑不违规。",
+  "source_batch": "biz-P43u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-yi-chuan-jian-ce-yu-yi-chuan",
+  "category": "health",
+  "name": "基因检测与遗传",
+  "description": "宠物基因检测怎么做：遗传病、基因、筛查、报告，教你按基因检测，不踩坑不延误。",
+  "source_batch": "biz-P43u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-you-chong-yang-hu-jin-jie-yu-pei-yang",
+  "category": "health",
+  "name": "幼宠护理进阶与培育",
+  "description": "幼宠护理进阶怎么做：喂养、疫苗、社会、健康，教你按幼宠进阶，不踩坑不长不好。",
+  "source_batch": "biz-P43u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-fan-ye-lun-li-yu-dai-jia",
+  "category": "health",
+  "name": "繁育伦理与代际",
+  "description": "宠物繁育伦理怎么做：福利、避免过度、品种责任、代际，教你按繁育伦理，不踩坑不违规。",
+  "source_batch": "biz-P43u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-pin-zhong-xuan-ze-jin-jie-yu-yi-chuan",
+  "category": "health",
+  "name": "品种选择进阶与遗传",
+  "description": "宠物品种选择进阶怎么做：品种、遗传、健康、适配，教你按品种进阶，不踩坑不遗传病。",
+  "source_batch": "biz-P43u",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-fan-ye-fa-lu-yu-gui-hua",
+  "category": "health",
+  "name": "繁育法律与规范",
+  "description": "宠物繁育法律怎么做：许可、备案、福利、责任，教你按繁育法律，不踩坑不违规。",
+  "source_batch": "biz-P43u",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
