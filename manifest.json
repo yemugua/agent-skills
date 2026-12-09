@@ -309154,5 +309154,59 @@
   "source_batch": "biz-P43g",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "she-qun-yun-ying-yu-guan-hu",
+  "category": "health",
+  "name": "社群运营与管护",
+  "description": "宠物社群怎么运营：拉新、活跃、留存、转化，教你按社群运营流程，不踩坑不流失。",
+  "source_batch": "biz-P43h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-nei-rong-chuang-zuo-yu-fa",
+  "category": "health",
+  "name": "内容创作与法",
+  "description": "宠物内容创作怎么做：选题、拍摄、剪辑、合规，教你按内容创作流程，不踩坑不违规。",
+  "source_batch": "biz-P43h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-bo-zhan-yu-zhi-bo",
+  "category": "health",
+  "name": "宠物博主与直播",
+  "description": "宠物博主怎么做：定位、内容、变现、直播，教你按博主运营流程，不踩坑不变现。",
+  "source_batch": "biz-P43h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-zhi-shi-fu-fei-yu-ke-cheng",
+  "category": "health",
+  "name": "知识付费与课程",
+  "description": "宠物知识付费怎么做：课程、定价、交付、复购，教你按知识付费流程，不踩坑不超卖。",
+  "source_batch": "biz-P43h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-pin-pai-yu-xiao-shou",
+  "category": "health",
+  "name": "宠物品牌与销售",
+  "description": "宠物品牌怎么做：定位、产品、渠道、营销，教你按品牌建设流程，不踩坑不滞销。",
+  "source_batch": "biz-P43h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-huo-dong-ce-hua-yu-zhi-ban",
+  "category": "health",
+  "name": "活动策划与执行",
+  "description": "宠物活动怎么策划：主题、场地、预算、执行，教你按活动策划流程，不踩坑不翻车。",
+  "source_batch": "biz-P43h",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
