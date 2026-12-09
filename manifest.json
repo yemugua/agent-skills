@@ -309046,5 +309046,59 @@
   "source_batch": "biz-P43e",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "she-ying-she-bei-xuan-gou-yu-bijia",
+  "category": "health",
+  "name": "摄影器材选购与比价",
+  "description": "宠物摄影器材怎么选：相机、镜头、闪光灯、三脚架，教你按预算挑对器材，不花冤枉钱。",
+  "source_batch": "biz-P43f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhao-pai-yu-jing-diao-ji-qiao",
+  "category": "health",
+  "name": "抓拍与抓拍技巧",
+  "description": "宠物抓拍怎么做：快门、对焦、连拍、光线，教你按抓拍技巧拍活宠物，不糊不糊不黑。",
+  "source_batch": "biz-P43f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-zheng-jian-zhao-pai-yu-xu-zheng",
+  "category": "health",
+  "name": "宠物证件照与许愿",
+  "description": "宠物证件照怎么拍：尺寸、背景、合规、拍摄，教你按证件照规范拍宠物，不踩坑不报销被拒。",
+  "source_batch": "biz-P43f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "ji-nian-she-ying-yu-chong-wu-bao-nian",
+  "category": "health",
+  "name": "纪念摄影与宠物留念",
+  "description": "宠物纪念摄影怎么做：成长记录、生日、老年、遗照，教你按纪念摄影流程留影像，不踩坑不遗憾。",
+  "source_batch": "biz-P43f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-she-ying-pu-yu-zhan-dian",
+  "category": "health",
+  "name": "宠物摄影棚与展点",
+  "description": "宠物摄影棚怎么选：场地、灯光、背景、道具，教你按摄影棚配置拍宠物，不踩坑不应激。",
+  "source_batch": "biz-P43f",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "zhao-pai-hou-qi-yu-chuang-wei",
+  "category": "health",
+  "name": "照片后期与创位",
+  "description": "宠物照片后期怎么做：调色、裁剪、合成、打印，教你按后期流程出片，不踩坑不毁图。",
+  "source_batch": "biz-P43f",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
