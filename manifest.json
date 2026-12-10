@@ -311962,5 +311962,59 @@
   "source_batch": "biz-P45g",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-hang-kong-jin-jie-22-yu-yun-shu",
+  "category": "health",
+  "name": "航空进阶22与运输",
+  "description": "航空进阶22怎么做：检疫、舱位、笼具、监控，教你按航空进阶22，不踩坑不拒载。",
+  "source_batch": "biz-P45h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-shui-yun-jin-jie-23-yu-yun-shu",
+  "category": "health",
+  "name": "水运进阶23与运输",
+  "description": "水运进阶23怎么做：舱位、检疫、笼具、监控，教你按水运进阶23，不踩坑不拒载。",
+  "source_batch": "biz-P45h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-tie-lu-jin-jie-23-yu-xu-kao",
+  "category": "health",
+  "name": "铁路进阶23与需考",
+  "description": "铁路进阶23怎么做：证件、车厢、检疫、乘车，教你按铁路进阶23，不踩坑不拒载。",
+  "source_batch": "biz-P45h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-zi-jia-jin-jie-23-yu-an-quan",
+  "category": "health",
+  "name": "自驾进阶23与安全",
+  "description": "自驾进阶23怎么做：装备、路线、晕车、急救，教你按自驾进阶23，不踩坑不摔伤。",
+  "source_batch": "biz-P45h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-fang-che-jin-jie-31-yu-huan-jing",
+  "category": "health",
+  "name": "房车进阶31与环境",
+  "description": "房车进阶31怎么做：供电、通风、防潮、保温，教你按房车进阶31，不踩坑不霉变。",
+  "source_batch": "biz-P45h",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-kua-jing-jin-jie-23-yu-jian-yi",
+  "category": "health",
+  "name": "跨境进阶23与检疫",
+  "description": "跨境进阶23怎么做：检疫、疫苗、申报、转运，教你按跨境进阶23，不踩坑不扣关。",
+  "source_batch": "biz-P45h",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
