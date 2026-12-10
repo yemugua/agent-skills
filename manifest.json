@@ -318118,5 +318118,59 @@
   "source_batch": "biz-P49q",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-hang-kong-jin-jie-136-yu-yun-shu",
+  "category": "health",
+  "name": "航空进阶136与运输",
+  "description": "航空进阶136怎么做：托运、笼具、氧气、中转，教你按航空进阶136，不踩坑不闷坏。",
+  "source_batch": "biz-P49r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-tie-lu-jin-jie-137-yu-xu-kao",
+  "category": "health",
+  "name": "铁路进阶137与需考",
+  "description": "铁路进阶137怎么做：证件、车厢、喂食、站点，教你按铁路进阶137，不踩坑不误车。",
+  "source_batch": "biz-P49r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-shui-yun-jin-jie-137-yu-yun-shu",
+  "category": "health",
+  "name": "水运进阶137与运输",
+  "description": "水运进阶137怎么做：船舱、稳性、淡水、靠港，教你按水运进阶137，不踩坑不晕船。",
+  "source_batch": "biz-P49r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-zi-jia-jin-jie-137-yu-an-quan",
+  "category": "health",
+  "name": "自驾进阶137与安全",
+  "description": "自驾进阶137怎么做：行车、休息、喂食、应急，教你按自驾进阶137，不踩坑不疲劳。",
+  "source_batch": "biz-P49r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-fang-che-jin-jie-145-yu-huan-jing",
+  "category": "health",
+  "name": "房车进阶145与环境",
+  "description": "房车进阶145怎么做：驻车、通风、排污、营地，教你按房车进阶145，不踩坑不扰民。",
+  "source_batch": "biz-P49r",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-kua-jing-jin-jie-137-yu-jian-yi",
+  "category": "health",
+  "name": "跨境进阶137与检疫",
+  "description": "跨境进阶137怎么做：检疫、隔离、疫苗、报关，教你按跨境进阶137，不踩坑不扣关。",
+  "source_batch": "biz-P49r",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
