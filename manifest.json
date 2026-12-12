@@ -334426,5 +334426,59 @@
   "source_batch": "biz-P4KP",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-hang-kong-jin-jie-438-yu-yun-shu",
+  "category": "health",
+  "name": "航空进阶438与运输",
+  "description": "航空进阶438怎么做：托运、笼具、氧气、中转，教你按航空进阶438，不踩坑不闷坏。",
+  "source_batch": "biz-P4KQ",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-tie-lu-jin-jie-439-yu-xu-kao",
+  "category": "health",
+  "name": "铁路进阶439与需考",
+  "description": "铁路进阶439怎么做：证件、车厢、喂食、站点，教你按铁路进阶439，不踩坑不误车。",
+  "source_batch": "biz-P4KQ",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-shui-yun-jin-jie-439-yu-yun-shu",
+  "category": "health",
+  "name": "水运进阶439与运输",
+  "description": "水运进阶439怎么做：船舱、稳性、淡水、靠港，教你按水运进阶439，不踩坑不晕船。",
+  "source_batch": "biz-P4KQ",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-zi-jia-jin-jie-439-yu-an-quan",
+  "category": "health",
+  "name": "自驾进阶439与安全",
+  "description": "自驾进阶439怎么做：行车、休息、喂食、应急，教你按自驾进阶439，不踩坑不疲劳。",
+  "source_batch": "biz-P4KQ",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-fang-che-jin-jie-447-yu-huan-jing",
+  "category": "health",
+  "name": "房车进阶447与环境",
+  "description": "房车进阶447怎么做：驻车、通风、排污、营地，教你按房车进阶447，不踩坑不扰民。",
+  "source_batch": "biz-P4KQ",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-kua-jing-jin-jie-439-yu-jian-yi",
+  "category": "health",
+  "name": "跨境进阶439与检疫",
+  "description": "跨境进阶439怎么做：检疫、隔离、疫苗、报关，教你按跨境进阶439，不踩坑不扣关。",
+  "source_batch": "biz-P4KQ",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
