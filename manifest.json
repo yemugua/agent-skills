@@ -532228,5 +532228,12 @@
   "source_batch": "biz-Q3600",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "healthcode-recover-tianbao",
+  "category": "health",
+  "name": "健康码找回",
+  "description": "健康码找回：分步骤实操指南，含准备清单、标准流程、常见坑与自查清单。",
+  "source_batch": "batch49"
  }
 ]
