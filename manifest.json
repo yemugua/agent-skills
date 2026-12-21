@@ -711830,5 +711830,59 @@
   "source_batch": "biz-Q6926",
   "tier": "quality",
   "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-hang-kong-jin-jie-7429-yu-yun-shu",
+  "category": "health",
+  "name": "航空进阶7429与运输",
+  "description": "航空进阶7429怎么做：托运、笼具、氧气、中转，教你按航空进阶7429，不踩坑不闷坏。",
+  "source_batch": "biz-Q6927",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-tie-lu-jin-jie-7430-yu-xu-kao",
+  "category": "health",
+  "name": "铁路进阶7430与需考",
+  "description": "铁路进阶7430怎么做：证件、车厢、喂食、站点，教你按铁路进阶7430，不踩坑不闷坏。",
+  "source_batch": "biz-Q6927",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-shui-yun-jin-jie-7430-yu-yun-shu",
+  "category": "health",
+  "name": "水运进阶7430与运输",
+  "description": "水运进阶7430怎么做：船舱、稳性、淡水、靠港，教你按水运进阶7430，不踩坑不闷坏。",
+  "source_batch": "biz-Q6927",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-zi-jia-jin-jie-7430-yu-an-quan",
+  "category": "health",
+  "name": "自驾进阶7430与安全",
+  "description": "自驾进阶7430怎么做：行车、休息、喂食、应急，教你按自驾进阶7430，不踩坑不闷坏。",
+  "source_batch": "biz-Q6927",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-fang-che-jin-jie-7436-yu-huan-jing",
+  "category": "health",
+  "name": "房车进阶7436与环境",
+  "description": "房车进阶7436怎么做：驻车、通风、排污、营地，教你按房车进阶7436，不踩坑不闷坏。",
+  "source_batch": "biz-Q6927",
+  "tier": "quality",
+  "version": "2.0.0"
+ },
+ {
+  "slug": "chong-wu-kua-jing-jin-jie-7430-yu-jian-yi",
+  "category": "health",
+  "name": "跨境进阶7430与检疫",
+  "description": "跨境进阶7430怎么做：检疫、隔离、疫苗、报关，教你按跨境进阶7430，不踩坑不闷坏。",
+  "source_batch": "biz-Q6927",
+  "tier": "quality",
+  "version": "2.0.0"
  }
 ]
